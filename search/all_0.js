@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['a_5f_0',['a_',['../structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#ada61acd551ec91cfcdc2e3b4b8d71d9d',1,'thermofem::linalg::IterationContext::Impl']]],
+  ['absolutetolerance_5f_1',['absoluteTolerance_',['../structthermofem_1_1BiCgStabOptions.html#aeabd6abb9770296732035be6003bd1d9',1,'thermofem::BiCgStabOptions']]],
+  ['absorbsingletons_5f_2',['absorbSingletons_',['../structthermofem_1_1AmgOptions.html#a10b842b7b71f5524d1ec542cb2f74db7',1,'thermofem::AmgOptions']]],
+  ['add_3',['add',['../namespacethermofem_1_1linalg.html#af71513390626dc63ff64a9e4761c4b19',1,'thermofem::linalg::add(const CsrMatrix&lt; T, I &gt; &amp;a, const CsrMatrix&lt; T, I &gt; &amp;b, std::type_identity_t&lt; T &gt; beta=T{1})'],['../namespacethermofem_1_1linalg.html#abcf146a6a818884baa35c0511b5123cb',1,'thermofem::linalg::add(const DenseMatrix&lt; T &gt; &amp;a, const DenseMatrix&lt; T &gt; &amp;b, std::type_identity_t&lt; T &gt; beta=T{1})'],['../namespacethermofem_1_1linalg.html#aaa5a782d84a152a3a32cadacd12ce098',1,'thermofem::linalg::add(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y, std::type_identity_t&lt; T &gt; beta=T{1})']]],
+  ['aggregate_4',['aggregate',['../classthermofem_1_1multigrid_1_1GpuAggregation.html#a1b59d0bcc1d3892ca28849c48976a18c',1,'thermofem::multigrid::GpuAggregation']]],
+  ['aggregate_5f_5',['aggregate_',['../structthermofem_1_1multigrid_1_1AggregateTransfer.html#ac28df99920b747968395ea05e72bc278',1,'thermofem::multigrid::AggregateTransfer']]],
+  ['aggregatesizes_5f_6',['aggregateSizes_',['../structthermofem_1_1AmgLevelStatistics.html#ac2c0e49c7d8e4c66c77b7972e262c948',1,'thermofem::AmgLevelStatistics']]],
+  ['aggregatetransfer_7',['AggregateTransfer',['../structthermofem_1_1multigrid_1_1AggregateTransfer.html',1,'thermofem::multigrid']]],
+  ['amg_8',['amg',['../classthermofem_1_1Amg.html',1,'thermofem::Amg&lt; T, I &gt;'],['../classthermofem_1_1Amg.html#ad55f55d4dc60bf7284191b064bc507ff',1,'thermofem::Amg::Amg()']]],
+  ['amg_20预条件子_9',['AMG 预条件子',['../md_docs_2solver.html#autotoc_md27',1,'']]],
+  ['amg_2ecuh_10',['Amg.cuh',['../Amg_8cuh.html',1,'']]],
+  ['amglevelstatistics_11',['AmgLevelStatistics',['../structthermofem_1_1AmgLevelStatistics.html',1,'thermofem']]],
+  ['amgoptions_12',['AmgOptions',['../structthermofem_1_1AmgOptions.html',1,'thermofem']]],
+  ['apply_13',['apply',['../classthermofem_1_1Amg.html#a4e481c9b2fa42952c2bdd96a83a34667',1,'thermofem::Amg::apply()'],['../classthermofem_1_1Identity.html#abf01a1aab6980bac91bd3924a154c509',1,'thermofem::Identity::apply()'],['../classthermofem_1_1Jacobi.html#ad8d05768f27c9ca4148da6e678270fb0',1,'thermofem::Jacobi::apply()'],['../classthermofem_1_1BiCgStab.html#a4444f897265f067ce6e9a9001fa97e76',1,'thermofem::BiCgStab::apply()'],['../classthermofem_1_1Smoother.html#aa6065bf089a50238ea2d6826c2ead092',1,'thermofem::Smoother::apply()'],['../classthermofem_1_1Preconditioner.html#a472fd36c1165c2f89a5cb9b2c6e34db6',1,'thermofem::Preconditioner::apply()'],['../classthermofem_1_1Solver.html#a763bd953e5de224ccd589edb12069f0b',1,'thermofem::Solver::apply()'],['../classthermofem_1_1linalg_1_1CoarseLu.html#acb1289b9bb04e85f63dafaa9ad25f677',1,'thermofem::linalg::CoarseLu::apply()']]],
+  ['at_14',['at',['../classthermofem_1_1DenseMatrix.html#afa639afb19f7cd15c131e75e0153593e',1,'thermofem::DenseMatrix::at(std::size_t row, std::size_t column)'],['../classthermofem_1_1DenseMatrix.html#a3ba5aa6b0b89fa4c9a7162e6af604c53',1,'thermofem::DenseMatrix::at(std::size_t row, std::size_t column) const']]],
+  ['axpy_15',['axpy',['../classthermofem_1_1linalg_1_1IterationContext.html#abd875c284193fdbf6ce6a22079c33987',1,'thermofem::linalg::IterationContext::axpy()'],['../namespacethermofem_1_1linalg.html#a1e0d1eedcf8be49cb5fd38721f2dd038',1,'thermofem::linalg::axpy()']]]
+];

@@ -1,0 +1,11 @@
+var searchData=
+[
+  ['validate_0',['validate',['../classthermofem_1_1multigrid_1_1GpuAggregation.html#abe0db6877d340f8a242d1a780338789a',1,'thermofem::multigrid::GpuAggregation::validate()'],['../structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#aaa79b3ba4e9a31c802dc75e9053bdade',1,'thermofem::linalg::IterationContext::Impl::validate()']]],
+  ['validatedevicecsr_1',['validateDeviceCsr',['../namespacethermofem_1_1detail.html#af12787627227147620dc91242cb539e7',1,'thermofem::detail']]],
+  ['validatematrix_2',['validateMatrix',['../namespacethermofem_1_1iteration.html#a2387c751c063dc8d9c75b086818bcae9',1,'thermofem::iteration']]],
+  ['validatetransfer_3',['validateTransfer',['../namespacethermofem_1_1multigrid.html#a7991f76d0ba83bbca9d4112f191af3a3',1,'thermofem::multigrid']]],
+  ['validatevectors_4',['validateVectors',['../namespacethermofem_1_1iteration.html#a331a7eeaa46cdfd143b493bc0c6e247a',1,'thermofem::iteration']]],
+  ['values_5',['values',['../classthermofem_1_1CsrMatrix.html#a144231943b5e0f3960609c9d936d9350',1,'thermofem::CsrMatrix::values()'],['../classthermofem_1_1DenseMatrix.html#a36d8a5a730cf5ccb835e2c1a86c0a352',1,'thermofem::DenseMatrix::values()'],['../classthermofem_1_1Vector.html#af99e8ff905a312576a6a531ae348cdb7',1,'thermofem::Vector::values() const noexcept']]],
+  ['vector_6',['vector',['../classthermofem_1_1Vector.html#a062932206c04348b56ceb435b13da70d',1,'thermofem::Vector::Vector(MemoryStrategy strategy=GlobalMemory{}) noexcept'],['../classthermofem_1_1Vector.html#a9760c8f6257291f9c0da9496e685f1ff',1,'thermofem::Vector::Vector(std::size_t count, MemoryStrategy strategy=GlobalMemory{})'],['../classthermofem_1_1Vector.html#a28b47adf14622ed19dbcdab1863e3945',1,'thermofem::Vector::Vector(std::span&lt; const T &gt; values, MemoryStrategy strategy=GlobalMemory{})'],['../classthermofem_1_1Vector.html#ab64a7757bf9e6dbaba2e7c413e96d162',1,'thermofem::Vector::Vector(const Vector &amp;other)=default'],['../classthermofem_1_1Vector.html#aebf5cf1b30c40962ae04dc65630b82f9',1,'thermofem::Vector::Vector(Vector &amp;&amp;other) noexcept=default']]],
+  ['version_7',['version',['../namespacethermofem.html#a44dbcbcdefb794a72e80d6d0cb91e404',1,'thermofem']]]
+];
