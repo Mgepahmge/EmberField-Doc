@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['持续集成_0',['持续集成',['../index.html#autotoc_md8',1,'']]]
+  ['平滑器_0',['Jacobi 平滑器',['../md_docs_2solver.html#autotoc_md26',1,'']]]
 ];

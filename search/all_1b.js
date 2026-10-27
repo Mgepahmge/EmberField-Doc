@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['向量与稠密矩阵_0',['向量与稠密矩阵',['../md_docs_2data-structures.html#autotoc_md15',1,'']]]
+  ['内存策略与所有权_0',['内存策略与所有权',['../md_docs_2data-structures.html#autotoc_md13',1,'']]]
 ];

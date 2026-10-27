@@ -90,6 +90,7 @@ Inheritance diagram for thermofem::Solver&lt; T, I &gt;:</div>
   <img src="classthermofem_1_1Solver.png" usemap="#thermofem::Solver_3C_20T_2C_20I_20_3E_map" alt=""/>
   <map id="thermofem::Solver_3C_20T_2C_20I_20_3E_map" name="thermofem::Solver_3C_20T_2C_20I_20_3E_map">
 <area href="classthermofem_1_1BiCgStab.html" title="实现右预条件 BiCGStab，默认组合 AMG，可注入任意 Preconditioner。" alt="thermofem::BiCgStab&lt; T, I &gt;" shape="rect" coords="0,56,171,80"/>
+<area href="classthermofem_1_1Cg.html" title="组合固定预条件动作的 CG 求解器，默认使用恒等预条件子。" alt="thermofem::Cg&lt; T, I &gt;" shape="rect" coords="181,56,352,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -191,7 +192,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 <dl class="section return"><dt>Returns</dt><dd>终止报告。<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">report</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">solver</a>.apply(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">rhs</a>, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">x</a>); </div>
 </div><!-- fragment --> </dd></dl>
 
-<p>Implemented in <a class="el" href="classthermofem_1_1BiCgStab.html#a4444f897265f067ce6e9a9001fa97e76">thermofem::BiCgStab&lt; T, I &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classthermofem_1_1BiCgStab.html#a4444f897265f067ce6e9a9001fa97e76">thermofem::BiCgStab&lt; T, I &gt;</a>, and <a class="el" href="classthermofem_1_1Cg.html#a30f498c6285401d48950ba44baf23622">thermofem::Cg&lt; T, I &gt;</a>.</p>
 
 </div>
 </div>
@@ -232,7 +233,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 <dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">solver</a>.setup(matrix); </div>
 </div><!-- fragment --> </dd></dl>
 
-<p>Implemented in <a class="el" href="classthermofem_1_1BiCgStab.html#ac8730ffcdb46f4a13aeee1c8b7844b8d">thermofem::BiCgStab&lt; T, I &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classthermofem_1_1BiCgStab.html#ac8730ffcdb46f4a13aeee1c8b7844b8d">thermofem::BiCgStab&lt; T, I &gt;</a>, and <a class="el" href="classthermofem_1_1Cg.html#a07cbcc9e75180367bc0cf854047d5742">thermofem::Cg&lt; T, I &gt;</a>.</p>
 
 </div>
 </div>

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['算法参考_0',['算法参考',['../index.html#autotoc_md10',1,'']]]
+  ['稀疏矩阵_0',['CSR 稀疏矩阵',['../md_docs_2data-structures.html#autotoc_md16',1,'']]]
 ];

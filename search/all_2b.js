@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['许可证_0',['许可证',['../index.html#autotoc_md11',1,'']]]
+  ['线性代数_0',['线性代数',['../md_docs_2linear-algebra.html',1,'']]]
 ];

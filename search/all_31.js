@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['预条件子_0',['AMG 预条件子',['../md_docs_2solver.html#autotoc_md27',1,'']]]
+  ['项目目标_0',['项目目标',['../index.html#autotoc_md1',1,'']]],
+  ['项目结构_1',['项目结构',['../index.html#autotoc_md2',1,'']]]
 ];

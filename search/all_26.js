@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['环境要求_0',['环境要求',['../index.html#autotoc_md3',1,'']]]
+  ['独立运算接口_0',['独立运算接口',['../md_docs_2solver.html#autotoc_md31',1,'']]]
 ];

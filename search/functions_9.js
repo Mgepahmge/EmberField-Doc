@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['jacobi_0',['jacobi',['../classthermofem_1_1Jacobi.html#ad6b7ef02024e4e7fbdb4b6a29162b772',1,'thermofem::Jacobi::Jacobi()'],['../classthermofem_1_1linalg_1_1IterationContext.html#a1cca730ff1d8432a82e8c7e36f2db894',1,'thermofem::linalg::IterationContext::jacobi()']]]
+  ['jacobi_0',['jacobi',['../classthermofem_1_1linalg_1_1IterationContext.html#a1cca730ff1d8432a82e8c7e36f2db894',1,'thermofem::linalg::IterationContext::jacobi()'],['../classthermofem_1_1Jacobi.html#ad6b7ef02024e4e7fbdb4b6a29162b772',1,'thermofem::Jacobi::Jacobi()']]]
 ];

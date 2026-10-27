@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['设备与同步边界_0',['设备与同步边界',['../md_docs_2data-structures.html#autotoc_md14',1,'']]]
+  ['许可证_0',['许可证',['../index.html#autotoc_md11',1,'']]]
 ];
