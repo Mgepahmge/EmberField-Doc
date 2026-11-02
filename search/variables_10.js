@@ -1,14 +1,4 @@
 var searchData=
 [
-  ['referencelayout_5f_0',['referenceLayout_',['../structemberfield_1_1mesh_1_1ElementType.html#aff1cd6bc1d0f5cd2d179ccaff50d4568',1,'emberfield::mesh::ElementType']]],
-  ['region_5f_1',['region_',['../structemberfield_1_1problem_1_1MaterialAssignment.html#aeeadba13f8f2c7c4ff2dc497e3c536f3',1,'emberfield::problem::MaterialAssignment::region_'],['../structemberfield_1_1problem_1_1VolumeSource.html#a5babf39caab7cf47a293bdc8f130a0f2',1,'emberfield::problem::VolumeSource::region_'],['../structemberfield_1_1problem_1_1BoundaryCondition.html#a549a085cb16075e13cfeb2c5293c6ea2',1,'emberfield::problem::BoundaryCondition::region_'],['../structemberfield_1_1problem_1_1InitialOverride.html#ab8043a2d42c0490fd61da7c247ddc765',1,'emberfield::problem::InitialOverride::region_']]],
-  ['relativeresidual_5f_2',['relativeResidual_',['../structemberfield_1_1SolveResult.html#a9b554423be20c6a707690542e4ac1097',1,'emberfield::SolveResult']]],
-  ['relativetolerance_5f_3',['relativetolerance_',['../structemberfield_1_1problem_1_1LinearOptions.html#a383ab27ea0596c3883757925bd599dca',1,'emberfield::problem::LinearOptions::relativeTolerance_'],['../structemberfield_1_1BiCgStabOptions.html#a095cfc6adfc60a27e702a7ce0dda87ce',1,'emberfield::BiCgStabOptions::relativeTolerance_'],['../structemberfield_1_1CgOptions.html#ac2b63057cced680cceb485707a7edd93',1,'emberfield::CgOptions::relativeTolerance_']]],
-  ['replicas_5f_4',['replicas_',['../structemberfield_1_1mesh_1_1GhostElement.html#a63edb60fc7af32bc11f5a0217f7a5406',1,'emberfield::mesh::GhostElement']]],
-  ['report_5f_5',['report_',['../Validation_8cu.html#a3b9b81c28cffac61ca3f410f5e9295b2',1,'report_:&#160;Validation.cu'],['../Region_8cu.html#a3b9b81c28cffac61ca3f410f5e9295b2',1,'report_:&#160;Region.cu']]],
-  ['residual_5f_6',['residual_',['../structemberfield_1_1Amg_1_1Level.html#a7a37c026aaa09bb3d12a841686750b0c',1,'emberfield::Amg::Level']]],
-  ['residualnorm_5f_7',['residualNorm_',['../structemberfield_1_1SolveResult.html#a7297cb027a03932249da48f51fea00f2',1,'emberfield::SolveResult']]],
-  ['residualrefreshinterval_5f_8',['residualrefreshinterval_',['../structemberfield_1_1CgOptions.html#acd6432cbe0e39fd128966c3dcdf176be',1,'emberfield::CgOptions::residualRefreshInterval_'],['../structemberfield_1_1BiCgStabOptions.html#a4d595bcbb21ecd30354c79d278feb907',1,'emberfield::BiCgStabOptions::residualRefreshInterval_']]],
-  ['rhs_5f_9',['rhs_',['../structemberfield_1_1Amg_1_1Level.html#a506d2de66bb211a6c747064f85d9b8da',1,'emberfield::Amg::Level']]],
-  ['rows_5f_10',['rows_',['../structemberfield_1_1io_1_1HostCsr.html#a0a62373713787ae6e83d1122b36f28da',1,'emberfield::io::HostCsr::rows_'],['../structemberfield_1_1AmgLevelStatistics.html#a918786934217e8650a70f17700d001b0',1,'emberfield::AmgLevelStatistics::rows_'],['../Amg_8cu.html#ac6e996d4febb37f6bd10b3171b4c5acc',1,'rows_:&#160;Amg.cu']]]
+  ['quantity_5f_0',['quantity_',['../structemberfield_1_1problem_1_1MonitorValue.html#a2f9300affe65d6f337435b8ab321835b',1,'emberfield::problem::MonitorValue']]]
 ];

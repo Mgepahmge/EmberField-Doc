@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['线性代数_0',['线性代数',['../md_docs_2linear-algebra.html',1,'']]]
+  ['稀疏矩阵_0',['CSR 稀疏矩阵',['../md_docs_2data-structures.html#autotoc_md27',1,'']]]
 ];

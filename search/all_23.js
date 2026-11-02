@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['向量与稠密矩阵_0',['向量与稠密矩阵',['../md_docs_2data-structures.html#autotoc_md26',1,'']]]
+  ['发布和故障_0',['发布和故障',['../md_docs_2results.html#autotoc_md50',1,'']]]
 ];

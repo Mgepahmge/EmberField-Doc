@@ -4,8 +4,9 @@ var searchData=
   ['elementkey_1',['ElementKey',['../structemberfield_1_1fem_1_1ElementKey.html',1,'emberfield::fem']]],
   ['elementpartition_2',['ElementPartition',['../structemberfield_1_1mesh_1_1ElementPartition.html',1,'emberfield::mesh']]],
   ['elementtype_3',['ElementType',['../structemberfield_1_1mesh_1_1ElementType.html',1,'emberfield::mesh']]],
-  ['entity_4',['Entity',['../structemberfield_1_1mesh_1_1Entity.html',1,'emberfield::mesh']]],
-  ['entitykey_5',['EntityKey',['../structemberfield_1_1mesh_1_1EntityKey.html',1,'emberfield::mesh']]],
-  ['errorflag_6',['ErrorFlag',['../classemberfield_1_1device_1_1ErrorFlag.html',1,'emberfield::device']]],
-  ['evaluationerror_7',['EvaluationError',['../classemberfield_1_1fem_1_1EvaluationError.html',1,'emberfield::fem']]]
+  ['energyoptions_4',['EnergyOptions',['../structemberfield_1_1problem_1_1EnergyOptions.html',1,'emberfield::problem']]],
+  ['entity_5',['Entity',['../structemberfield_1_1mesh_1_1Entity.html',1,'emberfield::mesh']]],
+  ['entitykey_6',['EntityKey',['../structemberfield_1_1mesh_1_1EntityKey.html',1,'emberfield::mesh']]],
+  ['errorflag_7',['ErrorFlag',['../classemberfield_1_1device_1_1ErrorFlag.html',1,'emberfield::device']]],
+  ['evaluationerror_8',['EvaluationError',['../classemberfield_1_1fem_1_1EvaluationError.html',1,'emberfield::fem']]]
 ];

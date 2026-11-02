@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['算例输入与网格绑定_0',['算例输入与网格绑定',['../md_docs_2case.html',1,'']]]
+  ['用户手册_0',['Matrix Market 用户手册',['../md_docs_2matrix-market.html',1,'']]]
 ];

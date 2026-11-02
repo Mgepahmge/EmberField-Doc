@@ -97,6 +97,9 @@ Namespaces</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html">BoundaryPowerSample</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">已积分的侧面线性功率项。  <a href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1ConvectionContribution.html">ConvectionContribution</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">同一侧对流矩阵和载荷的组合，不丢弃环境温度项。  <a href="classemberfield_1_1thermal_1_1ConvectionContribution.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -120,6 +123,18 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1LocalVector.html">LocalVector</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">局部载荷拥有值，不携带全局索引或设备资源。  <a href="classemberfield_1_1thermal_1_1LocalVector.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1P1CellSample.html">P1CellSample</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">一次主机准备的P1单元数据。  <a href="structemberfield_1_1thermal_1_1P1CellSample.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1P1CellValue.html">P1CellValue</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">逐单元GPU重建后的主机结果。  <a href="structemberfield_1_1thermal_1_1P1CellValue.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1RegionStatistics.html">RegionStatistics</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">区域批归约结果。  <a href="structemberfield_1_1thermal_1_1RegionStatistics.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1TemperatureSample.html">TemperatureSample</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">节点或单纯形内插值项。  <a href="structemberfield_1_1thermal_1_1TemperatureSample.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
@@ -171,6 +186,24 @@ Functions</h2></td></tr>
 <tr class="memitem:a234ebfb3273889ddbc6e7a2d6d242bc7" id="r_a234ebfb3273889ddbc6e7a2d6d242bc7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a234ebfb3273889ddbc6e7a2d6d242bc7">addLocalVectorBatches</a> (const <a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, const <a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a> &amp;left, const <a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a> &amp;right)</td></tr>
 <tr class="memdesc:a234ebfb3273889ddbc6e7a2d6d242bc7"><td class="mdescLeft">&#160;</td><td class="mdescRight">在GPU上对同源局部向量逐项相加。  <br /></td></tr>
 <tr class="separator:a234ebfb3273889ddbc6e7a2d6d242bc7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa4c37375b87d9fd9d33497c71ed7d2e3" id="r_aa4c37375b87d9fd9d33497c71ed7d2e3"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structemberfield_1_1thermal_1_1P1CellValue.html">P1CellValue</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#aa4c37375b87d9fd9d33497c71ed7d2e3">evaluateP1Gradient</a> (std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1P1CellSample.html">P1CellSample</a> &gt; cells, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;temperature)</td></tr>
+<tr class="memdesc:aa4c37375b87d9fd9d33497c71ed7d2e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">同时计算批内P1梯度和积分。  <br /></td></tr>
+<tr class="separator:aa4c37375b87d9fd9d33497c71ed7d2e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8420c8c8ce2c25c809dd91377dac7a54" id="r_a8420c8c8ce2c25c809dd91377dac7a54"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::array&lt; double, 3 &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a8420c8c8ce2c25c809dd91377dac7a54">applyFourierLaw</a> (std::span&lt; const std::array&lt; double, 3 &gt; &gt; gradients, std::span&lt; const double &gt; conductivity)</td></tr>
+<tr class="memdesc:a8420c8c8ce2c25c809dd91377dac7a54"><td class="mdescLeft">&#160;</td><td class="mdescRight">GPU计算q=-k gradT。  <br /></td></tr>
+<tr class="separator:a8420c8c8ce2c25c809dd91377dac7a54"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afc4942f36cd789eaf7f92304c8538e75" id="r_afc4942f36cd789eaf7f92304c8538e75"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#afc4942f36cd789eaf7f92304c8538e75">integrateBoundaryPowerBatch</a> (std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html">BoundaryPowerSample</a> &gt; samples, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;temperature)</td></tr>
+<tr class="memdesc:afc4942f36cd789eaf7f92304c8538e75"><td class="mdescLeft">&#160;</td><td class="mdescRight">GPU侧面功率积分的线性求值。  <br /></td></tr>
+<tr class="separator:afc4942f36cd789eaf7f92304c8538e75"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6695a35715eb24e51f05230905d0dcad" id="r_a6695a35715eb24e51f05230905d0dcad"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a6695a35715eb24e51f05230905d0dcad">sumValues</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;values, std::span&lt; const std::uint64_t &gt; selected={})</td></tr>
+<tr class="memdesc:a6695a35715eb24e51f05230905d0dcad"><td class="mdescLeft">&#160;</td><td class="mdescRight">GPU求和和选择DOF归约。  <br /></td></tr>
+<tr class="separator:a6695a35715eb24e51f05230905d0dcad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5be9a99fcf2999601d9cac7173c59061" id="r_a5be9a99fcf2999601d9cac7173c59061"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1thermal_1_1RegionStatistics.html">RegionStatistics</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a5be9a99fcf2999601d9cac7173c59061">reduceRegion</a> (std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1P1CellValue.html">P1CellValue</a> &gt; values, std::span&lt; const double &gt; volumes)</td></tr>
+<tr class="memdesc:a5be9a99fcf2999601d9cac7173c59061"><td class="mdescLeft">&#160;</td><td class="mdescRight">GPU归约一批区域单元。  <br /></td></tr>
+<tr class="separator:a5be9a99fcf2999601d9cac7173c59061"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7c14341bcf0de21e864feeb7bbda6f0b" id="r_a7c14341bcf0de21e864feeb7bbda6f0b"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a7c14341bcf0de21e864feeb7bbda6f0b">interpolateTemperature</a> (std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1TemperatureSample.html">TemperatureSample</a> &gt; samples, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;temperature)</td></tr>
+<tr class="memdesc:a7c14341bcf0de21e864feeb7bbda6f0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">GPU gather及加权插值，只回读传感器标量。  <br /></td></tr>
+<tr class="separator:a7c14341bcf0de21e864feeb7bbda6f0b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Enumeration Type Documentation</h2>
 <a id="a86d45c59c3657c3d2a99466d573634dd" name="a86d45c59c3657c3d2a99466d573634dd"></a>
@@ -246,6 +279,135 @@ Functions</h2></td></tr>
 <dl class="section pre"><dt>Precondition</dt><dd>同一批来源、设备和形状。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>新设备向量，不改输入；非有限和抛EvaluationError。 <div class="fragment"><div class="line"><span class="keyword">auto</span> sum=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a234ebfb3273889ddbc6e7a2d6d242bc7">addLocalVectorBatches</a>(batch,a,b); </div>
 <div class="ttc" id="anamespaceemberfield_1_1thermal_html_a234ebfb3273889ddbc6e7a2d6d242bc7"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a234ebfb3273889ddbc6e7a2d6d242bc7">emberfield::thermal::addLocalVectorBatches</a></div><div class="ttdeci">GpuLocalVectorBatch addLocalVectorBatches(const GpuElementBatch &amp;batch, const GpuLocalVectorBatch &amp;left, const GpuLocalVectorBatch &amp;right)</div><div class="ttdoc">在GPU上对同源局部向量逐项相加。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:394</div></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="a8420c8c8ce2c25c809dd91377dac7a54" name="a8420c8c8ce2c25c809dd91377dac7a54"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8420c8c8ce2c25c809dd91377dac7a54">&#9670;&#160;</a></span>applyFourierLaw()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; std::array&lt; double, 3 &gt; &gt; emberfield::thermal::applyFourierLaw </td>
+          <td>(</td>
+          <td class="paramtype">std::span&lt; const std::array&lt; double, 3 &gt; &gt;&#160;</td>
+          <td class="paramname"><em>gradients</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::span&lt; const double &gt;&#160;</td>
+          <td class="paramname"><em>conductivity</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>GPU计算q=-k gradT。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">gradients</td><td>三分量扁平梯度。</td></tr>
+    <tr><td class="paramname">conductivity</td><td>每单元正系数。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>同序有限。</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>同序三分量热流，非有限抛overflow_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> q=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a8420c8c8ce2c25c809dd91377dac7a54">applyFourierLaw</a>(g,k); </div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a8420c8c8ce2c25c809dd91377dac7a54"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a8420c8c8ce2c25c809dd91377dac7a54">emberfield::thermal::applyFourierLaw</a></div><div class="ttdeci">std::vector&lt; std::array&lt; double, 3 &gt; &gt; applyFourierLaw(std::span&lt; const std::array&lt; double, 3 &gt; &gt; gradients, std::span&lt; const double &gt; conductivity)</div><div class="ttdoc">GPU计算q=-k gradT。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:183</div></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="aa4c37375b87d9fd9d33497c71ed7d2e3" name="aa4c37375b87d9fd9d33497c71ed7d2e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4c37375b87d9fd9d33497c71ed7d2e3">&#9670;&#160;</a></span>evaluateP1Gradient()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="structemberfield_1_1thermal_1_1P1CellValue.html">P1CellValue</a> &gt; emberfield::thermal::evaluateP1Gradient </td>
+          <td>(</td>
+          <td class="paramtype">std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1P1CellSample.html">P1CellSample</a> &gt;&#160;</td>
+          <td class="paramname"><em>cells</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;&#160;</td>
+          <td class="paramname"><em>temperature</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>同时计算批内P1梯度和积分。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">cells</td><td>有效单元数据。</td></tr>
+    <tr><td class="paramname">temperature</td><td>同设备global状态。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>当前设备与输入一致，无并发修改。</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>同序拥有的主机结果。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>非法形状；CudaError设备失败；overflow_error非有限结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> v=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#aa4c37375b87d9fd9d33497c71ed7d2e3">evaluateP1Gradient</a>(cells,t); </div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_aa4c37375b87d9fd9d33497c71ed7d2e3"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#aa4c37375b87d9fd9d33497c71ed7d2e3">emberfield::thermal::evaluateP1Gradient</a></div><div class="ttdeci">std::vector&lt; P1CellValue &gt; evaluateP1Gradient(std::span&lt; const P1CellSample &gt; cells, const Vector&lt; double &gt; &amp;temperature)</div><div class="ttdoc">同时计算批内P1梯度和积分。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:147</div></div>
+</div><!-- fragment --> </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="afc4942f36cd789eaf7f92304c8538e75" name="afc4942f36cd789eaf7f92304c8538e75"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc4942f36cd789eaf7f92304c8538e75">&#9670;&#160;</a></span>integrateBoundaryPowerBatch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; double &gt; emberfield::thermal::integrateBoundaryPowerBatch </td>
+          <td>(</td>
+          <td class="paramtype">std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html">BoundaryPowerSample</a> &gt;&#160;</td>
+          <td class="paramname"><em>samples</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;&#160;</td>
+          <td class="paramname"><em>temperature</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>GPU侧面功率积分的线性求值。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">samples</td><td>一批预积分项。</td></tr>
+    <tr><td class="paramname">temperature</td><td>温度。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>样本合法、当前设备一致。</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>逐侧向外功率；非法invalid_argument。 <div class="fragment"><div class="line"><span class="keyword">auto</span> p=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#afc4942f36cd789eaf7f92304c8538e75">integrateBoundaryPowerBatch</a>(s,t); </div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_afc4942f36cd789eaf7f92304c8538e75"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#afc4942f36cd789eaf7f92304c8538e75">emberfield::thermal::integrateBoundaryPowerBatch</a></div><div class="ttdeci">std::vector&lt; double &gt; integrateBoundaryPowerBatch(std::span&lt; const BoundaryPowerSample &gt; samples, const Vector&lt; double &gt; &amp;temperature)</div><div class="ttdoc">GPU侧面功率积分的线性求值。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:216</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -745,6 +907,135 @@ Functions</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>全部有限的设备局部结果；错误参数invalid_argument、数值失败EvaluationError、CUDA失败CudaError。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>同步错误检查只回读每实体状态，不回读全部矩阵；无逐单元kernel启动。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a3ce60568645913fe89ac0d7f68da2576">integrateVolumeSourceBatch</a>(batch,samples,scales); </div>
 <div class="ttc" id="anamespaceemberfield_1_1thermal_html_a3ce60568645913fe89ac0d7f68da2576"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a3ce60568645913fe89ac0d7f68da2576">emberfield::thermal::integrateVolumeSourceBatch</a></div><div class="ttdeci">GpuLocalVectorBatch integrateVolumeSourceBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; source, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分体源。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:371</div></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="a7c14341bcf0de21e864feeb7bbda6f0b" name="a7c14341bcf0de21e864feeb7bbda6f0b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c14341bcf0de21e864feeb7bbda6f0b">&#9670;&#160;</a></span>interpolateTemperature()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; double &gt; emberfield::thermal::interpolateTemperature </td>
+          <td>(</td>
+          <td class="paramtype">std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1TemperatureSample.html">TemperatureSample</a> &gt;&#160;</td>
+          <td class="paramname"><em>samples</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;&#160;</td>
+          <td class="paramname"><em>temperature</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>GPU gather及加权插值，只回读传感器标量。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">samples</td><td>已定位样本。 </td></tr>
+    <tr><td class="paramname">temperature</td><td>当前全DOF温度。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>global同设备。</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>同序温度。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>非法索引/权重；数值/CUDA异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> v=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a7c14341bcf0de21e864feeb7bbda6f0b">interpolateTemperature</a>(s,t); </div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a7c14341bcf0de21e864feeb7bbda6f0b"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a7c14341bcf0de21e864feeb7bbda6f0b">emberfield::thermal::interpolateTemperature</a></div><div class="ttdeci">std::vector&lt; double &gt; interpolateTemperature(std::span&lt; const TemperatureSample &gt; samples, const Vector&lt; double &gt; &amp;temperature)</div><div class="ttdoc">GPU gather及加权插值，只回读传感器标量。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:292</div></div>
+</div><!-- fragment --> </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a5be9a99fcf2999601d9cac7173c59061" name="a5be9a99fcf2999601d9cac7173c59061"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5be9a99fcf2999601d9cac7173c59061">&#9670;&#160;</a></span>reduceRegion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structemberfield_1_1thermal_1_1RegionStatistics.html">RegionStatistics</a> emberfield::thermal::reduceRegion </td>
+          <td>(</td>
+          <td class="paramtype">std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1P1CellValue.html">P1CellValue</a> &gt;&#160;</td>
+          <td class="paramname"><em>values</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::span&lt; const double &gt;&#160;</td>
+          <td class="paramname"><em>volumes</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>GPU归约一批区域单元。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">values</td><td>同序重建值。</td></tr>
+    <tr><td class="paramname">volumes</td><td>正单元体积。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>非空等长有限数组。</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>五个标量；非法invalid_argument，非有限overflow_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> s=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a5be9a99fcf2999601d9cac7173c59061">reduceRegion</a>(v,volume); </div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a5be9a99fcf2999601d9cac7173c59061"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a5be9a99fcf2999601d9cac7173c59061">emberfield::thermal::reduceRegion</a></div><div class="ttdeci">RegionStatistics reduceRegion(std::span&lt; const P1CellValue &gt; values, std::span&lt; const double &gt; volumes)</div><div class="ttdoc">GPU归约一批区域单元。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:267</div></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="a6695a35715eb24e51f05230905d0dcad" name="a6695a35715eb24e51f05230905d0dcad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6695a35715eb24e51f05230905d0dcad">&#9670;&#160;</a></span>sumValues()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double emberfield::thermal::sumValues </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;&#160;</td>
+          <td class="paramname"><em>values</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::span&lt; const std::uint64_t &gt;&#160;</td>
+          <td class="paramname"><em>selected</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>GPU求和和选择DOF归约。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">values</td><td>设备数值。</td></tr>
+    <tr><td class="paramname">selected</td><td>空时归约所有，否则只归约指定索引。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>当前设备一致、索引有效。</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>有限总和；数值失败overflow_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> total=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a6695a35715eb24e51f05230905d0dcad">sumValues</a>(v); </div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a6695a35715eb24e51f05230905d0dcad"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a6695a35715eb24e51f05230905d0dcad">emberfield::thermal::sumValues</a></div><div class="ttdeci">double sumValues(const Vector&lt; double &gt; &amp;values, std::span&lt; const std::uint64_t &gt; selected={})</div><div class="ttdoc">GPU求和和选择DOF归约。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:245</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

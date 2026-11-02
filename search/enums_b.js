@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['regionkind_0',['RegionKind',['../namespaceemberfield_1_1problem.html#a357e666717dfdefa1de54bb3b4847a27',1,'emberfield::problem']]]
+  ['pendingkind_0',['PendingKind',['../namespaceemberfield_1_1problem.html#a82cdfeb65789a8d28692040370eecf3e',1,'emberfield::problem']]],
+  ['preparationstage_1',['PreparationStage',['../namespaceemberfield_1_1problem.html#a3670ecdabd436f1726bb84dbb41c34d2',1,'emberfield::problem']]]
 ];

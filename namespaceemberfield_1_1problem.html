@@ -116,6 +116,9 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1BoundaryCondition.html">BoundaryCondition</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">单个边界条件；作用位置与数值参数分开。  <a href="structemberfield_1_1problem_1_1BoundaryCondition.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1BoundaryPower.html">BoundaryPower</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">单个边界功率。  <a href="structemberfield_1_1problem_1_1BoundaryPower.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1BoundCase.html">BoundCase</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有已绑定的不可变网格与定义快照，使用组合保护索引生命周期。  <a href="classemberfield_1_1problem_1_1BoundCase.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -155,6 +158,9 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1Discretization.html">Discretization</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">连续Lagrange空间与自动积分选项。  <a href="structemberfield_1_1problem_1_1Discretization.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1EnergyOptions.html">EnergyOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">热量诊断容差，不改变求解收敛判断。  <a href="structemberfield_1_1problem_1_1EnergyOptions.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1FluxBoundary.html">FluxBoundary</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">外向热流参数，正号表示热量离开活动域。  <a href="structemberfield_1_1problem_1_1FluxBoundary.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -163,6 +169,9 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html">GpuThermalCellTerms</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">一批体单元的设备物理贡献与活动行顺序，供GPU装配消费。  <a href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1HeatBalanceReport.html">HeatBalanceReport</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">热量守恒报告，缺失值不伪装成零。  <a href="structemberfield_1_1problem_1_1HeatBalanceReport.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1InitialOverride.html">InitialOverride</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">初始温度的区域覆盖，不影响求解器初猜。  <a href="structemberfield_1_1problem_1_1InitialOverride.html#details">More...</a><br /></td></tr>
@@ -182,8 +191,20 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1MeshSource.html">MeshSource</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">网格文件来源，绑定器不读取此路径。  <a href="structemberfield_1_1problem_1_1MeshSource.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1MonitorDefinition.html">MonitorDefinition</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">监测身份和类型化定位。  <a href="structemberfield_1_1problem_1_1MonitorDefinition.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1MonitorValue.html">MonitorValue</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">监测长表值。  <a href="structemberfield_1_1problem_1_1MonitorValue.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1NaturalBoundaryTerm.html">NaturalBoundaryTerm</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">一个自然条件与一个活动外侧的有序关联。  <a href="classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1NodeMonitor.html">NodeMonitor</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">原始节点标签定位。  <a href="structemberfield_1_1problem_1_1NodeMonitor.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1OutputLimits.html">OutputLimits</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">输出资源上限；仅约束输出模块增量资源。  <a href="structemberfield_1_1problem_1_1OutputLimits.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1OutputOptions.html">OutputOptions</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">结果输出意图；不负责创建文件或生成场。  <a href="structemberfield_1_1problem_1_1OutputOptions.html#details">More...</a><br /></td></tr>
@@ -193,6 +214,9 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1PhysicalMembership.html">PhysicalMembership</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存当前网格有效物理归属；支持无名组与块级空覆盖。  <a href="structemberfield_1_1problem_1_1PhysicalMembership.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1PointMonitor.html">PointMonitor</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">米制位置定位。  <a href="structemberfield_1_1problem_1_1PointMonitor.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1PreparationOptions.html">PreparationOptions</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">调用者控制的数值门槛与资源预算，不覆盖算例中的单位和厚度。  <a href="structemberfield_1_1problem_1_1PreparationOptions.html#details">More...</a><br /></td></tr>
@@ -205,6 +229,9 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">组合成功几何和条件，不持久保存全部单元矩阵。  <a href="classemberfield_1_1problem_1_1PreparedThermalCase.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1RegionMonitor.html">RegionMonitor</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">区域积分和极值。  <a href="structemberfield_1_1problem_1_1RegionMonitor.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1RegionResult.html">RegionResult</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">选择结果与诊断，不把错误当成合法空集合。  <a href="structemberfield_1_1problem_1_1RegionResult.html#details">More...</a><br /></td></tr>
@@ -229,6 +256,12 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalCellTerms.html">ThermalCellTerms</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">同一个体单元的物理贡献组合，不包含自然侧项。  <a href="classemberfield_1_1problem_1_1ThermalCellTerms.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ThermalFields.html">ThermalFields</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">一个接受态的完整后处理结果。  <a href="structemberfield_1_1problem_1_1ThermalFields.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html">ThermalPostprocessPlan</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">共享准备对象并复用静态映射和定位结果；不持有求解器或文件流。  <a href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1TimeOptions.html">TimeOptions</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">后向Euler时间区间；不实际执行推进。  <a href="structemberfield_1_1problem_1_1TimeOptions.html#details">More...</a><br /></td></tr>
@@ -298,6 +331,24 @@ Enumerations</h2></td></tr>
  }</td></tr>
 <tr class="memdesc:a30b13feb89339e83cb5a0a56d10e78ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">数值初猜策略。  <a href="namespaceemberfield_1_1problem.html#a30b13feb89339e83cb5a0a56d10e78ad">More...</a><br /></td></tr>
 <tr class="separator:a30b13feb89339e83cb5a0a56d10e78ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaf7dfbe79933e37e29bb724987bb4b20" id="r_aaf7dfbe79933e37e29bb724987bb4b20"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#aaf7dfbe79933e37e29bb724987bb4b20">OutputEncoding</a> { <a class="el" href="namespaceemberfield_1_1problem.html#aaf7dfbe79933e37e29bb724987bb4b20aab3047a8049af7ebf0a93f6d4433e078">AppendedRaw</a>
+, <a class="el" href="namespaceemberfield_1_1problem.html#aaf7dfbe79933e37e29bb724987bb4b20a76b8d0dcd02ccaf203c167ced6d7ef31">Ascii</a>
+ }</td></tr>
+<tr class="memdesc:aaf7dfbe79933e37e29bb724987bb4b20"><td class="mdescLeft">&#160;</td><td class="mdescRight">类型化编码选项，与IO编码器类型分离。  <a href="namespaceemberfield_1_1problem.html#aaf7dfbe79933e37e29bb724987bb4b20">More...</a><br /></td></tr>
+<tr class="separator:aaf7dfbe79933e37e29bb724987bb4b20"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2915ad761149bc8c0fb187fcc1d77fab" id="r_a2915ad761149bc8c0fb187fcc1d77fab"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a2915ad761149bc8c0fb187fcc1d77fab">OutputField</a> { <a class="el" href="namespaceemberfield_1_1problem.html#a2915ad761149bc8c0fb187fcc1d77fabaee7a8e262285ed49ea1b4e4ae11525bd">Temperature</a>
+, <a class="el" href="namespaceemberfield_1_1problem.html#a2915ad761149bc8c0fb187fcc1d77faba9f94920262c415033ee7b41914637b2d">TemperatureGradient</a>
+, <a class="el" href="namespaceemberfield_1_1problem.html#a2915ad761149bc8c0fb187fcc1d77faba1f6c5417a3ef8521f86302b268bbde00">HeatFlux</a>
+ }</td></tr>
+<tr class="memdesc:a2915ad761149bc8c0fb187fcc1d77fab"><td class="mdescLeft">&#160;</td><td class="mdescRight">可选物理场。  <a href="namespaceemberfield_1_1problem.html#a2915ad761149bc8c0fb187fcc1d77fab">More...</a><br /></td></tr>
+<tr class="separator:a2915ad761149bc8c0fb187fcc1d77fab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a98f2ad19d6448ba65d4c59f4b497d543" id="r_a98f2ad19d6448ba65d4c59f4b497d543"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543">RegionStatistic</a> { <a class="el" href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543ae7f043635b5c58471be715b40df1ef5d">TemperatureMin</a>
+, <a class="el" href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543a52d25598d6abbaaba750d36f5c331087">TemperatureMax</a>
+, <a class="el" href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543a7889ad32ee7d6efd041bcc73118d1ec0">TemperatureMean</a>
+, <a class="el" href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543ac8aea1ef471838e1b955669e3a5af5f7">StoredEnergy</a>
+ }</td></tr>
+<tr class="memdesc:a98f2ad19d6448ba65d4c59f4b497d543"><td class="mdescLeft">&#160;</td><td class="mdescRight">区域统计量。  <a href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543">More...</a><br /></td></tr>
+<tr class="separator:a98f2ad19d6448ba65d4c59f4b497d543"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8f9b51ade799fbdbf03a243f1ef2543e" id="r_a8f9b51ade799fbdbf03a243f1ef2543e"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a8f9b51ade799fbdbf03a243f1ef2543e">Severity</a> { <a class="el" href="namespaceemberfield_1_1problem.html#a8f9b51ade799fbdbf03a243f1ef2543ea902b0d55fddef6f8d651fe1035b7d4bd">Error</a>
 , <a class="el" href="namespaceemberfield_1_1problem.html#a8f9b51ade799fbdbf03a243f1ef2543ea0eaadb4fcb48a0a0ed7bc9868be9fbaa">Warning</a>
  }</td></tr>
@@ -339,6 +390,12 @@ Functions</h2></td></tr>
 <tr class="memitem:a8f61ad8b52149e32854f7dcf1240dc05" id="r_a8f61ad8b52149e32854f7dcf1240dc05"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a8f61ad8b52149e32854f7dcf1240dc05">evaluate</a> (const <a class="el" href="namespaceemberfield_1_1problem.html#a777d789daaadd4cb6b31506fdbd18952">ScalarField</a> &amp;field) noexcept</td></tr>
 <tr class="memdesc:a8f61ad8b52149e32854f7dcf1240dc05"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算常量场。  <br /></td></tr>
 <tr class="separator:a8f61ad8b52149e32854f7dcf1240dc05"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abce9adc880ab63dedc1793c4a2ea2c53" id="r_abce9adc880ab63dedc1793c4a2ea2c53"><td class="memItemLeft" align="right" valign="top">std::string_view&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#abce9adc880ab63dedc1793c4a2ea2c53">outputFieldName</a> (<a class="el" href="namespaceemberfield_1_1problem.html#a2915ad761149bc8c0fb187fcc1d77fab">OutputField</a> value)</td></tr>
+<tr class="memdesc:abce9adc880ab63dedc1793c4a2ea2c53"><td class="mdescLeft">&#160;</td><td class="mdescRight">场的协议名字。  <br /></td></tr>
+<tr class="separator:abce9adc880ab63dedc1793c4a2ea2c53"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abe77382022b058cc64c7dbb5ad96e925" id="r_abe77382022b058cc64c7dbb5ad96e925"><td class="memItemLeft" align="right" valign="top">std::string_view&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#abe77382022b058cc64c7dbb5ad96e925">regionStatisticName</a> (<a class="el" href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543">RegionStatistic</a> value)</td></tr>
+<tr class="memdesc:abe77382022b058cc64c7dbb5ad96e925"><td class="mdescLeft">&#160;</td><td class="mdescRight">统计量的协议名字。  <br /></td></tr>
+<tr class="separator:abe77382022b058cc64c7dbb5ad96e925"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaa5442ab4afb6b29c415b885a6ca2b1a" id="r_aaa5442ab4afb6b29c415b885a6ca2b1a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html">GpuThermalCellTerms</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#aaa5442ab4afb6b29c415b885a6ca2b1a">evaluateCellBatch</a> (const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &amp;prepared, std::span&lt; const std::size_t &gt; cellRows, <a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">thermal::GpuBatchLimits</a> limits={})</td></tr>
 <tr class="memdesc:aaa5442ab4afb6b29c415b885a6ca2b1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">按输入活动行顺序批量计算体贡献。  <br /></td></tr>
 <tr class="separator:aaa5442ab4afb6b29c415b885a6ca2b1a"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -363,6 +420,9 @@ Functions</h2></td></tr>
 <tr class="memitem:ac9b847bad12f26f7e4f30b18de435936" id="r_ac9b847bad12f26f7e4f30b18de435936"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1RegionResult.html">RegionResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#ac9b847bad12f26f7e4f30b18de435936">resolveRegion</a> (const <a class="el" href="structemberfield_1_1problem_1_1RegionSelector.html">RegionSelector</a> &amp;selector, const <a class="el" href="structemberfield_1_1problem_1_1PhysicalMembership.html">PhysicalMembership</a> &amp;index, <a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">CaseLimits</a> limits={})</td></tr>
 <tr class="memdesc:ac9b847bad12f26f7e4f30b18de435936"><td class="mdescLeft">&#160;</td><td class="mdescRight">解析物理组与并交差集合，可独立于算例绑定使用。  <br /></td></tr>
 <tr class="separator:ac9b847bad12f26f7e4f30b18de435936"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a15d7298e3d5342377b5bf8a50b6d5273" id="r_a15d7298e3d5342377b5bf8a50b6d5273"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a15d7298e3d5342377b5bf8a50b6d5273">runCase</a> (const std::filesystem::path &amp;input, const std::filesystem::path &amp;output, const volatile std::sig_atomic_t *interrupted=nullptr)</td></tr>
+<tr class="memdesc:a15d7298e3d5342377b5bf8a50b6d5273"><td class="mdescLeft">&#160;</td><td class="mdescRight">加载、准备、GPU组装并求解，按配置发布结果。  <br /></td></tr>
+<tr class="separator:a15d7298e3d5342377b5bf8a50b6d5273"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6bfc93ed85cd4eb1eec7365b015568de" id="r_a6bfc93ed85cd4eb1eec7365b015568de"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1SolvabilityReport.html">SolvabilityReport</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a6bfc93ed85cd4eb1eec7365b015568de">checkThermalSolvability</a> (const <a class="el" href="classemberfield_1_1problem_1_1AssembledThermalModel.html">AssembledThermalModel</a> &amp;model, double relativeTolerance=128 *std::numeric_limits&lt; double &gt;::epsilon(), double absoluteTolerance=0)</td></tr>
 <tr class="memdesc:a6bfc93ed85cd4eb1eec7365b015568de"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查各分量热锚定及纯Neumann平衡。  <br /></td></tr>
 <tr class="separator:a6bfc93ed85cd4eb1eec7365b015568de"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -553,6 +613,63 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="aaf7dfbe79933e37e29bb724987bb4b20" name="aaf7dfbe79933e37e29bb724987bb4b20"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf7dfbe79933e37e29bb724987bb4b20">&#9670;&#160;</a></span>OutputEncoding</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespaceemberfield_1_1problem.html#aaf7dfbe79933e37e29bb724987bb4b20">emberfield::problem::OutputEncoding</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>类型化编码选项，与IO编码器类型分离。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aaf7dfbe79933e37e29bb724987bb4b20aab3047a8049af7ebf0a93f6d4433e078" name="aaf7dfbe79933e37e29bb724987bb4b20aab3047a8049af7ebf0a93f6d4433e078"></a>AppendedRaw&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="aaf7dfbe79933e37e29bb724987bb4b20a76b8d0dcd02ccaf203c167ced6d7ef31" name="aaf7dfbe79933e37e29bb724987bb4b20a76b8d0dcd02ccaf203c167ced6d7ef31"></a>Ascii&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a id="a2915ad761149bc8c0fb187fcc1d77fab" name="a2915ad761149bc8c0fb187fcc1d77fab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2915ad761149bc8c0fb187fcc1d77fab">&#9670;&#160;</a></span>OutputField</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespaceemberfield_1_1problem.html#a2915ad761149bc8c0fb187fcc1d77fab">emberfield::problem::OutputField</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>可选物理场。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a2915ad761149bc8c0fb187fcc1d77fabaee7a8e262285ed49ea1b4e4ae11525bd" name="a2915ad761149bc8c0fb187fcc1d77fabaee7a8e262285ed49ea1b4e4ae11525bd"></a>Temperature&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a2915ad761149bc8c0fb187fcc1d77faba9f94920262c415033ee7b41914637b2d" name="a2915ad761149bc8c0fb187fcc1d77faba9f94920262c415033ee7b41914637b2d"></a>TemperatureGradient&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a2915ad761149bc8c0fb187fcc1d77faba1f6c5417a3ef8521f86302b268bbde00" name="a2915ad761149bc8c0fb187fcc1d77faba1f6c5417a3ef8521f86302b268bbde00"></a>HeatFlux&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
 <a id="a82cdfeb65789a8d28692040370eecf3e" name="a82cdfeb65789a8d28692040370eecf3e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a82cdfeb65789a8d28692040370eecf3e">&#9670;&#160;</a></span>PendingKind</h2>
 
@@ -640,6 +757,36 @@ Functions</h2></td></tr>
 <tr><td class="fieldname"><a id="a357e666717dfdefa1de54bb3b4847a27aaef12e903e606a4895a16b393bfdec8c" name="a357e666717dfdefa1de54bb3b4847a27aaef12e903e606a4895a16b393bfdec8c"></a>Union&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a357e666717dfdefa1de54bb3b4847a27aa06d31c2ee920b4d53e8c9c06d90ba24" name="a357e666717dfdefa1de54bb3b4847a27aa06d31c2ee920b4d53e8c9c06d90ba24"></a>Intersection&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a357e666717dfdefa1de54bb3b4847a27a28ed2ac6c29f64a3692c956004b8ff7a" name="a357e666717dfdefa1de54bb3b4847a27a28ed2ac6c29f64a3692c956004b8ff7a"></a>Difference&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a id="a98f2ad19d6448ba65d4c59f4b497d543" name="a98f2ad19d6448ba65d4c59f4b497d543"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98f2ad19d6448ba65d4c59f4b497d543">&#9670;&#160;</a></span>RegionStatistic</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543">emberfield::problem::RegionStatistic</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>区域统计量。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a98f2ad19d6448ba65d4c59f4b497d543ae7f043635b5c58471be715b40df1ef5d" name="a98f2ad19d6448ba65d4c59f4b497d543ae7f043635b5c58471be715b40df1ef5d"></a>TemperatureMin&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a98f2ad19d6448ba65d4c59f4b497d543a52d25598d6abbaaba750d36f5c331087" name="a98f2ad19d6448ba65d4c59f4b497d543a52d25598d6abbaaba750d36f5c331087"></a>TemperatureMax&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a98f2ad19d6448ba65d4c59f4b497d543a7889ad32ee7d6efd041bcc73118d1ec0" name="a98f2ad19d6448ba65d4c59f4b497d543a7889ad32ee7d6efd041bcc73118d1ec0"></a>TemperatureMean&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a98f2ad19d6448ba65d4c59f4b497d543ac8aea1ef471838e1b955669e3a5af5f7" name="a98f2ad19d6448ba65d4c59f4b497d543ac8aea1ef471838e1b955669e3a5af5f7"></a>StoredEnergy&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>
@@ -1264,9 +1411,9 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>已通过有限性与物理范围校验。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>标量值，无分配。<div class="fragment"><div class="line"><span class="keyword">auto</span> t=<a class="code hl_function" href="namespaceemberfield_1_1problem.html#a8f61ad8b52149e32854f7dcf1240dc05">evaluate</a>(<a class="code hl_typedef" href="namespaceemberfield_1_1problem.html#a777d789daaadd4cb6b31506fdbd18952">ScalarField</a>{<a class="code hl_struct" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{300}}); </div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_html_a777d789daaadd4cb6b31506fdbd18952"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a777d789daaadd4cb6b31506fdbd18952">emberfield::problem::ScalarField</a></div><div class="ttdeci">std::variant&lt; ConstantScalar &gt; ScalarField</div><div class="ttdoc">封闭的类型化标量场。</div><div class="ttdef"><b>Definition</b> Definition.cuh:20</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a777d789daaadd4cb6b31506fdbd18952"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a777d789daaadd4cb6b31506fdbd18952">emberfield::problem::ScalarField</a></div><div class="ttdeci">std::variant&lt; ConstantScalar &gt; ScalarField</div><div class="ttdoc">封闭的类型化标量场。</div><div class="ttdef"><b>Definition</b> Definition.cuh:22</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html_a8f61ad8b52149e32854f7dcf1240dc05"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a8f61ad8b52149e32854f7dcf1240dc05">emberfield::problem::evaluate</a></div><div class="ttdeci">double evaluate(const ScalarField &amp;field) noexcept</div><div class="ttdoc">计算常量场。</div><div class="ttdef"><b>Definition</b> Validation.cu:13</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1ConstantScalar_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ConstantScalar.html">emberfield::problem::ConstantScalar</a></div><div class="ttdoc">常量标量场；未来变体通过ScalarField扩展，不执行脚本。</div><div class="ttdef"><b>Definition</b> Definition.cuh:17</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1ConstantScalar_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ConstantScalar.html">emberfield::problem::ConstantScalar</a></div><div class="ttdoc">常量标量场；未来变体通过ScalarField扩展，不执行脚本。</div><div class="ttdef"><b>Definition</b> Definition.cuh:19</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1503,6 +1650,37 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="abce9adc880ab63dedc1793c4a2ea2c53" name="abce9adc880ab63dedc1793c4a2ea2c53"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abce9adc880ab63dedc1793c4a2ea2c53">&#9670;&#160;</a></span>outputFieldName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string_view emberfield::problem::outputFieldName </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespaceemberfield_1_1problem.html#a2915ad761149bc8c0fb187fcc1d77fab">OutputField</a>&#160;</td>
+          <td class="paramname"><em>value</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>场的协议名字。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">value</td><td>枚举。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>无。</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>稳定名字；非法invalid_argument。 <div class="fragment"><div class="line"><span class="keyword">auto</span> name=<a class="code hl_function" href="namespaceemberfield_1_1problem.html#abce9adc880ab63dedc1793c4a2ea2c53">outputFieldName</a>(<a class="code hl_enumvalue" href="namespaceemberfield_1_1problem.html#a2915ad761149bc8c0fb187fcc1d77fabaee7a8e262285ed49ea1b4e4ae11525bd">OutputField::Temperature</a>); </div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a2915ad761149bc8c0fb187fcc1d77fabaee7a8e262285ed49ea1b4e4ae11525bd"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a2915ad761149bc8c0fb187fcc1d77fabaee7a8e262285ed49ea1b4e4ae11525bd">emberfield::problem::OutputField::Temperature</a></div><div class="ttdeci">@ Temperature</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_abce9adc880ab63dedc1793c4a2ea2c53"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#abce9adc880ab63dedc1793c4a2ea2c53">emberfield::problem::outputFieldName</a></div><div class="ttdeci">std::string_view outputFieldName(OutputField value)</div><div class="ttdoc">场的协议名字。</div><div class="ttdef"><b>Definition</b> OutputOptions.cu:5</div></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
 <a id="a92750b5b3335e8d328c192027bfb7497" name="a92750b5b3335e8d328c192027bfb7497"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a92750b5b3335e8d328c192027bfb7497">&#9670;&#160;</a></span>prepareConditions()</h2>
 
@@ -1605,6 +1783,37 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="abe77382022b058cc64c7dbb5ad96e925" name="abe77382022b058cc64c7dbb5ad96e925"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abe77382022b058cc64c7dbb5ad96e925">&#9670;&#160;</a></span>regionStatisticName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string_view emberfield::problem::regionStatisticName </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543">RegionStatistic</a>&#160;</td>
+          <td class="paramname"><em>value</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>统计量的协议名字。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">value</td><td>枚举。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>无。</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>稳定名字；非法invalid_argument。 <div class="fragment"><div class="line"><span class="keyword">auto</span> name=<a class="code hl_function" href="namespaceemberfield_1_1problem.html#abe77382022b058cc64c7dbb5ad96e925">regionStatisticName</a>(<a class="code hl_enumvalue" href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543a7889ad32ee7d6efd041bcc73118d1ec0">RegionStatistic::TemperatureMean</a>); </div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a98f2ad19d6448ba65d4c59f4b497d543a7889ad32ee7d6efd041bcc73118d1ec0"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543a7889ad32ee7d6efd041bcc73118d1ec0">emberfield::problem::RegionStatistic::TemperatureMean</a></div><div class="ttdeci">@ TemperatureMean</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_abe77382022b058cc64c7dbb5ad96e925"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#abe77382022b058cc64c7dbb5ad96e925">emberfield::problem::regionStatisticName</a></div><div class="ttdeci">std::string_view regionStatisticName(RegionStatistic value)</div><div class="ttdoc">统计量的协议名字。</div><div class="ttdef"><b>Definition</b> OutputOptions.cu:16</div></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
 <a id="ac9b847bad12f26f7e4f30b18de435936" name="ac9b847bad12f26f7e4f30b18de435936"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac9b847bad12f26f7e4f30b18de435936">&#9670;&#160;</a></span>resolveRegion()</h2>
 
@@ -1650,6 +1859,55 @@ Functions</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>解析结果；空最终结果报告EMPTY_SELECTION，不静默选择全域。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>不判断外边界、材料或活动域。标准分配异常向上传递。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1problem.html#ac9b847bad12f26f7e4f30b18de435936">resolveRegion</a>(selector,index); </div>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html_ac9b847bad12f26f7e4f30b18de435936"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#ac9b847bad12f26f7e4f30b18de435936">emberfield::problem::resolveRegion</a></div><div class="ttdeci">RegionResult resolveRegion(const RegionSelector &amp;selector, const PhysicalMembership &amp;index, CaseLimits limits={})</div><div class="ttdoc">解析物理组与并交差集合，可独立于算例绑定使用。</div><div class="ttdef"><b>Definition</b> Region.cu:151</div></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="a15d7298e3d5342377b5bf8a50b6d5273" name="a15d7298e3d5342377b5bf8a50b6d5273"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a15d7298e3d5342377b5bf8a50b6d5273">&#9670;&#160;</a></span>runCase()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int emberfield::problem::runCase </td>
+          <td>(</td>
+          <td class="paramtype">const std::filesystem::path &amp;&#160;</td>
+          <td class="paramname"><em>input</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::filesystem::path &amp;&#160;</td>
+          <td class="paramname"><em>output</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const volatile std::sig_atomic_t *&#160;</td>
+          <td class="paramname"><em>interrupted</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>加载、准备、GPU组装并求解，按配置发布结果。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">input</td><td>配置路径。</td></tr>
+    <tr><td class="paramname">output</td><td>最终输出目录，覆盖output.directory。 </td></tr>
+    <tr><td class="paramname">interrupted</td><td>可选信号标志，只读借用，非零时在安全步边界中断。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>当前CUDA设备可用，来源文件可读。</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>0成功，2输入失败，3数值失败，130中断，1资源或输出错误。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>会话建立前错误写stderr，其后失败保留已提交结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> code=<a class="code hl_function" href="namespaceemberfield_1_1problem.html#a15d7298e3d5342377b5bf8a50b6d5273">runCase</a>(<span class="stringliteral">&quot;case.json&quot;</span>,<span class="stringliteral">&quot;results/case&quot;</span>); </div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a15d7298e3d5342377b5bf8a50b6d5273"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a15d7298e3d5342377b5bf8a50b6d5273">emberfield::problem::runCase</a></div><div class="ttdeci">int runCase(const std::filesystem::path &amp;input, const std::filesystem::path &amp;output, const volatile std::sig_atomic_t *interrupted=nullptr)</div><div class="ttdoc">加载、准备、GPU组装并求解，按配置发布结果。</div><div class="ttdef"><b>Definition</b> Run.cu:60</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

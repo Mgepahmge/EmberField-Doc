@@ -125,14 +125,16 @@ $(function() {
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">Bash   </td><td class="markdownTableBodyNone">可执行项目中的 Bash 脚本   </td><td class="markdownTableBodyNone">使用文档构建脚本时需要   </td><td class="markdownTableBodyNone">也可通过 CMake 的 <code>docs</code> 目标生成文档    </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">picojson   </td><td class="markdownTableBodyNone">使用源码内附版本   </td><td class="markdownTableBodyNone">JSON 解析；位于 <code>third-party/picojson/</code>   </td><td class="markdownTableBodyNone">随项目发布，无需另行安装   </td></tr>
+<td class="markdownTableBodyNone">picojson   </td><td class="markdownTableBodyNone">使用源码内附版本   </td><td class="markdownTableBodyNone">JSON 解析；位于 <code>third-party/picojson/</code>   </td><td class="markdownTableBodyNone">随项目发布，无需另行安装    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">CLI11   </td><td class="markdownTableBodyNone">**2.6.1**，源码内附   </td><td class="markdownTableBodyNone">命令行解析；位于 <code>third-party/CLI11/</code>   </td><td class="markdownTableBodyNone">随项目发布，无需另行安装   </td></tr>
 </table>
 <h1><a class="anchor" id="autotoc_md4"></a>
 构建与运行</h1>
 <p>以下命令在项目根目录执行，使用 Bash 语法：</p>
 <div class="fragment"><div class="line">cmake -S . -B build -DCMAKE_BUILD_TYPE=Release</div>
 <div class="line">cmake --build build --parallel</div>
-<div class="line">./build/emberfield</div>
+<div class="line">./build/emberfield example/cases/steady.json</div>
 <div class="line">ctest --test-dir build --output-on-failure</div>
 </div><!-- fragment --><p>默认目标 GPU 架构为 <code>75</code>。请按实际 GPU 和 Toolkit 支持范围设置，例如 RTX A6000 使用 <code>86</code>：</p>
 <div class="fragment"><div class="line">cmake -S . -B build \</div>
@@ -141,7 +143,7 @@ $(function() {
 </div><!-- fragment --><p>测试与示例默认启用，可分别通过 <code>-DBUILD_TESTING=OFF</code> 和 <code>-DEMBERFIELD_BUILD_EXAMPLES=OFF</code> 关闭。首次自动获取 GoogleTest 需要 Git 和 GitHub 网络访问；离线构建时指定已有源码：</p>
 <div class="fragment"><div class="line">cmake -S . -B build \</div>
 <div class="line">  -DFETCHCONTENT_SOURCE_DIR_GOOGLETEST=/path/to/googletest</div>
-</div><!-- fragment --><p><code>emberfield</code> 当前输出库版本；完整算例的运行方法与示例见用户文档。</p>
+</div><!-- fragment --><p><code>emberfield &lt;算例.json&gt; [--output-root 路径] [--output 目录名]</code> 加载算例、求解并生成结果文件夹。<code>output-root</code> 默认是可执行文件所在目录，<code>output</code> 默认是算例配置文件名去掉扩展名；两者组合为最终输出目录，覆盖配置中的 <code>output.directory</code>。完整配置及输出字段见用户文档。</p>
 <h1><a class="anchor" id="autotoc_md5"></a>
 安装</h1>
 <div class="fragment"><div class="line">cmake --install build --prefix &quot;$PWD/install&quot;</div>

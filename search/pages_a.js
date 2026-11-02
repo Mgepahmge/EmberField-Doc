@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['线性代数_0',['线性代数',['../md_docs_2linear-algebra.html',1,'']]]
+  ['算例输入与网格绑定_0',['算例输入与网格绑定',['../md_docs_2case.html',1,'']]]
 ];

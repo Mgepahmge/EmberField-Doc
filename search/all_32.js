@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['物理系统与规定温度_0',['物理系统与规定温度',['../md_docs_2assembly-system.html#autotoc_md13',1,'']]]
+  ['求解器_0',['求解器',['../md_docs_2solver.html#autotoc_md55',1,'BiCGStab 求解器'],['../md_docs_2solver.html#autotoc_md56',1,'CG 求解器']]],
+  ['求解组件_1',['求解组件',['../md_docs_2solver.html',1,'']]]
 ];

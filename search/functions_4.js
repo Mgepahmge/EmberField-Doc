@@ -6,7 +6,7 @@ var searchData=
   ['emptysparse_3',['emptySparse',['../namespaceemberfield_1_1linalg_1_1detail.html#aecfc1d9623a84e8b6b54647a56153803',1,'emberfield::linalg::detail']]],
   ['entries_4',['entries',['../classemberfield_1_1problem_1_1Diagnostics.html#a83757c9ee718230691eb7f36a3c5174a',1,'emberfield::problem::Diagnostics::entries()'],['../classemberfield_1_1thermal_1_1LocalMatrix.html#af3f2f6c153807e39188c709b03acb757',1,'emberfield::thermal::LocalMatrix::entries()'],['../classemberfield_1_1thermal_1_1LocalVector.html#a9b207a27b5ae671ea94d03f0c993785d',1,'emberfield::thermal::LocalVector::entries()']]],
   ['errorflag_5',['ErrorFlag',['../classemberfield_1_1device_1_1ErrorFlag.html#a93889a5679b89f6940734cd5c0b936fa',1,'emberfield::device::ErrorFlag']]],
-  ['evaluate_6',['evaluate',['../namespaceemberfield_1_1problem.html#a8f61ad8b52149e32854f7dcf1240dc05',1,'emberfield::problem']]],
+  ['evaluate_6',['evaluate',['../classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#a9285f104f4d2cf624a2f26b10fa71803',1,'emberfield::problem::ThermalPostprocessPlan::evaluate()'],['../namespaceemberfield_1_1problem.html#a8f61ad8b52149e32854f7dcf1240dc05',1,'emberfield::problem::evaluate()']]],
   ['evaluatebasis_7',['evaluateBasis',['../namespaceemberfield_1_1fem.html#a301713d8ff5dd1263854f014d44654d1',1,'emberfield::fem']]],
   ['evaluateboundarybatch_8',['evaluateBoundaryBatch',['../namespaceemberfield_1_1problem.html#a3ee7d25ac37d8dd623226944c10cbd20',1,'emberfield::problem']]],
   ['evaluateboundaryterm_9',['evaluateBoundaryTerm',['../namespaceemberfield_1_1problem.html#a475dcd2c1bad1d39bc59626db22238d5',1,'emberfield::problem']]],
@@ -14,9 +14,14 @@ var searchData=
   ['evaluatecellintegration_11',['evaluateCellIntegration',['../namespaceemberfield_1_1fem.html#a03215cb2bdcc060b98da32857796e8d7',1,'emberfield::fem']]],
   ['evaluatecellterms_12',['evaluateCellTerms',['../namespaceemberfield_1_1problem.html#a5f64753c39212aab638792d2903dbb2c',1,'emberfield::problem']]],
   ['evaluatefacetintegration_13',['evaluateFacetIntegration',['../namespaceemberfield_1_1fem.html#a3190e8f4436c60028c90ec7571955717',1,'emberfield::fem']]],
-  ['evaluationcodename_14',['evaluationCodeName',['../namespaceemberfield_1_1fem.html#a3399263c8f238a97003b804df69655a3',1,'emberfield::fem']]],
-  ['evaluationerror_15',['EvaluationError',['../classemberfield_1_1fem_1_1EvaluationError.html#a46852a72ee9fb06377deb22fa80aa56b',1,'emberfield::fem::EvaluationError']]],
-  ['exactdegree_16',['exactdegree',['../classemberfield_1_1thermal_1_1GpuElementBatch.html#a6e39b74ce27c427fee15fb9ba0f9d0fe',1,'emberfield::thermal::GpuElementBatch::exactDegree()'],['../classemberfield_1_1fem_1_1QuadratureRule.html#a927d79c6c207368c7ac66926fb91bb07',1,'emberfield::fem::QuadratureRule::exactDegree()'],['../classemberfield_1_1fem_1_1FacetIntegrationData.html#a272b7739261bfea3703e2da217f1ca0c',1,'emberfield::fem::FacetIntegrationData::exactDegree()'],['../classemberfield_1_1fem_1_1CellIntegrationData.html#aea7ce04f12c731f277aa6161dfba7315',1,'emberfield::fem::CellIntegrationData::exactDegree()']]],
-  ['executable_17',['executable',['../structemberfield_1_1problem_1_1CapabilityReport.html#ad59ff608ed96be132e2ea29a657bd475',1,'emberfield::problem::CapabilityReport']]],
-  ['exteriorfacet_18',['exteriorFacet',['../classemberfield_1_1fem_1_1PreparedGeometry.html#ac71e6b82dec848932f7b33d163ae8363',1,'emberfield::fem::PreparedGeometry']]]
+  ['evaluateheatbalance_14',['evaluateHeatBalance',['../classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#a6312846856b18acfdcf0c7548357b027',1,'emberfield::problem::ThermalPostprocessPlan']]],
+  ['evaluatemonitors_15',['evaluateMonitors',['../classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#a1f560fa6edc0e82ea58cd5d672872f3f',1,'emberfield::problem::ThermalPostprocessPlan']]],
+  ['evaluatep1gradient_16',['evaluateP1Gradient',['../namespaceemberfield_1_1thermal.html#aa4c37375b87d9fd9d33497c71ed7d2e3',1,'emberfield::thermal']]],
+  ['evaluatethermalfields_17',['evaluateThermalFields',['../classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#a7d07fc4102c08f45dad06271d31d46b6',1,'emberfield::problem::ThermalPostprocessPlan']]],
+  ['evaluationcodename_18',['evaluationCodeName',['../namespaceemberfield_1_1fem.html#a3399263c8f238a97003b804df69655a3',1,'emberfield::fem']]],
+  ['evaluationerror_19',['EvaluationError',['../classemberfield_1_1fem_1_1EvaluationError.html#a46852a72ee9fb06377deb22fa80aa56b',1,'emberfield::fem::EvaluationError']]],
+  ['exactdegree_20',['exactdegree',['../classemberfield_1_1fem_1_1QuadratureRule.html#a927d79c6c207368c7ac66926fb91bb07',1,'emberfield::fem::QuadratureRule::exactDegree()'],['../classemberfield_1_1thermal_1_1GpuElementBatch.html#a6e39b74ce27c427fee15fb9ba0f9d0fe',1,'emberfield::thermal::GpuElementBatch::exactDegree()'],['../classemberfield_1_1fem_1_1FacetIntegrationData.html#a272b7739261bfea3703e2da217f1ca0c',1,'emberfield::fem::FacetIntegrationData::exactDegree()'],['../classemberfield_1_1fem_1_1CellIntegrationData.html#aea7ce04f12c731f277aa6161dfba7315',1,'emberfield::fem::CellIntegrationData::exactDegree()']]],
+  ['executable_21',['executable',['../structemberfield_1_1problem_1_1CapabilityReport.html#ad59ff608ed96be132e2ea29a657bd475',1,'emberfield::problem::CapabilityReport']]],
+  ['executabledirectory_22',['executableDirectory',['../namespaceemberfield_1_1io.html#a9110880d2359af2614b3e7279739ac98',1,'emberfield::io']]],
+  ['exteriorfacet_23',['exteriorFacet',['../classemberfield_1_1fem_1_1PreparedGeometry.html#ac71e6b82dec848932f7b33d163ae8363',1,'emberfield::fem::PreparedGeometry']]]
 ];

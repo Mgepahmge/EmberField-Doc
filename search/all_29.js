@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['支持范围_0',['支持范围',['../md_docs_2finite-element-space.html#autotoc_md30',1,'']]]
+  ['平滑器_0',['Jacobi 平滑器',['../md_docs_2solver.html#autotoc_md53',1,'']]]
 ];

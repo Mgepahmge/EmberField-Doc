@@ -117,7 +117,7 @@ JSON协议</h1>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">linearSolver   </td><td class="markdownTableBodyNone">method默认bicgstab，也接受cg；预条件子仅identity；relativeTolerance默认1e-8，absoluteTolerance默认1e-12，maxIterations默认1000；initialGuess默认zero，瞬态可用previousStep    </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">output   </td><td class="markdownTableBodyNone">directory默认results、format仅vtu、fields仅单项temperature、overwrite默认false；瞬态schedule默认每步，includeInitial/includeFinal默认true   </td></tr>
+<td class="markdownTableBodyNone">output   </td><td class="markdownTableBodyNone">format为vtu；默认temperature，可选梯度/热流、编码、监测、热量与资源预算，详见<a class="el" href="md_docs_2results.html">结果输出</a>；CLI输出路径覆盖directory；overwrite默认false；瞬态schedule默认每步，includeInitial/includeFinal默认true   </td></tr>
 </table>
 <p>显式整数选项不接受<code>1.0</code>或<code>1e0</code>；布尔不接受0/1。标量字段统一写为<code>{"kind":"constant","value":300}</code>。这是数值模型的独立联合类型入口，尚不支持张量、时间表、温度依赖和表达式，不能忽略这些输入。</p>
 <p>材料热容量采用density与specificHeat同时提供，或者volumetricHeatCapacity单独提供；三项均须严格正，两种方式互斥。稳态允许缺省全部热容量，瞬态所有材料必须具备热容量。密度与比热乘积不得溢出。</p>

@@ -5,5 +5,7 @@ var searchData=
   ['ghostentities_5f_2',['ghostEntities_',['../structemberfield_1_1mesh_1_1MeshData.html#a1e5b502a70c6df9b67f3824a2a9cf837',1,'emberfield::mesh::MeshData']]],
   ['ghostpartitions_5f_3',['ghostPartitions_',['../structemberfield_1_1mesh_1_1ElementPartition.html#ad0d251580a98bb41099fee32c36ba7bb',1,'emberfield::mesh::ElementPartition']]],
   ['gpulimits_5f_4',['gpuLimits_',['../structemberfield_1_1problem_1_1ThermalAssemblyOptions.html#a191006ba7dcd866c9855933177ec40ed',1,'emberfield::problem::ThermalAssemblyOptions']]],
-  ['gradients_5f_5',['gradients_',['../structemberfield_1_1fem_1_1BasisTable.html#af91563bc045417a6c2e70dce7497cdb0',1,'emberfield::fem::BasisTable']]]
+  ['gradient_5f_5',['gradient_',['../structemberfield_1_1thermal_1_1P1CellValue.html#aa67b35768a45971ea09da64b91ac5443',1,'emberfield::thermal::P1CellValue']]],
+  ['gradients_5f_6',['gradients_',['../structemberfield_1_1fem_1_1BasisTable.html#af91563bc045417a6c2e70dce7497cdb0',1,'emberfield::fem::BasisTable::gradients_'],['../structemberfield_1_1thermal_1_1P1CellSample.html#a34e48b12a18c1613329f95df329e35d4',1,'emberfield::thermal::P1CellSample::gradients_']]],
+  ['grid_5f_7',['grid_',['../structemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl.html#a567d02d56326b1f1bb70df34ab61c87a',1,'emberfield::problem::ThermalPostprocessPlan::Impl']]]
 ];

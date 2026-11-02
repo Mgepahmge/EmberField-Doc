@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['编号与边界_0',['编号与边界',['../md_docs_2finite-element-space.html#autotoc_md32',1,'']]]
+  ['算例输入与网格绑定_0',['算例输入与网格绑定',['../md_docs_2case.html',1,'']]],
+  ['算法参考_1',['算法参考',['../index.html#autotoc_md8',1,'']]]
 ];

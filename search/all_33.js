@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['独立使用_0',['独立使用',['../md_docs_2finite-element-space.html#autotoc_md31',1,'']]]
+  ['热量诊断_0',['热量诊断',['../md_docs_2results.html#autotoc_md49',1,'']]]
 ];

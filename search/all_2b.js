@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['文档目录_0',['文档目录',['../md_docs_2index.html',1,'']]],
-  ['文档_1',['文档',['../index.html#autotoc_md6',1,'']]]
+  ['数值失败与资源_0',['数值失败与资源',['../md_docs_2thermal-preparation.html#autotoc_md64',1,'']]]
 ];

@@ -108,12 +108,27 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a70570a320c1c541f5ac48fb26d4fda33" id="r_a70570a320c1c541f5ac48fb26d4fda33"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1OutputOptions.html#a70570a320c1c541f5ac48fb26d4fda33">includeFinal_</a> {true}</td></tr>
 <tr class="memdesc:a70570a320c1c541f5ac48fb26d4fda33"><td class="mdescLeft">&#160;</td><td class="mdescRight">最终状态输出，稳态必须为true。  <br /></td></tr>
 <tr class="separator:a70570a320c1c541f5ac48fb26d4fda33"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a58eb61809b05be5c06af397f5f5ab3d8" id="r_a58eb61809b05be5c06af397f5f5ab3d8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1problem.html#aaf7dfbe79933e37e29bb724987bb4b20">OutputEncoding</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1OutputOptions.html#a58eb61809b05be5c06af397f5f5ab3d8">encoding_</a> {<a class="el" href="namespaceemberfield_1_1problem.html#aaf7dfbe79933e37e29bb724987bb4b20aab3047a8049af7ebf0a93f6d4433e078">OutputEncoding::AppendedRaw</a>}</td></tr>
+<tr class="memdesc:a58eb61809b05be5c06af397f5f5ab3d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">无压缩二进制或ASCII。  <br /></td></tr>
+<tr class="separator:a58eb61809b05be5c06af397f5f5ab3d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afcbce6f51ce1f8bf65570ed2f2fcc6f9" id="r_afcbce6f51ce1f8bf65570ed2f2fcc6f9"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="namespaceemberfield_1_1problem.html#a2915ad761149bc8c0fb187fcc1d77fab">OutputField</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1OutputOptions.html#afcbce6f51ce1f8bf65570ed2f2fcc6f9">fields_</a> {<a class="el" href="namespaceemberfield_1_1problem.html#a2915ad761149bc8c0fb187fcc1d77fabaee7a8e262285ed49ea1b4e4ae11525bd">OutputField::Temperature</a>}</td></tr>
+<tr class="memdesc:afcbce6f51ce1f8bf65570ed2f2fcc6f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">温度及可选梯度、热流。  <br /></td></tr>
+<tr class="separator:afcbce6f51ce1f8bf65570ed2f2fcc6f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acbc1c9e0147202f39c156e286d21075b" id="r_acbc1c9e0147202f39c156e286d21075b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1EnergyOptions.html">EnergyOptions</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1OutputOptions.html#acbc1c9e0147202f39c156e286d21075b">energy_</a></td></tr>
+<tr class="memdesc:acbc1c9e0147202f39c156e286d21075b"><td class="mdescLeft">&#160;</td><td class="mdescRight">能量诊断。  <br /></td></tr>
+<tr class="separator:acbc1c9e0147202f39c156e286d21075b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af847d667e669865e8eb1c247bf276e18" id="r_af847d667e669865e8eb1c247bf276e18"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structemberfield_1_1problem_1_1MonitorDefinition.html">MonitorDefinition</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1OutputOptions.html#af847d667e669865e8eb1c247bf276e18">monitors_</a></td></tr>
+<tr class="memdesc:af847d667e669865e8eb1c247bf276e18"><td class="mdescLeft">&#160;</td><td class="mdescRight">有序监测。  <br /></td></tr>
+<tr class="separator:af847d667e669865e8eb1c247bf276e18"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afa6e02c7e820233671eb007d4cada0ac" id="r_afa6e02c7e820233671eb007d4cada0ac"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1OutputLimits.html">OutputLimits</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1OutputOptions.html#afa6e02c7e820233671eb007d4cada0ac">limits_</a></td></tr>
+<tr class="memdesc:afa6e02c7e820233671eb007d4cada0ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">分配和输出上限。  <br /></td></tr>
+<tr class="separator:afa6e02c7e820233671eb007d4cada0ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>结果输出意图；不负责创建文件或生成场。 </p>
 <div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1OutputOptions.html">OutputOptions</a> o; o.<a class="code hl_variable" href="structemberfield_1_1problem_1_1OutputOptions.html#a0d501d9f8278f63b7b0020fddb8e8cfa">directory_</a>=<span class="stringliteral">&quot;results&quot;</span>; </div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1OutputOptions_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1OutputOptions.html">emberfield::problem::OutputOptions</a></div><div class="ttdoc">结果输出意图；不负责创建文件或生成场。</div><div class="ttdef"><b>Definition</b> Definition.cuh:146</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1OutputOptions_html_a0d501d9f8278f63b7b0020fddb8e8cfa"><div class="ttname"><a href="structemberfield_1_1problem_1_1OutputOptions.html#a0d501d9f8278f63b7b0020fddb8e8cfa">emberfield::problem::OutputOptions::directory_</a></div><div class="ttdeci">std::filesystem::path directory_</div><div class="ttdoc">输出目录。</div><div class="ttdef"><b>Definition</b> Definition.cuh:147</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1OutputOptions_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1OutputOptions.html">emberfield::problem::OutputOptions</a></div><div class="ttdoc">结果输出意图；不负责创建文件或生成场。</div><div class="ttdef"><b>Definition</b> Definition.cuh:196</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1OutputOptions_html_a0d501d9f8278f63b7b0020fddb8e8cfa"><div class="ttname"><a href="structemberfield_1_1problem_1_1OutputOptions.html#a0d501d9f8278f63b7b0020fddb8e8cfa">emberfield::problem::OutputOptions::directory_</a></div><div class="ttdeci">std::filesystem::path directory_</div><div class="ttdoc">输出目录。</div><div class="ttdef"><b>Definition</b> Definition.cuh:197</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a0d501d9f8278f63b7b0020fddb8e8cfa" name="a0d501d9f8278f63b7b0020fddb8e8cfa"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0d501d9f8278f63b7b0020fddb8e8cfa">&#9670;&#160;</a></span>directory_</h2>
@@ -131,6 +146,38 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a58eb61809b05be5c06af397f5f5ab3d8" name="a58eb61809b05be5c06af397f5f5ab3d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58eb61809b05be5c06af397f5f5ab3d8">&#9670;&#160;</a></span>encoding_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespaceemberfield_1_1problem.html#aaf7dfbe79933e37e29bb724987bb4b20">OutputEncoding</a> emberfield::problem::OutputOptions::encoding_ {<a class="el" href="namespaceemberfield_1_1problem.html#aaf7dfbe79933e37e29bb724987bb4b20aab3047a8049af7ebf0a93f6d4433e078">OutputEncoding::AppendedRaw</a>}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>无压缩二进制或ASCII。 </p>
+
+</div>
+</div>
+<a id="acbc1c9e0147202f39c156e286d21075b" name="acbc1c9e0147202f39c156e286d21075b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acbc1c9e0147202f39c156e286d21075b">&#9670;&#160;</a></span>energy_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structemberfield_1_1problem_1_1EnergyOptions.html">EnergyOptions</a> emberfield::problem::OutputOptions::energy_</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>能量诊断。 </p>
+
+</div>
+</div>
 <a id="a97bcd489834ee6cad9a0e7256d5b05bf" name="a97bcd489834ee6cad9a0e7256d5b05bf"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a97bcd489834ee6cad9a0e7256d5b05bf">&#9670;&#160;</a></span>everySteps_</h2>
 
@@ -144,6 +191,22 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>瞬态默认1；稳态禁止。 </p>
+
+</div>
+</div>
+<a id="afcbce6f51ce1f8bf65570ed2f2fcc6f9" name="afcbce6f51ce1f8bf65570ed2f2fcc6f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afcbce6f51ce1f8bf65570ed2f2fcc6f9">&#9670;&#160;</a></span>fields_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="namespaceemberfield_1_1problem.html#a2915ad761149bc8c0fb187fcc1d77fab">OutputField</a>&gt; emberfield::problem::OutputOptions::fields_ {<a class="el" href="namespaceemberfield_1_1problem.html#a2915ad761149bc8c0fb187fcc1d77fabaee7a8e262285ed49ea1b4e4ae11525bd">OutputField::Temperature</a>}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>温度及可选梯度、热流。 </p>
 
 </div>
 </div>
@@ -176,6 +239,38 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>瞬态默认true；稳态禁止。 </p>
+
+</div>
+</div>
+<a id="afa6e02c7e820233671eb007d4cada0ac" name="afa6e02c7e820233671eb007d4cada0ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa6e02c7e820233671eb007d4cada0ac">&#9670;&#160;</a></span>limits_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structemberfield_1_1problem_1_1OutputLimits.html">OutputLimits</a> emberfield::problem::OutputOptions::limits_</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>分配和输出上限。 </p>
+
+</div>
+</div>
+<a id="af847d667e669865e8eb1c247bf276e18" name="af847d667e669865e8eb1c247bf276e18"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af847d667e669865e8eb1c247bf276e18">&#9670;&#160;</a></span>monitors_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="structemberfield_1_1problem_1_1MonitorDefinition.html">MonitorDefinition</a>&gt; emberfield::problem::OutputOptions::monitors_</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>有序监测。 </p>
 
 </div>
 </div>

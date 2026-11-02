@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['y_5f_0',['y_',['../structemberfield_1_1linalg_1_1IterationContext_1_1Impl.html#aa96e4ba6bdb1589b62d47decaaea2e9b',1,'emberfield::linalg::IterationContext::Impl']]]
+  ['x_5f_0',['x_',['../structemberfield_1_1linalg_1_1IterationContext_1_1Impl.html#a8642de28e1c0db3ff79d05f9bc208031',1,'emberfield::linalg::IterationContext::Impl::x_'],['../structemberfield_1_1Amg_1_1Level.html#a46fc7d68d1157fff7bbf09c96d014c2c',1,'emberfield::Amg::Level::x_']]]
 ];
