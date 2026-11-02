@@ -2,7 +2,7 @@ var indexSectionsWithContent =
 {
   0: "abcdefghijklmnopqrstuvwxyz~从代作全内几分区单向命基安完平持支数文时有条构架求物独环用示稀算线编网规许设读贡输边运错项预",
   1: "abcdefghijlmnopqrstv",
-  2: "t",
+  2: "e",
   3: "abcdefgijlmopqrstv",
   4: "abcdefghijklmnopqrstuvwz~",
   5: "abcdefghijklmnoprstuvwxy",
@@ -10,9 +10,9 @@ var indexSectionsWithContent =
   7: "abcdegilmnprs",
   8: "abcdefghilmnopqrstuvwz",
   9: "bdepqr",
-  10: "pt",
-  11: "mt全几基文有求用算线网",
-  12: "t"
+  10: "ep",
+  11: "em全几基文有求用算线网",
+  12: "e"
 };
 
 var indexSectionNames =

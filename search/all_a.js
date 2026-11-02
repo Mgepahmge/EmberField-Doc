@@ -1,7 +1,7 @@
 var searchData=
 [
-  ['key_0',['key',['../classthermofem_1_1fem_1_1ReferenceElement.html#a7364e926efc296fd46619171af77d581',1,'thermofem::fem::ReferenceElement']]],
-  ['key_5f_1',['key_',['../structthermofem_1_1mesh_1_1Entity.html#af29747a2137fe99fcb84d2476f59d28d',1,'thermofem::mesh::Entity::key_'],['../structthermofem_1_1mesh_1_1PhysicalGroup.html#ab63df0d8c7a1c6b2358bab82ee9ef3a5',1,'thermofem::mesh::PhysicalGroup::key_']]],
-  ['kind_2',['kind',['../classthermofem_1_1thermal_1_1GpuElementBatch.html#a46e6dc60f3d02a2428202551d25ba740',1,'thermofem::thermal::GpuElementBatch']]],
-  ['kind_5f_3',['kind_',['../structthermofem_1_1problem_1_1PendingCheck.html#ad37d95ed81b3581bbb10e5e1ce821518',1,'thermofem::problem::PendingCheck::kind_'],['../structthermofem_1_1problem_1_1RegionSelector.html#a6465391cf3f94acc46b1b90a334c2a8d',1,'thermofem::problem::RegionSelector::kind_'],['../structthermofem_1_1fem_1_1DofInfo.html#af5001bc93171f42a4a124b8898439aa5',1,'thermofem::fem::DofInfo::kind_']]]
+  ['key_0',['key',['../classemberfield_1_1fem_1_1ReferenceElement.html#aff7870d0c7fee3700f24cb3d5caef417',1,'emberfield::fem::ReferenceElement']]],
+  ['key_5f_1',['key_',['../structemberfield_1_1mesh_1_1Entity.html#aee74c1f9950f5abbe8520cc4fa5bd0ad',1,'emberfield::mesh::Entity::key_'],['../structemberfield_1_1mesh_1_1PhysicalGroup.html#ae85ece39765a07e9d5d57cfab1cbf6a2',1,'emberfield::mesh::PhysicalGroup::key_']]],
+  ['kind_2',['kind',['../classemberfield_1_1thermal_1_1GpuElementBatch.html#a72fda57bb3b348bce461183694bdb9cb',1,'emberfield::thermal::GpuElementBatch']]],
+  ['kind_5f_3',['kind_',['../structemberfield_1_1fem_1_1DofInfo.html#a59b5943e3fbf63752999eb218d80f6d2',1,'emberfield::fem::DofInfo::kind_'],['../structemberfield_1_1problem_1_1PendingCheck.html#af3f71a8fa0c1ace0d13248c3b3c27454',1,'emberfield::problem::PendingCheck::kind_'],['../structemberfield_1_1problem_1_1RegionSelector.html#a337fa722e2355db271ccfc22aabd2981',1,'emberfield::problem::RegionSelector::kind_']]]
 ];

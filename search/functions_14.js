@@ -1,7 +1,7 @@
 var searchData=
 [
-  ['upload_0',['upload',['../classthermofem_1_1thermal_1_1detail_1_1GpuBatchAccess.html#aa3d50b65058f63a086a6c3a5c9c09de0',1,'thermofem::thermal::detail::GpuBatchAccess']]],
-  ['uploadcellbatch_1',['uploadCellBatch',['../namespacethermofem_1_1thermal.html#ac5623d2a09240dae42bc135059f59d28',1,'thermofem::thermal']]],
-  ['uploadfacetbatch_2',['uploadFacetBatch',['../namespacethermofem_1_1thermal.html#a9fb79c6bfffdc12028f91829382c98a4',1,'thermofem::thermal']]],
-  ['use_3',['use',['../classthermofem_1_1problem_1_1NaturalBoundaryTerm.html#ad955b3440699e6b2883087d6770072f7',1,'thermofem::problem::NaturalBoundaryTerm::use()'],['../classthermofem_1_1fem_1_1FacetGeometry.html#a97cb67639e789f67e92d4b0ed4047e57',1,'thermofem::fem::FacetGeometry::use()'],['../classthermofem_1_1fem_1_1FacetIntegrationData.html#a9720690eba3c65e091b3881bd7821a4e',1,'thermofem::fem::FacetIntegrationData::use()']]]
+  ['upload_0',['upload',['../classemberfield_1_1thermal_1_1detail_1_1GpuBatchAccess.html#a230a16b408b88e2b25d262045f281235',1,'emberfield::thermal::detail::GpuBatchAccess']]],
+  ['uploadcellbatch_1',['uploadCellBatch',['../namespaceemberfield_1_1thermal.html#ae7762b36ced108612562626e4d136a0e',1,'emberfield::thermal']]],
+  ['uploadfacetbatch_2',['uploadFacetBatch',['../namespaceemberfield_1_1thermal.html#ac132d97f07bef784d96a25a69380c35f',1,'emberfield::thermal']]],
+  ['use_3',['use',['../classemberfield_1_1fem_1_1FacetGeometry.html#a92bdbdcab5eb7a764ce60ab6d372d291',1,'emberfield::fem::FacetGeometry::use()'],['../classemberfield_1_1fem_1_1FacetIntegrationData.html#afef84d3f9f4219de010d9aaabd13018a',1,'emberfield::fem::FacetIntegrationData::use()'],['../classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a30258a91691a3ff571e93bfb136096b6',1,'emberfield::problem::NaturalBoundaryTerm::use()']]]
 ];

@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: 全局稀疏组装与最终线性系统</title>
+<title>EmberField: 全局稀疏组装与最终线性系统</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -85,13 +85,13 @@ $(function() {
 分层接口</h1>
 <p>assembly::buildAssemblyPlan仅接收全局维度和有序局部DOF模板，不依赖Mesh、Case或JSON。 计划拥有规范int64 CSR图、局部条目槽映射和编号共现连通分量；不调用CUDA。 AssemblyAccumulator把设备局部矩阵与向量散加到该图，输出设备矩阵和载荷。</p>
 <p>systems提供独立的稳态复制、后向Euler组合、对称Dirichlet消元及温度场验证/投影。 problem::buildThermalAssemblyPlan、assembleThermalModel只负责将既有准备对象、 GPU局部积分与上述通用运算组合，不在算例层重写数值内核。</p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> plan = <a class="code hl_function" href="namespacethermofem_1_1problem.html#a7be2ba9b601595ba357984fe2e2d8562">thermofem::problem::buildThermalAssemblyPlan</a>(prepared);</div>
-<div class="line"><span class="keyword">auto</span> model = <a class="code hl_function" href="namespacethermofem_1_1problem.html#a0b0e3375be6efa4d8c8921e2610d7043">thermofem::problem::assembleThermalModel</a>(plan);</div>
-<div class="line"><span class="keyword">auto</span> system = <a class="code hl_function" href="namespacethermofem_1_1problem.html#a213f3288f3fcfb544250abd95dc08f60">thermofem::problem::buildThermalSteadySystem</a>(model);</div>
+<div class="fragment"><div class="line"><span class="keyword">auto</span> plan = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#a2b937b1b0ed998a6f5e6415a71c6b6fa">emberfield::problem::buildThermalAssemblyPlan</a>(prepared);</div>
+<div class="line"><span class="keyword">auto</span> model = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#aef64d607b021ab3642449bceb3e1d244">emberfield::problem::assembleThermalModel</a>(plan);</div>
+<div class="line"><span class="keyword">auto</span> system = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#a585653b167df9a8962decbfca41b90eb">emberfield::problem::buildThermalSteadySystem</a>(model);</div>
 <div class="line"><span class="comment">// system.matrix()和system.rhs()可直接交给已有Cg/BiCgStab。</span></div>
-<div class="ttc" id="anamespacethermofem_1_1problem_html_a0b0e3375be6efa4d8c8921e2610d7043"><div class="ttname"><a href="namespacethermofem_1_1problem.html#a0b0e3375be6efa4d8c8921e2610d7043">thermofem::problem::assembleThermalModel</a></div><div class="ttdeci">AssembledThermalModel assembleThermalModel(std::shared_ptr&lt; const ThermalAssemblyPlan &gt; plan)</div><div class="ttdoc">流式GPU积分并组装完整热模型。</div><div class="ttdef"><b>Definition</b> Assembly.cu:61</div></div>
-<div class="ttc" id="anamespacethermofem_1_1problem_html_a213f3288f3fcfb544250abd95dc08f60"><div class="ttname"><a href="namespacethermofem_1_1problem.html#a213f3288f3fcfb544250abd95dc08f60">thermofem::problem::buildThermalSteadySystem</a></div><div class="ttdeci">systems::LinearSystem buildThermalSteadySystem(const AssembledThermalModel &amp;model)</div><div class="ttdoc">生成已对称消元的稳态A,b。</div><div class="ttdef"><b>Definition</b> System.cu:70</div></div>
-<div class="ttc" id="anamespacethermofem_1_1problem_html_a7be2ba9b601595ba357984fe2e2d8562"><div class="ttname"><a href="namespacethermofem_1_1problem.html#a7be2ba9b601595ba357984fe2e2d8562">thermofem::problem::buildThermalAssemblyPlan</a></div><div class="ttdeci">std::shared_ptr&lt; const ThermalAssemblyPlan &gt; buildThermalAssemblyPlan(std::shared_ptr&lt; const PreparedThermalCase &gt; prepared, ThermalAssemblyOptions options={})</div><div class="ttdoc">构建热模型符号映射。</div><div class="ttdef"><b>Definition</b> Assembly.cu:37</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a2b937b1b0ed998a6f5e6415a71c6b6fa"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a2b937b1b0ed998a6f5e6415a71c6b6fa">emberfield::problem::buildThermalAssemblyPlan</a></div><div class="ttdeci">std::shared_ptr&lt; const ThermalAssemblyPlan &gt; buildThermalAssemblyPlan(std::shared_ptr&lt; const PreparedThermalCase &gt; prepared, ThermalAssemblyOptions options={})</div><div class="ttdoc">构建热模型符号映射。</div><div class="ttdef"><b>Definition</b> Assembly.cu:37</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a585653b167df9a8962decbfca41b90eb"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a585653b167df9a8962decbfca41b90eb">emberfield::problem::buildThermalSteadySystem</a></div><div class="ttdeci">systems::LinearSystem buildThermalSteadySystem(const AssembledThermalModel &amp;model)</div><div class="ttdoc">生成已对称消元的稳态A,b。</div><div class="ttdef"><b>Definition</b> System.cu:70</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_aef64d607b021ab3642449bceb3e1d244"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#aef64d607b021ab3642449bceb3e1d244">emberfield::problem::assembleThermalModel</a></div><div class="ttdeci">AssembledThermalModel assembleThermalModel(std::shared_ptr&lt; const ThermalAssemblyPlan &gt; plan)</div><div class="ttdoc">流式GPU积分并组装完整热模型。</div><div class="ttdef"><b>Definition</b> Assembly.cu:61</div></div>
 </div><!-- fragment --><p>prepared必须来自成功的prepareThermalCase结果，完整配置读取与诊断见 <a class="el" href="md_docs_2thermal-preparation.html">几何、局部热运算与条件准备</a>。</p>
 <h1><a class="anchor" id="autotoc_md18"></a>
 规范图与数值组装</h1>

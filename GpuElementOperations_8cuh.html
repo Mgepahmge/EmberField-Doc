@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: include/Thermal/GpuElementOperations.cuh File Reference</title>
+<title>EmberField: include/Simulation/Thermal/GpuElementOperations.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_c4384c815a12af5e26463f250a190053.html">Thermal</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_70fe44939dae87975fdf547a6dba5505.html">Simulation</a></li><li class="navelem"><a class="el" href="dir_3cc674f5c4da6b3adfa54d6ef37f42c5.html">Thermal</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -92,73 +92,73 @@ $(function() {
 
 <p>批量GPU热积分，几何上传可复用，局部结果保留在设备端供后续组装。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="CudaBuffer_8cuh_source.html">DataStructure/CudaBuffer.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="ElementOperations_8cuh_source.html">Thermal/ElementOperations.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="CudaBuffer_8cuh_source.html">DataStructure/Storage/CudaBuffer.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="ElementOperations_8cuh_source.html">Simulation/Thermal/ElementOperations.cuh</a>&gt;</code><br />
 </div>
 <p><a href="GpuElementOperations_8cuh_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1thermal_1_1GpuBatchLimits.html">thermofem::thermal::GpuBatchLimits</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">GPU批处理形状和输入大小预算，调用方控制，不取自JSON。  <a href="structthermofem_1_1thermal_1_1GpuBatchLimits.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">emberfield::thermal::GpuBatchLimits</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">GPU批处理形状和输入大小预算，调用方控制，不取自JSON。  <a href="structemberfield_1_1thermal_1_1GpuBatchLimits.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1thermal_1_1GpuElementBatch.html">thermofem::thermal::GpuElementBatch</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">不可变设备积分数据，与配置/材料查找解耦，可供多次独立批积分复用。  <a href="classthermofem_1_1thermal_1_1GpuElementBatch.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">emberfield::thermal::GpuElementBatch</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">不可变设备积分数据，与配置/材料查找解耦，可供多次独立批积分复用。  <a href="classemberfield_1_1thermal_1_1GpuElementBatch.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1thermal_1_1GpuLocalMatrixBatch.html">thermofem::thermal::GpuLocalMatrixBatch</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">方阵批的设备所有权，结果不自动回读主机。  <a href="classthermofem_1_1thermal_1_1GpuLocalMatrixBatch.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html">emberfield::thermal::GpuLocalMatrixBatch</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">方阵批的设备所有权，结果不自动回读主机。  <a href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1thermal_1_1GpuLocalVectorBatch.html">thermofem::thermal::GpuLocalVectorBatch</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">向量批的设备所有权，结果不自动回读主机。  <a href="classthermofem_1_1thermal_1_1GpuLocalVectorBatch.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html">emberfield::thermal::GpuLocalVectorBatch</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">向量批的设备所有权，结果不自动回读主机。  <a href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1thermal_1_1GpuConvectionBatch.html">thermofem::thermal::GpuConvectionBatch</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">一批同序对流矩阵与载荷的组合。  <a href="classthermofem_1_1thermal_1_1GpuConvectionBatch.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1GpuConvectionBatch.html">emberfield::thermal::GpuConvectionBatch</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">一批同序对流矩阵与载荷的组合。  <a href="classemberfield_1_1thermal_1_1GpuConvectionBatch.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
-<tr class="memitem:namespacethermofem" id="r_namespacethermofem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html">thermofem</a></td></tr>
-<tr class="memdesc:namespacethermofem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供解耦的平滑、预条件与迭代求解组件。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1thermal" id="r_namespacethermofem_1_1thermal"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal.html">thermofem::thermal</a></td></tr>
+<tr class="memitem:namespaceemberfield_1_1thermal" id="r_namespaceemberfield_1_1thermal"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html">emberfield::thermal</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1thermal_1_1detail" id="r_namespacethermofem_1_1thermal_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal_1_1detail.html">thermofem::thermal::detail</a></td></tr>
+<tr class="memitem:namespaceemberfield_1_1thermal_1_1detail" id="r_namespaceemberfield_1_1thermal_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal_1_1detail.html">emberfield::thermal::detail</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
-<tr class="memitem:a1872d0d735e350ca194bf54ccc281b0b" id="r_a1872d0d735e350ca194bf54ccc281b0b"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal.html#a1872d0d735e350ca194bf54ccc281b0b">thermofem::thermal::GpuBatchKind</a> { <a class="el" href="namespacethermofem_1_1thermal.html#a1872d0d735e350ca194bf54ccc281b0ba1a66ab62bfc858b7bcf9e01aa9cd1841">thermofem::thermal::Cell</a>
-, <a class="el" href="namespacethermofem_1_1thermal.html#a1872d0d735e350ca194bf54ccc281b0ba0b16659cd14eb8ec2cc6869c9c0f6f7e">thermofem::thermal::Facet</a>
+<tr class="memitem:a86d45c59c3657c3d2a99466d573634dd" id="r_a86d45c59c3657c3d2a99466d573634dd"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a86d45c59c3657c3d2a99466d573634dd">emberfield::thermal::GpuBatchKind</a> { <a class="el" href="namespaceemberfield_1_1thermal.html#a86d45c59c3657c3d2a99466d573634dda1a66ab62bfc858b7bcf9e01aa9cd1841">emberfield::thermal::Cell</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#a86d45c59c3657c3d2a99466d573634dda0b16659cd14eb8ec2cc6869c9c0f6f7e">emberfield::thermal::Facet</a>
  }</td></tr>
-<tr class="memdesc:a1872d0d735e350ca194bf54ccc281b0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">区分体表与迹表，GPU入口严格核对kind。  <a href="namespacethermofem_1_1thermal.html#a1872d0d735e350ca194bf54ccc281b0b">More...</a><br /></td></tr>
-<tr class="separator:a1872d0d735e350ca194bf54ccc281b0b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memdesc:a86d45c59c3657c3d2a99466d573634dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">区分体表与迹表，GPU入口严格核对kind。  <a href="namespaceemberfield_1_1thermal.html#a86d45c59c3657c3d2a99466d573634dd">More...</a><br /></td></tr>
+<tr class="separator:a86d45c59c3657c3d2a99466d573634dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ac5623d2a09240dae42bc135059f59d28" id="r_ac5623d2a09240dae42bc135059f59d28"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal.html#ac5623d2a09240dae42bc135059f59d28">thermofem::thermal::uploadCellBatch</a> (std::span&lt; const <a class="el" href="classthermofem_1_1fem_1_1CellIntegrationData.html">fem::CellIntegrationData</a> &gt; tables, <a class="el" href="structthermofem_1_1thermal_1_1GpuBatchLimits.html">GpuBatchLimits</a> limits={})</td></tr>
-<tr class="memdesc:ac5623d2a09240dae42bc135059f59d28"><td class="mdescLeft">&#160;</td><td class="mdescRight">上传同形状体积分表。  <br /></td></tr>
-<tr class="separator:ac5623d2a09240dae42bc135059f59d28"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9fb79c6bfffdc12028f91829382c98a4" id="r_a9fb79c6bfffdc12028f91829382c98a4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal.html#a9fb79c6bfffdc12028f91829382c98a4">thermofem::thermal::uploadFacetBatch</a> (std::span&lt; const <a class="el" href="classthermofem_1_1fem_1_1FacetIntegrationData.html">fem::FacetIntegrationData</a> &gt; tables, <a class="el" href="structthermofem_1_1thermal_1_1GpuBatchLimits.html">GpuBatchLimits</a> limits={})</td></tr>
-<tr class="memdesc:a9fb79c6bfffdc12028f91829382c98a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">上传同形状侧积分表。  <br /></td></tr>
-<tr class="separator:a9fb79c6bfffdc12028f91829382c98a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3002b1167bb0f7f15ffd6eb6f1652f38" id="r_a3002b1167bb0f7f15ffd6eb6f1652f38"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1thermal_1_1GpuLocalMatrixBatch.html">GpuLocalMatrixBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal.html#a3002b1167bb0f7f15ffd6eb6f1652f38">thermofem::thermal::integrateConductivityBatch</a> (const <a class="el" href="classthermofem_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, std::span&lt; const double &gt; conductivity, std::span&lt; const double &gt; sectionScales)</td></tr>
-<tr class="memdesc:a3002b1167bb0f7f15ffd6eb6f1652f38"><td class="mdescLeft">&#160;</td><td class="mdescRight">批量GPU积分导热。  <br /></td></tr>
-<tr class="separator:a3002b1167bb0f7f15ffd6eb6f1652f38"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae699111e71a728c112a1515adfe58006" id="r_ae699111e71a728c112a1515adfe58006"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1thermal_1_1GpuLocalMatrixBatch.html">GpuLocalMatrixBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal.html#ae699111e71a728c112a1515adfe58006">thermofem::thermal::integrateCapacityBatch</a> (const <a class="el" href="classthermofem_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, std::span&lt; const double &gt; volumetricCapacity, std::span&lt; const double &gt; sectionScales)</td></tr>
-<tr class="memdesc:ae699111e71a728c112a1515adfe58006"><td class="mdescLeft">&#160;</td><td class="mdescRight">批量GPU积分一致容量。  <br /></td></tr>
-<tr class="separator:ae699111e71a728c112a1515adfe58006"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2314418209154040b70f9210bbb31ce8" id="r_a2314418209154040b70f9210bbb31ce8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal.html#a2314418209154040b70f9210bbb31ce8">thermofem::thermal::integrateVolumeSourceBatch</a> (const <a class="el" href="classthermofem_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, std::span&lt; const double &gt; source, std::span&lt; const double &gt; sectionScales)</td></tr>
-<tr class="memdesc:a2314418209154040b70f9210bbb31ce8"><td class="mdescLeft">&#160;</td><td class="mdescRight">批量GPU积分体源。  <br /></td></tr>
-<tr class="separator:a2314418209154040b70f9210bbb31ce8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3f93440d38f1e60701415556de36aaea" id="r_a3f93440d38f1e60701415556de36aaea"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal.html#a3f93440d38f1e60701415556de36aaea">thermofem::thermal::integrateOutwardFluxBatch</a> (const <a class="el" href="classthermofem_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, std::span&lt; const double &gt; outwardFlux, std::span&lt; const double &gt; sectionScales)</td></tr>
-<tr class="memdesc:a3f93440d38f1e60701415556de36aaea"><td class="mdescLeft">&#160;</td><td class="mdescRight">批量GPU积分向外通量负载荷。  <br /></td></tr>
-<tr class="separator:a3f93440d38f1e60701415556de36aaea"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acabb83dcddeba6b2fe73c68aa32a8f5a" id="r_acabb83dcddeba6b2fe73c68aa32a8f5a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1thermal_1_1GpuConvectionBatch.html">GpuConvectionBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal.html#acabb83dcddeba6b2fe73c68aa32a8f5a">thermofem::thermal::integrateConvectionBatch</a> (const <a class="el" href="classthermofem_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, std::span&lt; const double &gt; coefficient, std::span&lt; const double &gt; ambientTemperature, std::span&lt; const double &gt; sectionScales)</td></tr>
-<tr class="memdesc:acabb83dcddeba6b2fe73c68aa32a8f5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">批量GPU积分对流矩阵和载荷。  <br /></td></tr>
-<tr class="separator:acabb83dcddeba6b2fe73c68aa32a8f5a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9bcf0884f72478086fbcafe2224543fb" id="r_a9bcf0884f72478086fbcafe2224543fb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal.html#a9bcf0884f72478086fbcafe2224543fb">thermofem::thermal::addLocalVectorBatches</a> (const <a class="el" href="classthermofem_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, const <a class="el" href="classthermofem_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a> &amp;left, const <a class="el" href="classthermofem_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a> &amp;right)</td></tr>
-<tr class="memdesc:a9bcf0884f72478086fbcafe2224543fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">在GPU上对同源局部向量逐项相加。  <br /></td></tr>
-<tr class="separator:a9bcf0884f72478086fbcafe2224543fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae7762b36ced108612562626e4d136a0e" id="r_ae7762b36ced108612562626e4d136a0e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#ae7762b36ced108612562626e4d136a0e">emberfield::thermal::uploadCellBatch</a> (std::span&lt; const <a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html">fem::CellIntegrationData</a> &gt; tables, <a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">GpuBatchLimits</a> limits={})</td></tr>
+<tr class="memdesc:ae7762b36ced108612562626e4d136a0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">上传同形状体积分表。  <br /></td></tr>
+<tr class="separator:ae7762b36ced108612562626e4d136a0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac132d97f07bef784d96a25a69380c35f" id="r_ac132d97f07bef784d96a25a69380c35f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#ac132d97f07bef784d96a25a69380c35f">emberfield::thermal::uploadFacetBatch</a> (std::span&lt; const <a class="el" href="classemberfield_1_1fem_1_1FacetIntegrationData.html">fem::FacetIntegrationData</a> &gt; tables, <a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">GpuBatchLimits</a> limits={})</td></tr>
+<tr class="memdesc:ac132d97f07bef784d96a25a69380c35f"><td class="mdescLeft">&#160;</td><td class="mdescRight">上传同形状侧积分表。  <br /></td></tr>
+<tr class="separator:ac132d97f07bef784d96a25a69380c35f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aebbdff2a403505cbaebe14e3d4ece068" id="r_aebbdff2a403505cbaebe14e3d4ece068"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html">GpuLocalMatrixBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#aebbdff2a403505cbaebe14e3d4ece068">emberfield::thermal::integrateConductivityBatch</a> (const <a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, std::span&lt; const double &gt; conductivity, std::span&lt; const double &gt; sectionScales)</td></tr>
+<tr class="memdesc:aebbdff2a403505cbaebe14e3d4ece068"><td class="mdescLeft">&#160;</td><td class="mdescRight">批量GPU积分导热。  <br /></td></tr>
+<tr class="separator:aebbdff2a403505cbaebe14e3d4ece068"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb6675a800fa8b243c3d3c9d57bc5703" id="r_afb6675a800fa8b243c3d3c9d57bc5703"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html">GpuLocalMatrixBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#afb6675a800fa8b243c3d3c9d57bc5703">emberfield::thermal::integrateCapacityBatch</a> (const <a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, std::span&lt; const double &gt; volumetricCapacity, std::span&lt; const double &gt; sectionScales)</td></tr>
+<tr class="memdesc:afb6675a800fa8b243c3d3c9d57bc5703"><td class="mdescLeft">&#160;</td><td class="mdescRight">批量GPU积分一致容量。  <br /></td></tr>
+<tr class="separator:afb6675a800fa8b243c3d3c9d57bc5703"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3ce60568645913fe89ac0d7f68da2576" id="r_a3ce60568645913fe89ac0d7f68da2576"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a3ce60568645913fe89ac0d7f68da2576">emberfield::thermal::integrateVolumeSourceBatch</a> (const <a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, std::span&lt; const double &gt; source, std::span&lt; const double &gt; sectionScales)</td></tr>
+<tr class="memdesc:a3ce60568645913fe89ac0d7f68da2576"><td class="mdescLeft">&#160;</td><td class="mdescRight">批量GPU积分体源。  <br /></td></tr>
+<tr class="separator:a3ce60568645913fe89ac0d7f68da2576"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af70a6cfa2af2ca44c3390d7972f91b16" id="r_af70a6cfa2af2ca44c3390d7972f91b16"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#af70a6cfa2af2ca44c3390d7972f91b16">emberfield::thermal::integrateOutwardFluxBatch</a> (const <a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, std::span&lt; const double &gt; outwardFlux, std::span&lt; const double &gt; sectionScales)</td></tr>
+<tr class="memdesc:af70a6cfa2af2ca44c3390d7972f91b16"><td class="mdescLeft">&#160;</td><td class="mdescRight">批量GPU积分向外通量负载荷。  <br /></td></tr>
+<tr class="separator:af70a6cfa2af2ca44c3390d7972f91b16"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6809153bab0dcbc1af3faa00847d40af" id="r_a6809153bab0dcbc1af3faa00847d40af"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuConvectionBatch.html">GpuConvectionBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a6809153bab0dcbc1af3faa00847d40af">emberfield::thermal::integrateConvectionBatch</a> (const <a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, std::span&lt; const double &gt; coefficient, std::span&lt; const double &gt; ambientTemperature, std::span&lt; const double &gt; sectionScales)</td></tr>
+<tr class="memdesc:a6809153bab0dcbc1af3faa00847d40af"><td class="mdescLeft">&#160;</td><td class="mdescRight">批量GPU积分对流矩阵和载荷。  <br /></td></tr>
+<tr class="separator:a6809153bab0dcbc1af3faa00847d40af"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a234ebfb3273889ddbc6e7a2d6d242bc7" id="r_a234ebfb3273889ddbc6e7a2d6d242bc7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a234ebfb3273889ddbc6e7a2d6d242bc7">emberfield::thermal::addLocalVectorBatches</a> (const <a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, const <a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a> &amp;left, const <a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a> &amp;right)</td></tr>
+<tr class="memdesc:a234ebfb3273889ddbc6e7a2d6d242bc7"><td class="mdescLeft">&#160;</td><td class="mdescRight">在GPU上对同源局部向量逐项相加。  <br /></td></tr>
+<tr class="separator:a234ebfb3273889ddbc6e7a2d6d242bc7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>批量GPU热积分，几何上传可复用，局部结果保留在设备端供后续组装。 </p>

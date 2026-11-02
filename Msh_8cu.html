@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: src/IO/Msh.cu File Reference</title>
+<title>EmberField: src/IO/Mesh/Msh.cu File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_fae119eb913a40fe8ed97cde8b98911e.html">IO</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_fae119eb913a40fe8ed97cde8b98911e.html">IO</a></li><li class="navelem"><a class="el" href="dir_bc0b2cf2a3daa33b916e0a29fdb5f146.html">Mesh</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -90,7 +90,7 @@ $(function() {
 
 <p>实现有界MSH解析与ASCII/二进制编码，保持标签和网格索引分离。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Msh_8cuh_source.html">IO/Msh.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Msh_8cuh_source.html">IO/Mesh/Msh.cuh</a>&gt;</code><br />
 <code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;bit&gt;</code><br />
 <code>#include &lt;charconv&gt;</code><br />
@@ -106,30 +106,30 @@ $(function() {
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
-<tr class="memitem:namespacethermofem" id="r_namespacethermofem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html">thermofem</a></td></tr>
-<tr class="memdesc:namespacethermofem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供解耦的平滑、预条件与迭代求解组件。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1io" id="r_namespacethermofem_1_1io"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html">thermofem::io</a></td></tr>
-<tr class="memdesc:namespacethermofem_1_1io"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供文件格式解析，与 CUDA 存储及求解组件解耦。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield_1_1io" id="r_namespaceemberfield_1_1io"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html">emberfield::io</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1io"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供文件格式解析，与 CUDA 存储及求解组件解耦。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a64b6fa0189431b22dca4ac6642bbd778" id="r_a64b6fa0189431b22dca4ac6642bbd778"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1io_1_1MshDocument.html">MshDocument</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#a64b6fa0189431b22dca4ac6642bbd778">thermofem::io::readMsh</a> (std::istream &amp;input, <a class="el" href="structthermofem_1_1io_1_1MshLimits.html">MshLimits</a> limits={})</td></tr>
-<tr class="memdesc:a64b6fa0189431b22dca4ac6642bbd778"><td class="mdescLeft">&#160;</td><td class="mdescRight">解析MSH4.1 ASCII/二进制或MSH2.2 ASCII/二进制。  <br /></td></tr>
-<tr class="separator:a64b6fa0189431b22dca4ac6642bbd778"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3c31195c565e6ca35ee1633be4bde258" id="r_a3c31195c565e6ca35ee1633be4bde258"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1mesh_1_1ElementType.html">mesh::ElementType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#a3c31195c565e6ca35ee1633be4bde258">thermofem::io::mshElementType</a> (int code)</td></tr>
-<tr class="memdesc:a3c31195c565e6ca35ee1633be4bde258"><td class="mdescLeft">&#160;</td><td class="mdescRight">将Gmsh类型编号映射为中立参考单元描述。  <br /></td></tr>
-<tr class="separator:a3c31195c565e6ca35ee1633be4bde258"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a42ed9b4ebc2cdfac816b1d46f1030091" id="r_a42ed9b4ebc2cdfac816b1d46f1030091"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#a42ed9b4ebc2cdfac816b1d46f1030091">thermofem::io::writeMsh</a> (std::ostream &amp;output, const <a class="el" href="structthermofem_1_1io_1_1MshDocument.html">MshDocument</a> &amp;document, <a class="el" href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9">MshEncoding</a> encoding=<a class="el" href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9a76b8d0dcd02ccaf203c167ced6d7ef31">MshEncoding::Ascii</a>, <a class="el" href="namespacethermofem_1_1io.html#a4015d3cb77014f50a0977ce6f99d385b">MshVersion</a> <a class="el" href="namespacethermofem.html#a44dbcbcdefb794a72e80d6d0cb91e404">version</a>=<a class="el" href="namespacethermofem_1_1io.html#a4015d3cb77014f50a0977ce6f99d385ba4d96868eccc243bcb7a56481c269c444">MshVersion::V41</a>)</td></tr>
-<tr class="memdesc:a42ed9b4ebc2cdfac816b1d46f1030091"><td class="mdescLeft">&#160;</td><td class="mdescRight">将文档写为所选MSH版本，写入前验证可表示性，不静默降级。  <br /></td></tr>
-<tr class="separator:a42ed9b4ebc2cdfac816b1d46f1030091"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a33a21324c9d94b8133676aef49634750" id="r_a33a21324c9d94b8133676aef49634750"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1io_1_1MshDocument.html">MshDocument</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#a33a21324c9d94b8133676aef49634750">thermofem::io::loadMsh</a> (const std::filesystem::path &amp;path, <a class="el" href="structthermofem_1_1io_1_1MshLimits.html">MshLimits</a> limits={})</td></tr>
-<tr class="memdesc:a33a21324c9d94b8133676aef49634750"><td class="mdescLeft">&#160;</td><td class="mdescRight">从二进制方式打开的文件加载网格。  <br /></td></tr>
-<tr class="separator:a33a21324c9d94b8133676aef49634750"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a814b080d2120b1d161ba4c5513575912" id="r_a814b080d2120b1d161ba4c5513575912"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#a814b080d2120b1d161ba4c5513575912">thermofem::io::saveMsh</a> (const std::filesystem::path &amp;path, const <a class="el" href="structthermofem_1_1io_1_1MshDocument.html">MshDocument</a> &amp;document, <a class="el" href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9">MshEncoding</a> encoding=<a class="el" href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9a76b8d0dcd02ccaf203c167ced6d7ef31">MshEncoding::Ascii</a>, <a class="el" href="namespacethermofem_1_1io.html#a4015d3cb77014f50a0977ce6f99d385b">MshVersion</a> <a class="el" href="namespacethermofem.html#a44dbcbcdefb794a72e80d6d0cb91e404">version</a>=<a class="el" href="namespacethermofem_1_1io.html#a4015d3cb77014f50a0977ce6f99d385ba4d96868eccc243bcb7a56481c269c444">MshVersion::V41</a>)</td></tr>
-<tr class="memdesc:a814b080d2120b1d161ba4c5513575912"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存文件，格式验证完成后才打开目标文件。  <br /></td></tr>
-<tr class="separator:a814b080d2120b1d161ba4c5513575912"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab814ca6a05d6c9501214dfda1a19d465" id="r_ab814ca6a05d6c9501214dfda1a19d465"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1io_1_1MshDocument.html">MshDocument</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#ab814ca6a05d6c9501214dfda1a19d465">emberfield::io::readMsh</a> (std::istream &amp;input, <a class="el" href="structemberfield_1_1io_1_1MshLimits.html">MshLimits</a> limits={})</td></tr>
+<tr class="memdesc:ab814ca6a05d6c9501214dfda1a19d465"><td class="mdescLeft">&#160;</td><td class="mdescRight">解析MSH4.1 ASCII/二进制或MSH2.2 ASCII/二进制。  <br /></td></tr>
+<tr class="separator:ab814ca6a05d6c9501214dfda1a19d465"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c343445203159fdc4ec398db4cd2a13" id="r_a1c343445203159fdc4ec398db4cd2a13"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1mesh_1_1ElementType.html">mesh::ElementType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#a1c343445203159fdc4ec398db4cd2a13">emberfield::io::mshElementType</a> (int code)</td></tr>
+<tr class="memdesc:a1c343445203159fdc4ec398db4cd2a13"><td class="mdescLeft">&#160;</td><td class="mdescRight">将Gmsh类型编号映射为中立参考单元描述。  <br /></td></tr>
+<tr class="separator:a1c343445203159fdc4ec398db4cd2a13"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afa82a753521635c6a7a38534434cbafa" id="r_afa82a753521635c6a7a38534434cbafa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#afa82a753521635c6a7a38534434cbafa">emberfield::io::writeMsh</a> (std::ostream &amp;output, const <a class="el" href="structemberfield_1_1io_1_1MshDocument.html">MshDocument</a> &amp;document, <a class="el" href="namespaceemberfield_1_1io.html#a842ee5c4459ebdeb6367d50e5fd00ba2">MshEncoding</a> encoding=<a class="el" href="namespaceemberfield_1_1io.html#a842ee5c4459ebdeb6367d50e5fd00ba2a76b8d0dcd02ccaf203c167ced6d7ef31">MshEncoding::Ascii</a>, <a class="el" href="namespaceemberfield_1_1io.html#a644e315fee52c7673193c06964fb5ffc">MshVersion</a> <a class="el" href="namespaceemberfield.html#adc9ef7486d09c3170e31031ba22c1407">version</a>=<a class="el" href="namespaceemberfield_1_1io.html#a644e315fee52c7673193c06964fb5ffca4d96868eccc243bcb7a56481c269c444">MshVersion::V41</a>)</td></tr>
+<tr class="memdesc:afa82a753521635c6a7a38534434cbafa"><td class="mdescLeft">&#160;</td><td class="mdescRight">将文档写为所选MSH版本，写入前验证可表示性，不静默降级。  <br /></td></tr>
+<tr class="separator:afa82a753521635c6a7a38534434cbafa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac8765008e232ea51aca188a262980522" id="r_ac8765008e232ea51aca188a262980522"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1io_1_1MshDocument.html">MshDocument</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#ac8765008e232ea51aca188a262980522">emberfield::io::loadMsh</a> (const std::filesystem::path &amp;path, <a class="el" href="structemberfield_1_1io_1_1MshLimits.html">MshLimits</a> limits={})</td></tr>
+<tr class="memdesc:ac8765008e232ea51aca188a262980522"><td class="mdescLeft">&#160;</td><td class="mdescRight">从二进制方式打开的文件加载网格。  <br /></td></tr>
+<tr class="separator:ac8765008e232ea51aca188a262980522"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a45d7c112507a7ab2bfc533d8cac72c14" id="r_a45d7c112507a7ab2bfc533d8cac72c14"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#a45d7c112507a7ab2bfc533d8cac72c14">emberfield::io::saveMsh</a> (const std::filesystem::path &amp;path, const <a class="el" href="structemberfield_1_1io_1_1MshDocument.html">MshDocument</a> &amp;document, <a class="el" href="namespaceemberfield_1_1io.html#a842ee5c4459ebdeb6367d50e5fd00ba2">MshEncoding</a> encoding=<a class="el" href="namespaceemberfield_1_1io.html#a842ee5c4459ebdeb6367d50e5fd00ba2a76b8d0dcd02ccaf203c167ced6d7ef31">MshEncoding::Ascii</a>, <a class="el" href="namespaceemberfield_1_1io.html#a644e315fee52c7673193c06964fb5ffc">MshVersion</a> <a class="el" href="namespaceemberfield.html#adc9ef7486d09c3170e31031ba22c1407">version</a>=<a class="el" href="namespaceemberfield_1_1io.html#a644e315fee52c7673193c06964fb5ffca4d96868eccc243bcb7a56481c269c444">MshVersion::V41</a>)</td></tr>
+<tr class="memdesc:a45d7c112507a7ab2bfc533d8cac72c14"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存文件，格式验证完成后才打开目标文件。  <br /></td></tr>
+<tr class="separator:a45d7c112507a7ab2bfc533d8cac72c14"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>实现有界MSH解析与ASCII/二进制编码，保持标签和网格索引分离。 </p>

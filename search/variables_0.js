@@ -1,13 +1,13 @@
 var searchData=
 [
-  ['a_5f_0',['a_',['../structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#ada61acd551ec91cfcdc2e3b4b8d71d9d',1,'thermofem::linalg::IterationContext::Impl']]],
-  ['absoluteload_5f_1',['absoluteLoad_',['../structthermofem_1_1problem_1_1ComponentCheck.html#a06c31a5c11c2f6a626bd4a98708e4a56',1,'thermofem::problem::ComponentCheck']]],
-  ['absolutetolerance_5f_2',['absolutetolerance_',['../structthermofem_1_1problem_1_1LinearOptions.html#a7f7f9471b6527fab4aab87677b294644',1,'thermofem::problem::LinearOptions::absoluteTolerance_'],['../structthermofem_1_1BiCgStabOptions.html#aeabd6abb9770296732035be6003bd1d9',1,'thermofem::BiCgStabOptions::absoluteTolerance_'],['../structthermofem_1_1CgOptions.html#acb8d6385a86045ba929c702602d99ebd',1,'thermofem::CgOptions::absoluteTolerance_']]],
-  ['absorbsingletons_5f_3',['absorbSingletons_',['../structthermofem_1_1AmgOptions.html#a10b842b7b71f5524d1ec542cb2f74db7',1,'thermofem::AmgOptions']]],
-  ['active_5f_4',['active_',['../structthermofem_1_1problem_1_1BindingData.html#a053489769bf2c98c739e1382c3f26f83',1,'thermofem::problem::BindingData']]],
-  ['affine_5f_5',['affine_',['../structthermofem_1_1mesh_1_1PeriodicLink.html#a9cea5d79b0e540324044c08fb3db4cdd',1,'thermofem::mesh::PeriodicLink']]],
-  ['aggregate_5f_6',['aggregate_',['../structthermofem_1_1multigrid_1_1AggregateTransfer.html#ac28df99920b747968395ea05e72bc278',1,'thermofem::multigrid::AggregateTransfer']]],
-  ['aggregatesizes_5f_7',['aggregateSizes_',['../structthermofem_1_1AmgLevelStatistics.html#ac2c0e49c7d8e4c66c77b7972e262c948',1,'thermofem::AmgLevelStatistics']]],
-  ['ambienttemperature_5f_8',['ambientTemperature_',['../structthermofem_1_1problem_1_1ConvectionBoundary.html#a4b82a65447eadef84a552e0ef7e7c860',1,'thermofem::problem::ConvectionBoundary']]],
-  ['analysis_5f_9',['analysis_',['../structthermofem_1_1problem_1_1CaseDefinition.html#af7062a71590fb15080b72640e839275b',1,'thermofem::problem::CaseDefinition']]]
+  ['a_5f_0',['a_',['../structemberfield_1_1linalg_1_1IterationContext_1_1Impl.html#affb27e7528a9cbaa3cc4c32fed8daa54',1,'emberfield::linalg::IterationContext::Impl']]],
+  ['absoluteload_5f_1',['absoluteLoad_',['../structemberfield_1_1problem_1_1ComponentCheck.html#af46d30fae27615aa80b0dc8175f5dbca',1,'emberfield::problem::ComponentCheck']]],
+  ['absolutetolerance_5f_2',['absolutetolerance_',['../structemberfield_1_1problem_1_1LinearOptions.html#a924a37e83d3a40b549693866c7b590a3',1,'emberfield::problem::LinearOptions::absoluteTolerance_'],['../structemberfield_1_1BiCgStabOptions.html#a3eb23e8b9e7247b2f608a1e3a3539ef4',1,'emberfield::BiCgStabOptions::absoluteTolerance_'],['../structemberfield_1_1CgOptions.html#a726ac4e64e1a763be855e0cf101e7894',1,'emberfield::CgOptions::absoluteTolerance_']]],
+  ['absorbsingletons_5f_3',['absorbSingletons_',['../structemberfield_1_1AmgOptions.html#a9c5e9e9ae3035ddeba7cabea9494763a',1,'emberfield::AmgOptions']]],
+  ['active_5f_4',['active_',['../structemberfield_1_1problem_1_1BindingData.html#aebe380590e4237fa957bc424b73ea3bf',1,'emberfield::problem::BindingData']]],
+  ['affine_5f_5',['affine_',['../structemberfield_1_1mesh_1_1PeriodicLink.html#ab46d1d950117a3c5600c31c58d58ee8f',1,'emberfield::mesh::PeriodicLink']]],
+  ['aggregate_5f_6',['aggregate_',['../Amg_8cu.html#a62240a4950bf6fdf435c3874e675207d',1,'Amg.cu']]],
+  ['aggregatesizes_5f_7',['aggregateSizes_',['../structemberfield_1_1AmgLevelStatistics.html#a3768cebf5cb984ab3acf161b0d65302b',1,'emberfield::AmgLevelStatistics']]],
+  ['ambienttemperature_5f_8',['ambientTemperature_',['../structemberfield_1_1problem_1_1ConvectionBoundary.html#a86e0058c3d917cfc46e22a6d97bb5f42',1,'emberfield::problem::ConvectionBoundary']]],
+  ['analysis_5f_9',['analysis_',['../structemberfield_1_1problem_1_1CaseDefinition.html#a32742b90d59f41827e32462743831426',1,'emberfield::problem::CaseDefinition']]]
 ];

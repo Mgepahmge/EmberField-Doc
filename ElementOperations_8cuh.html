@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: include/Thermal/ElementOperations.cuh File Reference</title>
+<title>EmberField: include/Simulation/Thermal/ElementOperations.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_c4384c815a12af5e26463f250a190053.html">Thermal</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_70fe44939dae87975fdf547a6dba5505.html">Simulation</a></li><li class="navelem"><a class="el" href="dir_3cc674f5c4da6b3adfa54d6ef37f42c5.html">Thermal</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -91,49 +91,49 @@ $(function() {
 
 <p>提供不依赖材料查找和全局矩阵的热传导局部数值积分。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Integration_8cuh_source.html">FiniteElement/Integration.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Integration_8cuh_source.html">FEM/Element/Integration.cuh</a>&gt;</code><br />
 </div>
 <p><a href="ElementOperations_8cuh_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1thermal_1_1LocalMatrix.html">thermofem::thermal::LocalMatrix</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">局部方阵拥有值，不携带全局索引或设备资源。  <a href="classthermofem_1_1thermal_1_1LocalMatrix.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1LocalMatrix.html">emberfield::thermal::LocalMatrix</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">局部方阵拥有值，不携带全局索引或设备资源。  <a href="classemberfield_1_1thermal_1_1LocalMatrix.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1thermal_1_1LocalVector.html">thermofem::thermal::LocalVector</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">局部载荷拥有值，不携带全局索引或设备资源。  <a href="classthermofem_1_1thermal_1_1LocalVector.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1LocalVector.html">emberfield::thermal::LocalVector</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">局部载荷拥有值，不携带全局索引或设备资源。  <a href="classemberfield_1_1thermal_1_1LocalVector.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1thermal_1_1ConvectionContribution.html">thermofem::thermal::ConvectionContribution</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">同一侧对流矩阵和载荷的组合，不丢弃环境温度项。  <a href="classthermofem_1_1thermal_1_1ConvectionContribution.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1ConvectionContribution.html">emberfield::thermal::ConvectionContribution</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">同一侧对流矩阵和载荷的组合，不丢弃环境温度项。  <a href="classemberfield_1_1thermal_1_1ConvectionContribution.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
-<tr class="memitem:namespacethermofem" id="r_namespacethermofem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html">thermofem</a></td></tr>
-<tr class="memdesc:namespacethermofem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供解耦的平滑、预条件与迭代求解组件。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1thermal" id="r_namespacethermofem_1_1thermal"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal.html">thermofem::thermal</a></td></tr>
+<tr class="memitem:namespaceemberfield_1_1thermal" id="r_namespaceemberfield_1_1thermal"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html">emberfield::thermal</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1thermal_1_1detail" id="r_namespacethermofem_1_1thermal_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal_1_1detail.html">thermofem::thermal::detail</a></td></tr>
+<tr class="memitem:namespaceemberfield_1_1thermal_1_1detail" id="r_namespaceemberfield_1_1thermal_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal_1_1detail.html">emberfield::thermal::detail</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a87193b67a6f7c109bd95061e4559ca53" id="r_a87193b67a6f7c109bd95061e4559ca53"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1thermal_1_1LocalMatrix.html">LocalMatrix</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal.html#a87193b67a6f7c109bd95061e4559ca53">thermofem::thermal::integrateConductivity</a> (const <a class="el" href="classthermofem_1_1fem_1_1CellIntegrationData.html">fem::CellIntegrationData</a> &amp;data, std::span&lt; const double &gt; conductivity, double sectionScale)</td></tr>
-<tr class="memdesc:a87193b67a6f7c109bd95061e4559ca53"><td class="mdescLeft">&#160;</td><td class="mdescRight">积分导热刚度。  <br /></td></tr>
-<tr class="separator:a87193b67a6f7c109bd95061e4559ca53"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a120773540bc1205edadaaa87d76ca508" id="r_a120773540bc1205edadaaa87d76ca508"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1thermal_1_1LocalMatrix.html">LocalMatrix</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal.html#a120773540bc1205edadaaa87d76ca508">thermofem::thermal::integrateCapacity</a> (const <a class="el" href="classthermofem_1_1fem_1_1CellIntegrationData.html">fem::CellIntegrationData</a> &amp;data, std::span&lt; const double &gt; volumetricCapacity, double sectionScale)</td></tr>
-<tr class="memdesc:a120773540bc1205edadaaa87d76ca508"><td class="mdescLeft">&#160;</td><td class="mdescRight">积分一致容量。  <br /></td></tr>
-<tr class="separator:a120773540bc1205edadaaa87d76ca508"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a04b9bcff8e0c67a5aeea0e79405a57f7" id="r_a04b9bcff8e0c67a5aeea0e79405a57f7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1thermal_1_1LocalVector.html">LocalVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal.html#a04b9bcff8e0c67a5aeea0e79405a57f7">thermofem::thermal::integrateVolumeSource</a> (const <a class="el" href="classthermofem_1_1fem_1_1CellIntegrationData.html">fem::CellIntegrationData</a> &amp;data, std::span&lt; const double &gt; source, double sectionScale)</td></tr>
-<tr class="memdesc:a04b9bcff8e0c67a5aeea0e79405a57f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">积分体源载荷。  <br /></td></tr>
-<tr class="separator:a04b9bcff8e0c67a5aeea0e79405a57f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a26fb00b5c42ea95b6f368cb2df7dcb66" id="r_a26fb00b5c42ea95b6f368cb2df7dcb66"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1thermal_1_1LocalVector.html">LocalVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal.html#a26fb00b5c42ea95b6f368cb2df7dcb66">thermofem::thermal::integrateOutwardFlux</a> (const <a class="el" href="classthermofem_1_1fem_1_1FacetIntegrationData.html">fem::FacetIntegrationData</a> &amp;data, std::span&lt; const double &gt; outwardFlux, double sectionScale)</td></tr>
-<tr class="memdesc:a26fb00b5c42ea95b6f368cb2df7dcb66"><td class="mdescLeft">&#160;</td><td class="mdescRight">积分向外通量的负载荷。  <br /></td></tr>
-<tr class="separator:a26fb00b5c42ea95b6f368cb2df7dcb66"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae5418ab4a6f90ecb64745908e056d53f" id="r_ae5418ab4a6f90ecb64745908e056d53f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1thermal_1_1ConvectionContribution.html">ConvectionContribution</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal.html#ae5418ab4a6f90ecb64745908e056d53f">thermofem::thermal::integrateConvection</a> (const <a class="el" href="classthermofem_1_1fem_1_1FacetIntegrationData.html">fem::FacetIntegrationData</a> &amp;data, std::span&lt; const double &gt; coefficient, std::span&lt; const double &gt; ambientTemperature, double sectionScale)</td></tr>
-<tr class="memdesc:ae5418ab4a6f90ecb64745908e056d53f"><td class="mdescLeft">&#160;</td><td class="mdescRight">成对积分对流项。  <br /></td></tr>
-<tr class="separator:ae5418ab4a6f90ecb64745908e056d53f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee4ef634118308eadf789bacdebf4aa7" id="r_aee4ef634118308eadf789bacdebf4aa7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1LocalMatrix.html">LocalMatrix</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#aee4ef634118308eadf789bacdebf4aa7">emberfield::thermal::integrateConductivity</a> (const <a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html">fem::CellIntegrationData</a> &amp;data, std::span&lt; const double &gt; conductivity, double sectionScale)</td></tr>
+<tr class="memdesc:aee4ef634118308eadf789bacdebf4aa7"><td class="mdescLeft">&#160;</td><td class="mdescRight">积分导热刚度。  <br /></td></tr>
+<tr class="separator:aee4ef634118308eadf789bacdebf4aa7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d2bca73f52e7e26e2f1bd3630371e4f" id="r_a7d2bca73f52e7e26e2f1bd3630371e4f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1LocalMatrix.html">LocalMatrix</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a7d2bca73f52e7e26e2f1bd3630371e4f">emberfield::thermal::integrateCapacity</a> (const <a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html">fem::CellIntegrationData</a> &amp;data, std::span&lt; const double &gt; volumetricCapacity, double sectionScale)</td></tr>
+<tr class="memdesc:a7d2bca73f52e7e26e2f1bd3630371e4f"><td class="mdescLeft">&#160;</td><td class="mdescRight">积分一致容量。  <br /></td></tr>
+<tr class="separator:a7d2bca73f52e7e26e2f1bd3630371e4f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a82182a33fecb42df9f55c96e912148e8" id="r_a82182a33fecb42df9f55c96e912148e8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1LocalVector.html">LocalVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a82182a33fecb42df9f55c96e912148e8">emberfield::thermal::integrateVolumeSource</a> (const <a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html">fem::CellIntegrationData</a> &amp;data, std::span&lt; const double &gt; source, double sectionScale)</td></tr>
+<tr class="memdesc:a82182a33fecb42df9f55c96e912148e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">积分体源载荷。  <br /></td></tr>
+<tr class="separator:a82182a33fecb42df9f55c96e912148e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a029efb0ce2aa9356a75c63c1bfa96a6c" id="r_a029efb0ce2aa9356a75c63c1bfa96a6c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1LocalVector.html">LocalVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a029efb0ce2aa9356a75c63c1bfa96a6c">emberfield::thermal::integrateOutwardFlux</a> (const <a class="el" href="classemberfield_1_1fem_1_1FacetIntegrationData.html">fem::FacetIntegrationData</a> &amp;data, std::span&lt; const double &gt; outwardFlux, double sectionScale)</td></tr>
+<tr class="memdesc:a029efb0ce2aa9356a75c63c1bfa96a6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">积分向外通量的负载荷。  <br /></td></tr>
+<tr class="separator:a029efb0ce2aa9356a75c63c1bfa96a6c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a48f885d0f66da6b1c7eb02a69786a9b2" id="r_a48f885d0f66da6b1c7eb02a69786a9b2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1ConvectionContribution.html">ConvectionContribution</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a48f885d0f66da6b1c7eb02a69786a9b2">emberfield::thermal::integrateConvection</a> (const <a class="el" href="classemberfield_1_1fem_1_1FacetIntegrationData.html">fem::FacetIntegrationData</a> &amp;data, std::span&lt; const double &gt; coefficient, std::span&lt; const double &gt; ambientTemperature, double sectionScale)</td></tr>
+<tr class="memdesc:a48f885d0f66da6b1c7eb02a69786a9b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">成对积分对流项。  <br /></td></tr>
+<tr class="separator:a48f885d0f66da6b1c7eb02a69786a9b2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>提供不依赖材料查找和全局矩阵的热传导局部数值积分。 </p>

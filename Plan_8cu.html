@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: src/Assembly/Plan.cu File Reference</title>
+<title>EmberField: src/FEM/Assembly/Plan.cu File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_37a36fccd4e9b9e82611e394ba262180.html">Assembly</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_6f5d50d8670f09e7dfae4cb95e7025ca.html">FEM</a></li><li class="navelem"><a class="el" href="dir_c6bdba54a6996c683643f2541ce412a8.html">Assembly</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -90,7 +90,7 @@ $(function() {
 
 <p>实现预算受检的符号排序、局部槽映射和并查集分量。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Plan_8cuh_source.html">Assembly/Plan.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Plan_8cuh_source.html">FEM/Assembly/Plan.cuh</a>&gt;</code><br />
 <code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;limits&gt;</code><br />
 <code>#include &lt;numeric&gt;</code><br />
@@ -99,18 +99,18 @@ $(function() {
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
-<tr class="memitem:namespacethermofem" id="r_namespacethermofem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html">thermofem</a></td></tr>
-<tr class="memdesc:namespacethermofem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供解耦的平滑、预条件与迭代求解组件。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1assembly" id="r_namespacethermofem_1_1assembly"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1assembly.html">thermofem::assembly</a></td></tr>
-<tr class="memdesc:namespacethermofem_1_1assembly"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供局部贡献到全局规范稀疏结构的独立组装。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield_1_1assembly" id="r_namespaceemberfield_1_1assembly"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1assembly.html">emberfield::assembly</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1assembly"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供局部贡献到全局规范稀疏结构的独立组装。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:aa46ec7582b379aedb4db708a1b6d83d8" id="r_aa46ec7582b379aedb4db708a1b6d83d8"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; const <a class="el" href="classthermofem_1_1assembly_1_1AssemblyPlan.html">AssemblyPlan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1assembly.html#aa46ec7582b379aedb4db708a1b6d83d8">thermofem::assembly::buildAssemblyPlan</a> (std::size_t dofCount, std::span&lt; const <a class="el" href="namespacethermofem_1_1assembly.html#acae1c2bc93a4b79840545c0173a0af50">DofList</a> &gt; stencils, <a class="el" href="structthermofem_1_1assembly_1_1AssemblyLimits.html">AssemblyLimits</a> limits={})</td></tr>
-<tr class="memdesc:aa46ec7582b379aedb4db708a1b6d83d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">构建全对角、行内排序唯一的CSR模式和局部位置映射。  <br /></td></tr>
-<tr class="separator:aa46ec7582b379aedb4db708a1b6d83d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a35ce203408d9eb222274fa0419769339" id="r_a35ce203408d9eb222274fa0419769339"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html">AssemblyPlan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1assembly.html#a35ce203408d9eb222274fa0419769339">emberfield::assembly::buildAssemblyPlan</a> (std::size_t dofCount, std::span&lt; const <a class="el" href="namespaceemberfield_1_1assembly.html#afa41aa1270d850231f55f8e0e303eb24">DofList</a> &gt; stencils, <a class="el" href="structemberfield_1_1assembly_1_1AssemblyLimits.html">AssemblyLimits</a> limits={})</td></tr>
+<tr class="memdesc:a35ce203408d9eb222274fa0419769339"><td class="mdescLeft">&#160;</td><td class="mdescRight">构建全对角、行内排序唯一的CSR模式和局部位置映射。  <br /></td></tr>
+<tr class="separator:a35ce203408d9eb222274fa0419769339"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>实现预算受检的符号排序、局部槽映射和并查集分量。 </p>

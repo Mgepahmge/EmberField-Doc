@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: include/IO/MatrixMarket.cuh Source File</title>
+<title>EmberField: include/IO/Matrix/MatrixMarket.cuh Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -82,7 +82,7 @@ $(document).ready(function() { init_codefold(0); });
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_cab52edb0a880aba27eada31817ee90d.html">IO</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_cab52edb0a880aba27eada31817ee90d.html">IO</a></li><li class="navelem"><a class="el" href="dir_295ca5975cfb03ef338f524b65c45ba3.html">Matrix</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -94,26 +94,26 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;istream&gt;</span></div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
 <div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacethermofem_1_1io.html">thermofem::io</a> {</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceemberfield_1_1io.html">emberfield::io</a> {</div>
 <div class="foldopen" id="foldopen00014" data-start="{" data-end="};">
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="structthermofem_1_1io_1_1HostCsr.html">   14</a></span>    <span class="keyword">struct </span><a class="code hl_struct" href="structthermofem_1_1io_1_1HostCsr.html">HostCsr</a> {</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="structthermofem_1_1io_1_1HostCsr.html#a8b106229603d2b01b40b6e544e6c4fab">   15</a></span>        <span class="keywordtype">int</span> <a class="code hl_variable" href="structthermofem_1_1io_1_1HostCsr.html#a8b106229603d2b01b40b6e544e6c4fab">rows_</a>{}; </div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="structthermofem_1_1io_1_1HostCsr.html#a9f0b7c7cef24c7ab91be31cb31f5e728">   16</a></span>        <span class="keywordtype">int</span> <a class="code hl_variable" href="structthermofem_1_1io_1_1HostCsr.html#a9f0b7c7cef24c7ab91be31cb31f5e728">columns_</a>{}; </div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="structthermofem_1_1io_1_1HostCsr.html#a865c041bdcb41fe5358f1e50296e4c4e">   17</a></span>        std::vector&lt;int&gt; <a class="code hl_variable" href="structthermofem_1_1io_1_1HostCsr.html#a865c041bdcb41fe5358f1e50296e4c4e">offsets_</a>; </div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="structthermofem_1_1io_1_1HostCsr.html#a480605ccd0e47482be3244e5c88c7ee4">   18</a></span>        std::vector&lt;int&gt; <a class="code hl_variable" href="structthermofem_1_1io_1_1HostCsr.html#a480605ccd0e47482be3244e5c88c7ee4">indices_</a>; </div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="structthermofem_1_1io_1_1HostCsr.html#a592c919b981dd09e09fd0d592e083b22">   19</a></span>        std::vector&lt;double&gt; <a class="code hl_variable" href="structthermofem_1_1io_1_1HostCsr.html#a592c919b981dd09e09fd0d592e083b22">values_</a>; </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="structemberfield_1_1io_1_1HostCsr.html">   14</a></span>    <span class="keyword">struct </span><a class="code hl_struct" href="structemberfield_1_1io_1_1HostCsr.html">HostCsr</a> {</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="structemberfield_1_1io_1_1HostCsr.html#a0a62373713787ae6e83d1122b36f28da">   15</a></span>        <span class="keywordtype">int</span> <a class="code hl_variable" href="structemberfield_1_1io_1_1HostCsr.html#a0a62373713787ae6e83d1122b36f28da">rows_</a>{}; </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="structemberfield_1_1io_1_1HostCsr.html#a6df53edced22af7cc84fae48b6b87b49">   16</a></span>        <span class="keywordtype">int</span> <a class="code hl_variable" href="structemberfield_1_1io_1_1HostCsr.html#a6df53edced22af7cc84fae48b6b87b49">columns_</a>{}; </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="structemberfield_1_1io_1_1HostCsr.html#a79f63df55740d35e95797c475774c930">   17</a></span>        std::vector&lt;int&gt; <a class="code hl_variable" href="structemberfield_1_1io_1_1HostCsr.html#a79f63df55740d35e95797c475774c930">offsets_</a>; </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="structemberfield_1_1io_1_1HostCsr.html#a53edfe999356aa2a5e6c7fe394cf7865">   18</a></span>        std::vector&lt;int&gt; <a class="code hl_variable" href="structemberfield_1_1io_1_1HostCsr.html#a53edfe999356aa2a5e6c7fe394cf7865">indices_</a>; </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="structemberfield_1_1io_1_1HostCsr.html#ab4f848280e9745921f648db59a143867">   19</a></span>        std::vector&lt;double&gt; <a class="code hl_variable" href="structemberfield_1_1io_1_1HostCsr.html#ab4f848280e9745921f648db59a143867">values_</a>; </div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    };</div>
 </div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <a class="code hl_struct" href="structthermofem_1_1io_1_1HostCsr.html">HostCsr</a> <a class="code hl_function" href="namespacethermofem_1_1io.html#afc41374552d44d4aa9a62d1fd961397c">readMatrixMarket</a>(std::istream&amp; input);</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>} <span class="comment">// namespace thermofem::io</span></div>
-<div class="ttc" id="anamespacethermofem_1_1io_html"><div class="ttname"><a href="namespacethermofem_1_1io.html">thermofem::io</a></div><div class="ttdoc">提供文件格式解析，与 CUDA 存储及求解组件解耦。</div><div class="ttdef"><b>Definition</b> Case.cuh:9</div></div>
-<div class="ttc" id="anamespacethermofem_1_1io_html_afc41374552d44d4aa9a62d1fd961397c"><div class="ttname"><a href="namespacethermofem_1_1io.html#afc41374552d44d4aa9a62d1fd961397c">thermofem::io::readMatrixMarket</a></div><div class="ttdeci">HostCsr readMatrixMarket(std::istream &amp;input)</div><div class="ttdoc">解析 Matrix Market coordinate real/integer general/symmetric。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cu:35</div></div>
-<div class="ttc" id="astructthermofem_1_1io_1_1HostCsr_html"><div class="ttname"><a href="structthermofem_1_1io_1_1HostCsr.html">thermofem::io::HostCsr</a></div><div class="ttdoc">保存主机端双精度、32 位索引 CSR 数据。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cuh:14</div></div>
-<div class="ttc" id="astructthermofem_1_1io_1_1HostCsr_html_a480605ccd0e47482be3244e5c88c7ee4"><div class="ttname"><a href="structthermofem_1_1io_1_1HostCsr.html#a480605ccd0e47482be3244e5c88c7ee4">thermofem::io::HostCsr::indices_</a></div><div class="ttdeci">std::vector&lt; int &gt; indices_</div><div class="ttdoc">零基列索引。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cuh:18</div></div>
-<div class="ttc" id="astructthermofem_1_1io_1_1HostCsr_html_a592c919b981dd09e09fd0d592e083b22"><div class="ttname"><a href="structthermofem_1_1io_1_1HostCsr.html#a592c919b981dd09e09fd0d592e083b22">thermofem::io::HostCsr::values_</a></div><div class="ttdeci">std::vector&lt; double &gt; values_</div><div class="ttdoc">实数条目值。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cuh:19</div></div>
-<div class="ttc" id="astructthermofem_1_1io_1_1HostCsr_html_a865c041bdcb41fe5358f1e50296e4c4e"><div class="ttname"><a href="structthermofem_1_1io_1_1HostCsr.html#a865c041bdcb41fe5358f1e50296e4c4e">thermofem::io::HostCsr::offsets_</a></div><div class="ttdeci">std::vector&lt; int &gt; offsets_</div><div class="ttdoc">CSR 行偏移。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cuh:17</div></div>
-<div class="ttc" id="astructthermofem_1_1io_1_1HostCsr_html_a8b106229603d2b01b40b6e544e6c4fab"><div class="ttname"><a href="structthermofem_1_1io_1_1HostCsr.html#a8b106229603d2b01b40b6e544e6c4fab">thermofem::io::HostCsr::rows_</a></div><div class="ttdeci">int rows_</div><div class="ttdoc">行数。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cuh:15</div></div>
-<div class="ttc" id="astructthermofem_1_1io_1_1HostCsr_html_a9f0b7c7cef24c7ab91be31cb31f5e728"><div class="ttname"><a href="structthermofem_1_1io_1_1HostCsr.html#a9f0b7c7cef24c7ab91be31cb31f5e728">thermofem::io::HostCsr::columns_</a></div><div class="ttdeci">int columns_</div><div class="ttdoc">列数。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cuh:16</div></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <a class="code hl_struct" href="structemberfield_1_1io_1_1HostCsr.html">HostCsr</a> <a class="code hl_function" href="namespaceemberfield_1_1io.html#ab279832778d2c7e038717d2d13d018ac">readMatrixMarket</a>(std::istream&amp; input);</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>} <span class="comment">// namespace emberfield::io</span></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html"><div class="ttname"><a href="namespaceemberfield_1_1io.html">emberfield::io</a></div><div class="ttdoc">提供文件格式解析，与 CUDA 存储及求解组件解耦。</div><div class="ttdef"><b>Definition</b> Case.cuh:9</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_ab279832778d2c7e038717d2d13d018ac"><div class="ttname"><a href="namespaceemberfield_1_1io.html#ab279832778d2c7e038717d2d13d018ac">emberfield::io::readMatrixMarket</a></div><div class="ttdeci">HostCsr readMatrixMarket(std::istream &amp;input)</div><div class="ttdoc">解析 Matrix Market coordinate real/integer general/symmetric。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cu:35</div></div>
+<div class="ttc" id="astructemberfield_1_1io_1_1HostCsr_html"><div class="ttname"><a href="structemberfield_1_1io_1_1HostCsr.html">emberfield::io::HostCsr</a></div><div class="ttdoc">保存主机端双精度、32 位索引 CSR 数据。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cuh:14</div></div>
+<div class="ttc" id="astructemberfield_1_1io_1_1HostCsr_html_a0a62373713787ae6e83d1122b36f28da"><div class="ttname"><a href="structemberfield_1_1io_1_1HostCsr.html#a0a62373713787ae6e83d1122b36f28da">emberfield::io::HostCsr::rows_</a></div><div class="ttdeci">int rows_</div><div class="ttdoc">行数。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cuh:15</div></div>
+<div class="ttc" id="astructemberfield_1_1io_1_1HostCsr_html_a53edfe999356aa2a5e6c7fe394cf7865"><div class="ttname"><a href="structemberfield_1_1io_1_1HostCsr.html#a53edfe999356aa2a5e6c7fe394cf7865">emberfield::io::HostCsr::indices_</a></div><div class="ttdeci">std::vector&lt; int &gt; indices_</div><div class="ttdoc">零基列索引。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cuh:18</div></div>
+<div class="ttc" id="astructemberfield_1_1io_1_1HostCsr_html_a6df53edced22af7cc84fae48b6b87b49"><div class="ttname"><a href="structemberfield_1_1io_1_1HostCsr.html#a6df53edced22af7cc84fae48b6b87b49">emberfield::io::HostCsr::columns_</a></div><div class="ttdeci">int columns_</div><div class="ttdoc">列数。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cuh:16</div></div>
+<div class="ttc" id="astructemberfield_1_1io_1_1HostCsr_html_a79f63df55740d35e95797c475774c930"><div class="ttname"><a href="structemberfield_1_1io_1_1HostCsr.html#a79f63df55740d35e95797c475774c930">emberfield::io::HostCsr::offsets_</a></div><div class="ttdeci">std::vector&lt; int &gt; offsets_</div><div class="ttdoc">CSR 行偏移。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cuh:17</div></div>
+<div class="ttc" id="astructemberfield_1_1io_1_1HostCsr_html_ab4f848280e9745921f648db59a143867"><div class="ttname"><a href="structemberfield_1_1io_1_1HostCsr.html#ab4f848280e9745921f648db59a143867">emberfield::io::HostCsr::values_</a></div><div class="ttdeci">std::vector&lt; double &gt; values_</div><div class="ttdoc">实数条目值。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cuh:19</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

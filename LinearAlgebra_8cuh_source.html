@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: include/LinearAlgebra/LinearAlgebra.cuh Source File</title>
+<title>EmberField: include/Numerics/LinearAlgebra/LinearAlgebra.cuh Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -82,7 +82,7 @@ $(document).ready(function() { init_codefold(0); });
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_47cbc8c4175a1baeda2f15555368db1c.html">LinearAlgebra</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_5c118b1f42a9f01680dfef34ea727e34.html">Numerics</a></li><li class="navelem"><a class="el" href="dir_b78755327e8fde105f2377f9aa4bc3d7.html">LinearAlgebra</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -91,15 +91,15 @@ $(document).ready(function() { init_codefold(0); });
 <div class="contents">
 <a href="LinearAlgebra_8cuh.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#pragma once</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;<a class="code" href="CoarseLu_8cuh.html">LinearAlgebra/CoarseLu.cuh</a>&gt;</span></div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;<a class="code" href="Diagonal_8cuh.html">LinearAlgebra/Diagonal.cuh</a>&gt;</span></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;<a class="code" href="IterationContext_8cuh.html">LinearAlgebra/IterationContext.cuh</a>&gt;</span></div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;<a class="code" href="LinearAlgebra_2Operations_8cuh.html">LinearAlgebra/Operations.cuh</a>&gt;</span></div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;<a class="code" href="Operators_8cuh.html">LinearAlgebra/Operators.cuh</a>&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;<a class="code" href="CoarseLu_8cuh.html">Numerics/LinearAlgebra/CoarseLu.cuh</a>&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;<a class="code" href="Diagonal_8cuh.html">Numerics/LinearAlgebra/Diagonal.cuh</a>&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;<a class="code" href="IterationContext_8cuh.html">Numerics/LinearAlgebra/IterationContext.cuh</a>&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;<a class="code" href="Numerics_2LinearAlgebra_2Operations_8cuh.html">Numerics/LinearAlgebra/Operations.cuh</a>&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;<a class="code" href="Operators_8cuh.html">Numerics/LinearAlgebra/Operators.cuh</a>&gt;</span></div>
 <div class="ttc" id="aCoarseLu_8cuh_html"><div class="ttname"><a href="CoarseLu_8cuh.html">CoarseLu.cuh</a></div><div class="ttdoc">提供独立的小规模主机端带主元 LU 分解与缓存求解接口。</div></div>
 <div class="ttc" id="aDiagonal_8cuh_html"><div class="ttname"><a href="Diagonal_8cuh.html">Diagonal.cuh</a></div><div class="ttdoc">提供独立的 CSR 逆对角线提取接口。</div></div>
 <div class="ttc" id="aIterationContext_8cuh_html"><div class="ttname"><a href="IterationContext_8cuh.html">IterationContext.cuh</a></div><div class="ttdoc">定义迭代计算使用的持久化 CUDA 库句柄、稀疏描述符和工作区。</div></div>
-<div class="ttc" id="aLinearAlgebra_2Operations_8cuh_html"><div class="ttname"><a href="LinearAlgebra_2Operations_8cuh.html">Operations.cuh</a></div><div class="ttdoc">封装实数向量、行主序稠密矩阵与 CSR 矩阵的同步线性代数运算。</div></div>
+<div class="ttc" id="aNumerics_2LinearAlgebra_2Operations_8cuh_html"><div class="ttname"><a href="Numerics_2LinearAlgebra_2Operations_8cuh.html">Operations.cuh</a></div><div class="ttdoc">封装实数向量、行主序稠密矩阵与 CSR 矩阵的同步线性代数运算。</div></div>
 <div class="ttc" id="aOperators_8cuh_html"><div class="ttname"><a href="Operators_8cuh.html">Operators.cuh</a></div><div class="ttdoc">为向量、稠密矩阵和 CSR 矩阵提供复用线性代数封装的运算符。</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->

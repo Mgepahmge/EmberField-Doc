@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: include/Case/Binding.cuh File Reference</title>
+<title>EmberField: include/Simulation/Case/Binding.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_fad0a84b39941e5b0846302f41384ef5.html">Case</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_70fe44939dae87975fdf547a6dba5505.html">Simulation</a></li><li class="navelem"><a class="el" href="dir_567d380d5cd7e09c4eec432c9fa202f3.html">Case</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -92,62 +92,62 @@ $(function() {
 
 <p>定义只读绑定结果与分阶段能力报告，不执行FEM组装。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Validation_8cuh_source.html">Case/Validation.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="FacetTopology_8cuh_source.html">Mesh/FacetTopology.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="FacetTopology_8cuh_source.html">DataStructure/Mesh/FacetTopology.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="Validation_8cuh_source.html">Simulation/Case/Validation.cuh</a>&gt;</code><br />
 <code>#include &lt;memory&gt;</code><br />
 </div>
 <p><a href="Binding_8cuh_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1problem_1_1PendingCheck.html">thermofem::problem::PendingCheck</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">显式记录尚未完成的计算前提。  <a href="structthermofem_1_1problem_1_1PendingCheck.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1PendingCheck.html">emberfield::problem::PendingCheck</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">显式记录尚未完成的计算前提。  <a href="structemberfield_1_1problem_1_1PendingCheck.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1problem_1_1BoundSelection.html">thermofem::problem::BoundSelection</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">条件到网格单元的去重映射，保持定义顺序。  <a href="structthermofem_1_1problem_1_1BoundSelection.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1BoundSelection.html">emberfield::problem::BoundSelection</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">条件到网格单元的去重映射，保持定义顺序。  <a href="structemberfield_1_1problem_1_1BoundSelection.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1problem_1_1CapabilityReport.html">thermofem::problem::CapabilityReport</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">不同阶段的能力诊断，不使合法定义被误认为可执行。  <a href="structthermofem_1_1problem_1_1CapabilityReport.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1CapabilityReport.html">emberfield::problem::CapabilityReport</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">不同阶段的能力诊断，不使合法定义被误认为可执行。  <a href="structemberfield_1_1problem_1_1CapabilityReport.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1problem_1_1BindingData.html">thermofem::problem::BindingData</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">完整绑定构建值，由bindCase临时构造，不直接公开为已验证结果。  <a href="structthermofem_1_1problem_1_1BindingData.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1BindingData.html">emberfield::problem::BindingData</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">完整绑定构建值，由bindCase临时构造，不直接公开为已验证结果。  <a href="structemberfield_1_1problem_1_1BindingData.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1problem_1_1BoundCase.html">thermofem::problem::BoundCase</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有已绑定的不可变网格与定义快照，使用组合保护索引生命周期。  <a href="classthermofem_1_1problem_1_1BoundCase.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1BoundCase.html">emberfield::problem::BoundCase</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有已绑定的不可变网格与定义快照，使用组合保护索引生命周期。  <a href="classemberfield_1_1problem_1_1BoundCase.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1problem_1_1BindResult.html">thermofem::problem::BindResult</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">绑定成功值与诊断；失败不产生半可用对象。  <a href="structthermofem_1_1problem_1_1BindResult.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1BindResult.html">emberfield::problem::BindResult</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">绑定成功值与诊断；失败不产生半可用对象。  <a href="structemberfield_1_1problem_1_1BindResult.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
-<tr class="memitem:namespacethermofem" id="r_namespacethermofem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html">thermofem</a></td></tr>
-<tr class="memdesc:namespacethermofem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供解耦的平滑、预条件与迭代求解组件。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1problem" id="r_namespacethermofem_1_1problem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem.html">thermofem::problem</a></td></tr>
-<tr class="memdesc:namespacethermofem_1_1problem"><td class="mdescLeft">&#160;</td><td class="mdescRight">物理算例的组装适配，不承担通用稀疏运算。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield_1_1problem" id="r_namespaceemberfield_1_1problem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html">emberfield::problem</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1problem"><td class="mdescLeft">&#160;</td><td class="mdescRight">物理算例的组装适配，不承担通用稀疏运算。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
-<tr class="memitem:a6a2fb6bfec8ab3f13b4ffc56efaa1610" id="r_a6a2fb6bfec8ab3f13b4ffc56efaa1610"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem.html#a6a2fb6bfec8ab3f13b4ffc56efaa1610">thermofem::problem::PendingKind</a> { <br />
-&#160;&#160;<a class="el" href="namespacethermofem_1_1problem.html#a6a2fb6bfec8ab3f13b4ffc56efaa1610a65e38282c97b53fcf387a5e60c5e3afe">thermofem::problem::FacetTopology</a>
-, <a class="el" href="namespacethermofem_1_1problem.html#a6a2fb6bfec8ab3f13b4ffc56efaa1610ad9c6333623e6357515fcbf17be806273">thermofem::problem::Geometry</a>
-, <a class="el" href="namespacethermofem_1_1problem.html#a6a2fb6bfec8ab3f13b4ffc56efaa1610a3164f9b65113390b77ab527e4c1e8d37">thermofem::problem::DegreesOfFreedom</a>
-, <a class="el" href="namespacethermofem_1_1problem.html#a6a2fb6bfec8ab3f13b4ffc56efaa1610a035fbab87ac360dd0fb83fcdd6177dc9">thermofem::problem::Solvability</a>
+<tr class="memitem:a82cdfeb65789a8d28692040370eecf3e" id="r_a82cdfeb65789a8d28692040370eecf3e"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a82cdfeb65789a8d28692040370eecf3e">emberfield::problem::PendingKind</a> { <br />
+&#160;&#160;<a class="el" href="namespaceemberfield_1_1problem.html#a82cdfeb65789a8d28692040370eecf3ea65e38282c97b53fcf387a5e60c5e3afe">emberfield::problem::FacetTopology</a>
+, <a class="el" href="namespaceemberfield_1_1problem.html#a82cdfeb65789a8d28692040370eecf3ead9c6333623e6357515fcbf17be806273">emberfield::problem::Geometry</a>
+, <a class="el" href="namespaceemberfield_1_1problem.html#a82cdfeb65789a8d28692040370eecf3ea3164f9b65113390b77ab527e4c1e8d37">emberfield::problem::DegreesOfFreedom</a>
+, <a class="el" href="namespaceemberfield_1_1problem.html#a82cdfeb65789a8d28692040370eecf3ea035fbab87ac360dd0fb83fcdd6177dc9">emberfield::problem::Solvability</a>
 , <br />
-&#160;&#160;<a class="el" href="namespacethermofem_1_1problem.html#a6a2fb6bfec8ab3f13b4ffc56efaa1610ad75c45e11c8aeb13494dba59a388a164">thermofem::problem::Assembly</a>
-, <a class="el" href="namespacethermofem_1_1problem.html#a6a2fb6bfec8ab3f13b4ffc56efaa1610aa416382306df493f2b3ba4db79c1927e">thermofem::problem::ResultOutput</a>
+&#160;&#160;<a class="el" href="namespaceemberfield_1_1problem.html#a82cdfeb65789a8d28692040370eecf3ead75c45e11c8aeb13494dba59a388a164">emberfield::problem::Assembly</a>
+, <a class="el" href="namespaceemberfield_1_1problem.html#a82cdfeb65789a8d28692040370eecf3eaa416382306df493f2b3ba4db79c1927e">emberfield::problem::ResultOutput</a>
 <br />
  }</td></tr>
-<tr class="memdesc:a6a2fb6bfec8ab3f13b4ffc56efaa1610"><td class="mdescLeft">&#160;</td><td class="mdescRight">仍需后续组件完成的阻断检查类型。  <a href="namespacethermofem_1_1problem.html#a6a2fb6bfec8ab3f13b4ffc56efaa1610">More...</a><br /></td></tr>
-<tr class="separator:a6a2fb6bfec8ab3f13b4ffc56efaa1610"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memdesc:a82cdfeb65789a8d28692040370eecf3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">仍需后续组件完成的阻断检查类型。  <a href="namespaceemberfield_1_1problem.html#a82cdfeb65789a8d28692040370eecf3e">More...</a><br /></td></tr>
+<tr class="separator:a82cdfeb65789a8d28692040370eecf3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:af9784cb9ba47e95c914fb4c776d87365" id="r_af9784cb9ba47e95c914fb4c776d87365"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1problem_1_1BindResult.html">BindResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem.html#af9784cb9ba47e95c914fb4c776d87365">thermofem::problem::bindCase</a> (const <a class="el" href="structthermofem_1_1problem_1_1CaseDefinition.html">CaseDefinition</a> &amp;definition, std::shared_ptr&lt; const <a class="el" href="classthermofem_1_1mesh_1_1Mesh.html">mesh::Mesh</a> &gt; mesh, <a class="el" href="structthermofem_1_1problem_1_1CaseLimits.html">CaseLimits</a> limits={})</td></tr>
-<tr class="memdesc:af9784cb9ba47e95c914fb4c776d87365"><td class="mdescLeft">&#160;</td><td class="mdescRight">静态校验后绑定活动域、材料和条件；不读取文件、不上传GPU。  <br /></td></tr>
-<tr class="separator:af9784cb9ba47e95c914fb4c776d87365"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a58f7268ec53ed602f9c9aa6db21f396b" id="r_a58f7268ec53ed602f9c9aa6db21f396b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1BindResult.html">BindResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a58f7268ec53ed602f9c9aa6db21f396b">emberfield::problem::bindCase</a> (const <a class="el" href="structemberfield_1_1problem_1_1CaseDefinition.html">CaseDefinition</a> &amp;definition, std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1mesh_1_1Mesh.html">mesh::Mesh</a> &gt; mesh, <a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">CaseLimits</a> limits={})</td></tr>
+<tr class="memdesc:a58f7268ec53ed602f9c9aa6db21f396b"><td class="mdescLeft">&#160;</td><td class="mdescRight">静态校验后绑定活动域、材料和条件；不读取文件、不上传GPU。  <br /></td></tr>
+<tr class="separator:a58f7268ec53ed602f9c9aa6db21f396b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>定义只读绑定结果与分阶段能力报告，不执行FEM组装。 </p>

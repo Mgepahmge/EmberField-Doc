@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: src/Case/ThermalSampling.cuh File Reference</title>
+<title>EmberField: src/Simulation/Case/ThermalSampling.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_20c8fab5be876a49a7ba66795eb4e75c.html">Case</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_c487c1b7f672be8b2885393524f3e6ab.html">Simulation</a></li><li class="navelem"><a class="el" href="dir_6068ac8cc7b1d669831d3b8bbe52bb2b.html">Case</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -90,30 +90,30 @@ $(function() {
 
 <p>共享算例物性采样，不把配置解释重复嵌入主机和GPU适配器。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Preparation_8cuh_source.html">Case/Preparation.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Preparation_8cuh_source.html">Simulation/Case/Preparation.cuh</a>&gt;</code><br />
 <code>#include &lt;cmath&gt;</code><br />
 </div>
 <p><a href="ThermalSampling_8cuh_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
-<tr class="memitem:namespacethermofem" id="r_namespacethermofem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html">thermofem</a></td></tr>
-<tr class="memdesc:namespacethermofem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供解耦的平滑、预条件与迭代求解组件。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1problem" id="r_namespacethermofem_1_1problem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem.html">thermofem::problem</a></td></tr>
-<tr class="memdesc:namespacethermofem_1_1problem"><td class="mdescLeft">&#160;</td><td class="mdescRight">物理算例的组装适配，不承担通用稀疏运算。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield_1_1problem" id="r_namespaceemberfield_1_1problem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html">emberfield::problem</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1problem"><td class="mdescLeft">&#160;</td><td class="mdescRight">物理算例的组装适配，不承担通用稀疏运算。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1problem_1_1detail" id="r_namespacethermofem_1_1problem_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem_1_1detail.html">thermofem::problem::detail</a></td></tr>
+<tr class="memitem:namespaceemberfield_1_1problem_1_1detail" id="r_namespaceemberfield_1_1problem_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem_1_1detail.html">emberfield::problem::detail</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a940031e2d5c9fece8c638178d2cc06d0" id="r_a940031e2d5c9fece8c638178d2cc06d0"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem_1_1detail.html#a940031e2d5c9fece8c638178d2cc06d0">thermofem::problem::detail::thermalSectionScale</a> (const <a class="el" href="classthermofem_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &amp;p)</td></tr>
-<tr class="memdesc:a940031e2d5c9fece8c638178d2cc06d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取唯一厚度因子。  <br /></td></tr>
-<tr class="separator:a940031e2d5c9fece8c638178d2cc06d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8e97ba360520eed26393ea45be8794c4" id="r_a8e97ba360520eed26393ea45be8794c4"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem_1_1detail.html#a8e97ba360520eed26393ea45be8794c4">thermofem::problem::detail::thermalCapacity</a> (const <a class="el" href="structthermofem_1_1problem_1_1Material.html">Material</a> &amp;m, <a class="el" href="structthermofem_1_1mesh_1_1CellRef.html">mesh::CellRef</a> cell)</td></tr>
-<tr class="memdesc:a8e97ba360520eed26393ea45be8794c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取材料有效体热容。  <br /></td></tr>
-<tr class="separator:a8e97ba360520eed26393ea45be8794c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a43df8d75b0353b894260f06c1fd10098" id="r_a43df8d75b0353b894260f06c1fd10098"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem_1_1detail.html#a43df8d75b0353b894260f06c1fd10098">emberfield::problem::detail::thermalSectionScale</a> (const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &amp;p)</td></tr>
+<tr class="memdesc:a43df8d75b0353b894260f06c1fd10098"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取唯一厚度因子。  <br /></td></tr>
+<tr class="separator:a43df8d75b0353b894260f06c1fd10098"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a915fee7b6e688d233b3967bdf37deef7" id="r_a915fee7b6e688d233b3967bdf37deef7"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem_1_1detail.html#a915fee7b6e688d233b3967bdf37deef7">emberfield::problem::detail::thermalCapacity</a> (const <a class="el" href="structemberfield_1_1problem_1_1Material.html">Material</a> &amp;m, <a class="el" href="structemberfield_1_1mesh_1_1CellRef.html">mesh::CellRef</a> cell)</td></tr>
+<tr class="memdesc:a915fee7b6e688d233b3967bdf37deef7"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取材料有效体热容。  <br /></td></tr>
+<tr class="separator:a915fee7b6e688d233b3967bdf37deef7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>共享算例物性采样，不把配置解释重复嵌入主机和GPU适配器。 </p>

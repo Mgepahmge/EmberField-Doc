@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: 几何、局部热运算与条件准备</title>
+<title>EmberField: 几何、局部热运算与条件准备</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -83,18 +83,18 @@ $(function() {
 <div class="textblock"><p><a class="anchor" id="autotoc_md59"></a> 第4—6步在完整配置、网格绑定和连续P1空间之上，提供米制仿射几何、数值积分、独立热运算以及无冲突物理条件。当前支持XY平面Triangle3和三维Tet4、常量标量物性、固定网格。网格模型的表达范围仍大于热离散后端，不自动降阶未知单元。</p>
 <h1><a class="anchor" id="autotoc_md60"></a>
 完整配置入口</h1>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> input = <a class="code hl_function" href="namespacethermofem_1_1io.html#a1245a484ed585c5ba29173617199390b">thermofem::io::loadCase</a>(configPath);</div>
-<div class="line"><span class="keyword">auto</span> document = <a class="code hl_function" href="namespacethermofem_1_1io.html#a33a21324c9d94b8133676aef49634750">thermofem::io::loadMsh</a>(input.definition_-&gt;mesh_.path_);</div>
-<div class="line"><span class="keyword">auto</span> binding = <a class="code hl_function" href="namespacethermofem_1_1problem.html#af9784cb9ba47e95c914fb4c776d87365">thermofem::problem::bindCase</a>(</div>
-<div class="line">    *input.definition_, std::make_shared&lt;const thermofem::mesh::Mesh&gt;(std::move(document.mesh_)));</div>
-<div class="line"><span class="keyword">auto</span> space = <a class="code hl_function" href="namespacethermofem_1_1problem.html#aaf3b782907138d7af94675e19768e226">thermofem::problem::buildTemperatureSpace</a>(*binding.bound_);</div>
-<div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespacethermofem_1_1problem.html#ae29b08d0d345a37dc8f72a0ff332aeba">thermofem::problem::prepareThermalCase</a>(binding.bound_, space.space_);</div>
-<div class="ttc" id="anamespacethermofem_1_1io_html_a1245a484ed585c5ba29173617199390b"><div class="ttname"><a href="namespacethermofem_1_1io.html#a1245a484ed585c5ba29173617199390b">thermofem::io::loadCase</a></div><div class="ttdeci">CaseReadResult loadCase(const std::filesystem::path &amp;path, problem::CaseLimits limits={})</div><div class="ttdoc">以配置文件所在目录为基准加载，不依赖运行目录解析内部路径。</div><div class="ttdef"><b>Definition</b> Case.cu:811</div></div>
-<div class="ttc" id="anamespacethermofem_1_1io_html_a33a21324c9d94b8133676aef49634750"><div class="ttname"><a href="namespacethermofem_1_1io.html#a33a21324c9d94b8133676aef49634750">thermofem::io::loadMsh</a></div><div class="ttdeci">MshDocument loadMsh(const std::filesystem::path &amp;path, MshLimits limits={})</div><div class="ttdoc">从二进制方式打开的文件加载网格。</div><div class="ttdef"><b>Definition</b> Msh.cu:1397</div></div>
-<div class="ttc" id="anamespacethermofem_1_1problem_html_aaf3b782907138d7af94675e19768e226"><div class="ttname"><a href="namespacethermofem_1_1problem.html#aaf3b782907138d7af94675e19768e226">thermofem::problem::buildTemperatureSpace</a></div><div class="ttdeci">TemperatureSpaceResult buildTemperatureSpace(const BoundCase &amp;bound, fem::SpaceLimits limits={})</div><div class="ttdoc">将活动域与温度阶次转交独立空间构建器，不读取文件、不上传GPU。</div><div class="ttdef"><b>Definition</b> TemperatureSpace.cu:8</div></div>
-<div class="ttc" id="anamespacethermofem_1_1problem_html_ae29b08d0d345a37dc8f72a0ff332aeba"><div class="ttname"><a href="namespacethermofem_1_1problem.html#ae29b08d0d345a37dc8f72a0ff332aeba">thermofem::problem::prepareThermalCase</a></div><div class="ttdeci">PreparationResult prepareThermalCase(std::shared_ptr&lt; const BoundCase &gt; bound, std::shared_ptr&lt; const fem::FiniteElementSpace &gt; space, const PreparationOptions &amp;options={})</div><div class="ttdoc">联合准备。</div><div class="ttdef"><b>Definition</b> Preparation.cu:10</div></div>
-<div class="ttc" id="anamespacethermofem_1_1problem_html_af9784cb9ba47e95c914fb4c776d87365"><div class="ttname"><a href="namespacethermofem_1_1problem.html#af9784cb9ba47e95c914fb4c776d87365">thermofem::problem::bindCase</a></div><div class="ttdeci">BindResult bindCase(const CaseDefinition &amp;definition, std::shared_ptr&lt; const mesh::Mesh &gt; mesh, CaseLimits limits={})</div><div class="ttdoc">静态校验后绑定活动域、材料和条件；不读取文件、不上传GPU。</div><div class="ttdef"><b>Definition</b> Binding.cu:47</div></div>
-</div><!-- fragment --><p>每一步必须先检查成功对象及诊断，不能直接解引用失败结果。完整受检用法见example/prepare-inspect.cu。PreparationResult::ok仅代表本阶段成功；旧BoundCase能力报告不变，尚未生成A、b，也不认证稳态纯Neumann、全局正定性或CG适用性。</p>
+<div class="fragment"><div class="line"><span class="keyword">auto</span> input = <a class="code hl_function" href="namespaceemberfield_1_1io.html#a951566e71cecbd75847870f0e7f33fa6">emberfield::io::loadCase</a>(configPath);</div>
+<div class="line"><span class="keyword">auto</span> document = <a class="code hl_function" href="namespaceemberfield_1_1io.html#ac8765008e232ea51aca188a262980522">emberfield::io::loadMsh</a>(input.definition_-&gt;mesh_.path_);</div>
+<div class="line"><span class="keyword">auto</span> binding = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#a58f7268ec53ed602f9c9aa6db21f396b">emberfield::problem::bindCase</a>(</div>
+<div class="line">    *input.definition_, std::make_shared&lt;const emberfield::mesh::Mesh&gt;(std::move(document.mesh_)));</div>
+<div class="line"><span class="keyword">auto</span> space = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#aab6c8632cc8eed9cc52d40ba87794962">emberfield::problem::buildTemperatureSpace</a>(*binding.bound_);</div>
+<div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#a7515933aecedd35354013711b17645f6">emberfield::problem::prepareThermalCase</a>(binding.bound_, space.space_);</div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a951566e71cecbd75847870f0e7f33fa6"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a951566e71cecbd75847870f0e7f33fa6">emberfield::io::loadCase</a></div><div class="ttdeci">CaseReadResult loadCase(const std::filesystem::path &amp;path, problem::CaseLimits limits={})</div><div class="ttdoc">以配置文件所在目录为基准加载，不依赖运行目录解析内部路径。</div><div class="ttdef"><b>Definition</b> Case.cu:811</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_ac8765008e232ea51aca188a262980522"><div class="ttname"><a href="namespaceemberfield_1_1io.html#ac8765008e232ea51aca188a262980522">emberfield::io::loadMsh</a></div><div class="ttdeci">MshDocument loadMsh(const std::filesystem::path &amp;path, MshLimits limits={})</div><div class="ttdoc">从二进制方式打开的文件加载网格。</div><div class="ttdef"><b>Definition</b> Msh.cu:1397</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a58f7268ec53ed602f9c9aa6db21f396b"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a58f7268ec53ed602f9c9aa6db21f396b">emberfield::problem::bindCase</a></div><div class="ttdeci">BindResult bindCase(const CaseDefinition &amp;definition, std::shared_ptr&lt; const mesh::Mesh &gt; mesh, CaseLimits limits={})</div><div class="ttdoc">静态校验后绑定活动域、材料和条件；不读取文件、不上传GPU。</div><div class="ttdef"><b>Definition</b> Binding.cu:47</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a7515933aecedd35354013711b17645f6"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a7515933aecedd35354013711b17645f6">emberfield::problem::prepareThermalCase</a></div><div class="ttdeci">PreparationResult prepareThermalCase(std::shared_ptr&lt; const BoundCase &gt; bound, std::shared_ptr&lt; const fem::FiniteElementSpace &gt; space, const PreparationOptions &amp;options={})</div><div class="ttdoc">联合准备。</div><div class="ttdef"><b>Definition</b> Preparation.cu:10</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_aab6c8632cc8eed9cc52d40ba87794962"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#aab6c8632cc8eed9cc52d40ba87794962">emberfield::problem::buildTemperatureSpace</a></div><div class="ttdeci">TemperatureSpaceResult buildTemperatureSpace(const BoundCase &amp;bound, fem::SpaceLimits limits={})</div><div class="ttdoc">将活动域与温度阶次转交独立空间构建器，不读取文件、不上传GPU。</div><div class="ttdef"><b>Definition</b> TemperatureSpace.cu:8</div></div>
+</div><!-- fragment --><p>每一步必须先检查成功对象及诊断，不能直接解引用失败结果。完整受检用法见example/Simulation/prepare-inspect.cu。PreparationResult::ok仅代表本阶段成功；旧BoundCase能力报告不变，尚未生成A、b，也不认证稳态纯Neumann、全局正定性或CG适用性。</p>
 <div class="fragment"><div class="line">./build/example/prepare-inspect example/cases/steady.json cpu</div>
 <div class="line">./build/example/prepare-inspect example/cases/transient.json gpu</div>
 </div><!-- fragment --><p>gpu模式批量执行局部积分，并显式回读与主机路径比较，用于验证；不是性能基准。默认批次4096个实体，不永久缓存全部单元矩阵。</p>

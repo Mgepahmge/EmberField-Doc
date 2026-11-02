@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: include/FiniteElement/Space.cuh File Reference</title>
+<title>EmberField: include/FEM/Space/Space.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_d2831c9b7de1df8dee703464571f7517.html">FiniteElement</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_7eb4ac807cc754d18b1586ab73c0097d.html">FEM</a></li><li class="navelem"><a class="el" href="dir_0f33c2c6d568790c8962990d83ed4eb4.html">Space</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -93,84 +93,84 @@ $(function() {
 
 <p>定义只读连续P1有限元空间、限长诊断和独立编号接口。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="ReferenceElement_8cuh_source.html">FiniteElement/ReferenceElement.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="FacetTopology_8cuh_source.html">Mesh/FacetTopology.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="FacetTopology_8cuh_source.html">DataStructure/Mesh/FacetTopology.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="ReferenceElement_8cuh_source.html">FEM/Element/ReferenceElement.cuh</a>&gt;</code><br />
 <code>#include &lt;memory&gt;</code><br />
 </div>
 <p><a href="Space_8cuh_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1fem_1_1DofInfo.html">thermofem::fem::DofInfo</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">全局自由度的来源，不强迫未来所有自由度都关联一个节点。  <a href="structthermofem_1_1fem_1_1DofInfo.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1fem_1_1DofInfo.html">emberfield::fem::DofInfo</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">全局自由度的来源，不强迫未来所有自由度都关联一个节点。  <a href="structemberfield_1_1fem_1_1DofInfo.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1fem_1_1SpaceIssue.html">thermofem::fem::SpaceIssue</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">单条空间诊断，可携带单元与局部自由度位置。  <a href="structthermofem_1_1fem_1_1SpaceIssue.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1fem_1_1SpaceIssue.html">emberfield::fem::SpaceIssue</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">单条空间诊断，可携带单元与局部自由度位置。  <a href="structemberfield_1_1fem_1_1SpaceIssue.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1fem_1_1SpaceLimits.html">thermofem::fem::SpaceLimits</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">限制空间构建的工作量；所有上限必须为正。  <a href="structthermofem_1_1fem_1_1SpaceLimits.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1fem_1_1SpaceLimits.html">emberfield::fem::SpaceLimits</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">限制空间构建的工作量；所有上限必须为正。  <a href="structemberfield_1_1fem_1_1SpaceLimits.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1fem_1_1SpaceBuildResult.html">thermofem::fem::SpaceBuildResult</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">事务构建结果；错误时不发布空间，截断后仍保留错误标志。  <a href="structthermofem_1_1fem_1_1SpaceBuildResult.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1fem_1_1SpaceBuildResult.html">emberfield::fem::SpaceBuildResult</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">事务构建结果；错误时不发布空间，截断后仍保留错误标志。  <a href="structemberfield_1_1fem_1_1SpaceBuildResult.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1fem_1_1FiniteElementSpace.html">thermofem::fem::FiniteElementSpace</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">组合拥有映射并共享只读Mesh的未约束标量空间。  <a href="classthermofem_1_1fem_1_1FiniteElementSpace.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">emberfield::fem::FiniteElementSpace</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">组合拥有映射并共享只读Mesh的未约束标量空间。  <a href="classemberfield_1_1fem_1_1FiniteElementSpace.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
-<tr class="memitem:namespacethermofem" id="r_namespacethermofem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html">thermofem</a></td></tr>
-<tr class="memdesc:namespacethermofem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供解耦的平滑、预条件与迭代求解组件。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1fem" id="r_namespacethermofem_1_1fem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1fem.html">thermofem::fem</a></td></tr>
-<tr class="memdesc:namespacethermofem_1_1fem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供参考有限元、形函数和不施加物理约束的自由度空间。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield_1_1fem" id="r_namespaceemberfield_1_1fem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1fem.html">emberfield::fem</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1fem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供参考有限元、形函数和不施加物理约束的自由度空间。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
-<tr class="memitem:a9a5971c3d085c86efdf19563621119f9" id="r_a9a5971c3d085c86efdf19563621119f9"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1fem.html#a9a5971c3d085c86efdf19563621119f9">thermofem::fem::DofIndex</a> = std::uint64_t</td></tr>
-<tr class="memdesc:a9a5971c3d085c86efdf19563621119f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">空间内编号；不等于节点索引或GPU矩阵int索引。  <br /></td></tr>
-<tr class="separator:a9a5971c3d085c86efdf19563621119f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a31646bfb18bdf92a35a04b2ccf318c18" id="r_a31646bfb18bdf92a35a04b2ccf318c18"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1fem.html#a31646bfb18bdf92a35a04b2ccf318c18">emberfield::fem::DofIndex</a> = std::uint64_t</td></tr>
+<tr class="memdesc:a31646bfb18bdf92a35a04b2ccf318c18"><td class="mdescLeft">&#160;</td><td class="mdescRight">空间内编号；不等于节点索引或GPU矩阵int索引。  <br /></td></tr>
+<tr class="separator:a31646bfb18bdf92a35a04b2ccf318c18"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
-<tr class="memitem:a1cf6d736d8daf66527154b6d4bbd1ae1" id="r_a1cf6d736d8daf66527154b6d4bbd1ae1"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1fem.html#a1cf6d736d8daf66527154b6d4bbd1ae1">thermofem::fem::DofKind</a> { <a class="el" href="namespacethermofem_1_1fem.html#a1cf6d736d8daf66527154b6d4bbd1ae1ab22b929ba52471a02d18bb3a4e4472e6">thermofem::fem::Vertex</a>
+<tr class="memitem:a13b881f9420a687fe89c23b67873984a" id="r_a13b881f9420a687fe89c23b67873984a"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1fem.html#a13b881f9420a687fe89c23b67873984a">emberfield::fem::DofKind</a> { <a class="el" href="namespaceemberfield_1_1fem.html#a13b881f9420a687fe89c23b67873984aab22b929ba52471a02d18bb3a4e4472e6">emberfield::fem::Vertex</a>
  }</td></tr>
-<tr class="memdesc:a1cf6d736d8daf66527154b6d4bbd1ae1"><td class="mdescLeft">&#160;</td><td class="mdescRight">自由度来源；当前只构造顶点取值。  <a href="namespacethermofem_1_1fem.html#a1cf6d736d8daf66527154b6d4bbd1ae1">More...</a><br /></td></tr>
-<tr class="separator:a1cf6d736d8daf66527154b6d4bbd1ae1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5b11882336207fd71eec2e3d8590f91d" id="r_a5b11882336207fd71eec2e3d8590f91d"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1fem.html#a5b11882336207fd71eec2e3d8590f91d">thermofem::fem::SpaceIssueCode</a> { <br />
-&#160;&#160;<a class="el" href="namespacethermofem_1_1fem.html#a5b11882336207fd71eec2e3d8590f91da3b808c893cc781bc49a96af6f3a7c39f">thermofem::fem::NullMesh</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#a5b11882336207fd71eec2e3d8590f91da22cdf3ef7526f09dc43e32de781f52b6">thermofem::fem::EmptyActive</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#a5b11882336207fd71eec2e3d8590f91daefe3ddb6bb6a51712447485fd452d87d">thermofem::fem::LengthMismatch</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#a5b11882336207fd71eec2e3d8590f91da7d29374ed8adc2635dcf859bbb5bdbd6">thermofem::fem::CellOutOfRange</a>
+<tr class="memdesc:a13b881f9420a687fe89c23b67873984a"><td class="mdescLeft">&#160;</td><td class="mdescRight">自由度来源；当前只构造顶点取值。  <a href="namespaceemberfield_1_1fem.html#a13b881f9420a687fe89c23b67873984a">More...</a><br /></td></tr>
+<tr class="separator:a13b881f9420a687fe89c23b67873984a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b8a2d4c3e034abf7344a4f31351b347" id="r_a1b8a2d4c3e034abf7344a4f31351b347"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347">emberfield::fem::SpaceIssueCode</a> { <br />
+&#160;&#160;<a class="el" href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347a3b808c893cc781bc49a96af6f3a7c39f">emberfield::fem::NullMesh</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347a22cdf3ef7526f09dc43e32de781f52b6">emberfield::fem::EmptyActive</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347aefe3ddb6bb6a51712447485fd452d87d">emberfield::fem::LengthMismatch</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347a7d29374ed8adc2635dcf859bbb5bdbd6">emberfield::fem::CellOutOfRange</a>
 , <br />
-&#160;&#160;<a class="el" href="namespacethermofem_1_1fem.html#a5b11882336207fd71eec2e3d8590f91da75a106c623c351c942d4ac83f43fb5ad">thermofem::fem::DuplicateCell</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#a5b11882336207fd71eec2e3d8590f91daf60a9f326a529f733d58c969d8ca63d7">thermofem::fem::DuplicateConnectivity</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#a5b11882336207fd71eec2e3d8590f91dabc6eef63bbd4ffe5b22214b8d5faf6d0">thermofem::fem::RepeatedNode</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#a5b11882336207fd71eec2e3d8590f91da2664c241558d7674e8ed4d5f63d2e463">thermofem::fem::DimensionMismatch</a>
+&#160;&#160;<a class="el" href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347a75a106c623c351c942d4ac83f43fb5ad">emberfield::fem::DuplicateCell</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347af60a9f326a529f733d58c969d8ca63d7">emberfield::fem::DuplicateConnectivity</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347abc6eef63bbd4ffe5b22214b8d5faf6d0">emberfield::fem::RepeatedNode</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347a2664c241558d7674e8ed4d5f63d2e463">emberfield::fem::DimensionMismatch</a>
 , <br />
-&#160;&#160;<a class="el" href="namespacethermofem_1_1fem.html#a5b11882336207fd71eec2e3d8590f91da343ef646ce110f8930425b727ebd47dc">thermofem::fem::UnsupportedElement</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#a5b11882336207fd71eec2e3d8590f91da57cc9f5dcb50f4ca7148953460beb4ab">thermofem::fem::IncompatibleGeometry</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#a5b11882336207fd71eec2e3d8590f91da5b9e324ce43a64f4976de212c9d3b75d">thermofem::fem::ResourceLimit</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#a5b11882336207fd71eec2e3d8590f91daf21df4b2f366ebd89535b28189920120">thermofem::fem::IndexOverflow</a>
+&#160;&#160;<a class="el" href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347a343ef646ce110f8930425b727ebd47dc">emberfield::fem::UnsupportedElement</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347a57cc9f5dcb50f4ca7148953460beb4ab">emberfield::fem::IncompatibleGeometry</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347a5b9e324ce43a64f4976de212c9d3b75d">emberfield::fem::ResourceLimit</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347af21df4b2f366ebd89535b28189920120">emberfield::fem::IndexOverflow</a>
 , <br />
-&#160;&#160;<a class="el" href="namespacethermofem_1_1fem.html#a5b11882336207fd71eec2e3d8590f91dafd27cb7046ac1b4cb9666f4d068b4f77">thermofem::fem::UnappliedRelations</a>
+&#160;&#160;<a class="el" href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347afd27cb7046ac1b4cb9666f4d068b4f77">emberfield::fem::UnappliedRelations</a>
 <br />
  }</td></tr>
-<tr class="memdesc:a5b11882336207fd71eec2e3d8590f91d"><td class="mdescLeft">&#160;</td><td class="mdescRight">空间构建问题的稳定代码，独立于物理算例和JSON路径。  <a href="namespacethermofem_1_1fem.html#a5b11882336207fd71eec2e3d8590f91d">More...</a><br /></td></tr>
-<tr class="separator:a5b11882336207fd71eec2e3d8590f91d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memdesc:a1b8a2d4c3e034abf7344a4f31351b347"><td class="mdescLeft">&#160;</td><td class="mdescRight">空间构建问题的稳定代码，独立于物理算例和JSON路径。  <a href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347">More...</a><br /></td></tr>
+<tr class="separator:a1b8a2d4c3e034abf7344a4f31351b347"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a5c6d54679714b21d07cb5236875aa4a9" id="r_a5c6d54679714b21d07cb5236875aa4a9"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1fem.html#a5c6d54679714b21d07cb5236875aa4a9">thermofem::fem::spaceIssueName</a> (<a class="el" href="namespacethermofem_1_1fem.html#a5b11882336207fd71eec2e3d8590f91d">SpaceIssueCode</a> code) noexcept</td></tr>
-<tr class="memdesc:a5c6d54679714b21d07cb5236875aa4a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">将代码转换为稳定字符串；无动态分配。  <br /></td></tr>
-<tr class="separator:a5c6d54679714b21d07cb5236875aa4a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a48ab2ae0b480ca01be8ef65f09450cb3" id="r_a48ab2ae0b480ca01be8ef65f09450cb3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1fem_1_1SpaceBuildResult.html">SpaceBuildResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1fem.html#a48ab2ae0b480ca01be8ef65f09450cb3">thermofem::fem::buildFiniteElementSpace</a> (std::shared_ptr&lt; const <a class="el" href="classthermofem_1_1mesh_1_1Mesh.html">mesh::Mesh</a> &gt; mesh, std::span&lt; const <a class="el" href="structthermofem_1_1mesh_1_1CellRef.html">mesh::CellRef</a> &gt; active, std::span&lt; const <a class="el" href="structthermofem_1_1fem_1_1ElementKey.html">ElementKey</a> &gt; elements, <a class="el" href="structthermofem_1_1fem_1_1SpaceLimits.html">SpaceLimits</a> limits={})</td></tr>
-<tr class="memdesc:a48ab2ae0b480ca01be8ef65f09450cb3"><td class="mdescLeft">&#160;</td><td class="mdescRight">构建连续P1空间；不依赖Case/JSON/CUDA。  <br /></td></tr>
-<tr class="separator:a48ab2ae0b480ca01be8ef65f09450cb3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a440e3d85ed68ee20571334c05b8cb9fa" id="r_a440e3d85ed68ee20571334c05b8cb9fa"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="namespacethermofem_1_1fem.html#a9a5971c3d085c86efdf19563621119f9">DofIndex</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1fem.html#a440e3d85ed68ee20571334c05b8cb9fa">thermofem::fem::facetDofs</a> (const <a class="el" href="classthermofem_1_1fem_1_1FiniteElementSpace.html">FiniteElementSpace</a> &amp;space, <a class="el" href="structthermofem_1_1mesh_1_1FacetUse.html">mesh::FacetUse</a> use)</td></tr>
-<tr class="memdesc:a440e3d85ed68ee20571334c05b8cb9fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">按母单元侧参数顺序提取全局DOF，不排序、不判断外边界。  <br /></td></tr>
-<tr class="separator:a440e3d85ed68ee20571334c05b8cb9fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a45d4a2739d3f621d813bcca4910e75c1" id="r_a45d4a2739d3f621d813bcca4910e75c1"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1fem.html#a45d4a2739d3f621d813bcca4910e75c1">emberfield::fem::spaceIssueName</a> (<a class="el" href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347">SpaceIssueCode</a> code) noexcept</td></tr>
+<tr class="memdesc:a45d4a2739d3f621d813bcca4910e75c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">将代码转换为稳定字符串；无动态分配。  <br /></td></tr>
+<tr class="separator:a45d4a2739d3f621d813bcca4910e75c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a96b7faeb873217d1bbbbb8d40ed23719" id="r_a96b7faeb873217d1bbbbb8d40ed23719"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1fem_1_1SpaceBuildResult.html">SpaceBuildResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1fem.html#a96b7faeb873217d1bbbbb8d40ed23719">emberfield::fem::buildFiniteElementSpace</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1mesh_1_1Mesh.html">mesh::Mesh</a> &gt; mesh, std::span&lt; const <a class="el" href="structemberfield_1_1mesh_1_1CellRef.html">mesh::CellRef</a> &gt; active, std::span&lt; const <a class="el" href="structemberfield_1_1fem_1_1ElementKey.html">ElementKey</a> &gt; elements, <a class="el" href="structemberfield_1_1fem_1_1SpaceLimits.html">SpaceLimits</a> limits={})</td></tr>
+<tr class="memdesc:a96b7faeb873217d1bbbbb8d40ed23719"><td class="mdescLeft">&#160;</td><td class="mdescRight">构建连续P1空间；不依赖Case/JSON/CUDA。  <br /></td></tr>
+<tr class="separator:a96b7faeb873217d1bbbbb8d40ed23719"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad0f9deedef8ae0ae6dc86e9f79350b96" id="r_ad0f9deedef8ae0ae6dc86e9f79350b96"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="namespaceemberfield_1_1fem.html#a31646bfb18bdf92a35a04b2ccf318c18">DofIndex</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1fem.html#ad0f9deedef8ae0ae6dc86e9f79350b96">emberfield::fem::facetDofs</a> (const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">FiniteElementSpace</a> &amp;space, <a class="el" href="structemberfield_1_1mesh_1_1FacetUse.html">mesh::FacetUse</a> use)</td></tr>
+<tr class="memdesc:ad0f9deedef8ae0ae6dc86e9f79350b96"><td class="mdescLeft">&#160;</td><td class="mdescRight">按母单元侧参数顺序提取全局DOF，不排序、不判断外边界。  <br /></td></tr>
+<tr class="separator:ad0f9deedef8ae0ae6dc86e9f79350b96"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>定义只读连续P1有限元空间、限长诊断和独立编号接口。 </p>

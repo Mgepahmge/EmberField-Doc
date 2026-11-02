@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: src/IO/MatrixMarket.cu File Reference</title>
+<title>EmberField: src/IO/Matrix/MatrixMarket.cu File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_fae119eb913a40fe8ed97cde8b98911e.html">IO</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_fae119eb913a40fe8ed97cde8b98911e.html">IO</a></li><li class="navelem"><a class="el" href="dir_9012190f01e9b483876539a77c162e7c.html">Matrix</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -90,7 +90,7 @@ $(function() {
 
 <p>校验 Matrix Market 文件并将坐标条目整理为主机 CSR。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="MatrixMarket_8cuh_source.html">IO/MatrixMarket.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="MatrixMarket_8cuh_source.html">IO/Matrix/MatrixMarket.cuh</a>&gt;</code><br />
 <code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;cmath&gt;</code><br />
 <code>#include &lt;limits&gt;</code><br />
@@ -100,18 +100,18 @@ $(function() {
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
-<tr class="memitem:namespacethermofem" id="r_namespacethermofem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html">thermofem</a></td></tr>
-<tr class="memdesc:namespacethermofem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供解耦的平滑、预条件与迭代求解组件。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1io" id="r_namespacethermofem_1_1io"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html">thermofem::io</a></td></tr>
-<tr class="memdesc:namespacethermofem_1_1io"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供文件格式解析，与 CUDA 存储及求解组件解耦。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield_1_1io" id="r_namespaceemberfield_1_1io"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html">emberfield::io</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1io"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供文件格式解析，与 CUDA 存储及求解组件解耦。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:afc41374552d44d4aa9a62d1fd961397c" id="r_afc41374552d44d4aa9a62d1fd961397c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1io_1_1HostCsr.html">HostCsr</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#afc41374552d44d4aa9a62d1fd961397c">thermofem::io::readMatrixMarket</a> (std::istream &amp;input)</td></tr>
-<tr class="memdesc:afc41374552d44d4aa9a62d1fd961397c"><td class="mdescLeft">&#160;</td><td class="mdescRight">解析 Matrix Market coordinate real/integer general/symmetric。  <br /></td></tr>
-<tr class="separator:afc41374552d44d4aa9a62d1fd961397c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab279832778d2c7e038717d2d13d018ac" id="r_ab279832778d2c7e038717d2d13d018ac"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1io_1_1HostCsr.html">HostCsr</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#ab279832778d2c7e038717d2d13d018ac">emberfield::io::readMatrixMarket</a> (std::istream &amp;input)</td></tr>
+<tr class="memdesc:ab279832778d2c7e038717d2d13d018ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">解析 Matrix Market coordinate real/integer general/symmetric。  <br /></td></tr>
+<tr class="separator:ab279832778d2c7e038717d2d13d018ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>校验 Matrix Market 文件并将坐标条目整理为主机 CSR。 </p>

@@ -11,6 +11,5 @@ var searchData=
   ['conditionsupport_2ecuh_8',['ConditionSupport.cuh',['../ConditionSupport_8cuh.html',1,'']]],
   ['csrmatrix_2ecu_9',['CsrMatrix.cu',['../CsrMatrix_8cu.html',1,'']]],
   ['csrmatrix_2ecuh_10',['CsrMatrix.cuh',['../CsrMatrix_8cuh.html',1,'']]],
-  ['cudabuffer_2ecuh_11',['CudaBuffer.cuh',['../CudaBuffer_8cuh.html',1,'']]],
-  ['cycle_2ecuh_12',['Cycle.cuh',['../Cycle_8cuh.html',1,'']]]
+  ['cudabuffer_2ecuh_11',['CudaBuffer.cuh',['../CudaBuffer_8cuh.html',1,'']]]
 ];

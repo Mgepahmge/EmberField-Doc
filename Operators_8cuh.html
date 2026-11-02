@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: include/LinearAlgebra/Operators.cuh File Reference</title>
+<title>EmberField: include/Numerics/LinearAlgebra/Operators.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_47cbc8c4175a1baeda2f15555368db1c.html">LinearAlgebra</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_5c118b1f42a9f01680dfef34ea727e34.html">Numerics</a></li><li class="navelem"><a class="el" href="dir_b78755327e8fde105f2377f9aa4bc3d7.html">LinearAlgebra</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -91,78 +91,78 @@ $(function() {
 
 <p>为向量、稠密矩阵和 CSR 矩阵提供复用线性代数封装的运算符。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="LinearAlgebra_2Operations_8cuh_source.html">LinearAlgebra/Operations.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Numerics_2LinearAlgebra_2Operations_8cuh_source.html">Numerics/LinearAlgebra/Operations.cuh</a>&gt;</code><br />
 </div>
 <p><a href="Operators_8cuh_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
-<tr class="memitem:namespacethermofem" id="r_namespacethermofem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html">thermofem</a></td></tr>
-<tr class="memdesc:namespacethermofem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供解耦的平滑、预条件与迭代求解组件。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="concepts" name="concepts"></a>
 Concepts</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">concept &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="conceptthermofem_1_1LinearObject.html">thermofem::LinearObject</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">concept &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="conceptemberfield_1_1LinearObject.html">emberfield::LinearObject</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">限定为具有受支持浮点类型和线性代数缩放接口的数据结构。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ae35854f53ec058a60d65dc624db0f3a5" id="r_ae35854f53ec058a60d65dc624db0f3a5"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:ae35854f53ec058a60d65dc624db0f3a5"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#ae35854f53ec058a60d65dc624db0f3a5">thermofem::operator+</a> (const Object &amp;left, const Object &amp;right)</td></tr>
-<tr class="memdesc:ae35854f53ec058a60d65dc624db0f3a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算同类型对象之和。  <br /></td></tr>
-<tr class="separator:ae35854f53ec058a60d65dc624db0f3a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a23af5ffe1529d29091b51be4ee55e7df" id="r_a23af5ffe1529d29091b51be4ee55e7df"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:a23af5ffe1529d29091b51be4ee55e7df"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a23af5ffe1529d29091b51be4ee55e7df">thermofem::operator-</a> (const Object &amp;left, const Object &amp;right)</td></tr>
-<tr class="memdesc:a23af5ffe1529d29091b51be4ee55e7df"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算同类型对象之差。  <br /></td></tr>
-<tr class="separator:a23af5ffe1529d29091b51be4ee55e7df"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad9627bf342b6a872906b41b23a5057b7" id="r_ad9627bf342b6a872906b41b23a5057b7"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:ad9627bf342b6a872906b41b23a5057b7"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#ad9627bf342b6a872906b41b23a5057b7">thermofem::operator+</a> (const Object &amp;value)</td></tr>
-<tr class="memdesc:ad9627bf342b6a872906b41b23a5057b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">复制一元正号对象。  <br /></td></tr>
-<tr class="separator:ad9627bf342b6a872906b41b23a5057b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3b5027a32173d942cbac8d5d5f9c8566" id="r_a3b5027a32173d942cbac8d5d5f9c8566"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:a3b5027a32173d942cbac8d5d5f9c8566"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a3b5027a32173d942cbac8d5d5f9c8566">thermofem::operator-</a> (const Object &amp;value)</td></tr>
-<tr class="memdesc:a3b5027a32173d942cbac8d5d5f9c8566"><td class="mdescLeft">&#160;</td><td class="mdescRight">逐项取负。  <br /></td></tr>
-<tr class="separator:a3b5027a32173d942cbac8d5d5f9c8566"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7837b0b3b0287e300cb432db4a8b0fe0" id="r_a7837b0b3b0287e300cb432db4a8b0fe0"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:a7837b0b3b0287e300cb432db4a8b0fe0"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a7837b0b3b0287e300cb432db4a8b0fe0">thermofem::operator*</a> (const Object &amp;value, typename Object::ValueType factor)</td></tr>
-<tr class="memdesc:a7837b0b3b0287e300cb432db4a8b0fe0"><td class="mdescLeft">&#160;</td><td class="mdescRight">右乘标量。  <br /></td></tr>
-<tr class="separator:a7837b0b3b0287e300cb432db4a8b0fe0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a64a6dd678d0c895e02e3c61c4ee0423d" id="r_a64a6dd678d0c895e02e3c61c4ee0423d"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:a64a6dd678d0c895e02e3c61c4ee0423d"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a64a6dd678d0c895e02e3c61c4ee0423d">thermofem::operator*</a> (typename Object::ValueType factor, const Object &amp;value)</td></tr>
-<tr class="memdesc:a64a6dd678d0c895e02e3c61c4ee0423d"><td class="mdescLeft">&#160;</td><td class="mdescRight">左乘标量。  <br /></td></tr>
-<tr class="separator:a64a6dd678d0c895e02e3c61c4ee0423d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2779f328eea86bc7871ceef695fdcef4" id="r_a2779f328eea86bc7871ceef695fdcef4"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:a2779f328eea86bc7871ceef695fdcef4"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a2779f328eea86bc7871ceef695fdcef4">thermofem::operator/</a> (const Object &amp;value, typename Object::ValueType divisor)</td></tr>
-<tr class="memdesc:a2779f328eea86bc7871ceef695fdcef4"><td class="mdescLeft">&#160;</td><td class="mdescRight">除以标量。  <br /></td></tr>
-<tr class="separator:a2779f328eea86bc7871ceef695fdcef4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a998db6f7b367c6ad03a0bf0f24d95564" id="r_a998db6f7b367c6ad03a0bf0f24d95564"><td class="memTemplParams" colspan="2">template&lt;LinearObject Left, LinearObject Right&gt; <br />
-requires requires(const Left&amp; left, const Right&amp; right) { <a class="el" href="namespacethermofem_1_1linalg.html#a860c52bd3d7eec89e5a571dbe34a09f9">linalg::multiply</a>(left, right); }</td></tr>
-<tr class="memitem:a998db6f7b367c6ad03a0bf0f24d95564"><td class="memTemplItemLeft" align="right" valign="top">auto&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a998db6f7b367c6ad03a0bf0f24d95564">thermofem::operator*</a> (const Left &amp;left, const Right &amp;right)</td></tr>
-<tr class="memdesc:a998db6f7b367c6ad03a0bf0f24d95564"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算支持的代数乘积，向量乘向量为内积，矩阵乘法非逐项乘法。  <br /></td></tr>
-<tr class="separator:a998db6f7b367c6ad03a0bf0f24d95564"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2ee91d1db8b1f4019459448b9dc6afa0" id="r_a2ee91d1db8b1f4019459448b9dc6afa0"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:a2ee91d1db8b1f4019459448b9dc6afa0"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a2ee91d1db8b1f4019459448b9dc6afa0">thermofem::operator+=</a> (Object &amp;left, const Object &amp;right)</td></tr>
-<tr class="memdesc:a2ee91d1db8b1f4019459448b9dc6afa0"><td class="mdescLeft">&#160;</td><td class="mdescRight">相加后覆盖左对象。  <br /></td></tr>
-<tr class="separator:a2ee91d1db8b1f4019459448b9dc6afa0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a914feb12f198fa9043a4de815b67ef92" id="r_a914feb12f198fa9043a4de815b67ef92"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:a914feb12f198fa9043a4de815b67ef92"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a914feb12f198fa9043a4de815b67ef92">thermofem::operator-=</a> (Object &amp;left, const Object &amp;right)</td></tr>
-<tr class="memdesc:a914feb12f198fa9043a4de815b67ef92"><td class="mdescLeft">&#160;</td><td class="mdescRight">相减后覆盖左对象。  <br /></td></tr>
-<tr class="separator:a914feb12f198fa9043a4de815b67ef92"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa279cdefb7833bcc7097c1f89c772ae0" id="r_aa279cdefb7833bcc7097c1f89c772ae0"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:aa279cdefb7833bcc7097c1f89c772ae0"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#aa279cdefb7833bcc7097c1f89c772ae0">thermofem::operator*=</a> (Object &amp;value, typename Object::ValueType factor)</td></tr>
-<tr class="memdesc:aa279cdefb7833bcc7097c1f89c772ae0"><td class="mdescLeft">&#160;</td><td class="mdescRight">缩放并覆盖对象。  <br /></td></tr>
-<tr class="separator:aa279cdefb7833bcc7097c1f89c772ae0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8793261dbfc32cb9f645cfed3b8fca32" id="r_a8793261dbfc32cb9f645cfed3b8fca32"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:a8793261dbfc32cb9f645cfed3b8fca32"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a8793261dbfc32cb9f645cfed3b8fca32">thermofem::operator/=</a> (Object &amp;value, typename Object::ValueType divisor)</td></tr>
-<tr class="memdesc:a8793261dbfc32cb9f645cfed3b8fca32"><td class="mdescLeft">&#160;</td><td class="mdescRight">除以标量并覆盖对象。  <br /></td></tr>
-<tr class="separator:a8793261dbfc32cb9f645cfed3b8fca32"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a34f7ed295309e3fd6f5995a0de8b7ccc" id="r_a34f7ed295309e3fd6f5995a0de8b7ccc"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; <br />
-requires requires(const Object&amp; left, const Object&amp; right) { { <a class="el" href="namespacethermofem_1_1linalg.html#a860c52bd3d7eec89e5a571dbe34a09f9">linalg::multiply</a>(left, right) } -&gt; std::same_as&lt;Object&gt;; }</td></tr>
-<tr class="memitem:a34f7ed295309e3fd6f5995a0de8b7ccc"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a34f7ed295309e3fd6f5995a0de8b7ccc">thermofem::operator*=</a> (Object &amp;left, const Object &amp;right)</td></tr>
-<tr class="memdesc:a34f7ed295309e3fd6f5995a0de8b7ccc"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩阵乘法后覆盖左矩阵。  <br /></td></tr>
-<tr class="separator:a34f7ed295309e3fd6f5995a0de8b7ccc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8409ce9d98f57b1bc54dac24bf53f0cb" id="r_a8409ce9d98f57b1bc54dac24bf53f0cb"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
+<tr class="memitem:a8409ce9d98f57b1bc54dac24bf53f0cb"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a8409ce9d98f57b1bc54dac24bf53f0cb">emberfield::operator+</a> (const Object &amp;left, const Object &amp;right)</td></tr>
+<tr class="memdesc:a8409ce9d98f57b1bc54dac24bf53f0cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算同类型对象之和。  <br /></td></tr>
+<tr class="separator:a8409ce9d98f57b1bc54dac24bf53f0cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a36f9f33b287963b82eae57d0e833594f" id="r_a36f9f33b287963b82eae57d0e833594f"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
+<tr class="memitem:a36f9f33b287963b82eae57d0e833594f"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a36f9f33b287963b82eae57d0e833594f">emberfield::operator-</a> (const Object &amp;left, const Object &amp;right)</td></tr>
+<tr class="memdesc:a36f9f33b287963b82eae57d0e833594f"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算同类型对象之差。  <br /></td></tr>
+<tr class="separator:a36f9f33b287963b82eae57d0e833594f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a5542c97fef366bb83a22f786c2a86f" id="r_a8a5542c97fef366bb83a22f786c2a86f"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
+<tr class="memitem:a8a5542c97fef366bb83a22f786c2a86f"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a8a5542c97fef366bb83a22f786c2a86f">emberfield::operator+</a> (const Object &amp;value)</td></tr>
+<tr class="memdesc:a8a5542c97fef366bb83a22f786c2a86f"><td class="mdescLeft">&#160;</td><td class="mdescRight">复制一元正号对象。  <br /></td></tr>
+<tr class="separator:a8a5542c97fef366bb83a22f786c2a86f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afd3b93b89f57274233dbf0d049ca5751" id="r_afd3b93b89f57274233dbf0d049ca5751"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
+<tr class="memitem:afd3b93b89f57274233dbf0d049ca5751"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#afd3b93b89f57274233dbf0d049ca5751">emberfield::operator-</a> (const Object &amp;value)</td></tr>
+<tr class="memdesc:afd3b93b89f57274233dbf0d049ca5751"><td class="mdescLeft">&#160;</td><td class="mdescRight">逐项取负。  <br /></td></tr>
+<tr class="separator:afd3b93b89f57274233dbf0d049ca5751"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab2f3d8d673d854051ffea95e70449e40" id="r_ab2f3d8d673d854051ffea95e70449e40"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
+<tr class="memitem:ab2f3d8d673d854051ffea95e70449e40"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#ab2f3d8d673d854051ffea95e70449e40">emberfield::operator*</a> (const Object &amp;value, typename Object::ValueType factor)</td></tr>
+<tr class="memdesc:ab2f3d8d673d854051ffea95e70449e40"><td class="mdescLeft">&#160;</td><td class="mdescRight">右乘标量。  <br /></td></tr>
+<tr class="separator:ab2f3d8d673d854051ffea95e70449e40"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3baaeba6609302600a7a2f83a01394a9" id="r_a3baaeba6609302600a7a2f83a01394a9"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
+<tr class="memitem:a3baaeba6609302600a7a2f83a01394a9"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a3baaeba6609302600a7a2f83a01394a9">emberfield::operator*</a> (typename Object::ValueType factor, const Object &amp;value)</td></tr>
+<tr class="memdesc:a3baaeba6609302600a7a2f83a01394a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">左乘标量。  <br /></td></tr>
+<tr class="separator:a3baaeba6609302600a7a2f83a01394a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a2234f45789364d084657bc61d4f0f6" id="r_a8a2234f45789364d084657bc61d4f0f6"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
+<tr class="memitem:a8a2234f45789364d084657bc61d4f0f6"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a8a2234f45789364d084657bc61d4f0f6">emberfield::operator/</a> (const Object &amp;value, typename Object::ValueType divisor)</td></tr>
+<tr class="memdesc:a8a2234f45789364d084657bc61d4f0f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">除以标量。  <br /></td></tr>
+<tr class="separator:a8a2234f45789364d084657bc61d4f0f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a84aa70a5bd264599cf1eb0584d806a30" id="r_a84aa70a5bd264599cf1eb0584d806a30"><td class="memTemplParams" colspan="2">template&lt;LinearObject Left, LinearObject Right&gt; <br />
+requires requires(const Left&amp; left, const Right&amp; right) { <a class="el" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">linalg::multiply</a>(left, right); }</td></tr>
+<tr class="memitem:a84aa70a5bd264599cf1eb0584d806a30"><td class="memTemplItemLeft" align="right" valign="top">auto&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a84aa70a5bd264599cf1eb0584d806a30">emberfield::operator*</a> (const Left &amp;left, const Right &amp;right)</td></tr>
+<tr class="memdesc:a84aa70a5bd264599cf1eb0584d806a30"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算支持的代数乘积，向量乘向量为内积，矩阵乘法非逐项乘法。  <br /></td></tr>
+<tr class="separator:a84aa70a5bd264599cf1eb0584d806a30"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a071833af5cda64827971da5b3d2be669" id="r_a071833af5cda64827971da5b3d2be669"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
+<tr class="memitem:a071833af5cda64827971da5b3d2be669"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a071833af5cda64827971da5b3d2be669">emberfield::operator+=</a> (Object &amp;left, const Object &amp;right)</td></tr>
+<tr class="memdesc:a071833af5cda64827971da5b3d2be669"><td class="mdescLeft">&#160;</td><td class="mdescRight">相加后覆盖左对象。  <br /></td></tr>
+<tr class="separator:a071833af5cda64827971da5b3d2be669"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a720a4433df8a70c523fd76526c2899f2" id="r_a720a4433df8a70c523fd76526c2899f2"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
+<tr class="memitem:a720a4433df8a70c523fd76526c2899f2"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a720a4433df8a70c523fd76526c2899f2">emberfield::operator-=</a> (Object &amp;left, const Object &amp;right)</td></tr>
+<tr class="memdesc:a720a4433df8a70c523fd76526c2899f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">相减后覆盖左对象。  <br /></td></tr>
+<tr class="separator:a720a4433df8a70c523fd76526c2899f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abaaf446cbf75b334042092ba6e2817cc" id="r_abaaf446cbf75b334042092ba6e2817cc"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
+<tr class="memitem:abaaf446cbf75b334042092ba6e2817cc"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#abaaf446cbf75b334042092ba6e2817cc">emberfield::operator*=</a> (Object &amp;value, typename Object::ValueType factor)</td></tr>
+<tr class="memdesc:abaaf446cbf75b334042092ba6e2817cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">缩放并覆盖对象。  <br /></td></tr>
+<tr class="separator:abaaf446cbf75b334042092ba6e2817cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a72a4248e524b721d6c9eb7090a3b876c" id="r_a72a4248e524b721d6c9eb7090a3b876c"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
+<tr class="memitem:a72a4248e524b721d6c9eb7090a3b876c"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a72a4248e524b721d6c9eb7090a3b876c">emberfield::operator/=</a> (Object &amp;value, typename Object::ValueType divisor)</td></tr>
+<tr class="memdesc:a72a4248e524b721d6c9eb7090a3b876c"><td class="mdescLeft">&#160;</td><td class="mdescRight">除以标量并覆盖对象。  <br /></td></tr>
+<tr class="separator:a72a4248e524b721d6c9eb7090a3b876c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0e8b628e512beb2d056fa026c1cd8ca4" id="r_a0e8b628e512beb2d056fa026c1cd8ca4"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; <br />
+requires requires(const Object&amp; left, const Object&amp; right) { { <a class="el" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">linalg::multiply</a>(left, right) } -&gt; std::same_as&lt;Object&gt;; }</td></tr>
+<tr class="memitem:a0e8b628e512beb2d056fa026c1cd8ca4"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a0e8b628e512beb2d056fa026c1cd8ca4">emberfield::operator*=</a> (Object &amp;left, const Object &amp;right)</td></tr>
+<tr class="memdesc:a0e8b628e512beb2d056fa026c1cd8ca4"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩阵乘法后覆盖左矩阵。  <br /></td></tr>
+<tr class="separator:a0e8b628e512beb2d056fa026c1cd8ca4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>为向量、稠密矩阵和 CSR 矩阵提供复用线性代数封装的运算符。 </p>

@@ -1,13 +1,13 @@
 var searchData=
 [
-  ['hascapacity_5f_0',['hasCapacity_',['../structthermofem_1_1problem_1_1ComponentCheck.html#aba34b9217c1c450f1459c42fd0c9ad12',1,'thermofem::problem::ComponentCheck']]],
-  ['hasdirichlet_5f_1',['hasDirichlet_',['../structthermofem_1_1problem_1_1ComponentCheck.html#a95602a5793ae7acf2ae82bda7cb7761d',1,'thermofem::problem::ComponentCheck']]],
-  ['haserrors_2',['hasErrors',['../classthermofem_1_1problem_1_1Diagnostics.html#a3f32a326b6e16d0303b270d5570530b3',1,'thermofem::problem::Diagnostics']]],
-  ['haserrors_5f_3',['hasErrors_',['../structthermofem_1_1fem_1_1SpaceBuildResult.html#ab0c4eb767593b8a47f9b3c41d6395b2e',1,'thermofem::fem::SpaceBuildResult']]],
-  ['haspositiveconvection_5f_4',['hasPositiveConvection_',['../structthermofem_1_1problem_1_1ComponentCheck.html#a31127ef2279f4e7896dc389400e7f915',1,'thermofem::problem::ComponentCheck']]],
-  ['hexahedron_5',['Hexahedron',['../namespacethermofem_1_1mesh.html#aa82be706ed5f2b23113d24388f1c69aea9f9ee7eff41b83c79fb8cce4168c5af6',1,'thermofem::mesh']]],
-  ['histogram_5f_6',['histogram_',['../structthermofem_1_1multigrid_1_1AggregateTransfer.html#a776e08a8b339574f69290fedd2961c53',1,'thermofem::multigrid::AggregateTransfer']]],
-  ['hostcopy_7',['hostcopy',['../namespacethermofem_1_1linalg_1_1detail.html#a0725a9523f3c69827b6fce75fbd5d2bd',1,'thermofem::linalg::detail::hostCopy(const CudaBuffer&lt; T &gt; &amp;buffer)'],['../namespacethermofem_1_1linalg_1_1detail.html#a4f62f0f7f2dd00dd68b7c7f6c2e760a2',1,'thermofem::linalg::detail::hostCopy(const Vector&lt; T &gt; &amp;vector)']]],
-  ['hostcsr_8',['HostCsr',['../structthermofem_1_1io_1_1HostCsr.html',1,'thermofem::io']]],
-  ['hostdata_9',['hostdata',['../classthermofem_1_1CudaBuffer.html#a5b61b44cec4a07d5934d50236078c705',1,'thermofem::CudaBuffer::hostData()'],['../classthermofem_1_1CudaBuffer.html#a17121abfb438477c52e7fd1ba08e9896',1,'thermofem::CudaBuffer::hostData() const'],['../classthermofem_1_1Vector.html#ad0790ba44d6fea1777dd9d59977eaaf2',1,'thermofem::Vector::hostData()'],['../classthermofem_1_1Vector.html#a8832c7096fe75a67cd53abcc22708f65',1,'thermofem::Vector::hostData() const']]]
+  ['hascapacity_5f_0',['hasCapacity_',['../structemberfield_1_1problem_1_1ComponentCheck.html#acff07bd8b4fdc1f3b0c9a55d7656c069',1,'emberfield::problem::ComponentCheck']]],
+  ['hasdirichlet_5f_1',['hasDirichlet_',['../structemberfield_1_1problem_1_1ComponentCheck.html#aea6e483f50b48a603a0bb87fe21a7170',1,'emberfield::problem::ComponentCheck']]],
+  ['haserrors_2',['hasErrors',['../classemberfield_1_1problem_1_1Diagnostics.html#a60bcf567d4a448e310c11f450965e3aa',1,'emberfield::problem::Diagnostics']]],
+  ['haserrors_5f_3',['hasErrors_',['../structemberfield_1_1fem_1_1SpaceBuildResult.html#a0311c066a8f4c2911b34813f368d1e00',1,'emberfield::fem::SpaceBuildResult']]],
+  ['haspositiveconvection_5f_4',['hasPositiveConvection_',['../structemberfield_1_1problem_1_1ComponentCheck.html#adfbfadd7f393d806774df329fdb6fce9',1,'emberfield::problem::ComponentCheck']]],
+  ['hexahedron_5',['Hexahedron',['../namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a9f9ee7eff41b83c79fb8cce4168c5af6',1,'emberfield::mesh']]],
+  ['histogram_5f_6',['histogram_',['../Amg_8cu.html#af73df6fce21be2963dece423aebc9664',1,'Amg.cu']]],
+  ['hostcopy_7',['hostcopy',['../namespaceemberfield_1_1linalg_1_1detail.html#a0e40f6f40fcc25d9c8404bb1e445f3b7',1,'emberfield::linalg::detail::hostCopy(const CudaBuffer&lt; T &gt; &amp;buffer)'],['../namespaceemberfield_1_1linalg_1_1detail.html#a1b5d5cc9b4e4e8e9ff545f873d439f3a',1,'emberfield::linalg::detail::hostCopy(const Vector&lt; T &gt; &amp;vector)']]],
+  ['hostcsr_8',['HostCsr',['../structemberfield_1_1io_1_1HostCsr.html',1,'emberfield::io']]],
+  ['hostdata_9',['hostdata',['../classemberfield_1_1CudaBuffer.html#a3539afeb41200052244276c1a987e003',1,'emberfield::CudaBuffer::hostData()'],['../classemberfield_1_1CudaBuffer.html#a8d4628e4bfdfae3a18eeb9d35e62a830',1,'emberfield::CudaBuffer::hostData() const'],['../classemberfield_1_1Vector.html#a220a410fc4782fd912540cd7b6834b0c',1,'emberfield::Vector::hostData()'],['../classemberfield_1_1Vector.html#a9538b553f36992e440019f2c42991e36',1,'emberfield::Vector::hostData() const']]]
 ];

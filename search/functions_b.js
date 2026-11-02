@@ -1,12 +1,13 @@
 var searchData=
 [
-  ['lastcyclevisits_0',['lastCycleVisits',['../classthermofem_1_1Amg.html#a6c1abaf86af79587459d4b6564d92d2a',1,'thermofem::Amg']]],
-  ['levelcount_1',['levelCount',['../classthermofem_1_1Amg.html#a82c1ea6f57df9e2455700a931a44becf',1,'thermofem::Amg']]],
-  ['levelstatistics_2',['levelStatistics',['../classthermofem_1_1Amg.html#a0dd69ab80961f26075426ab66c84c4a2',1,'thermofem::Amg']]],
-  ['librarysize_3',['librarySize',['../namespacethermofem_1_1linalg_1_1detail.html#a5ab53b3e494236ea48eb5c34f1c1039f',1,'thermofem::linalg::detail']]],
-  ['load_4',['load',['../classthermofem_1_1assembly_1_1AssemblyAccumulator.html#a36436e521c92393d039ae8065c0931ad',1,'thermofem::assembly::AssemblyAccumulator::load()'],['../classthermofem_1_1problem_1_1AssembledThermalModel.html#a11d3a2b8a0596a26de3b4d15e6595852',1,'thermofem::problem::AssembledThermalModel::load()'],['../classthermofem_1_1problem_1_1GpuThermalCellTerms.html#a25f3d2b8d633c26c7f9b192b3e365f5a',1,'thermofem::problem::GpuThermalCellTerms::load()'],['../classthermofem_1_1problem_1_1ThermalCellTerms.html#aba16b036e52bab21077745aaf27d359b',1,'thermofem::problem::ThermalCellTerms::load()'],['../classthermofem_1_1thermal_1_1ConvectionContribution.html#a4e56bdd446290fcb043310edf5b298b1',1,'thermofem::thermal::ConvectionContribution::load()'],['../classthermofem_1_1thermal_1_1GpuConvectionBatch.html#a2bdac4d2f3eed93bd6f01335aa2ca8a3',1,'thermofem::thermal::GpuConvectionBatch::load()']]],
-  ['loadcase_5',['loadCase',['../namespacethermofem_1_1io.html#a1245a484ed585c5ba29173617199390b',1,'thermofem::io']]],
-  ['loadmsh_6',['loadMsh',['../namespacethermofem_1_1io.html#a33a21324c9d94b8133676aef49634750',1,'thermofem::io']]],
-  ['localdof_7',['localDof',['../classthermofem_1_1fem_1_1EvaluationError.html#a870dad18607d0daef57cabf1dc49bb23',1,'thermofem::fem::EvaluationError']]],
-  ['localside_8',['localSide',['../classthermofem_1_1fem_1_1EvaluationError.html#a68d11f7c99024c1a60de0a2e7d2ddff3',1,'thermofem::fem::EvaluationError']]]
+  ['lastcyclevisits_0',['lastCycleVisits',['../classemberfield_1_1Amg.html#ad97ab4ec25956af3acef8a3c74861824',1,'emberfield::Amg']]],
+  ['level_1',['Level',['../structemberfield_1_1Amg_1_1Level.html#a439828a9d49fb393f8e120900de76a57',1,'emberfield::Amg::Level']]],
+  ['levelcount_2',['levelCount',['../classemberfield_1_1Amg.html#ac2f00ba56746dbad3ab4d7bbd999080d',1,'emberfield::Amg']]],
+  ['levelstatistics_3',['levelStatistics',['../classemberfield_1_1Amg.html#aca0aca75398675903850e62be97ab614',1,'emberfield::Amg']]],
+  ['librarysize_4',['librarySize',['../namespaceemberfield_1_1linalg_1_1detail.html#aebd2ef29c69d62f5b2a812048bcd3bf5',1,'emberfield::linalg::detail']]],
+  ['load_5',['load',['../classemberfield_1_1assembly_1_1AssemblyAccumulator.html#ada3d1504952065719012289f5ea1cd35',1,'emberfield::assembly::AssemblyAccumulator::load()'],['../classemberfield_1_1problem_1_1AssembledThermalModel.html#a7431a64e14d39341278d087673a6bfd3',1,'emberfield::problem::AssembledThermalModel::load()'],['../classemberfield_1_1problem_1_1GpuThermalCellTerms.html#afacbd32801839791a43a45e21fdc848d',1,'emberfield::problem::GpuThermalCellTerms::load()'],['../classemberfield_1_1problem_1_1ThermalCellTerms.html#abc4981d03f244e75ae64f55b26785a57',1,'emberfield::problem::ThermalCellTerms::load()'],['../classemberfield_1_1thermal_1_1ConvectionContribution.html#a351ea2d60e208e5a0b5420add1ffd8ae',1,'emberfield::thermal::ConvectionContribution::load()'],['../classemberfield_1_1thermal_1_1GpuConvectionBatch.html#a23da9f02540587b2c4819a7eb326e4b2',1,'emberfield::thermal::GpuConvectionBatch::load()']]],
+  ['loadcase_6',['loadCase',['../namespaceemberfield_1_1io.html#a951566e71cecbd75847870f0e7f33fa6',1,'emberfield::io']]],
+  ['loadmsh_7',['loadMsh',['../namespaceemberfield_1_1io.html#ac8765008e232ea51aca188a262980522',1,'emberfield::io']]],
+  ['localdof_8',['localDof',['../classemberfield_1_1fem_1_1EvaluationError.html#a4a207bb20d4077341e617aa02db747ac',1,'emberfield::fem::EvaluationError']]],
+  ['localside_9',['localSide',['../classemberfield_1_1fem_1_1EvaluationError.html#a9fb367a823d1acf62e1ef9fb902f826e',1,'emberfield::fem::EvaluationError']]]
 ];

@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['dofindex_0',['DofIndex',['../namespacethermofem_1_1fem.html#a9a5971c3d085c86efdf19563621119f9',1,'thermofem::fem']]],
-  ['doflist_1',['DofList',['../namespacethermofem_1_1assembly.html#acae1c2bc93a4b79840545c0173a0af50',1,'thermofem::assembly']]]
+  ['dofindex_0',['DofIndex',['../namespaceemberfield_1_1fem.html#a31646bfb18bdf92a35a04b2ccf318c18',1,'emberfield::fem']]],
+  ['doflist_1',['DofList',['../namespaceemberfield_1_1assembly.html#afa41aa1270d850231f55f8e0e303eb24',1,'emberfield::assembly']]]
 ];

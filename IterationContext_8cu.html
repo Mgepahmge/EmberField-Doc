@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: src/LinearAlgebra/IterationContext.cu File Reference</title>
+<title>EmberField: src/Numerics/LinearAlgebra/IterationContext.cu File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_c94985346abed7ff4a0fc6d539290e1f.html">LinearAlgebra</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_9de0b4c2349c2b1d177c3f93e6d70123.html">Numerics</a></li><li class="navelem"><a class="el" href="dir_5eb7b34642201640c193bef0f9cba55e.html">LinearAlgebra</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -90,24 +90,24 @@ $(function() {
 
 <p>实现缓存句柄、SpMV 描述符及 Jacobi CUDA 更新内核。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="IterationContext_8cuh_source.html">LinearAlgebra/IterationContext.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="IterationContext_8cuh_source.html">Numerics/LinearAlgebra/IterationContext.cuh</a>&gt;</code><br />
 <code>#include &lt;cmath&gt;</code><br />
 <code>#include &lt;cublas_v2.h&gt;</code><br />
 <code>#include &lt;cusparse.h&gt;</code><br />
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html">thermofem::linalg::IterationContext&lt; T, I &gt;::Impl</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">独占库资源及矩阵快照，释放时恢复调用方设备。  <a href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1linalg_1_1IterationContext_1_1Impl.html">emberfield::linalg::IterationContext&lt; T, I &gt;::Impl</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">独占库资源及矩阵快照，释放时恢复调用方设备。  <a href="structemberfield_1_1linalg_1_1IterationContext_1_1Impl.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
-<tr class="memitem:namespacethermofem" id="r_namespacethermofem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html">thermofem</a></td></tr>
-<tr class="memdesc:namespacethermofem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供解耦的平滑、预条件与迭代求解组件。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1linalg" id="r_namespacethermofem_1_1linalg"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg.html">thermofem::linalg</a></td></tr>
-<tr class="memdesc:namespacethermofem_1_1linalg"><td class="mdescLeft">&#160;</td><td class="mdescRight">封装由 cuBLAS 与 cuSPARSE 执行的基础线性代数运算。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield_1_1linalg" id="r_namespaceemberfield_1_1linalg"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html">emberfield::linalg</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1linalg"><td class="mdescLeft">&#160;</td><td class="mdescRight">封装由 cuBLAS 与 cuSPARSE 执行的基础线性代数运算。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>

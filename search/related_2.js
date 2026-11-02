@@ -1,8 +1,8 @@
 var searchData=
 [
-  ['evaluateboundarybatch_0',['evaluateBoundaryBatch',['../classthermofem_1_1problem_1_1GpuThermalBoundaryTerms.html#a03d30b933a6ac83f7bc28341f8906092',1,'thermofem::problem::GpuThermalBoundaryTerms']]],
-  ['evaluatecellbatch_1',['evaluateCellBatch',['../classthermofem_1_1problem_1_1GpuThermalCellTerms.html#a774ebbf6f85258d4e7e083bb909e32f1',1,'thermofem::problem::GpuThermalCellTerms']]],
-  ['evaluatecellintegration_2',['evaluateCellIntegration',['../classthermofem_1_1fem_1_1CellIntegrationData.html#aa43fab067f26903af5b619a711175a20',1,'thermofem::fem::CellIntegrationData']]],
-  ['evaluatecellterms_3',['evaluateCellTerms',['../classthermofem_1_1problem_1_1ThermalCellTerms.html#af88b9220bc53680af8b38984975468ce',1,'thermofem::problem::ThermalCellTerms']]],
-  ['evaluatefacetintegration_4',['evaluateFacetIntegration',['../classthermofem_1_1fem_1_1FacetIntegrationData.html#ad4e97f8e1c74c81d120e8f60200ae73f',1,'thermofem::fem::FacetIntegrationData']]]
+  ['evaluateboundarybatch_0',['evaluateBoundaryBatch',['../classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html#a03d30b933a6ac83f7bc28341f8906092',1,'emberfield::problem::GpuThermalBoundaryTerms']]],
+  ['evaluatecellbatch_1',['evaluateCellBatch',['../classemberfield_1_1problem_1_1GpuThermalCellTerms.html#a774ebbf6f85258d4e7e083bb909e32f1',1,'emberfield::problem::GpuThermalCellTerms']]],
+  ['evaluatecellintegration_2',['evaluateCellIntegration',['../classemberfield_1_1fem_1_1CellIntegrationData.html#aa43fab067f26903af5b619a711175a20',1,'emberfield::fem::CellIntegrationData']]],
+  ['evaluatecellterms_3',['evaluateCellTerms',['../classemberfield_1_1problem_1_1ThermalCellTerms.html#af88b9220bc53680af8b38984975468ce',1,'emberfield::problem::ThermalCellTerms']]],
+  ['evaluatefacetintegration_4',['evaluateFacetIntegration',['../classemberfield_1_1fem_1_1FacetIntegrationData.html#ad4e97f8e1c74c81d120e8f60200ae73f',1,'emberfield::fem::FacetIntegrationData']]]
 ];

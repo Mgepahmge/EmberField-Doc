@@ -1,8 +1,8 @@
 var searchData=
 [
-  ['hascapacity_5f_0',['hasCapacity_',['../structthermofem_1_1problem_1_1ComponentCheck.html#aba34b9217c1c450f1459c42fd0c9ad12',1,'thermofem::problem::ComponentCheck']]],
-  ['hasdirichlet_5f_1',['hasDirichlet_',['../structthermofem_1_1problem_1_1ComponentCheck.html#a95602a5793ae7acf2ae82bda7cb7761d',1,'thermofem::problem::ComponentCheck']]],
-  ['haserrors_5f_2',['hasErrors_',['../structthermofem_1_1fem_1_1SpaceBuildResult.html#ab0c4eb767593b8a47f9b3c41d6395b2e',1,'thermofem::fem::SpaceBuildResult']]],
-  ['haspositiveconvection_5f_3',['hasPositiveConvection_',['../structthermofem_1_1problem_1_1ComponentCheck.html#a31127ef2279f4e7896dc389400e7f915',1,'thermofem::problem::ComponentCheck']]],
-  ['histogram_5f_4',['histogram_',['../structthermofem_1_1multigrid_1_1AggregateTransfer.html#a776e08a8b339574f69290fedd2961c53',1,'thermofem::multigrid::AggregateTransfer']]]
+  ['hascapacity_5f_0',['hasCapacity_',['../structemberfield_1_1problem_1_1ComponentCheck.html#acff07bd8b4fdc1f3b0c9a55d7656c069',1,'emberfield::problem::ComponentCheck']]],
+  ['hasdirichlet_5f_1',['hasDirichlet_',['../structemberfield_1_1problem_1_1ComponentCheck.html#aea6e483f50b48a603a0bb87fe21a7170',1,'emberfield::problem::ComponentCheck']]],
+  ['haserrors_5f_2',['hasErrors_',['../structemberfield_1_1fem_1_1SpaceBuildResult.html#a0311c066a8f4c2911b34813f368d1e00',1,'emberfield::fem::SpaceBuildResult']]],
+  ['haspositiveconvection_5f_3',['hasPositiveConvection_',['../structemberfield_1_1problem_1_1ComponentCheck.html#adfbfadd7f393d806774df329fdb6fce9',1,'emberfield::problem::ComponentCheck']]],
+  ['histogram_5f_4',['histogram_',['../Amg_8cu.html#af73df6fce21be2963dece423aebc9664',1,'Amg.cu']]]
 ];

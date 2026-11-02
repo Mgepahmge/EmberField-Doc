@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: src/Case/ConditionSupport.cuh File Reference</title>
+<title>EmberField: src/Simulation/Case/ConditionSupport.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_20c8fab5be876a49a7ba66795eb4e75c.html">Case</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_c487c1b7f672be8b2885393524f3e6ab.html">Simulation</a></li><li class="navelem"><a class="el" href="dir_6068ac8cc7b1d669831d3b8bbe52bb2b.html">Case</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -90,8 +90,8 @@ $(function() {
 
 <p>提供条件与联合准备共用的身份、预算及诊断工具，不包含物理积分。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Conditions_8cuh_source.html">Case/Conditions.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="Geometry_8cuh_source.html">FiniteElement/Geometry.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Geometry_8cuh_source.html">FEM/Element/Geometry.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="Conditions_8cuh_source.html">Simulation/Case/Conditions.cuh</a>&gt;</code><br />
 <code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;cmath&gt;</code><br />
 <code>#include &lt;limits&gt;</code><br />
@@ -100,32 +100,32 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
-<tr class="memitem:namespacethermofem" id="r_namespacethermofem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html">thermofem</a></td></tr>
-<tr class="memdesc:namespacethermofem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供解耦的平滑、预条件与迭代求解组件。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1problem" id="r_namespacethermofem_1_1problem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem.html">thermofem::problem</a></td></tr>
-<tr class="memdesc:namespacethermofem_1_1problem"><td class="mdescLeft">&#160;</td><td class="mdescRight">物理算例的组装适配，不承担通用稀疏运算。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield_1_1problem" id="r_namespaceemberfield_1_1problem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html">emberfield::problem</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1problem"><td class="mdescLeft">&#160;</td><td class="mdescRight">物理算例的组装适配，不承担通用稀疏运算。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1problem_1_1detail" id="r_namespacethermofem_1_1problem_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem_1_1detail.html">thermofem::problem::detail</a></td></tr>
+<tr class="memitem:namespaceemberfield_1_1problem_1_1detail" id="r_namespaceemberfield_1_1problem_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem_1_1detail.html">emberfield::problem::detail</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ac56c88126794b054822d335a17cc0577" id="r_ac56c88126794b054822d335a17cc0577"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem_1_1detail.html#ac56c88126794b054822d335a17cc0577">thermofem::problem::detail::issue</a> (<a class="el" href="classthermofem_1_1problem_1_1Diagnostics.html">Diagnostics</a> &amp;d, std::string code, std::string message, std::string id={}, std::optional&lt; std::uint64_t &gt; tag={})</td></tr>
-<tr class="memdesc:ac56c88126794b054822d335a17cc0577"><td class="mdescLeft">&#160;</td><td class="mdescRight">添加准备错误。  <br /></td></tr>
-<tr class="separator:ac56c88126794b054822d335a17cc0577"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa5a804a1a148081211ef02b8a0e1795f" id="r_aa5a804a1a148081211ef02b8a0e1795f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem_1_1detail.html#aa5a804a1a148081211ef02b8a0e1795f">thermofem::problem::detail::context</a> (const <a class="el" href="classthermofem_1_1problem_1_1BoundCase.html">BoundCase</a> &amp;b, const <a class="el" href="classthermofem_1_1fem_1_1FiniteElementSpace.html">fem::FiniteElementSpace</a> &amp;s, <a class="el" href="classthermofem_1_1problem_1_1Diagnostics.html">Diagnostics</a> &amp;d)</td></tr>
-<tr class="memdesc:aa5a804a1a148081211ef02b8a0e1795f"><td class="mdescLeft">&#160;</td><td class="mdescRight">校验bound与space的精确关联。  <br /></td></tr>
-<tr class="separator:aa5a804a1a148081211ef02b8a0e1795f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a45ba3c83783a6cffdacbcd607d650b04" id="r_a45ba3c83783a6cffdacbcd607d650b04"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem_1_1detail.html#a45ba3c83783a6cffdacbcd607d650b04">thermofem::problem::detail::consume</a> (std::size_t &amp;used, std::size_t count, std::size_t limit, <a class="el" href="classthermofem_1_1problem_1_1Diagnostics.html">Diagnostics</a> &amp;d)</td></tr>
-<tr class="memdesc:a45ba3c83783a6cffdacbcd607d650b04"><td class="mdescLeft">&#160;</td><td class="mdescRight">消费受限计数。  <br /></td></tr>
-<tr class="separator:a45ba3c83783a6cffdacbcd607d650b04"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a449253f8bc08b1bf1769cd09f0863bf5" id="r_a449253f8bc08b1bf1769cd09f0863bf5"><td class="memItemLeft" align="right" valign="top">std::optional&lt; std::uint64_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem_1_1detail.html#a449253f8bc08b1bf1769cd09f0863bf5">thermofem::problem::detail::dofTag</a> (const <a class="el" href="classthermofem_1_1fem_1_1FiniteElementSpace.html">fem::FiniteElementSpace</a> &amp;s, <a class="el" href="namespacethermofem_1_1fem.html#a9a5971c3d085c86efdf19563621119f9">fem::DofIndex</a> dof)</td></tr>
-<tr class="memdesc:a449253f8bc08b1bf1769cd09f0863bf5"><td class="mdescLeft">&#160;</td><td class="mdescRight">获得DOF原始tag。  <br /></td></tr>
-<tr class="separator:a449253f8bc08b1bf1769cd09f0863bf5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a78ac403d83ec25bd0d890905db6aaf5b" id="r_a78ac403d83ec25bd0d890905db6aaf5b"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem_1_1detail.html#a78ac403d83ec25bd0d890905db6aaf5b">thermofem::problem::detail::temperature</a> (const <a class="el" href="namespacethermofem_1_1problem.html#a21dada6afc2db8194cba343aac044624">ScalarField</a> &amp;field)</td></tr>
-<tr class="memdesc:a78ac403d83ec25bd0d890905db6aaf5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取有限非负温度并规范化零。  <br /></td></tr>
-<tr class="separator:a78ac403d83ec25bd0d890905db6aaf5b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aac1c6a0d584fa4208034567977d656a3" id="r_aac1c6a0d584fa4208034567977d656a3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem_1_1detail.html#aac1c6a0d584fa4208034567977d656a3">emberfield::problem::detail::issue</a> (<a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html">Diagnostics</a> &amp;d, std::string code, std::string message, std::string id={}, std::optional&lt; std::uint64_t &gt; tag={})</td></tr>
+<tr class="memdesc:aac1c6a0d584fa4208034567977d656a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">添加准备错误。  <br /></td></tr>
+<tr class="separator:aac1c6a0d584fa4208034567977d656a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6dde5bd9d8e1835ca8a16b75f0755508" id="r_a6dde5bd9d8e1835ca8a16b75f0755508"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem_1_1detail.html#a6dde5bd9d8e1835ca8a16b75f0755508">emberfield::problem::detail::context</a> (const <a class="el" href="classemberfield_1_1problem_1_1BoundCase.html">BoundCase</a> &amp;b, const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">fem::FiniteElementSpace</a> &amp;s, <a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html">Diagnostics</a> &amp;d)</td></tr>
+<tr class="memdesc:a6dde5bd9d8e1835ca8a16b75f0755508"><td class="mdescLeft">&#160;</td><td class="mdescRight">校验bound与space的精确关联。  <br /></td></tr>
+<tr class="separator:a6dde5bd9d8e1835ca8a16b75f0755508"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a360f60b4f1fa33b927912d3776cbf4ee" id="r_a360f60b4f1fa33b927912d3776cbf4ee"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem_1_1detail.html#a360f60b4f1fa33b927912d3776cbf4ee">emberfield::problem::detail::consume</a> (std::size_t &amp;used, std::size_t count, std::size_t limit, <a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html">Diagnostics</a> &amp;d)</td></tr>
+<tr class="memdesc:a360f60b4f1fa33b927912d3776cbf4ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">消费受限计数。  <br /></td></tr>
+<tr class="separator:a360f60b4f1fa33b927912d3776cbf4ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae58a6641ac3bf706bbaa40a71005b7ff" id="r_ae58a6641ac3bf706bbaa40a71005b7ff"><td class="memItemLeft" align="right" valign="top">std::optional&lt; std::uint64_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem_1_1detail.html#ae58a6641ac3bf706bbaa40a71005b7ff">emberfield::problem::detail::dofTag</a> (const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">fem::FiniteElementSpace</a> &amp;s, <a class="el" href="namespaceemberfield_1_1fem.html#a31646bfb18bdf92a35a04b2ccf318c18">fem::DofIndex</a> dof)</td></tr>
+<tr class="memdesc:ae58a6641ac3bf706bbaa40a71005b7ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">获得DOF原始tag。  <br /></td></tr>
+<tr class="separator:ae58a6641ac3bf706bbaa40a71005b7ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3969af7878e7e32eefee11248b70f059" id="r_a3969af7878e7e32eefee11248b70f059"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem_1_1detail.html#a3969af7878e7e32eefee11248b70f059">emberfield::problem::detail::temperature</a> (const <a class="el" href="namespaceemberfield_1_1problem.html#a777d789daaadd4cb6b31506fdbd18952">ScalarField</a> &amp;field)</td></tr>
+<tr class="memdesc:a3969af7878e7e32eefee11248b70f059"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取有限非负温度并规范化零。  <br /></td></tr>
+<tr class="separator:a3969af7878e7e32eefee11248b70f059"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>提供条件与联合准备共用的身份、预算及诊断工具，不包含物理积分。 </p>

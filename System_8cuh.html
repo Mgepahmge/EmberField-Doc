@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: include/Case/System.cuh File Reference</title>
+<title>EmberField: include/Simulation/Case/System.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_fad0a84b39941e5b0846302f41384ef5.html">Case</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_70fe44939dae87975fdf547a6dba5505.html">Simulation</a></li><li class="navelem"><a class="el" href="dir_567d380d5cd7e09c4eec432c9fa202f3.html">Case</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -91,47 +91,47 @@ $(function() {
 
 <p>热模型分量诊断、稳态/后向Euler系统工厂及实际时间区间。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Assembly_8cuh_source.html">Case/Assembly.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="LinearSystem_2Operations_8cuh_source.html">LinearSystem/Operations.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Numerics_2LinearSystem_2Operations_8cuh_source.html">Numerics/LinearSystem/Operations.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="Assembly_8cuh_source.html">Simulation/Case/Assembly.cuh</a>&gt;</code><br />
 <code>#include &lt;limits&gt;</code><br />
 </div>
 <p><a href="System_8cuh_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1problem_1_1ComponentCheck.html">thermofem::problem::ComponentCheck</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">单个编号共现分量的热锚定与载荷兼容性。  <a href="structthermofem_1_1problem_1_1ComponentCheck.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ComponentCheck.html">emberfield::problem::ComponentCheck</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">单个编号共现分量的热锚定与载荷兼容性。  <a href="structemberfield_1_1problem_1_1ComponentCheck.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1problem_1_1SolvabilityReport.html">thermofem::problem::SolvabilityReport</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">分量诊断集合。  <a href="structthermofem_1_1problem_1_1SolvabilityReport.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1SolvabilityReport.html">emberfield::problem::SolvabilityReport</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">分量诊断集合。  <a href="structemberfield_1_1problem_1_1SolvabilityReport.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1problem_1_1TimeStep.html">thermofem::problem::TimeStep</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">实际推进区间，最后一步可能较短。  <a href="structthermofem_1_1problem_1_1TimeStep.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1TimeStep.html">emberfield::problem::TimeStep</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">实际推进区间，最后一步可能较短。  <a href="structemberfield_1_1problem_1_1TimeStep.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
-<tr class="memitem:namespacethermofem" id="r_namespacethermofem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html">thermofem</a></td></tr>
-<tr class="memdesc:namespacethermofem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供解耦的平滑、预条件与迭代求解组件。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1problem" id="r_namespacethermofem_1_1problem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem.html">thermofem::problem</a></td></tr>
-<tr class="memdesc:namespacethermofem_1_1problem"><td class="mdescLeft">&#160;</td><td class="mdescRight">物理算例的组装适配，不承担通用稀疏运算。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield_1_1problem" id="r_namespaceemberfield_1_1problem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html">emberfield::problem</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1problem"><td class="mdescLeft">&#160;</td><td class="mdescRight">物理算例的组装适配，不承担通用稀疏运算。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a461db7435e697ecdf8c253b267333361" id="r_a461db7435e697ecdf8c253b267333361"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1problem_1_1SolvabilityReport.html">SolvabilityReport</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem.html#a461db7435e697ecdf8c253b267333361">thermofem::problem::checkThermalSolvability</a> (const <a class="el" href="classthermofem_1_1problem_1_1AssembledThermalModel.html">AssembledThermalModel</a> &amp;model, double relativeTolerance=128 *std::numeric_limits&lt; double &gt;::epsilon(), double absoluteTolerance=0)</td></tr>
-<tr class="memdesc:a461db7435e697ecdf8c253b267333361"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查各分量热锚定及纯Neumann平衡。  <br /></td></tr>
-<tr class="separator:a461db7435e697ecdf8c253b267333361"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a213f3288f3fcfb544250abd95dc08f60" id="r_a213f3288f3fcfb544250abd95dc08f60"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1systems_1_1LinearSystem.html">systems::LinearSystem</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem.html#a213f3288f3fcfb544250abd95dc08f60">thermofem::problem::buildThermalSteadySystem</a> (const <a class="el" href="classthermofem_1_1problem_1_1AssembledThermalModel.html">AssembledThermalModel</a> &amp;model)</td></tr>
-<tr class="memdesc:a213f3288f3fcfb544250abd95dc08f60"><td class="mdescLeft">&#160;</td><td class="mdescRight">生成已对称消元的稳态A,b。  <br /></td></tr>
-<tr class="separator:a213f3288f3fcfb544250abd95dc08f60"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac1f845acfa19d2439690241f55a2d663" id="r_ac1f845acfa19d2439690241f55a2d663"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1systems_1_1LinearSystem.html">systems::LinearSystem</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem.html#ac1f845acfa19d2439690241f55a2d663">thermofem::problem::buildThermalStepSystem</a> (const <a class="el" href="classthermofem_1_1problem_1_1AssembledThermalModel.html">AssembledThermalModel</a> &amp;model, const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; double &gt; &amp;previous, double actualTimeStep)</td></tr>
-<tr class="memdesc:ac1f845acfa19d2439690241f55a2d663"><td class="mdescLeft">&#160;</td><td class="mdescRight">生成已消元的后向Euler系统。  <br /></td></tr>
-<tr class="separator:ac1f845acfa19d2439690241f55a2d663"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9d92693e114de9595d6084f81a3331cc" id="r_a9d92693e114de9595d6084f81a3331cc"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structthermofem_1_1problem_1_1TimeStep.html">TimeStep</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem.html#a9d92693e114de9595d6084f81a3331cc">thermofem::problem::nextTimeStep</a> (const <a class="el" href="structthermofem_1_1problem_1_1TimeOptions.html">TimeOptions</a> &amp;options, double current, std::size_t completedSteps)</td></tr>
-<tr class="memdesc:a9d92693e114de9595d6084f81a3331cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算下一实际区间，不预分配全时间序列。  <br /></td></tr>
-<tr class="separator:a9d92693e114de9595d6084f81a3331cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6bfc93ed85cd4eb1eec7365b015568de" id="r_a6bfc93ed85cd4eb1eec7365b015568de"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1SolvabilityReport.html">SolvabilityReport</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a6bfc93ed85cd4eb1eec7365b015568de">emberfield::problem::checkThermalSolvability</a> (const <a class="el" href="classemberfield_1_1problem_1_1AssembledThermalModel.html">AssembledThermalModel</a> &amp;model, double relativeTolerance=128 *std::numeric_limits&lt; double &gt;::epsilon(), double absoluteTolerance=0)</td></tr>
+<tr class="memdesc:a6bfc93ed85cd4eb1eec7365b015568de"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查各分量热锚定及纯Neumann平衡。  <br /></td></tr>
+<tr class="separator:a6bfc93ed85cd4eb1eec7365b015568de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a585653b167df9a8962decbfca41b90eb" id="r_a585653b167df9a8962decbfca41b90eb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1systems_1_1LinearSystem.html">systems::LinearSystem</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a585653b167df9a8962decbfca41b90eb">emberfield::problem::buildThermalSteadySystem</a> (const <a class="el" href="classemberfield_1_1problem_1_1AssembledThermalModel.html">AssembledThermalModel</a> &amp;model)</td></tr>
+<tr class="memdesc:a585653b167df9a8962decbfca41b90eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">生成已对称消元的稳态A,b。  <br /></td></tr>
+<tr class="separator:a585653b167df9a8962decbfca41b90eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ae7b092ea015f09d117b070dfc39883" id="r_a0ae7b092ea015f09d117b070dfc39883"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1systems_1_1LinearSystem.html">systems::LinearSystem</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a0ae7b092ea015f09d117b070dfc39883">emberfield::problem::buildThermalStepSystem</a> (const <a class="el" href="classemberfield_1_1problem_1_1AssembledThermalModel.html">AssembledThermalModel</a> &amp;model, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;previous, double actualTimeStep)</td></tr>
+<tr class="memdesc:a0ae7b092ea015f09d117b070dfc39883"><td class="mdescLeft">&#160;</td><td class="mdescRight">生成已消元的后向Euler系统。  <br /></td></tr>
+<tr class="separator:a0ae7b092ea015f09d117b070dfc39883"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8f76bc99d5c57058c35237af742d2ce3" id="r_a8f76bc99d5c57058c35237af742d2ce3"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structemberfield_1_1problem_1_1TimeStep.html">TimeStep</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a8f76bc99d5c57058c35237af742d2ce3">emberfield::problem::nextTimeStep</a> (const <a class="el" href="structemberfield_1_1problem_1_1TimeOptions.html">TimeOptions</a> &amp;options, double current, std::size_t completedSteps)</td></tr>
+<tr class="memdesc:a8f76bc99d5c57058c35237af742d2ce3"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算下一实际区间，不预分配全时间序列。  <br /></td></tr>
+<tr class="separator:a8f76bc99d5c57058c35237af742d2ce3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>热模型分量诊断、稳态/后向Euler系统工厂及实际时间区间。 </p>

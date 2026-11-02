@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: include/IO/Case.cuh File Reference</title>
+<title>EmberField: include/IO/Case/Case.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_cab52edb0a880aba27eada31817ee90d.html">IO</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_cab52edb0a880aba27eada31817ee90d.html">IO</a></li><li class="navelem"><a class="el" href="dir_238371ae895d100e6a22d1e6d2ee6b11.html">Case</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -91,7 +91,7 @@ $(function() {
 
 <p>提供严格JSON算例读取，不向公开接口泄露第三方类型。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Validation_8cuh_source.html">Case/Validation.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Validation_8cuh_source.html">Simulation/Case/Validation.cuh</a>&gt;</code><br />
 <code>#include &lt;iosfwd&gt;</code><br />
 <code>#include &lt;map&gt;</code><br />
 </div>
@@ -99,30 +99,30 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1io_1_1SourceLocation.html">thermofem::io::SourceLocation</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置节点的来源位置，独立于物理模型。  <a href="structthermofem_1_1io_1_1SourceLocation.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1io_1_1SourceLocation.html">emberfield::io::SourceLocation</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置节点的来源位置，独立于物理模型。  <a href="structemberfield_1_1io_1_1SourceLocation.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1io_1_1CaseReadResult.html">thermofem::io::CaseReadResult</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">加载结果；非法输入不返回部分定义。  <a href="structthermofem_1_1io_1_1CaseReadResult.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1io_1_1CaseReadResult.html">emberfield::io::CaseReadResult</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">加载结果；非法输入不返回部分定义。  <a href="structemberfield_1_1io_1_1CaseReadResult.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
-<tr class="memitem:namespacethermofem" id="r_namespacethermofem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html">thermofem</a></td></tr>
-<tr class="memdesc:namespacethermofem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供解耦的平滑、预条件与迭代求解组件。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1io" id="r_namespacethermofem_1_1io"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html">thermofem::io</a></td></tr>
-<tr class="memdesc:namespacethermofem_1_1io"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供文件格式解析，与 CUDA 存储及求解组件解耦。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield_1_1io" id="r_namespaceemberfield_1_1io"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html">emberfield::io</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1io"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供文件格式解析，与 CUDA 存储及求解组件解耦。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a6ae3f43f5b95a98cb8809292cc5bd457" id="r_a6ae3f43f5b95a98cb8809292cc5bd457"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1io_1_1CaseReadResult.html">CaseReadResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#a6ae3f43f5b95a98cb8809292cc5bd457">thermofem::io::readCase</a> (std::istream &amp;input, const std::filesystem::path &amp;baseDirectory, std::string source={}, <a class="el" href="structthermofem_1_1problem_1_1CaseLimits.html">problem::CaseLimits</a> limits={})</td></tr>
-<tr class="memdesc:a6ae3f43f5b95a98cb8809292cc5bd457"><td class="mdescLeft">&#160;</td><td class="mdescRight">从流读取严格UTF-8 JSON，使用随项目分发的picojson。  <br /></td></tr>
-<tr class="separator:a6ae3f43f5b95a98cb8809292cc5bd457"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1245a484ed585c5ba29173617199390b" id="r_a1245a484ed585c5ba29173617199390b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1io_1_1CaseReadResult.html">CaseReadResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#a1245a484ed585c5ba29173617199390b">thermofem::io::loadCase</a> (const std::filesystem::path &amp;path, <a class="el" href="structthermofem_1_1problem_1_1CaseLimits.html">problem::CaseLimits</a> limits={})</td></tr>
-<tr class="memdesc:a1245a484ed585c5ba29173617199390b"><td class="mdescLeft">&#160;</td><td class="mdescRight">以配置文件所在目录为基准加载，不依赖运行目录解析内部路径。  <br /></td></tr>
-<tr class="separator:a1245a484ed585c5ba29173617199390b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a55eb1f5979c0429a4bec45c40e83e6cf" id="r_a55eb1f5979c0429a4bec45c40e83e6cf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1io_1_1CaseReadResult.html">CaseReadResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#a55eb1f5979c0429a4bec45c40e83e6cf">emberfield::io::readCase</a> (std::istream &amp;input, const std::filesystem::path &amp;baseDirectory, std::string source={}, <a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">problem::CaseLimits</a> limits={})</td></tr>
+<tr class="memdesc:a55eb1f5979c0429a4bec45c40e83e6cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">从流读取严格UTF-8 JSON，使用随项目分发的picojson。  <br /></td></tr>
+<tr class="separator:a55eb1f5979c0429a4bec45c40e83e6cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a951566e71cecbd75847870f0e7f33fa6" id="r_a951566e71cecbd75847870f0e7f33fa6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1io_1_1CaseReadResult.html">CaseReadResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#a951566e71cecbd75847870f0e7f33fa6">emberfield::io::loadCase</a> (const std::filesystem::path &amp;path, <a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">problem::CaseLimits</a> limits={})</td></tr>
+<tr class="memdesc:a951566e71cecbd75847870f0e7f33fa6"><td class="mdescLeft">&#160;</td><td class="mdescRight">以配置文件所在目录为基准加载，不依赖运行目录解析内部路径。  <br /></td></tr>
+<tr class="separator:a951566e71cecbd75847870f0e7f33fa6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>提供严格JSON算例读取，不向公开接口泄露第三方类型。 </p>

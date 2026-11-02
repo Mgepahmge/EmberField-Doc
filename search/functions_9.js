@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['jacobi_0',['jacobi',['../classthermofem_1_1linalg_1_1IterationContext.html#a1cca730ff1d8432a82e8c7e36f2db894',1,'thermofem::linalg::IterationContext::jacobi()'],['../classthermofem_1_1Jacobi.html#ad6b7ef02024e4e7fbdb4b6a29162b772',1,'thermofem::Jacobi::Jacobi()']]],
-  ['jacobian_1',['jacobian',['../classthermofem_1_1fem_1_1AffineCellGeometry.html#a6bf6389a5e52c4f80c1e548cd6010b48',1,'thermofem::fem::AffineCellGeometry']]]
+  ['jacobi_0',['jacobi',['../classemberfield_1_1Jacobi.html#aa69a3fe16de98971ca60c56e06dd9268',1,'emberfield::Jacobi::Jacobi()'],['../classemberfield_1_1linalg_1_1IterationContext.html#a04fb8215ea2e88b4bca6fcdd85dbc89d',1,'emberfield::linalg::IterationContext::jacobi()']]],
+  ['jacobian_1',['jacobian',['../classemberfield_1_1fem_1_1AffineCellGeometry.html#ac4b104743e304cfb0e4e847309fc5af0',1,'emberfield::fem::AffineCellGeometry']]]
 ];

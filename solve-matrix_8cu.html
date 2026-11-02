@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: example/solve-matrix.cu File Reference</title>
+<title>EmberField: example/Solver/solve-matrix.cu File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_cfafba98a580ce4b62f8a6fa96d7cbb0.html">example</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_cfafba98a580ce4b62f8a6fa96d7cbb0.html">example</a></li><li class="navelem"><a class="el" href="dir_00c6cb71ec70c2b46268b5205b95bc6b.html">Solver</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -89,9 +89,9 @@ $(function() {
 
 <p>读取真实稀疏矩阵，通过构造已知解验证求解器的收敛与前向误差。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="MatrixMarket_8cuh_source.html">IO/MatrixMarket.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="Identity_8cuh_source.html">Preconditioner/Identity.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="BiCgStab_8cuh_source.html">Solver/BiCgStab.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="MatrixMarket_8cuh_source.html">IO/Matrix/MatrixMarket.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="BiCgStab_8cuh_source.html">Solver/Iterative/BiCgStab.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="Identity_8cuh_source.html">Solver/Preconditioner/Identity.cuh</a>&gt;</code><br />
 <code>#include &lt;chrono&gt;</code><br />
 <code>#include &lt;fstream&gt;</code><br />
 <code>#include &lt;iomanip&gt;</code><br />

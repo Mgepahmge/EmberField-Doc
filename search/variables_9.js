@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['jacobiweight_5f_0',['jacobiWeight_',['../structthermofem_1_1AmgOptions.html#a6020076c767cdab984ac7d225308e4ba',1,'thermofem::AmgOptions']]]
+  ['jacobiweight_5f_0',['jacobiWeight_',['../structemberfield_1_1AmgOptions.html#ac52905df6518477174704b94225946a8',1,'emberfield::AmgOptions']]]
 ];

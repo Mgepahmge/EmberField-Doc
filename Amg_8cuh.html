@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: include/Preconditioner/Amg.cuh File Reference</title>
+<title>EmberField: include/Solver/Preconditioner/Amg.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -77,44 +77,56 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_a90ea12a57a8b1b5cd71a1fba40f47e0.html">Preconditioner</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_ef11210537b5f1289ae5ae29cef9f07c.html">Solver</a></li><li class="navelem"><a class="el" href="dir_a6af8e384c2a377c0eaaa84752445857.html">Preconditioner</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
-<a href="#namespaces">Namespaces</a>  </div>
+<a href="#namespaces">Namespaces</a> &#124;
+<a href="#enum-members">Enumerations</a>  </div>
   <div class="headertitle"><div class="title">Amg.cuh File Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
 <p>组合 GPU 原生聚合、独立平滑器、粗层求解和 V/F/W 调度的 AMG。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Cycle_8cuh_source.html">Multigrid/Cycle.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="GpuAggregation_8cuh_source.html">Multigrid/GpuAggregation.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="Jacobi_8cuh_source.html">Smoother/Jacobi.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Preconditioner_8cuh_source.html">Solver/Preconditioner/Preconditioner.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="Smoother_8cuh_source.html">Solver/Smoother/Smoother.cuh</a>&gt;</code><br />
+<code>#include &lt;array&gt;</code><br />
 <code>#include &lt;functional&gt;</code><br />
+<code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="Amg_8cuh_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions&lt; T &gt;</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置 YHAMG-GPU 原生聚合层次和循环。  <a href="structthermofem_1_1AmgOptions.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1AmgOptions.html">emberfield::AmgOptions&lt; T &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置 YHAMG-GPU 原生聚合层次和循环。  <a href="structemberfield_1_1AmgOptions.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgLevelStatistics.html">thermofem::AmgLevelStatistics</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">每层规模和聚合统计。  <a href="structthermofem_1_1AmgLevelStatistics.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1AmgLevelStatistics.html">emberfield::AmgLevelStatistics</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">每层规模和聚合统计。  <a href="structemberfield_1_1AmgLevelStatistics.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg&lt; T, I &gt;</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">组合独立 GPU 运算的非平滑聚合 AMG 预条件子。  <a href="classthermofem_1_1Amg.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html">emberfield::Amg&lt; T, I &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">组合独立 GPU 运算的非平滑聚合 AMG 预条件子。  <a href="classemberfield_1_1Amg.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
-<tr class="memitem:namespacethermofem" id="r_namespacethermofem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html">thermofem</a></td></tr>
-<tr class="memdesc:namespacethermofem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供解耦的平滑、预条件与迭代求解组件。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerations</h2></td></tr>
+<tr class="memitem:ac7bd480fd7b9c2c03e05dc144fc8059c" id="r_ac7bd480fd7b9c2c03e05dc144fc8059c"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059c">emberfield::AmgCycle</a> { <a class="el" href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca5206560a306a2e085a437fd258eb57ce">emberfield::V</a>
+, <a class="el" href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca61e9c06ea9a85a5088a499df6458d276">emberfield::W</a>
+, <a class="el" href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca800618943025315f869e4e1f09471012">emberfield::F</a>
+ }</td></tr>
+<tr class="memdesc:ac7bd480fd7b9c2c03e05dc144fc8059c"><td class="mdescLeft">&#160;</td><td class="mdescRight">AMG 循环：V 单次误差校正、W 双次粗校正、F 嵌套初值后 V 校正。  <a href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059c">More...</a><br /></td></tr>
+<tr class="separator:ac7bd480fd7b9c2c03e05dc144fc8059c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>组合 GPU 原生聚合、独立平滑器、粗层求解和 V/F/W 调度的 AMG。 </p>

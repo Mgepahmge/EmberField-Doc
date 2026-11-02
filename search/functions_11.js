@@ -1,17 +1,18 @@
 var searchData=
 [
-  ['readcase_0',['readCase',['../namespacethermofem_1_1io.html#a6ae3f43f5b95a98cb8809292cc5bd457',1,'thermofem::io']]],
-  ['readmatrixmarket_1',['readMatrixMarket',['../namespacethermofem_1_1io.html#afc41374552d44d4aa9a62d1fd961397c',1,'thermofem::io']]],
-  ['readmsh_2',['readMsh',['../namespacethermofem_1_1io.html#a64b6fa0189431b22dca4ac6642bbd778',1,'thermofem::io']]],
-  ['referenceelement_3',['referenceElement',['../namespacethermofem_1_1fem.html#acad2aad190dc2ad57265a6ccdbf21951',1,'thermofem::fem']]],
-  ['release_4',['release',['../structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a5337c8e6d14b0b4cffdc419987bbe842',1,'thermofem::linalg::IterationContext::Impl::release()'],['../classthermofem_1_1assembly_1_1AssemblyAccumulator.html#a81b9246c6fe12e0c41f7ba01abbc067b',1,'thermofem::assembly::AssemblyAccumulator::release()']]],
-  ['require_5',['require',['../namespacethermofem_1_1device.html#a253aebf52bb95aa0ec93987e9f920f54',1,'thermofem::device']]],
-  ['residual_6',['residual',['../classthermofem_1_1linalg_1_1IterationContext.html#a772f1b994558f55e8905a41203fd2a04',1,'thermofem::linalg::IterationContext']]],
-  ['resolveregion_7',['resolveRegion',['../namespacethermofem_1_1problem.html#ace38a47a7a41394385f15a22bc0b24d4',1,'thermofem::problem']]],
-  ['restoresparse_8',['restoreSparse',['../namespacethermofem_1_1linalg_1_1detail.html#ab0270f78688ff61b8272e47f623283c4',1,'thermofem::linalg::detail']]],
-  ['restrictaggregates_9',['restrictAggregates',['../namespacethermofem_1_1multigrid.html#aa7f75428d59fe50ea46d701bbcf2fa62',1,'thermofem::multigrid']]],
-  ['rhs_10',['rhs',['../classthermofem_1_1systems_1_1LinearSystem.html#a42ed45d8a821d0a676406fe6ab3671b4',1,'thermofem::systems::LinearSystem']]],
-  ['rowcount_11',['rowcount',['../classthermofem_1_1DenseMatrix.html#a0e8f0afa9654732c355893d14d7b534c',1,'thermofem::DenseMatrix::rowCount()'],['../classthermofem_1_1CsrMatrix.html#a02cbc1c5fa3b53ec5382747a53dbd1b9',1,'thermofem::CsrMatrix::rowCount() const noexcept']]],
-  ['rowoffsets_12',['rowoffsets',['../classthermofem_1_1CsrMatrix.html#ad0c49aa52703d5d332bbfc3e378d5ebb',1,'thermofem::CsrMatrix::rowOffsets()'],['../classthermofem_1_1assembly_1_1AssemblyPlan.html#a4919bdf4437d6e2643fd5599b782eae8',1,'thermofem::assembly::AssemblyPlan::rowOffsets()']]],
-  ['run_13',['run',['../classthermofem_1_1thermal_1_1detail_1_1GpuBatchAccess.html#a979747219c0ff08e947e7c806162571a',1,'thermofem::thermal::detail::GpuBatchAccess']]]
+  ['readcase_0',['readCase',['../namespaceemberfield_1_1io.html#a55eb1f5979c0429a4bec45c40e83e6cf',1,'emberfield::io']]],
+  ['readmatrixmarket_1',['readMatrixMarket',['../namespaceemberfield_1_1io.html#ab279832778d2c7e038717d2d13d018ac',1,'emberfield::io']]],
+  ['readmsh_2',['readMsh',['../namespaceemberfield_1_1io.html#ab814ca6a05d6c9501214dfda1a19d465',1,'emberfield::io']]],
+  ['referenceelement_3',['referenceElement',['../namespaceemberfield_1_1fem.html#a25425f39aa0bd48072f337eca8474a4a',1,'emberfield::fem']]],
+  ['release_4',['release',['../structemberfield_1_1linalg_1_1IterationContext_1_1Impl.html#a119fb37f52acdecb36016367c7fb997c',1,'emberfield::linalg::IterationContext::Impl::release()'],['../classemberfield_1_1assembly_1_1AssemblyAccumulator.html#aa22050c349cb48651e9c4338eca09315',1,'emberfield::assembly::AssemblyAccumulator::release()']]],
+  ['require_5',['require',['../namespaceemberfield_1_1device.html#a66898c47b1f7fba4e5286c238c79e0be',1,'emberfield::device']]],
+  ['residual_6',['residual',['../classemberfield_1_1linalg_1_1IterationContext.html#a48a1839ff482ace3e3170e21e03a4190',1,'emberfield::linalg::IterationContext']]],
+  ['resolveregion_7',['resolveRegion',['../namespaceemberfield_1_1problem.html#ac9b847bad12f26f7e4f30b18de435936',1,'emberfield::problem']]],
+  ['restoresparse_8',['restoreSparse',['../namespaceemberfield_1_1linalg_1_1detail.html#a109de7a9dc80738180cd9e3d1b17ac4e',1,'emberfield::linalg::detail']]],
+  ['restrictresidual_9',['restrictResidual',['../structemberfield_1_1Amg_1_1CycleAdapter.html#a2baabc6503ffce7dd519af7363c2d66b',1,'emberfield::Amg::CycleAdapter']]],
+  ['restrictrhs_10',['restrictRhs',['../structemberfield_1_1Amg_1_1CycleAdapter.html#aaf818ea4aae8557f422e62cdb65aff02',1,'emberfield::Amg::CycleAdapter']]],
+  ['rhs_11',['rhs',['../classemberfield_1_1systems_1_1LinearSystem.html#a911dc11856bd4cfe4df283ca06582aa1',1,'emberfield::systems::LinearSystem']]],
+  ['rowcount_12',['rowcount',['../classemberfield_1_1DenseMatrix.html#aae5021bccf7c51214a7240225fdc901e',1,'emberfield::DenseMatrix::rowCount()'],['../classemberfield_1_1CsrMatrix.html#a93ee078231c9ebcec7ce73199b741dcb',1,'emberfield::CsrMatrix::rowCount()']]],
+  ['rowoffsets_13',['rowoffsets',['../classemberfield_1_1assembly_1_1AssemblyPlan.html#afaeb5d728be87ae8299403f832c1ebb4',1,'emberfield::assembly::AssemblyPlan::rowOffsets()'],['../classemberfield_1_1CsrMatrix.html#abc508f385be7783caa354fe2e5b53fad',1,'emberfield::CsrMatrix::rowOffsets()']]],
+  ['run_14',['run',['../classemberfield_1_1thermal_1_1detail_1_1GpuBatchAccess.html#a0d85262d3cf55fcac233699f027b63f4',1,'emberfield::thermal::detail::GpuBatchAccess']]]
 ];

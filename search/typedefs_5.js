@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['matrix_0',['matrix',['../namespacethermofem_1_1assembly.html#a9552b06c5854c7a923f2ac1fe62e0166',1,'thermofem::assembly::Matrix'],['../namespacethermofem_1_1systems.html#a4c34b9221935c6c21810ac740b1104af',1,'thermofem::systems::Matrix']]],
-  ['memorystrategy_1',['MemoryStrategy',['../namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1',1,'thermofem']]]
+  ['matrix_0',['matrix',['../namespaceemberfield_1_1assembly.html#afbd1421642514e9d3bd2cbb1826f024f',1,'emberfield::assembly::Matrix'],['../namespaceemberfield_1_1systems.html#a8e31db0884fbd70c801bbbda78389b37',1,'emberfield::systems::Matrix']]],
+  ['memorystrategy_1',['MemoryStrategy',['../namespaceemberfield.html#a952a9e9dd883d2b7a065250aa614ee91',1,'emberfield']]]
 ];

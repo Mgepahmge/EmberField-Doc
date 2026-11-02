@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: 求解组件</title>
+<title>EmberField: 求解组件</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -89,11 +89,11 @@ $(function() {
 <p>setup 保存矩阵快照并分配缓存，改变原矩阵不会影响现有状态。 apply 为同步调用，接受 global/pinned/mapped/managed 向量，保留输出存储策略和地址。 右端项与解允许别名。各实例拥有可变工作区，不支持同一实例的并发 apply。</p>
 <h1><a class="anchor" id="autotoc_md53"></a>
 Jacobi 平滑器</h1>
-<p><code>&lt;<a class="el" href="Jacobi_8cuh.html" title="定义带松弛系数和固定扫描次数的 GPU Jacobi 平滑器。">Smoother/Jacobi.cuh</a>&gt;</code> 中的 <code>Jacobi&lt;T,I&gt;(sweeps, weight)</code> 使用加权 Jacobi： <code>x &lt;- x + weight * D^-1 * (b-A*x)</code>。默认两次扫描，权重为 2/3。 setup 合并重复 CSR 元素，检查缺失、零及倒数不有限的对角线。 失败的 setup 保留旧状态；无 setup、尺寸不匹配或跨设备调用抛异常。</p>
+<p><code>&lt;<a class="el" href="Jacobi_8cuh.html" title="定义带松弛系数和固定扫描次数的 GPU Jacobi 平滑器。">Solver/Smoother/Jacobi.cuh</a>&gt;</code> 中的 <code>Jacobi&lt;T,I&gt;(sweeps, weight)</code> 使用加权 Jacobi： <code>x &lt;- x + weight * D^-1 * (b-A*x)</code>。默认两次扫描，权重为 2/3。 setup 合并重复 CSR 元素，检查缺失、零及倒数不有限的对角线。 失败的 setup 保留旧状态；无 setup、尺寸不匹配或跨设备调用抛异常。</p>
 <p><code>linalg::IterationContext</code> 复用 cuBLAS/cuSPARSE 句柄、SpMV 描述符和工作区。 GPU Jacobi 内核与库调用使用默认流并同步返回。</p>
 <h1><a class="anchor" id="autotoc_md54"></a>
 AMG 预条件子</h1>
-<p><code>&lt;<a class="el" href="Amg_8cuh.html" title="组合 GPU 原生聚合、独立平滑器、粗层求解和 V/F/W 调度的 AMG。">Preconditioner/Amg.cuh</a>&gt;</code> 的 <code>Amg&lt;T,I&gt;</code> 使用 GPU 原生聚合构造层次，算法参考 作者的非公开项目 YHAMG-GPU。层次构造分为以下阶段：</p>
+<p><code>&lt;<a class="el" href="Amg_8cuh.html" title="组合 GPU 原生聚合、独立平滑器、粗层求解和 V/F/W 调度的 AMG。">Solver/Preconditioner/Amg.cuh</a>&gt;</code> 的 <code>Amg&lt;T,I&gt;</code> 使用 GPU 原生聚合构造层次，算法参考 作者的非公开项目 YHAMG-GPU。层次构造分为以下阶段：</p>
 <ol type="1">
 <li>GPU 检查 CSR 是否规范；必要时按坐标排序、重复项求和，保留显式零。</li>
 <li>每层校验所有值有限、对角非零且倒数有限。以行最大非对角绝对值归一化强度， 达到阈值的边双向插入，重复方向取最大权重，删除自环。</li>
@@ -104,7 +104,7 @@ AMG 预条件子</h1>
 <li>达到目标粗阶数、最大层数、空强图或无法收缩时停止。&lt;=64 阶时在 GPU 上执行 部分主元 LU，主元阈值为 <code>64*epsilon(double)*max(abs(A))</code>，缓存因子与交换表。 奇异/非有限因子或终止层大于 64 阶时，采用固定次数加权 Jacobi。</li>
 </ol>
 <p>默认配置：最大 20 层，粗阶数目标 64，两阶段各 8 轮匹配，启用两轮单点吸收， 前后各一次 Jacobi、权重 0.75，粗层 fallback 为 8 次 Jacobi，强度阈值 0.25。 <code>compactSortKeys_</code> 仅减少排序键位宽，不改变聚合算法。原生 setup 使用 double/int； float 与 64 位索引在 GPU 边界转换，迭代计算保持原类型，原生图仍受 int32 容量限制。</p>
-<p><code>AmgOptions::cycle_</code> 在以下三种调度中选择；实现位于独立的 <code>&lt;<a class="el" href="Cycle_8cuh.html" title="定义不依赖矩阵、平滑器和 GPU 执行方式的 V/W/F 循环调度。">Multigrid/Cycle.cuh</a>&gt;</code>， 通过受约束的运算适配器组合每层操作，不依赖 Amg、矩阵类型或 CUDA：</p>
+<p><code>AmgOptions::cycle_</code> 使用公共枚举 <code>AmgCycle</code> 在以下三种调度中选择；调度实现封装于 <code><a class="el" href="Amg_8cu.html" title="实现 AMG 专属的聚合、传输、粗层 LU、循环与层次状态。">src/Solver/Preconditioner/Amg.cu</a></code>，通过受约束的运算适配器组合每层操作：</p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">循环   </th><th class="markdownTableHeadNone">递归与初值语义    </th></tr>
@@ -116,47 +116,47 @@ AMG 预条件子</h1>
 <td class="markdownTableBodyNone">F   </td><td class="markdownTableBodyNone">限制原右端，递归 F 得到粗初值，延拓覆盖本层解，再从此初值执行一次 V   </td></tr>
 </table>
 <p>F 使用参考代码的嵌套迭代定义，不能用两个 V 代替。W 中第二次递归若清零则丢失 第一次校正。最粗层若用 LU 则覆盖解；若用 Jacobi 则继续已有初值。apply 每次从零 开始，固定次数维持线性，不自动判断收敛。前后平滑次数可以独立为零。</p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions&lt;double&gt;</a> amgOptions;</div>
-<div class="line">amgOptions.<a class="code hl_variable" href="structthermofem_1_1AmgOptions.html#a1119a349302fa34e208c574c399a813f">cycle_</a> = <a class="code hl_enumvalue" href="namespacethermofem_1_1multigrid.html#aef40ddff5887860506eb59d40a754ff9a800618943025315f869e4e1f09471012">thermofem::multigrid::Cycle::F</a>;</div>
-<div class="line">amgOptions.<a class="code hl_variable" href="structthermofem_1_1AmgOptions.html#a3753123b9ccedea75a131812a1e1ce1f">preSweeps_</a> = 1;</div>
-<div class="line">amgOptions.<a class="code hl_variable" href="structthermofem_1_1AmgOptions.html#a7dae44a07959274a002aac848778df2a">postSweeps_</a> = 1;</div>
-<div class="line"><span class="keyword">auto</span> preconditioner = std::make_unique&lt;thermofem::Amg&lt;double&gt;&gt;(amgOptions);</div>
-<div class="line"><a class="code hl_class" href="classthermofem_1_1BiCgStab.html">thermofem::BiCgStab&lt;double&gt;</a> solver({}, std::move(preconditioner));</div>
-<div class="ttc" id="aclassthermofem_1_1BiCgStab_html"><div class="ttname"><a href="classthermofem_1_1BiCgStab.html">thermofem::BiCgStab</a></div><div class="ttdoc">实现右预条件 BiCGStab，默认组合 AMG，可注入任意 Preconditioner。</div><div class="ttdef"><b>Definition</b> BiCgStab.cuh:44</div></div>
-<div class="ttc" id="anamespacethermofem_1_1multigrid_html_aef40ddff5887860506eb59d40a754ff9a800618943025315f869e4e1f09471012"><div class="ttname"><a href="namespacethermofem_1_1multigrid.html#aef40ddff5887860506eb59d40a754ff9a800618943025315f869e4e1f09471012">thermofem::multigrid::Cycle::F</a></div><div class="ttdeci">@ F</div></div>
-<div class="ttc" id="astructthermofem_1_1AmgOptions_html"><div class="ttname"><a href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a></div><div class="ttdoc">配置 YHAMG-GPU 原生聚合层次和循环。</div><div class="ttdef"><b>Definition</b> Amg.cuh:14</div></div>
-<div class="ttc" id="astructthermofem_1_1AmgOptions_html_a1119a349302fa34e208c574c399a813f"><div class="ttname"><a href="structthermofem_1_1AmgOptions.html#a1119a349302fa34e208c574c399a813f">thermofem::AmgOptions::cycle_</a></div><div class="ttdeci">multigrid::Cycle cycle_</div><div class="ttdoc">循环类型。</div><div class="ttdef"><b>Definition</b> Amg.cuh:24</div></div>
-<div class="ttc" id="astructthermofem_1_1AmgOptions_html_a3753123b9ccedea75a131812a1e1ce1f"><div class="ttname"><a href="structthermofem_1_1AmgOptions.html#a3753123b9ccedea75a131812a1e1ce1f">thermofem::AmgOptions::preSweeps_</a></div><div class="ttdeci">int preSweeps_</div><div class="ttdef"><b>Definition</b> Amg.cuh:18</div></div>
-<div class="ttc" id="astructthermofem_1_1AmgOptions_html_a7dae44a07959274a002aac848778df2a"><div class="ttname"><a href="structthermofem_1_1AmgOptions.html#a7dae44a07959274a002aac848778df2a">thermofem::AmgOptions::postSweeps_</a></div><div class="ttdeci">int postSweeps_</div><div class="ttdoc">前后平滑次数，可为零。</div><div class="ttdef"><b>Definition</b> Amg.cuh:18</div></div>
+<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1AmgOptions.html">emberfield::AmgOptions&lt;double&gt;</a> amgOptions;</div>
+<div class="line">amgOptions.<a class="code hl_variable" href="structemberfield_1_1AmgOptions.html#ab307fcdc74a2b7d23923f50bf95fc5aa">cycle_</a> = <a class="code hl_enumvalue" href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca800618943025315f869e4e1f09471012">emberfield::AmgCycle::F</a>;</div>
+<div class="line">amgOptions.<a class="code hl_variable" href="structemberfield_1_1AmgOptions.html#a477b1153c9d91cb9dc1eb4be122a6bbf">preSweeps_</a> = 1;</div>
+<div class="line">amgOptions.<a class="code hl_variable" href="structemberfield_1_1AmgOptions.html#a12eca0b3fb3d861f9d49534b3f807f53">postSweeps_</a> = 1;</div>
+<div class="line"><span class="keyword">auto</span> preconditioner = std::make_unique&lt;emberfield::Amg&lt;double&gt;&gt;(amgOptions);</div>
+<div class="line"><a class="code hl_class" href="classemberfield_1_1BiCgStab.html">emberfield::BiCgStab&lt;double&gt;</a> solver({}, std::move(preconditioner));</div>
+<div class="ttc" id="aclassemberfield_1_1BiCgStab_html"><div class="ttname"><a href="classemberfield_1_1BiCgStab.html">emberfield::BiCgStab</a></div><div class="ttdoc">实现右预条件 BiCGStab，默认组合 AMG，可注入任意 Preconditioner。</div><div class="ttdef"><b>Definition</b> BiCgStab.cuh:47</div></div>
+<div class="ttc" id="anamespaceemberfield_html_ac7bd480fd7b9c2c03e05dc144fc8059ca800618943025315f869e4e1f09471012"><div class="ttname"><a href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca800618943025315f869e4e1f09471012">emberfield::AmgCycle::F</a></div><div class="ttdeci">@ F</div></div>
+<div class="ttc" id="astructemberfield_1_1AmgOptions_html"><div class="ttname"><a href="structemberfield_1_1AmgOptions.html">emberfield::AmgOptions</a></div><div class="ttdoc">配置 YHAMG-GPU 原生聚合层次和循环。</div><div class="ttdef"><b>Definition</b> Amg.cuh:18</div></div>
+<div class="ttc" id="astructemberfield_1_1AmgOptions_html_a12eca0b3fb3d861f9d49534b3f807f53"><div class="ttname"><a href="structemberfield_1_1AmgOptions.html#a12eca0b3fb3d861f9d49534b3f807f53">emberfield::AmgOptions::postSweeps_</a></div><div class="ttdeci">int postSweeps_</div><div class="ttdoc">前后平滑次数，可为零。</div><div class="ttdef"><b>Definition</b> Amg.cuh:22</div></div>
+<div class="ttc" id="astructemberfield_1_1AmgOptions_html_a477b1153c9d91cb9dc1eb4be122a6bbf"><div class="ttname"><a href="structemberfield_1_1AmgOptions.html#a477b1153c9d91cb9dc1eb4be122a6bbf">emberfield::AmgOptions::preSweeps_</a></div><div class="ttdeci">int preSweeps_</div><div class="ttdef"><b>Definition</b> Amg.cuh:22</div></div>
+<div class="ttc" id="astructemberfield_1_1AmgOptions_html_ab307fcdc74a2b7d23923f50bf95fc5aa"><div class="ttname"><a href="structemberfield_1_1AmgOptions.html#ab307fcdc74a2b7d23923f50bf95fc5aa">emberfield::AmgOptions::cycle_</a></div><div class="ttdeci">AmgCycle cycle_</div><div class="ttdoc">循环类型。</div><div class="ttdef"><b>Definition</b> Amg.cuh:28</div></div>
 </div><!-- fragment --><p>工厂分别为每层前后平滑建立独立实例，避免共享可变缓存；注入工厂时扫描数由其 返回组件定义，配置为零时跳过对应阶段。粗层 fallback 使用独立 Jacobi。 <code>levelStatistics()</code>、<code>stopReason()</code>、<code>coarseSolver()</code> 与 <code>lastCycleVisits()</code> 用于诊断。 setup 以完整临时状态构建，失败保留旧状态。一般非对称、不定或各向异性矩阵不保证收敛。</p>
 <p>循环通过独立接口依次执行平滑、残差、限制和延拓，各运算同步返回。 矩阵上下文的规范化和逆对角提取包含主机往返，使用时应将 setup 成本与 apply 成本分别考虑。</p>
 <h1><a class="anchor" id="autotoc_md55"></a>
 BiCGStab 求解器</h1>
-<p><code>&lt;<a class="el" href="BiCgStab_8cuh.html" title="通过独立线性代数及预条件接口实现右预条件 BiCGStab。">Solver/BiCgStab.cuh</a>&gt;</code> 的 <code>BiCgStab&lt;T,I&gt;</code> 实现右预条件 BiCGStab，默认使用 AMG。 可通过构造函数传入任意 <code>std::unique_ptr&lt;Preconditioner&lt;T,I&gt;&gt;</code>； <code>&lt;<a class="el" href="Identity_8cuh.html" title="提供无预条件变换的独立预条件子，便于组件替换与算法验证。">Preconditioner/Identity.cuh</a>&gt;</code> 提供恒等预条件子，适用于无预条件基线验证。 本项目不使用 cuSOLVER。</p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structthermofem_1_1BiCgStabOptions.html">thermofem::BiCgStabOptions&lt;double&gt;</a> options;</div>
-<div class="line">options.<a class="code hl_variable" href="structthermofem_1_1BiCgStabOptions.html#a84e517545a5dd93d988c915506a58c7d">relativeTolerance_</a> = 1e-10;</div>
-<div class="line"><a class="code hl_class" href="classthermofem_1_1BiCgStab.html">thermofem::BiCgStab&lt;double&gt;</a> solver(options);</div>
+<p><code>&lt;<a class="el" href="BiCgStab_8cuh.html" title="通过独立线性代数及预条件接口实现右预条件 BiCGStab。">Solver/Iterative/BiCgStab.cuh</a>&gt;</code> 的 <code>BiCgStab&lt;T,I&gt;</code> 实现右预条件 BiCGStab，默认使用 AMG。 可通过构造函数传入任意 <code>std::unique_ptr&lt;Preconditioner&lt;T,I&gt;&gt;</code>； <code>&lt;<a class="el" href="Identity_8cuh.html" title="提供无预条件变换的独立预条件子，便于组件替换与算法验证。">Solver/Preconditioner/Identity.cuh</a>&gt;</code> 提供恒等预条件子，适用于无预条件基线验证。 本项目不使用 cuSOLVER。</p>
+<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1BiCgStabOptions.html">emberfield::BiCgStabOptions&lt;double&gt;</a> options;</div>
+<div class="line">options.<a class="code hl_variable" href="structemberfield_1_1BiCgStabOptions.html#a095cfc6adfc60a27e702a7ce0dda87ce">relativeTolerance_</a> = 1e-10;</div>
+<div class="line"><a class="code hl_class" href="classemberfield_1_1BiCgStab.html">emberfield::BiCgStab&lt;double&gt;</a> solver(options);</div>
 <div class="line">solver.setup(matrix);</div>
 <div class="line"><span class="keyword">auto</span> report = solver.apply(rhs, x);</div>
-<div class="ttc" id="astructthermofem_1_1BiCgStabOptions_html"><div class="ttname"><a href="structthermofem_1_1BiCgStabOptions.html">thermofem::BiCgStabOptions</a></div><div class="ttdoc">配置求解容差、迭代上限及真实残差刷新周期。</div><div class="ttdef"><b>Definition</b> BiCgStab.cuh:12</div></div>
-<div class="ttc" id="astructthermofem_1_1BiCgStabOptions_html_a84e517545a5dd93d988c915506a58c7d"><div class="ttname"><a href="structthermofem_1_1BiCgStabOptions.html#a84e517545a5dd93d988c915506a58c7d">thermofem::BiCgStabOptions::relativeTolerance_</a></div><div class="ttdeci">T relativeTolerance_</div><div class="ttdoc">相对右端项二范数的容差。</div><div class="ttdef"><b>Definition</b> BiCgStab.cuh:14</div></div>
+<div class="ttc" id="astructemberfield_1_1BiCgStabOptions_html"><div class="ttname"><a href="structemberfield_1_1BiCgStabOptions.html">emberfield::BiCgStabOptions</a></div><div class="ttdoc">配置求解容差、迭代上限及真实残差刷新周期。</div><div class="ttdef"><b>Definition</b> BiCgStab.cuh:15</div></div>
+<div class="ttc" id="astructemberfield_1_1BiCgStabOptions_html_a095cfc6adfc60a27e702a7ce0dda87ce"><div class="ttname"><a href="structemberfield_1_1BiCgStabOptions.html#a095cfc6adfc60a27e702a7ce0dda87ce">emberfield::BiCgStabOptions::relativeTolerance_</a></div><div class="ttdeci">T relativeTolerance_</div><div class="ttdoc">相对右端项二范数的容差。</div><div class="ttdef"><b>Definition</b> BiCgStab.cuh:17</div></div>
 </div><!-- fragment --><p>停止条件为 <code>||b-A*x||2 &lt;= max(atol, rtol*||b||2)</code>。默认 float 相对容差 1e-5， double 为 1e-8；较大或病态问题需根据精度和条件数选择可达到的容差。 零右端项时可配置绝对容差；初值已满足条件时报告零次迭代。 所有正常返回路径都重新计算真实残差，防止只凭递推残差误报收敛。 默认每 50 次迭代刷新真实残差并重启递推，候选收敛时也会校验并按需重启。</p>
 <p><code>SolveResult</code> 提供 <code>status_</code>、<code>iterations_</code>、<code>residualNorm_</code>、<code>relativeResidual_</code>。 状态分别为 <code>Converged</code>、<code>MaxIterations</code>、<code>Breakdown</code>、<code>NonFinite</code>。 非收敛状态仍返回当前近似解；无 setup、非法尺寸及库调用错误通过异常报告。 零分母或零正交乘积触发 breakdown；非有限标量触发 NonFinite。 零右端项的 relativeResidual 等于绝对残差。</p>
-<p>BiCGStab 的 setup 失败会清空就绪状态，因为注入预条件子的内部异常保证可能不同； 重新成功 setup 后可以继续使用。Jacobi、AMG 的 setup 失败仍保留旧状态。 完整二维 Poisson 示例见 <code><a class="el" href="example-4_8cu.html" title="使用 Jacobi、AMG、BiCGStab 求解二维 Poisson 五点离散系统。">example/example-4.cu</a></code>。</p>
+<p>BiCGStab 的 setup 失败会清空就绪状态，因为注入预条件子的内部异常保证可能不同； 重新成功 setup 后可以继续使用。Jacobi、AMG 的 setup 失败仍保留旧状态。 完整二维 Poisson 示例见 <code><a class="el" href="poisson-amg_8cu.html" title="使用 Jacobi、AMG、BiCGStab 求解二维 Poisson 五点离散系统。">example/Solver/poisson-amg.cu</a></code>。</p>
 <h1><a class="anchor" id="autotoc_md56"></a>
 CG 求解器</h1>
-<p><code>&lt;<a class="el" href="Cg_8cuh.html" title="通过独立线性代数及预条件接口实现预条件共轭梯度法。">Solver/Cg.cuh</a>&gt;</code> 提供 <code>Cg&lt;T,I&gt;</code> 和 <code>CgOptions&lt;T&gt;</code>。默认组合恒等预条件子， 对应普通 CG；也可注入 <code>std::unique_ptr&lt;Preconditioner&lt;T,I&gt;&gt;</code> 实现 PCG。 矩阵必须对称正定，预条件动作必须固定、线性且对称正定。 恒等预条件子满足 CG 的数学要求；使用 AMG 时还必须满足下述组合条件。</p>
-<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Cg_8cuh.html">Solver/Cg.cuh</a>&gt;</span></div>
+<p><code>&lt;<a class="el" href="Cg_8cuh.html" title="通过独立线性代数及预条件接口实现预条件共轭梯度法。">Solver/Iterative/Cg.cuh</a>&gt;</code> 提供 <code>Cg&lt;T,I&gt;</code> 和 <code>CgOptions&lt;T&gt;</code>。默认组合恒等预条件子， 对应普通 CG；也可注入 <code>std::unique_ptr&lt;Preconditioner&lt;T,I&gt;&gt;</code> 实现 PCG。 矩阵必须对称正定，预条件动作必须固定、线性且对称正定。 恒等预条件子满足 CG 的数学要求；使用 AMG 时还必须满足下述组合条件。</p>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Cg_8cuh.html">Solver/Iterative/Cg.cuh</a>&gt;</span></div>
 <div class="line"> </div>
-<div class="line"><a class="code hl_struct" href="structthermofem_1_1CgOptions.html">thermofem::CgOptions&lt;double&gt;</a> options;</div>
-<div class="line">options.<a class="code hl_variable" href="structthermofem_1_1CgOptions.html#afc121d16e65dec369767864217f95b22">relativeTolerance_</a> = 1e-10;</div>
-<div class="line"><a class="code hl_class" href="classthermofem_1_1Cg.html">thermofem::Cg&lt;double&gt;</a> solver(options);</div>
+<div class="line"><a class="code hl_struct" href="structemberfield_1_1CgOptions.html">emberfield::CgOptions&lt;double&gt;</a> options;</div>
+<div class="line">options.<a class="code hl_variable" href="structemberfield_1_1CgOptions.html#ac2b63057cced680cceb485707a7edd93">relativeTolerance_</a> = 1e-10;</div>
+<div class="line"><a class="code hl_class" href="classemberfield_1_1Cg.html">emberfield::Cg&lt;double&gt;</a> solver(options);</div>
 <div class="line">solver.setup(matrix);</div>
 <div class="line"><span class="keyword">auto</span> report = solver.apply(rhs, x);</div>
 <div class="ttc" id="aCg_8cuh_html"><div class="ttname"><a href="Cg_8cuh.html">Cg.cuh</a></div><div class="ttdoc">通过独立线性代数及预条件接口实现预条件共轭梯度法。</div></div>
-<div class="ttc" id="aclassthermofem_1_1Cg_html"><div class="ttname"><a href="classthermofem_1_1Cg.html">thermofem::Cg</a></div><div class="ttdoc">组合固定预条件动作的 CG 求解器，默认使用恒等预条件子。</div><div class="ttdef"><b>Definition</b> Cg.cuh:38</div></div>
-<div class="ttc" id="astructthermofem_1_1CgOptions_html"><div class="ttname"><a href="structthermofem_1_1CgOptions.html">thermofem::CgOptions</a></div><div class="ttdoc">配置 CG 容差、迭代上限和真实残差刷新周期。</div><div class="ttdef"><b>Definition</b> Cg.cuh:11</div></div>
-<div class="ttc" id="astructthermofem_1_1CgOptions_html_afc121d16e65dec369767864217f95b22"><div class="ttname"><a href="structthermofem_1_1CgOptions.html#afc121d16e65dec369767864217f95b22">thermofem::CgOptions::relativeTolerance_</a></div><div class="ttdeci">T relativeTolerance_</div><div class="ttdoc">相对右端项范数的容差。</div><div class="ttdef"><b>Definition</b> Cg.cuh:13</div></div>
+<div class="ttc" id="aclassemberfield_1_1Cg_html"><div class="ttname"><a href="classemberfield_1_1Cg.html">emberfield::Cg</a></div><div class="ttdoc">组合固定预条件动作的 CG 求解器，默认使用恒等预条件子。</div><div class="ttdef"><b>Definition</b> Cg.cuh:40</div></div>
+<div class="ttc" id="astructemberfield_1_1CgOptions_html"><div class="ttname"><a href="structemberfield_1_1CgOptions.html">emberfield::CgOptions</a></div><div class="ttdoc">配置 CG 容差、迭代上限和真实残差刷新周期。</div><div class="ttdef"><b>Definition</b> Cg.cuh:13</div></div>
+<div class="ttc" id="astructemberfield_1_1CgOptions_html_ac2b63057cced680cceb485707a7edd93"><div class="ttname"><a href="structemberfield_1_1CgOptions.html#ac2b63057cced680cceb485707a7edd93">emberfield::CgOptions::relativeTolerance_</a></div><div class="ttdeci">T relativeTolerance_</div><div class="ttdoc">相对右端项范数的容差。</div><div class="ttdef"><b>Definition</b> Cg.cuh:15</div></div>
 </div><!-- fragment --><p>默认最多迭代 1000 次，float 相对容差为 1e-5，double 为 1e-8，绝对容差为零。 收敛判据、报告、别名处理及输出内存策略与 BiCGStab 一致；setup 失败使求解器失效。 每次返回均重算真实残差，初值收敛时报告零次迭代，迭代上限为零时仅检查初值。 零右端项通常需要合理的绝对容差，其 relativeResidual 等于绝对残差。</p>
 <p>默认每 50 次迭代以及递推残差达到阈值时重新计算真实残差；未收敛则重启搜索方向。 过于频繁的刷新会削弱共轭方向的收益，应结合精度和问题条件数选择周期。 非正的 <code>r^T*z</code> 或 <code>p^T*A*p</code> 报告 Breakdown，非有限标量报告 NonFinite。 这些检查不等价于对称性或正定性认证：setup 不进行全矩阵认证，调用方必须保证数学条件。 所有向量和稀疏运算复用独立的 IterationContext，不使用 cuSOLVER。</p>
 <h2><a class="anchor" id="autotoc_md57"></a>
@@ -174,16 +174,16 @@ AMG 作为 PCG 预条件子的前提</h2>
 <p>上述条件按精确算术给出；浮点归并、类型转换和 LU 求解存在舍入误差， 还需根据精度与条件数选择合理的求解容差，保证各层数值有效。 当前 F-cycle 使用嵌套初值后作 V 修正，一般不保证近似逆动作对称， 不应直接按上述 V/W 条件用于标准 PCG。</p>
 <p>满足条件时，通过现有注入接口组合，无需单独的 PCG 类：</p>
 <div class="fragment"><div class="line"><span class="comment">// amgOptions 需满足各层权重、对称平滑和粗层求解条件。</span></div>
-<div class="line">amgOptions.<a class="code hl_variable" href="structthermofem_1_1AmgOptions.html#a1119a349302fa34e208c574c399a813f">cycle_</a> = <a class="code hl_enumvalue" href="namespacethermofem_1_1multigrid.html#aef40ddff5887860506eb59d40a754ff9a5206560a306a2e085a437fd258eb57ce">thermofem::multigrid::Cycle::V</a>;</div>
-<div class="line">amgOptions.<a class="code hl_variable" href="structthermofem_1_1AmgOptions.html#a3753123b9ccedea75a131812a1e1ce1f">preSweeps_</a> = amgOptions.<a class="code hl_variable" href="structthermofem_1_1AmgOptions.html#a7dae44a07959274a002aac848778df2a">postSweeps_</a> = 1;</div>
-<div class="line"><span class="keyword">auto</span> amg = std::make_unique&lt;thermofem::Amg&lt;double&gt;&gt;(amgOptions);</div>
-<div class="line"><a class="code hl_class" href="classthermofem_1_1Cg.html">thermofem::Cg&lt;double&gt;</a> solver(cgOptions, std::move(amg));</div>
+<div class="line">amgOptions.<a class="code hl_variable" href="structemberfield_1_1AmgOptions.html#ab307fcdc74a2b7d23923f50bf95fc5aa">cycle_</a> = <a class="code hl_enumvalue" href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca5206560a306a2e085a437fd258eb57ce">emberfield::AmgCycle::V</a>;</div>
+<div class="line">amgOptions.<a class="code hl_variable" href="structemberfield_1_1AmgOptions.html#a477b1153c9d91cb9dc1eb4be122a6bbf">preSweeps_</a> = amgOptions.<a class="code hl_variable" href="structemberfield_1_1AmgOptions.html#a12eca0b3fb3d861f9d49534b3f807f53">postSweeps_</a> = 1;</div>
+<div class="line"><span class="keyword">auto</span> amg = std::make_unique&lt;emberfield::Amg&lt;double&gt;&gt;(amgOptions);</div>
+<div class="line"><a class="code hl_class" href="classemberfield_1_1Cg.html">emberfield::Cg&lt;double&gt;</a> solver(cgOptions, std::move(amg));</div>
 <div class="line">solver.setup(matrix);</div>
 <div class="line"><span class="keyword">auto</span> report = solver.apply(rhs, x);</div>
-<div class="ttc" id="anamespacethermofem_1_1multigrid_html_aef40ddff5887860506eb59d40a754ff9a5206560a306a2e085a437fd258eb57ce"><div class="ttname"><a href="namespacethermofem_1_1multigrid.html#aef40ddff5887860506eb59d40a754ff9a5206560a306a2e085a437fd258eb57ce">thermofem::multigrid::Cycle::V</a></div><div class="ttdeci">@ V</div></div>
+<div class="ttc" id="anamespaceemberfield_html_ac7bd480fd7b9c2c03e05dc144fc8059ca5206560a306a2e085a437fd258eb57ce"><div class="ttname"><a href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca5206560a306a2e085a437fd258eb57ce">emberfield::AmgCycle::V</a></div><div class="ttdeci">@ V</div></div>
 </div><!-- fragment --><p>一次求解收敛或少量方向上的正二次型不能证明预条件动作对称正定。 无法保证这些前提时，可使用恒等预条件 CG，或在满足其自身条件时选用 BiCGStab。</p>
 <h1><a class="anchor" id="autotoc_md58"></a>
-独立运算接口</h1>
+运算与封装</h1>
 <p>求解组件通过独立运算组合算法：</p>
 <ul>
 <li><code>linalg::inverseDiagonal</code>：CSR 逆对角线提取与校验。</li>
@@ -194,7 +194,7 @@ AMG 作为 PCG 预条件子的前提</h2>
 <li><code>multigrid::executeCycle</code>：受约束且不依赖 GPU 的 V/W/F 调度。</li>
 <li><code>linalg::CoarseLu</code>：仍可独立使用的 CPU 主元 LU，不用于 AMG 的粗层路径。</li>
 </ul>
-<p>这些运算接口可在平滑器、预条件子和求解器之外独立调用。 </p>
+<p><code>linalg</code> 运算可在求解组件之外独立调用，位于 <code>Numerics/LinearAlgebra/</code>。 <code>multigrid</code> 运算与传输表为 AMG 编译单元内部组件，通过匿名命名空间限制链接可见性， 不属于安装接口。内部测试在独立测试程序中编译 AMG 实现，与主机基准逐阶段对照。 公共 AMG 头文件不包含这些实现或循环调度定义；层次状态使用不透明类型和独占所有权。 构造、析构和移动操作在源文件中定义，提供 float/double 与 32/64 位索引的四种实例。 </p>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
 <!-- start footer part -->

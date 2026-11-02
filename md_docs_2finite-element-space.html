@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: 有限元空间与自由度</title>
+<title>EmberField: 有限元空间与自由度</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -91,9 +91,9 @@ $(function() {
 <p>几何阶次与温度阶次分别管理。当前两者均要求为一阶；不代表这两个概念相同。基函数求值返回参考梯度，不包含Jacobian、积分权重或物理坐标缩放。允许有限参考域外坐标进行显式外插，不裁剪。</p>
 <h1><a class="anchor" id="autotoc_md37"></a>
 独立使用</h1>
-<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Space_8cuh.html">FiniteElement/Space.cuh</a>&gt;</span></div>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Space_8cuh.html">FEM/Space/Space.cuh</a>&gt;</span></div>
 <div class="line"> </div>
-<div class="line"><span class="keyword">using namespace </span><a class="code hl_namespace" href="namespacethermofem.html">thermofem</a>;</div>
+<div class="line"><span class="keyword">using namespace </span><a class="code hl_namespace" href="namespaceemberfield.html">emberfield</a>;</div>
 <div class="line">std::vector&lt;mesh::CellRef&gt; active{{0, 0}, {0, 1}};</div>
 <div class="line">std::vector&lt;fem::ElementKey&gt; keys(active.size(), {mesh::CellFamily::Triangle});</div>
 <div class="line"><span class="keyword">auto</span> result = fem::buildFiniteElementSpace(mesh, active, keys);</div>
@@ -102,7 +102,7 @@ $(function() {
 <div class="line">    <span class="keyword">auto</span> side = fem::facetDofs(*result.space_, {{0, 0}, 2});</div>
 <div class="line">}</div>
 <div class="ttc" id="aSpace_8cuh_html"><div class="ttname"><a href="Space_8cuh.html">Space.cuh</a></div><div class="ttdoc">定义只读连续P1有限元空间、限长诊断和独立编号接口。</div></div>
-<div class="ttc" id="anamespacethermofem_html"><div class="ttname"><a href="namespacethermofem.html">thermofem</a></div><div class="ttdoc">提供解耦的平滑、预条件与迭代求解组件。</div><div class="ttdef"><b>Definition</b> Operations.cuh:8</div></div>
+<div class="ttc" id="anamespaceemberfield_html"><div class="ttname"><a href="namespaceemberfield.html">emberfield</a></div><div class="ttdoc">提供热传导有限元求解器的公共接口及其基础数据类型。</div><div class="ttdef"><b>Definition</b> FacetTopology.cuh:8</div></div>
 </div><!-- fragment --><p><code>mesh</code>应为共享只读网格所有权。调用者必须保证网格共形、无悬挂节点；构建器不会从坐标证明全域共形、无重叠或Jacobian有效。不得通过其他可变别名修改、移动或替换底层网格。空间独立拥有映射和有限元键，发布后可并发只读查询。</p>
 <h1><a class="anchor" id="autotoc_md38"></a>
 编号与边界</h1>
@@ -111,10 +111,10 @@ $(function() {
 <p>保留所有活动DOF，包括未来Dirichlet节点；不执行消元、初温分配、共享条件冲突检查或纯Neumann可解性判定。周期、分区与ghost元数据在通用入口中产生未施加关系的警告，不建立周期或分布式编号。算例适配器更严格：包含周期信息的网格在尚未定义周期物理策略时被拒绝。</p>
 <h1><a class="anchor" id="autotoc_md39"></a>
 从算例准备空间</h1>
-<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="TemperatureSpace_8cuh.html">Case/TemperatureSpace.cuh</a>&gt;</span></div>
-<div class="line"><span class="keyword">auto</span> space = <a class="code hl_function" href="namespacethermofem_1_1problem.html#aaf3b782907138d7af94675e19768e226">thermofem::problem::buildTemperatureSpace</a>(*binding.bound_);</div>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="TemperatureSpace_8cuh.html">Simulation/Case/TemperatureSpace.cuh</a>&gt;</span></div>
+<div class="line"><span class="keyword">auto</span> space = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#aab6c8632cc8eed9cc52d40ba87794962">emberfield::problem::buildTemperatureSpace</a>(*binding.bound_);</div>
 <div class="ttc" id="aTemperatureSpace_8cuh_html"><div class="ttname"><a href="TemperatureSpace_8cuh.html">TemperatureSpace.cuh</a></div><div class="ttdoc">将只读绑定算例适配为有限元温度空间，不施加物理条件或更改阶段报告。</div></div>
-<div class="ttc" id="anamespacethermofem_1_1problem_html_aaf3b782907138d7af94675e19768e226"><div class="ttname"><a href="namespacethermofem_1_1problem.html#aaf3b782907138d7af94675e19768e226">thermofem::problem::buildTemperatureSpace</a></div><div class="ttdeci">TemperatureSpaceResult buildTemperatureSpace(const BoundCase &amp;bound, fem::SpaceLimits limits={})</div><div class="ttdoc">将活动域与温度阶次转交独立空间构建器，不读取文件、不上传GPU。</div><div class="ttdef"><b>Definition</b> TemperatureSpace.cu:8</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_aab6c8632cc8eed9cc52d40ba87794962"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#aab6c8632cc8eed9cc52d40ba87794962">emberfield::problem::buildTemperatureSpace</a></div><div class="ttdeci">TemperatureSpaceResult buildTemperatureSpace(const BoundCase &amp;bound, fem::SpaceLimits limits={})</div><div class="ttdoc">将活动域与温度阶次转交独立空间构建器，不读取文件、不上传GPU。</div><div class="ttdef"><b>Definition</b> TemperatureSpace.cu:8</div></div>
 </div><!-- fragment --><p>绑定必须已经成功；本接口不要求整个算例已可执行，也不更改原始绑定报告。编号成功只表明空间建立，几何、积分、共享DOF上的物理条件、组装与结果输出仍待后续组件完成。</p>
 <div class="fragment"><div class="line">./build/example/space-inspect example/cases/steady.json</div>
 <div class="line">./build/example/space-inspect example/cases/transient.json</div>

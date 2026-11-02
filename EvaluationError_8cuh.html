@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: include/FiniteElement/EvaluationError.cuh File Reference</title>
+<title>EmberField: include/FEM/Element/EvaluationError.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_d2831c9b7de1df8dee703464571f7517.html">FiniteElement</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_7eb4ac807cc754d18b1586ab73c0097d.html">FEM</a></li><li class="navelem"><a class="el" href="dir_228c3c4d216e739040be4c4b0404d090.html">Element</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -92,58 +92,58 @@ $(function() {
 
 <p>定义几何与积分的稳定数值错误，不依赖物理算例。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="FacetTopology_8cuh_source.html">Mesh/FacetTopology.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="FacetTopology_8cuh_source.html">DataStructure/Mesh/FacetTopology.cuh</a>&gt;</code><br />
 <code>#include &lt;stdexcept&gt;</code><br />
 </div>
 <p><a href="EvaluationError_8cuh_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1fem_1_1EvaluationError.html">thermofem::fem::EvaluationError</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有数值失败信息，调用者不得用零贡献掩盖失败。  <a href="classthermofem_1_1fem_1_1EvaluationError.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html">emberfield::fem::EvaluationError</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有数值失败信息，调用者不得用零贡献掩盖失败。  <a href="classemberfield_1_1fem_1_1EvaluationError.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
-<tr class="memitem:namespacethermofem" id="r_namespacethermofem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html">thermofem</a></td></tr>
-<tr class="memdesc:namespacethermofem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供解耦的平滑、预条件与迭代求解组件。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1fem" id="r_namespacethermofem_1_1fem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1fem.html">thermofem::fem</a></td></tr>
-<tr class="memdesc:namespacethermofem_1_1fem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供参考有限元、形函数和不施加物理约束的自由度空间。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield_1_1fem" id="r_namespaceemberfield_1_1fem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1fem.html">emberfield::fem</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1fem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供参考有限元、形函数和不施加物理约束的自由度空间。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
-<tr class="memitem:a8c00e34a3c6d8c54cb19d7b474c88490" id="r_a8c00e34a3c6d8c54cb19d7b474c88490"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1fem.html#a8c00e34a3c6d8c54cb19d7b474c88490">thermofem::fem::EvaluationCode</a> { <br />
-&#160;&#160;<a class="el" href="namespacethermofem_1_1fem.html#a8c00e34a3c6d8c54cb19d7b474c88490a6bcff5f9b6824142446951f4bc7cfae7">thermofem::fem::CoordinateRange</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#a8c00e34a3c6d8c54cb19d7b474c88490a93abd926aae65408cf29d2a4374ec29c">thermofem::fem::NonplanarCell</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#a8c00e34a3c6d8c54cb19d7b474c88490a2c975a8aad57f63041bb146a5d004379">thermofem::fem::DegenerateCell</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#a8c00e34a3c6d8c54cb19d7b474c88490a7f430d0a326ed66423a07118d8b6cb36">thermofem::fem::IllConditionedCell</a>
+<tr class="memitem:a7c291f1fc07c0e6ca63a125da4681959" id="r_a7c291f1fc07c0e6ca63a125da4681959"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959">emberfield::fem::EvaluationCode</a> { <br />
+&#160;&#160;<a class="el" href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959a6bcff5f9b6824142446951f4bc7cfae7">emberfield::fem::CoordinateRange</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959a93abd926aae65408cf29d2a4374ec29c">emberfield::fem::NonplanarCell</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959a2c975a8aad57f63041bb146a5d004379">emberfield::fem::DegenerateCell</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959a7f430d0a326ed66423a07118d8b6cb36">emberfield::fem::IllConditionedCell</a>
 , <br />
-&#160;&#160;<a class="el" href="namespacethermofem_1_1fem.html#a8c00e34a3c6d8c54cb19d7b474c88490a3b3c41a40f180991e9dc9019027dc580">thermofem::fem::NonmanifoldTopology</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#a8c00e34a3c6d8c54cb19d7b474c88490acbc2ba22521886753d06e00ee4a3bdf9">thermofem::fem::OrientationUnresolved</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#a8c00e34a3c6d8c54cb19d7b474c88490ae20bfb029ff1844b1fe7a21bbb60730f">thermofem::fem::InconsistentNeighbors</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#a8c00e34a3c6d8c54cb19d7b474c88490afe9c4374fc86fdab43fb08a7ebfcb482">thermofem::fem::NonfiniteIntegration</a>
+&#160;&#160;<a class="el" href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959a3b3c41a40f180991e9dc9019027dc580">emberfield::fem::NonmanifoldTopology</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959acbc2ba22521886753d06e00ee4a3bdf9">emberfield::fem::OrientationUnresolved</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959ae20bfb029ff1844b1fe7a21bbb60730f">emberfield::fem::InconsistentNeighbors</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959afe9c4374fc86fdab43fb08a7ebfcb482">emberfield::fem::NonfiniteIntegration</a>
 , <br />
-&#160;&#160;<a class="el" href="namespacethermofem_1_1fem.html#a8c00e34a3c6d8c54cb19d7b474c88490aebdd0c0d89c149a04656996decb9929b">thermofem::fem::NumericalOverflow</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#a8c00e34a3c6d8c54cb19d7b474c88490a1d63296a6652a409957bab1064517db6">thermofem::fem::NumericalUnderflow</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#a8c00e34a3c6d8c54cb19d7b474c88490ae0acb996fe94fe7456d310710ac04885">thermofem::fem::PreparationLimit</a>
+&#160;&#160;<a class="el" href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959aebdd0c0d89c149a04656996decb9929b">emberfield::fem::NumericalOverflow</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959a1d63296a6652a409957bab1064517db6">emberfield::fem::NumericalUnderflow</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959ae0acb996fe94fe7456d310710ac04885">emberfield::fem::PreparationLimit</a>
 <br />
  }</td></tr>
-<tr class="memdesc:a8c00e34a3c6d8c54cb19d7b474c88490"><td class="mdescLeft">&#160;</td><td class="mdescRight">可解释的几何和数值失败种类。  <a href="namespacethermofem_1_1fem.html#a8c00e34a3c6d8c54cb19d7b474c88490">More...</a><br /></td></tr>
-<tr class="separator:a8c00e34a3c6d8c54cb19d7b474c88490"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af9ebc2a95bc795e227b78e4ed65b2f13" id="r_af9ebc2a95bc795e227b78e4ed65b2f13"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1fem.html#af9ebc2a95bc795e227b78e4ed65b2f13">thermofem::fem::EvaluationStage</a> { <a class="el" href="namespacethermofem_1_1fem.html#af9ebc2a95bc795e227b78e4ed65b2f13ad9c6333623e6357515fcbf17be806273">thermofem::fem::Geometry</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#af9ebc2a95bc795e227b78e4ed65b2f13a1115b855bb2a508bc2ca0609cc2d0f65">thermofem::fem::Integration</a>
-, <a class="el" href="namespacethermofem_1_1fem.html#af9ebc2a95bc795e227b78e4ed65b2f13a231afe47f3f37d3808096b36c28b4ded">thermofem::fem::Element</a>
+<tr class="memdesc:a7c291f1fc07c0e6ca63a125da4681959"><td class="mdescLeft">&#160;</td><td class="mdescRight">可解释的几何和数值失败种类。  <a href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959">More...</a><br /></td></tr>
+<tr class="separator:a7c291f1fc07c0e6ca63a125da4681959"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a19975863e12d33d0460926a1c5ccfc1d" id="r_a19975863e12d33d0460926a1c5ccfc1d"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1fem.html#a19975863e12d33d0460926a1c5ccfc1d">emberfield::fem::EvaluationStage</a> { <a class="el" href="namespaceemberfield_1_1fem.html#a19975863e12d33d0460926a1c5ccfc1dad9c6333623e6357515fcbf17be806273">emberfield::fem::Geometry</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a19975863e12d33d0460926a1c5ccfc1da1115b855bb2a508bc2ca0609cc2d0f65">emberfield::fem::Integration</a>
+, <a class="el" href="namespaceemberfield_1_1fem.html#a19975863e12d33d0460926a1c5ccfc1da231afe47f3f37d3808096b36c28b4ded">emberfield::fem::Element</a>
  }</td></tr>
-<tr class="memdesc:af9ebc2a95bc795e227b78e4ed65b2f13"><td class="mdescLeft">&#160;</td><td class="mdescRight">出错的独立计算阶段。  <a href="namespacethermofem_1_1fem.html#af9ebc2a95bc795e227b78e4ed65b2f13">More...</a><br /></td></tr>
-<tr class="separator:af9ebc2a95bc795e227b78e4ed65b2f13"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memdesc:a19975863e12d33d0460926a1c5ccfc1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">出错的独立计算阶段。  <a href="namespaceemberfield_1_1fem.html#a19975863e12d33d0460926a1c5ccfc1d">More...</a><br /></td></tr>
+<tr class="separator:a19975863e12d33d0460926a1c5ccfc1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:adb8846b5dbfe4594735069c73e005496" id="r_adb8846b5dbfe4594735069c73e005496"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1fem.html#adb8846b5dbfe4594735069c73e005496">thermofem::fem::evaluationCodeName</a> (<a class="el" href="namespacethermofem_1_1fem.html#a8c00e34a3c6d8c54cb19d7b474c88490">EvaluationCode</a> code) noexcept</td></tr>
-<tr class="memdesc:adb8846b5dbfe4594735069c73e005496"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取稳定错误码。  <br /></td></tr>
-<tr class="separator:adb8846b5dbfe4594735069c73e005496"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3399263c8f238a97003b804df69655a3" id="r_a3399263c8f238a97003b804df69655a3"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1fem.html#a3399263c8f238a97003b804df69655a3">emberfield::fem::evaluationCodeName</a> (<a class="el" href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959">EvaluationCode</a> code) noexcept</td></tr>
+<tr class="memdesc:a3399263c8f238a97003b804df69655a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取稳定错误码。  <br /></td></tr>
+<tr class="separator:a3399263c8f238a97003b804df69655a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>定义几何与积分的稳定数值错误，不依赖物理算例。 </p>

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['zero_0',['zero',['../namespacethermofem_1_1linalg_1_1detail.html#a06ecc12b05f93509c147e7c681fa328c',1,'thermofem::linalg::detail']]]
+  ['zero_0',['zero',['../namespaceemberfield_1_1linalg_1_1detail.html#a89a7cc7dff6ce399cb11fe6201cb53f8',1,'emberfield::linalg::detail']]]
 ];

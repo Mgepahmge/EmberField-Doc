@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['geometry_0',['geometry',['../namespacethermofem_1_1problem.html#a6a2fb6bfec8ab3f13b4ffc56efaa1610ad9c6333623e6357515fcbf17be806273',1,'thermofem::problem::Geometry'],['../namespacethermofem_1_1problem.html#ab33edca96ee0daf5d6feef8ce8d3c2fcad9c6333623e6357515fcbf17be806273',1,'thermofem::problem::Geometry'],['../namespacethermofem_1_1fem.html#af9ebc2a95bc795e227b78e4ed65b2f13ad9c6333623e6357515fcbf17be806273',1,'thermofem::fem::Geometry']]],
-  ['global_1',['Global',['../namespacethermofem.html#a9973cbad0d7a10d5629d8c9e0c69782ba4cc6684df7b4a92b1dec6fce3264fac8',1,'thermofem']]]
+  ['geometry_0',['geometry',['../namespaceemberfield_1_1fem.html#a19975863e12d33d0460926a1c5ccfc1dad9c6333623e6357515fcbf17be806273',1,'emberfield::fem::Geometry'],['../namespaceemberfield_1_1problem.html#a82cdfeb65789a8d28692040370eecf3ead9c6333623e6357515fcbf17be806273',1,'emberfield::problem::Geometry'],['../namespaceemberfield_1_1problem.html#a3670ecdabd436f1726bb84dbb41c34d2ad9c6333623e6357515fcbf17be806273',1,'emberfield::problem::Geometry']]],
+  ['global_1',['Global',['../namespaceemberfield.html#a285ad61bfda9b0767f730d0cb98b75cea4cc6684df7b4a92b1dec6fce3264fac8',1,'emberfield']]]
 ];

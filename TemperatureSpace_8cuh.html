@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: include/Case/TemperatureSpace.cuh File Reference</title>
+<title>EmberField: include/Simulation/Case/TemperatureSpace.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_fad0a84b39941e5b0846302f41384ef5.html">Case</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_70fe44939dae87975fdf547a6dba5505.html">Simulation</a></li><li class="navelem"><a class="el" href="dir_567d380d5cd7e09c4eec432c9fa202f3.html">Case</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -91,31 +91,31 @@ $(function() {
 
 <p>将只读绑定算例适配为有限元温度空间，不施加物理条件或更改阶段报告。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Binding_8cuh_source.html">Case/Binding.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="Space_8cuh_source.html">FiniteElement/Space.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Space_8cuh_source.html">FEM/Space/Space.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="Binding_8cuh_source.html">Simulation/Case/Binding.cuh</a>&gt;</code><br />
 </div>
 <p><a href="TemperatureSpace_8cuh_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1problem_1_1TemperatureSpaceResult.html">thermofem::problem::TemperatureSpaceResult</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">温度空间准备结果；成功仅证明编号完成，不代表算例可执行。  <a href="structthermofem_1_1problem_1_1TemperatureSpaceResult.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1TemperatureSpaceResult.html">emberfield::problem::TemperatureSpaceResult</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">温度空间准备结果；成功仅证明编号完成，不代表算例可执行。  <a href="structemberfield_1_1problem_1_1TemperatureSpaceResult.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
-<tr class="memitem:namespacethermofem" id="r_namespacethermofem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html">thermofem</a></td></tr>
-<tr class="memdesc:namespacethermofem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供解耦的平滑、预条件与迭代求解组件。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1problem" id="r_namespacethermofem_1_1problem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem.html">thermofem::problem</a></td></tr>
-<tr class="memdesc:namespacethermofem_1_1problem"><td class="mdescLeft">&#160;</td><td class="mdescRight">物理算例的组装适配，不承担通用稀疏运算。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield_1_1problem" id="r_namespaceemberfield_1_1problem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html">emberfield::problem</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1problem"><td class="mdescLeft">&#160;</td><td class="mdescRight">物理算例的组装适配，不承担通用稀疏运算。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:aaf3b782907138d7af94675e19768e226" id="r_aaf3b782907138d7af94675e19768e226"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1problem_1_1TemperatureSpaceResult.html">TemperatureSpaceResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem.html#aaf3b782907138d7af94675e19768e226">thermofem::problem::buildTemperatureSpace</a> (const <a class="el" href="classthermofem_1_1problem_1_1BoundCase.html">BoundCase</a> &amp;bound, <a class="el" href="structthermofem_1_1fem_1_1SpaceLimits.html">fem::SpaceLimits</a> limits={})</td></tr>
-<tr class="memdesc:aaf3b782907138d7af94675e19768e226"><td class="mdescLeft">&#160;</td><td class="mdescRight">将活动域与温度阶次转交独立空间构建器，不读取文件、不上传GPU。  <br /></td></tr>
-<tr class="separator:aaf3b782907138d7af94675e19768e226"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aab6c8632cc8eed9cc52d40ba87794962" id="r_aab6c8632cc8eed9cc52d40ba87794962"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1TemperatureSpaceResult.html">TemperatureSpaceResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#aab6c8632cc8eed9cc52d40ba87794962">emberfield::problem::buildTemperatureSpace</a> (const <a class="el" href="classemberfield_1_1problem_1_1BoundCase.html">BoundCase</a> &amp;bound, <a class="el" href="structemberfield_1_1fem_1_1SpaceLimits.html">fem::SpaceLimits</a> limits={})</td></tr>
+<tr class="memdesc:aab6c8632cc8eed9cc52d40ba87794962"><td class="mdescLeft">&#160;</td><td class="mdescRight">将活动域与温度阶次转交独立空间构建器，不读取文件、不上传GPU。  <br /></td></tr>
+<tr class="separator:aab6c8632cc8eed9cc52d40ba87794962"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>将只读绑定算例适配为有限元温度空间，不施加物理条件或更改阶段报告。 </p>

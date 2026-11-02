@@ -1,15 +1,15 @@
 var searchData=
 [
-  ['naturaltermindices_0',['naturalTermIndices',['../classthermofem_1_1problem_1_1GpuThermalBoundaryTerms.html#a4ab6ad1b037101b52daf4825ed2c54c7',1,'thermofem::problem::GpuThermalBoundaryTerms']]],
-  ['naturalterms_1',['naturalTerms',['../classthermofem_1_1problem_1_1PreparedConditions.html#a72799fcdaf45bc5967dfb2f812573aeb',1,'thermofem::problem::PreparedConditions']]],
-  ['nexttimestep_2',['nextTimeStep',['../namespacethermofem_1_1problem.html#a9d92693e114de9595d6084f81a3331cc',1,'thermofem::problem']]],
-  ['nodedof_3',['nodeDof',['../classthermofem_1_1fem_1_1FiniteElementSpace.html#a4106a5d3b78f956644459390ed2107ce',1,'thermofem::fem::FiniteElementSpace']]],
-  ['nodeindex_4',['nodeIndex',['../classthermofem_1_1mesh_1_1Mesh.html#a8c26bca4356c96c1863b12c6703207ac',1,'thermofem::mesh::Mesh']]],
-  ['nonzerocount_5',['nonZeroCount',['../classthermofem_1_1CsrMatrix.html#a87bf9dc075cdf89eaaba01cbe2120920',1,'thermofem::CsrMatrix']]],
-  ['norm_6',['norm',['../classthermofem_1_1linalg_1_1IterationContext.html#ad9291e8dc51a0212cd2ff7da99d87d6a',1,'thermofem::linalg::IterationContext']]],
-  ['norm1_7',['norm1',['../namespacethermofem_1_1linalg.html#af2ec0b8756e67628b058050ec30f5800',1,'thermofem::linalg']]],
-  ['norm2_8',['norm2',['../namespacethermofem_1_1linalg.html#a0db9270700008cce78c01133923b8f0f',1,'thermofem::linalg']]],
-  ['normal_9',['normal',['../classthermofem_1_1fem_1_1FacetGeometry.html#afca8dc1936ab43fb41050f9c530364fa',1,'thermofem::fem::FacetGeometry']]],
-  ['normalizeddeterminant_10',['normalizedDeterminant',['../classthermofem_1_1fem_1_1AffineCellGeometry.html#ad14c05916683d6d7df652bd4a2bae790',1,'thermofem::fem::AffineCellGeometry']]],
-  ['normals_11',['normals',['../classthermofem_1_1fem_1_1FacetIntegrationData.html#ad4624332e07713198c6175e67f01f5f3',1,'thermofem::fem::FacetIntegrationData']]]
+  ['naturaltermindices_0',['naturalTermIndices',['../classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html#af284030e3a5f9f59d62b568c6201a1e4',1,'emberfield::problem::GpuThermalBoundaryTerms']]],
+  ['naturalterms_1',['naturalTerms',['../classemberfield_1_1problem_1_1PreparedConditions.html#a96f6599530d4676ea311f8d9c09d059a',1,'emberfield::problem::PreparedConditions']]],
+  ['nexttimestep_2',['nextTimeStep',['../namespaceemberfield_1_1problem.html#a8f76bc99d5c57058c35237af742d2ce3',1,'emberfield::problem']]],
+  ['nodedof_3',['nodeDof',['../classemberfield_1_1fem_1_1FiniteElementSpace.html#aa663c6a942e968c696561b474fb2abf1',1,'emberfield::fem::FiniteElementSpace']]],
+  ['nodeindex_4',['nodeIndex',['../classemberfield_1_1mesh_1_1Mesh.html#a7acb817ceaa2cb9e29362537b2f733b6',1,'emberfield::mesh::Mesh']]],
+  ['nonzerocount_5',['nonZeroCount',['../classemberfield_1_1CsrMatrix.html#a3df25b0bfed34bde5d66bc4c37a82cf6',1,'emberfield::CsrMatrix']]],
+  ['norm_6',['norm',['../classemberfield_1_1linalg_1_1IterationContext.html#a469cbe689677fe854ef99169936ba5c7',1,'emberfield::linalg::IterationContext']]],
+  ['norm1_7',['norm1',['../namespaceemberfield_1_1linalg.html#ae69f30073314c54f6323ddd8e90e7751',1,'emberfield::linalg']]],
+  ['norm2_8',['norm2',['../namespaceemberfield_1_1linalg.html#a0ca8e06f7aaee0d639ad6c9b83b2a52c',1,'emberfield::linalg']]],
+  ['normal_9',['normal',['../classemberfield_1_1fem_1_1FacetGeometry.html#a83ce8833b82927c1b08929e8955b67fb',1,'emberfield::fem::FacetGeometry']]],
+  ['normalizeddeterminant_10',['normalizedDeterminant',['../classemberfield_1_1fem_1_1AffineCellGeometry.html#ab3233fbcb8eef0baac6133a165b8f445',1,'emberfield::fem::AffineCellGeometry']]],
+  ['normals_11',['normals',['../classemberfield_1_1fem_1_1FacetIntegrationData.html#add32a19a6aef73e63e2171f6787e02f2',1,'emberfield::fem::FacetIntegrationData']]]
 ];

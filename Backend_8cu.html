@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>ThermoFEM: src/LinearAlgebra/Backend.cu File Reference</title>
+<title>EmberField: src/Numerics/LinearAlgebra/Backend.cu File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -28,7 +28,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ThermoFEM<span id="projectnumber">&#160;0.1.0</span>
+   <div id="projectname">EmberField<span id="projectnumber">&#160;0.1.0</span>
    </div>
    <div id="projectbrief">基于 CUDA 的热传导有限元求解器</div>
   </td>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_c94985346abed7ff4a0fc6d539290e1f.html">LinearAlgebra</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_9de0b4c2349c2b1d177c3f93e6d70123.html">Numerics</a></li><li class="navelem"><a class="el" href="dir_5eb7b34642201640c193bef0f9cba55e.html">LinearAlgebra</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -91,7 +91,7 @@ $(function() {
 
 <p>实现同步 cuBLAS/cuSPARSE 调用及其句柄、描述符的 RAII 管理。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Backend_8cuh_source.html">LinearAlgebra/Backend.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Backend_8cuh_source.html">Numerics/LinearAlgebra/Backend.cuh</a>&gt;</code><br />
 <code>#include &lt;cublas_v2.h&gt;</code><br />
 <code>#include &lt;cusparse.h&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
@@ -99,83 +99,83 @@ $(function() {
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
-<tr class="memitem:namespacethermofem" id="r_namespacethermofem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html">thermofem</a></td></tr>
-<tr class="memdesc:namespacethermofem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供解耦的平滑、预条件与迭代求解组件。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1linalg" id="r_namespacethermofem_1_1linalg"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg.html">thermofem::linalg</a></td></tr>
-<tr class="memdesc:namespacethermofem_1_1linalg"><td class="mdescLeft">&#160;</td><td class="mdescRight">封装由 cuBLAS 与 cuSPARSE 执行的基础线性代数运算。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield_1_1linalg" id="r_namespaceemberfield_1_1linalg"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html">emberfield::linalg</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1linalg"><td class="mdescLeft">&#160;</td><td class="mdescRight">封装由 cuBLAS 与 cuSPARSE 执行的基础线性代数运算。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacethermofem_1_1linalg_1_1detail" id="r_namespacethermofem_1_1linalg_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html">thermofem::linalg::detail</a></td></tr>
-<tr class="memdesc:namespacethermofem_1_1linalg_1_1detail"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供线性代数内部设备管理、库调用与结果传输设施。 <br /></td></tr>
+<tr class="memitem:namespaceemberfield_1_1linalg_1_1detail" id="r_namespaceemberfield_1_1linalg_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html">emberfield::linalg::detail</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1linalg_1_1detail"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供线性代数内部设备管理、库调用与结果传输设施。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
-<tr class="memitem:ade7cc3710b76017d684183ac49deeebe" id="r_ade7cc3710b76017d684183ac49deeebe"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="Backend_8cu.html#ade7cc3710b76017d684183ac49deeebe">THERMOFEM_INSTANTIATE</a>(T)</td></tr>
-<tr class="separator:ade7cc3710b76017d684183ac49deeebe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adfb78e6e90fef21a2b41fdb17a898d6d" id="r_adfb78e6e90fef21a2b41fdb17a898d6d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="Backend_8cu.html#adfb78e6e90fef21a2b41fdb17a898d6d">EMBERFIELD_INSTANTIATE</a>(T)</td></tr>
+<tr class="separator:adfb78e6e90fef21a2b41fdb17a898d6d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ac66b37f6636ba648b540eea23790f3ee" id="r_ac66b37f6636ba648b540eea23790f3ee"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:ac66b37f6636ba648b540eea23790f3ee"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#ac66b37f6636ba648b540eea23790f3ee">thermofem::linalg::detail::blasScale</a> (int count, T alpha, T *values)</td></tr>
-<tr class="memdesc:ac66b37f6636ba648b540eea23790f3ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">缩放设备数据。  <br /></td></tr>
-<tr class="separator:ac66b37f6636ba648b540eea23790f3ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4e4e57bccd64d7be89c7312011e7601f" id="r_a4e4e57bccd64d7be89c7312011e7601f"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a4e4e57bccd64d7be89c7312011e7601f"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a4e4e57bccd64d7be89c7312011e7601f">thermofem::linalg::detail::blasAxpy</a> (int count, T alpha, const T *x, T *y)</td></tr>
-<tr class="memdesc:a4e4e57bccd64d7be89c7312011e7601f"><td class="mdescLeft">&#160;</td><td class="mdescRight">累加 alpha*x 到 y。  <br /></td></tr>
-<tr class="separator:a4e4e57bccd64d7be89c7312011e7601f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a47197ba5e0bbb432258fda4682eae2af" id="r_a47197ba5e0bbb432258fda4682eae2af"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a47197ba5e0bbb432258fda4682eae2af"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a47197ba5e0bbb432258fda4682eae2af">thermofem::linalg::detail::blasDot</a> (int count, const T *x, const T *y)</td></tr>
-<tr class="memdesc:a47197ba5e0bbb432258fda4682eae2af"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算点积。  <br /></td></tr>
-<tr class="separator:a47197ba5e0bbb432258fda4682eae2af"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a728d0a17a68db20fe604f2913109f86b" id="r_a728d0a17a68db20fe604f2913109f86b"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a728d0a17a68db20fe604f2913109f86b"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a728d0a17a68db20fe604f2913109f86b">thermofem::linalg::detail::blasNorm</a> (int count, const T *x, bool oneNorm)</td></tr>
-<tr class="memdesc:a728d0a17a68db20fe604f2913109f86b"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算范数。  <br /></td></tr>
-<tr class="separator:a728d0a17a68db20fe604f2913109f86b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3c59a8d405ed268cddef20a3fa9a213c" id="r_a3c59a8d405ed268cddef20a3fa9a213c"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a3c59a8d405ed268cddef20a3fa9a213c"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a3c59a8d405ed268cddef20a3fa9a213c">thermofem::linalg::detail::blasTranspose</a> (int rows, int columns, const T *input, T *output)</td></tr>
-<tr class="memdesc:a3c59a8d405ed268cddef20a3fa9a213c"><td class="mdescLeft">&#160;</td><td class="mdescRight">转置行主序矩阵。  <br /></td></tr>
-<tr class="separator:a3c59a8d405ed268cddef20a3fa9a213c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a93e19d39024e35d6a7fe3da8ab168096" id="r_a93e19d39024e35d6a7fe3da8ab168096"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a93e19d39024e35d6a7fe3da8ab168096"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a93e19d39024e35d6a7fe3da8ab168096">thermofem::linalg::detail::blasGemv</a> (int rows, int columns, const T *matrix, const T *x, T *y)</td></tr>
-<tr class="memdesc:a93e19d39024e35d6a7fe3da8ab168096"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算行主序矩阵向量积。  <br /></td></tr>
-<tr class="separator:a93e19d39024e35d6a7fe3da8ab168096"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a96f4540939d73ec0ad3752b46245f8f2" id="r_a96f4540939d73ec0ad3752b46245f8f2"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a96f4540939d73ec0ad3752b46245f8f2"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a96f4540939d73ec0ad3752b46245f8f2">thermofem::linalg::detail::blasGemm</a> (int rows, int columns, int inner, const T *a, const T *b, T *c)</td></tr>
-<tr class="memdesc:a96f4540939d73ec0ad3752b46245f8f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算行主序矩阵乘积。  <br /></td></tr>
-<tr class="separator:a96f4540939d73ec0ad3752b46245f8f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a00c75125bd06477fb8c5e334f9d8ab2c" id="r_a00c75125bd06477fb8c5e334f9d8ab2c"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
-<tr class="memitem:a00c75125bd06477fb8c5e334f9d8ab2c"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a00c75125bd06477fb8c5e334f9d8ab2c">thermofem::linalg::detail::sparseMv</a> (const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix, const T *x, T *y)</td></tr>
-<tr class="memdesc:a00c75125bd06477fb8c5e334f9d8ab2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 计算 CSR 向量积。  <br /></td></tr>
-<tr class="separator:a00c75125bd06477fb8c5e334f9d8ab2c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa56fc6f31c217ed65c6b3faf829e6402" id="r_aa56fc6f31c217ed65c6b3faf829e6402"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
-<tr class="memitem:aa56fc6f31c217ed65c6b3faf829e6402"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#aa56fc6f31c217ed65c6b3faf829e6402">thermofem::linalg::detail::sparseMm</a> (const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix, std::size_t columns, const T *b, T *c)</td></tr>
-<tr class="memdesc:aa56fc6f31c217ed65c6b3faf829e6402"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 计算 CSR 与行主序矩阵乘积。  <br /></td></tr>
-<tr class="separator:aa56fc6f31c217ed65c6b3faf829e6402"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a97c6c393c848e982a29e5add85dee0f8" id="r_a97c6c393c848e982a29e5add85dee0f8"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a97c6c393c848e982a29e5add85dee0f8"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a97c6c393c848e982a29e5add85dee0f8">thermofem::linalg::detail::sparseAdd</a> (const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;a, const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;b, T beta)</td></tr>
-<tr class="memdesc:a97c6c393c848e982a29e5add85dee0f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 合并两个 CSR。  <br /></td></tr>
-<tr class="separator:a97c6c393c848e982a29e5add85dee0f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a11a78af3ff5f71b33e6ff8411a8aa298" id="r_a11a78af3ff5f71b33e6ff8411a8aa298"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a11a78af3ff5f71b33e6ff8411a8aa298"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a11a78af3ff5f71b33e6ff8411a8aa298">thermofem::linalg::detail::sparseTranspose</a> (const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;matrix)</td></tr>
-<tr class="memdesc:a11a78af3ff5f71b33e6ff8411a8aa298"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 转置 CSR。  <br /></td></tr>
-<tr class="separator:a11a78af3ff5f71b33e6ff8411a8aa298"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af92e41527e40c5980a6707e618b2de73" id="r_af92e41527e40c5980a6707e618b2de73"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:af92e41527e40c5980a6707e618b2de73"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#af92e41527e40c5980a6707e618b2de73">thermofem::linalg::detail::sparseGemm</a> (const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;a, const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;b)</td></tr>
-<tr class="memdesc:af92e41527e40c5980a6707e618b2de73"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 计算稀疏乘积。  <br /></td></tr>
-<tr class="separator:af92e41527e40c5980a6707e618b2de73"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7fafca01dfd11f453022eb32e3a974e3" id="r_a7fafca01dfd11f453022eb32e3a974e3"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:a7fafca01dfd11f453022eb32e3a974e3"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a7fafca01dfd11f453022eb32e3a974e3">emberfield::linalg::detail::blasScale</a> (int count, T alpha, T *values)</td></tr>
+<tr class="memdesc:a7fafca01dfd11f453022eb32e3a974e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">缩放设备数据。  <br /></td></tr>
+<tr class="separator:a7fafca01dfd11f453022eb32e3a974e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa930a7634761814b49b206f8d48e8c00" id="r_aa930a7634761814b49b206f8d48e8c00"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:aa930a7634761814b49b206f8d48e8c00"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#aa930a7634761814b49b206f8d48e8c00">emberfield::linalg::detail::blasAxpy</a> (int count, T alpha, const T *x, T *y)</td></tr>
+<tr class="memdesc:aa930a7634761814b49b206f8d48e8c00"><td class="mdescLeft">&#160;</td><td class="mdescRight">累加 alpha*x 到 y。  <br /></td></tr>
+<tr class="separator:aa930a7634761814b49b206f8d48e8c00"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a830554faca82a4693fd22632f06c665e" id="r_a830554faca82a4693fd22632f06c665e"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:a830554faca82a4693fd22632f06c665e"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a830554faca82a4693fd22632f06c665e">emberfield::linalg::detail::blasDot</a> (int count, const T *x, const T *y)</td></tr>
+<tr class="memdesc:a830554faca82a4693fd22632f06c665e"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算点积。  <br /></td></tr>
+<tr class="separator:a830554faca82a4693fd22632f06c665e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:add2ce409e4d3f2f9d4ddd040527541d0" id="r_add2ce409e4d3f2f9d4ddd040527541d0"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:add2ce409e4d3f2f9d4ddd040527541d0"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#add2ce409e4d3f2f9d4ddd040527541d0">emberfield::linalg::detail::blasNorm</a> (int count, const T *x, bool oneNorm)</td></tr>
+<tr class="memdesc:add2ce409e4d3f2f9d4ddd040527541d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算范数。  <br /></td></tr>
+<tr class="separator:add2ce409e4d3f2f9d4ddd040527541d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a666aeb4a03fe49f6ac19874eac7c83b0" id="r_a666aeb4a03fe49f6ac19874eac7c83b0"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:a666aeb4a03fe49f6ac19874eac7c83b0"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a666aeb4a03fe49f6ac19874eac7c83b0">emberfield::linalg::detail::blasTranspose</a> (int rows, int columns, const T *input, T *output)</td></tr>
+<tr class="memdesc:a666aeb4a03fe49f6ac19874eac7c83b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">转置行主序矩阵。  <br /></td></tr>
+<tr class="separator:a666aeb4a03fe49f6ac19874eac7c83b0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0237f46d1e6c38a83bbec55901b9ca4e" id="r_a0237f46d1e6c38a83bbec55901b9ca4e"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:a0237f46d1e6c38a83bbec55901b9ca4e"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a0237f46d1e6c38a83bbec55901b9ca4e">emberfield::linalg::detail::blasGemv</a> (int rows, int columns, const T *matrix, const T *x, T *y)</td></tr>
+<tr class="memdesc:a0237f46d1e6c38a83bbec55901b9ca4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算行主序矩阵向量积。  <br /></td></tr>
+<tr class="separator:a0237f46d1e6c38a83bbec55901b9ca4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7cf859f06b8c8d7584b5968770e26c7b" id="r_a7cf859f06b8c8d7584b5968770e26c7b"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:a7cf859f06b8c8d7584b5968770e26c7b"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a7cf859f06b8c8d7584b5968770e26c7b">emberfield::linalg::detail::blasGemm</a> (int rows, int columns, int inner, const T *a, const T *b, T *c)</td></tr>
+<tr class="memdesc:a7cf859f06b8c8d7584b5968770e26c7b"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算行主序矩阵乘积。  <br /></td></tr>
+<tr class="separator:a7cf859f06b8c8d7584b5968770e26c7b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae5e8e672fa5ab7873d8f4b941ea1648a" id="r_ae5e8e672fa5ab7873d8f4b941ea1648a"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
+<tr class="memitem:ae5e8e672fa5ab7873d8f4b941ea1648a"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#ae5e8e672fa5ab7873d8f4b941ea1648a">emberfield::linalg::detail::sparseMv</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix, const T *x, T *y)</td></tr>
+<tr class="memdesc:ae5e8e672fa5ab7873d8f4b941ea1648a"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 计算 CSR 向量积。  <br /></td></tr>
+<tr class="separator:ae5e8e672fa5ab7873d8f4b941ea1648a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afe275a2a0d725f884189145f3d6a13e9" id="r_afe275a2a0d725f884189145f3d6a13e9"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
+<tr class="memitem:afe275a2a0d725f884189145f3d6a13e9"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#afe275a2a0d725f884189145f3d6a13e9">emberfield::linalg::detail::sparseMm</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix, std::size_t columns, const T *b, T *c)</td></tr>
+<tr class="memdesc:afe275a2a0d725f884189145f3d6a13e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 计算 CSR 与行主序矩阵乘积。  <br /></td></tr>
+<tr class="separator:afe275a2a0d725f884189145f3d6a13e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a54f27602f7f5dc695856f79cb8fede01" id="r_a54f27602f7f5dc695856f79cb8fede01"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:a54f27602f7f5dc695856f79cb8fede01"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a54f27602f7f5dc695856f79cb8fede01">emberfield::linalg::detail::sparseAdd</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;a, const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;b, T beta)</td></tr>
+<tr class="memdesc:a54f27602f7f5dc695856f79cb8fede01"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 合并两个 CSR。  <br /></td></tr>
+<tr class="separator:a54f27602f7f5dc695856f79cb8fede01"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75b0baf2758ace34e1a9f4c6b0eddab9" id="r_a75b0baf2758ace34e1a9f4c6b0eddab9"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:a75b0baf2758ace34e1a9f4c6b0eddab9"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a75b0baf2758ace34e1a9f4c6b0eddab9">emberfield::linalg::detail::sparseTranspose</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;matrix)</td></tr>
+<tr class="memdesc:a75b0baf2758ace34e1a9f4c6b0eddab9"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 转置 CSR。  <br /></td></tr>
+<tr class="separator:a75b0baf2758ace34e1a9f4c6b0eddab9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab6ae385d88f68fc2e9c0a9c739348b04" id="r_ab6ae385d88f68fc2e9c0a9c739348b04"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:ab6ae385d88f68fc2e9c0a9c739348b04"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#ab6ae385d88f68fc2e9c0a9c739348b04">emberfield::linalg::detail::sparseGemm</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;a, const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;b)</td></tr>
+<tr class="memdesc:ab6ae385d88f68fc2e9c0a9c739348b04"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 计算稀疏乘积。  <br /></td></tr>
+<tr class="separator:ab6ae385d88f68fc2e9c0a9c739348b04"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>实现同步 cuBLAS/cuSPARSE 调用及其句柄、描述符的 RAII 管理。 </p>
 </div><h2 class="groupheader">Macro Definition Documentation</h2>
-<a id="ade7cc3710b76017d684183ac49deeebe" name="ade7cc3710b76017d684183ac49deeebe"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ade7cc3710b76017d684183ac49deeebe">&#9670;&#160;</a></span>THERMOFEM_INSTANTIATE</h2>
+<a id="adfb78e6e90fef21a2b41fdb17a898d6d" name="adfb78e6e90fef21a2b41fdb17a898d6d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adfb78e6e90fef21a2b41fdb17a898d6d">&#9670;&#160;</a></span>EMBERFIELD_INSTANTIATE</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define THERMOFEM_INSTANTIATE</td>
+          <td class="memname">#define EMBERFIELD_INSTANTIATE</td>
           <td>(</td>
           <td class="paramtype">&#160;</td>
           <td class="paramname">T</td><td>)</td>

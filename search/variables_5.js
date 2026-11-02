@@ -1,11 +1,13 @@
 var searchData=
 [
-  ['facets_5f_0',['facets_',['../structthermofem_1_1problem_1_1BoundSelection.html#a7fe5cf2bb47cd48ba4b9e77fb8ba18c4',1,'thermofem::problem::BoundSelection::facets_'],['../structthermofem_1_1mesh_1_1FacetTopology.html#af378ecbc9704c09be81b7724980d2887',1,'thermofem::mesh::FacetTopology::facets_']]],
-  ['factored_5f_1',['factored_',['../structthermofem_1_1multigrid_1_1CoarseFactor.html#a3855697854f0c32569ce70a000fd78c7',1,'thermofem::multigrid::CoarseFactor']]],
-  ['family_5f_2',['family_',['../structthermofem_1_1fem_1_1ElementKey.html#a843f5e2f2bc3ef27097566da06b0362e',1,'thermofem::fem::ElementKey::family_'],['../structthermofem_1_1mesh_1_1ElementType.html#aae4591efdefb1851cebc4b1c6bb80acd',1,'thermofem::mesh::ElementType::family_']]],
-  ['finerows_5f_3',['fineRows_',['../structthermofem_1_1multigrid_1_1AggregateTransfer.html#ac68e29359556e9763989ea0ae2a974fc',1,'thermofem::multigrid::AggregateTransfer']]],
-  ['flags_5f_4',['flags_',['../GpuAggregation_8cu.html#a8efce5837f4a6f49c19ce40fdc7b73c5',1,'GpuAggregation.cu']]],
-  ['flux_5f_5',['flux_',['../structthermofem_1_1problem_1_1FluxBoundary.html#a34f7bf5036d4f0b00b935489fa2f9417',1,'thermofem::problem::FluxBoundary']]],
-  ['format_5f_6',['format_',['../structthermofem_1_1problem_1_1MeshSource.html#a7a008cbc7cfe10b0be203e7db4e74448',1,'thermofem::problem::MeshSource']]],
-  ['frame_5f_7',['frame_',['../structthermofem_1_1fem_1_1GeometryOptions.html#a44715a0071b0467c5b4f1f1bd367299f',1,'thermofem::fem::GeometryOptions']]]
+  ['facets_5f_0',['facets_',['../structemberfield_1_1mesh_1_1FacetTopology.html#aa435eb41cc503e798a4c232a15796430',1,'emberfield::mesh::FacetTopology::facets_'],['../structemberfield_1_1problem_1_1BoundSelection.html#ad73fc3466dd93e16ee250405e86838c0',1,'emberfield::problem::BoundSelection::facets_']]],
+  ['factor_5f_1',['factor_',['../structemberfield_1_1Amg_1_1State.html#a9f711d52db1d4069a8de6bf2799c292e',1,'emberfield::Amg::State']]],
+  ['factored_5f_2',['factored_',['../Amg_8cu.html#a601a8da68d560e6710afccfefa472eff',1,'Amg.cu']]],
+  ['fallback_5f_3',['fallback_',['../structemberfield_1_1Amg_1_1State.html#ae19b8c95e434f1e28b972ff2ad25f0f9',1,'emberfield::Amg::State']]],
+  ['family_5f_4',['family_',['../structemberfield_1_1mesh_1_1ElementType.html#acedd41efb5f9b8538bf4ba1731848e92',1,'emberfield::mesh::ElementType::family_'],['../structemberfield_1_1fem_1_1ElementKey.html#ab5bfade2353ed75341e9fe7643823fb1',1,'emberfield::fem::ElementKey::family_']]],
+  ['finerows_5f_5',['fineRows_',['../Amg_8cu.html#a44ee8b876a68dae8b7644bc26281c527',1,'Amg.cu']]],
+  ['flags_5f_6',['flags_',['../Amg_8cu.html#a8efce5837f4a6f49c19ce40fdc7b73c5',1,'Amg.cu']]],
+  ['flux_5f_7',['flux_',['../structemberfield_1_1problem_1_1FluxBoundary.html#a63aa3e18262b7642c5e89d2077657146',1,'emberfield::problem::FluxBoundary']]],
+  ['format_5f_8',['format_',['../structemberfield_1_1problem_1_1MeshSource.html#a98d2917557aea171dead9c5c3c63a7db',1,'emberfield::problem::MeshSource']]],
+  ['frame_5f_9',['frame_',['../structemberfield_1_1fem_1_1GeometryOptions.html#a51ed1a2f934ce4d8c540220b9280616e',1,'emberfield::fem::GeometryOptions']]]
 ];
