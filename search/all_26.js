@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['基础数据结构_0',['基础数据结构',['../md_docs_2data-structures.html',1,'']]]
+  ['安装_0',['安装',['../index.html#autotoc_md5',1,'']]]
 ];

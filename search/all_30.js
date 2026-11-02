@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['条件和初态_0',['条件和初态',['../md_docs_2thermal-preparation.html#autotoc_md62',1,'']]]
+  ['架构与扩展边界_0',['架构与扩展边界',['../md_docs_2solver.html#autotoc_md46',1,'']]]
 ];

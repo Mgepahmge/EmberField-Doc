@@ -8,7 +8,7 @@ var searchData=
   ['batchelements_5f_5',['batchElements_',['../structemberfield_1_1problem_1_1ThermalAssemblyOptions.html#aa92e64ba884f89bc81f374d304582b6b',1,'emberfield::problem::ThermalAssemblyOptions']]],
   ['begin_6',['begin',['../structemberfield_1_1Amg_1_1CycleAdapter.html#a57578fa992656f6d620cce154ec563fb',1,'emberfield::Amg::CycleAdapter']]],
   ['bicgstab_7',['bicgstab',['../classemberfield_1_1BiCgStab.html',1,'emberfield::BiCgStab&lt; T, I &gt;'],['../namespaceemberfield_1_1problem.html#a80993c30edfa80fd24c863170e6ebb92a6bcbe76b286b41b05033be051dca7eb8',1,'emberfield::problem::BiCgStab'],['../classemberfield_1_1BiCgStab.html#afc4a0c856017d86a8371e71de70ff7b0',1,'emberfield::BiCgStab::BiCgStab()']]],
-  ['bicgstab_20求解器_8',['BiCGStab 求解器',['../md_docs_2solver.html#autotoc_md55',1,'']]],
+  ['bicgstab_20求解器_8',['BiCGStab 求解器',['../md_docs_2solver.html#autotoc_md49',1,'']]],
   ['bicgstab_2ecuh_9',['BiCgStab.cuh',['../BiCgStab_8cuh.html',1,'']]],
   ['bicgstaboptions_10',['BiCgStabOptions',['../structemberfield_1_1BiCgStabOptions.html',1,'emberfield']]],
   ['binary_11',['Binary',['../namespaceemberfield_1_1io.html#a842ee5c4459ebdeb6367d50e5fd00ba2a6ce976e8f061b2b5cfe4d0c50c3405dd',1,'emberfield::io']]],

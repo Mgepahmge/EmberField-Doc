@@ -13,7 +13,7 @@ var searchData=
   ['global_10',['Global',['../namespaceemberfield.html#a285ad61bfda9b0767f730d0cb98b75cea4cc6684df7b4a92b1dec6fce3264fac8',1,'emberfield']]],
   ['globaldofs_11',['globalDofs',['../classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a960e7412f49d12b0559ae3ff41135726',1,'emberfield::problem::NaturalBoundaryTerm']]],
   ['globalmemory_12',['GlobalMemory',['../structemberfield_1_1GlobalMemory.html',1,'emberfield']]],
-  ['gpu批处理_13',['GPU批处理',['../md_docs_2thermal-preparation.html#autotoc_md63',1,'']]],
+  ['gpu批处理_13',['GPU批处理',['../md_docs_2thermal-preparation.html#autotoc_md57',1,'']]],
   ['gpubatchaccess_14',['GpuBatchAccess',['../classemberfield_1_1thermal_1_1detail_1_1GpuBatchAccess.html',1,'emberfield::thermal::detail']]],
   ['gpubatchidentity_15',['GpuBatchIdentity',['../structemberfield_1_1thermal_1_1detail_1_1GpuBatchIdentity.html',1,'emberfield::thermal::detail']]],
   ['gpubatchkind_16',['GpuBatchKind',['../namespaceemberfield_1_1thermal.html#a86d45c59c3657c3d2a99466d573634dd',1,'emberfield::thermal']]],

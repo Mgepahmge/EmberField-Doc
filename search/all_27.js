@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['安装_0',['安装',['../index.html#autotoc_md7',1,'']]]
+  ['完整配置入口_0',['完整配置入口',['../md_docs_2thermal-preparation.html#autotoc_md54',1,'']]]
 ];

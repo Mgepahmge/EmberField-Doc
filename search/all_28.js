@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['完整配置入口_0',['完整配置入口',['../md_docs_2thermal-preparation.html#autotoc_md60',1,'']]]
+  ['平滑器_0',['Jacobi 平滑器',['../md_docs_2solver.html#autotoc_md47',1,'']]]
 ];

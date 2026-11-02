@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['设备、失败与扩展_0',['设备、失败与扩展',['../md_docs_2assembly-system.html#autotoc_md22',1,'']]],
-  ['设备与同步边界_1',['设备与同步边界',['../md_docs_2data-structures.html#autotoc_md31',1,'']]]
+  ['贡献_0',['贡献',['../index.html#autotoc_md7',1,'']]]
 ];

@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['构建与运行_0',['构建与运行',['../index.html#autotoc_md6',1,'']]]
+  ['求解器_0',['求解器',['../md_docs_2solver.html#autotoc_md49',1,'BiCGStab 求解器'],['../md_docs_2solver.html#autotoc_md50',1,'CG 求解器']]],
+  ['求解组件_1',['求解组件',['../md_docs_2solver.html',1,'']]]
 ];
