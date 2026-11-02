@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['基础数据结构_0',['基础数据结构',['../md_docs_2data-structures.html',1,'']]]
+  ['全局稀疏组装与最终线性系统_0',['全局稀疏组装与最终线性系统',['../md_docs_2assembly-system.html',1,'']]]
 ];

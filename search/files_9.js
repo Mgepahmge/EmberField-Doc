@@ -1,9 +1,6 @@
 var searchData=
 [
-  ['main_2ecu_0',['main.cu',['../main_8cu.html',1,'']]],
-  ['matrix_2dmarket_2emd_1',['matrix-market.md',['../matrix-market_8md.html',1,'']]],
-  ['matrixmarket_2ecu_2',['MatrixMarket.cu',['../MatrixMarket_8cu.html',1,'']]],
-  ['matrixmarket_2ecuh_3',['MatrixMarket.cuh',['../MatrixMarket_8cuh.html',1,'']]],
-  ['memory_2ecu_4',['Memory.cu',['../Memory_8cu.html',1,'']]],
-  ['memory_2ecuh_5',['Memory.cuh',['../Memory_8cuh.html',1,'']]]
+  ['linear_2dalgebra_2emd_0',['linear-algebra.md',['../linear-algebra_8md.html',1,'']]],
+  ['linearalgebra_2ecuh_1',['LinearAlgebra.cuh',['../LinearAlgebra_8cuh.html',1,'']]],
+  ['localresultaccess_2ecuh_2',['LocalResultAccess.cuh',['../LocalResultAccess_8cuh.html',1,'']]]
 ];

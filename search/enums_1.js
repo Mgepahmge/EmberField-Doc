@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['memorytype_0',['MemoryType',['../namespacethermofem.html#a9973cbad0d7a10d5629d8c9e0c69782b',1,'thermofem']]]
+  ['basisfamily_0',['BasisFamily',['../namespacethermofem_1_1fem.html#a8fdeadb7e82150075c9ef6301213a39a',1,'thermofem::fem']]]
 ];

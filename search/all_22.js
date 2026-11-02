@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['文档目录_0',['文档目录',['../md_docs_2index.html',1,'']]],
-  ['文档_1',['文档',['../index.html#autotoc_md6',1,'']]]
+  ['区域选择与边界_0',['区域选择与边界',['../md_docs_2case.html#autotoc_md27',1,'']]]
 ];

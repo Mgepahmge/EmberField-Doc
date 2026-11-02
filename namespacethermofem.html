@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -86,8 +93,17 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
+<tr class="memitem:namespacethermofem_1_1assembly" id="r_namespacethermofem_1_1assembly"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1assembly.html">assembly</a></td></tr>
+<tr class="memdesc:namespacethermofem_1_1assembly"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供局部贡献到全局规范稀疏结构的独立组装。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespacethermofem_1_1detail" id="r_namespacethermofem_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1detail.html">detail</a></td></tr>
 <tr class="memdesc:namespacethermofem_1_1detail"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供数据结构内部使用的存储与尺寸检查设施。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:namespacethermofem_1_1device" id="r_namespacethermofem_1_1device"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1device.html">device</a></td></tr>
+<tr class="memdesc:namespacethermofem_1_1device"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供内部CUDA错误和设备契约辅助。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:namespacethermofem_1_1fem" id="r_namespacethermofem_1_1fem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1fem.html">fem</a></td></tr>
+<tr class="memdesc:namespacethermofem_1_1fem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供参考有限元、形函数和不施加物理约束的自由度空间。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespacethermofem_1_1io" id="r_namespacethermofem_1_1io"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html">io</a></td></tr>
 <tr class="memdesc:namespacethermofem_1_1io"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供文件格式解析，与 CUDA 存储及求解组件解耦。 <br /></td></tr>
@@ -98,7 +114,18 @@ Namespaces</h2></td></tr>
 <tr class="memitem:namespacethermofem_1_1linalg" id="r_namespacethermofem_1_1linalg"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg.html">linalg</a></td></tr>
 <tr class="memdesc:namespacethermofem_1_1linalg"><td class="mdescLeft">&#160;</td><td class="mdescRight">封装由 cuBLAS 与 cuSPARSE 执行的基础线性代数运算。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:namespacethermofem_1_1mesh" id="r_namespacethermofem_1_1mesh"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1mesh.html">mesh</a></td></tr>
+<tr class="memdesc:namespacethermofem_1_1mesh"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供独立于文件格式、离散算子及CUDA存储的网格模型。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespacethermofem_1_1multigrid" id="r_namespacethermofem_1_1multigrid"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1multigrid.html">multigrid</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:namespacethermofem_1_1problem" id="r_namespacethermofem_1_1problem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1problem.html">problem</a></td></tr>
+<tr class="memdesc:namespacethermofem_1_1problem"><td class="mdescLeft">&#160;</td><td class="mdescRight">物理算例的组装适配，不承担通用稀疏运算。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:namespacethermofem_1_1systems" id="r_namespacethermofem_1_1systems"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1systems.html">systems</a></td></tr>
+<tr class="memdesc:namespacethermofem_1_1systems"><td class="mdescLeft">&#160;</td><td class="mdescRight">与网格、材料和求解器解耦的设备线性系统运算。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:namespacethermofem_1_1thermal" id="r_namespacethermofem_1_1thermal"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1thermal.html">thermal</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
@@ -190,7 +217,7 @@ Concepts</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
-<tr class="memitem:a20c9337ece75371611365c421dc7b9f1" id="r_a20c9337ece75371611365c421dc7b9f1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">using</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a> = std::variant&lt; <a class="el" href="structthermofem_1_1GlobalMemory.html">GlobalMemory</a>, <a class="el" href="structthermofem_1_1PinnedMemory.html">PinnedMemory</a>, <a class="el" href="structthermofem_1_1MappedMemory.html">MappedMemory</a>, <a class="el" href="structthermofem_1_1ManagedMemory.html">ManagedMemory</a> &gt;</td></tr>
+<tr class="memitem:a20c9337ece75371611365c421dc7b9f1" id="r_a20c9337ece75371611365c421dc7b9f1"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a> = std::variant&lt; <a class="el" href="structthermofem_1_1GlobalMemory.html">GlobalMemory</a>, <a class="el" href="structthermofem_1_1PinnedMemory.html">PinnedMemory</a>, <a class="el" href="structthermofem_1_1MappedMemory.html">MappedMemory</a>, <a class="el" href="structthermofem_1_1ManagedMemory.html">ManagedMemory</a> &gt;</td></tr>
 <tr class="memdesc:a20c9337ece75371611365c421dc7b9f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存运行时可切换的内存策略，通过静态重载分派实际分配操作。  <br /></td></tr>
 <tr class="separator:a20c9337ece75371611365c421dc7b9f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -214,60 +241,60 @@ Enumerations</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:ae35854f53ec058a60d65dc624db0f3a5" id="r_ae35854f53ec058a60d65dc624db0f3a5"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:ae35854f53ec058a60d65dc624db0f3a5"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#ae35854f53ec058a60d65dc624db0f3a5">operator+</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">left</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">right</a>)</td></tr>
+<tr class="memitem:ae35854f53ec058a60d65dc624db0f3a5"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#ae35854f53ec058a60d65dc624db0f3a5">operator+</a> (const Object &amp;left, const Object &amp;right)</td></tr>
 <tr class="memdesc:ae35854f53ec058a60d65dc624db0f3a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算同类型对象之和。  <br /></td></tr>
 <tr class="separator:ae35854f53ec058a60d65dc624db0f3a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a23af5ffe1529d29091b51be4ee55e7df" id="r_a23af5ffe1529d29091b51be4ee55e7df"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:a23af5ffe1529d29091b51be4ee55e7df"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a23af5ffe1529d29091b51be4ee55e7df">operator-</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">left</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">right</a>)</td></tr>
+<tr class="memitem:a23af5ffe1529d29091b51be4ee55e7df"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a23af5ffe1529d29091b51be4ee55e7df">operator-</a> (const Object &amp;left, const Object &amp;right)</td></tr>
 <tr class="memdesc:a23af5ffe1529d29091b51be4ee55e7df"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算同类型对象之差。  <br /></td></tr>
 <tr class="separator:a23af5ffe1529d29091b51be4ee55e7df"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad9627bf342b6a872906b41b23a5057b7" id="r_ad9627bf342b6a872906b41b23a5057b7"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:ad9627bf342b6a872906b41b23a5057b7"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#ad9627bf342b6a872906b41b23a5057b7">operator+</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">value</a>)</td></tr>
+<tr class="memitem:ad9627bf342b6a872906b41b23a5057b7"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#ad9627bf342b6a872906b41b23a5057b7">operator+</a> (const Object &amp;value)</td></tr>
 <tr class="memdesc:ad9627bf342b6a872906b41b23a5057b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">复制一元正号对象。  <br /></td></tr>
 <tr class="separator:ad9627bf342b6a872906b41b23a5057b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3b5027a32173d942cbac8d5d5f9c8566" id="r_a3b5027a32173d942cbac8d5d5f9c8566"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:a3b5027a32173d942cbac8d5d5f9c8566"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a3b5027a32173d942cbac8d5d5f9c8566">operator-</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">value</a>)</td></tr>
+<tr class="memitem:a3b5027a32173d942cbac8d5d5f9c8566"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a3b5027a32173d942cbac8d5d5f9c8566">operator-</a> (const Object &amp;value)</td></tr>
 <tr class="memdesc:a3b5027a32173d942cbac8d5d5f9c8566"><td class="mdescLeft">&#160;</td><td class="mdescRight">逐项取负。  <br /></td></tr>
 <tr class="separator:a3b5027a32173d942cbac8d5d5f9c8566"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7837b0b3b0287e300cb432db4a8b0fe0" id="r_a7837b0b3b0287e300cb432db4a8b0fe0"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:a7837b0b3b0287e300cb432db4a8b0fe0"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a7837b0b3b0287e300cb432db4a8b0fe0">operator*</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">value</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">typename</a> Object::ValueType <a class="el" href="classthermofem_1_1CudaBuffer.html">factor</a>)</td></tr>
+<tr class="memitem:a7837b0b3b0287e300cb432db4a8b0fe0"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a7837b0b3b0287e300cb432db4a8b0fe0">operator*</a> (const Object &amp;value, typename Object::ValueType factor)</td></tr>
 <tr class="memdesc:a7837b0b3b0287e300cb432db4a8b0fe0"><td class="mdescLeft">&#160;</td><td class="mdescRight">右乘标量。  <br /></td></tr>
 <tr class="separator:a7837b0b3b0287e300cb432db4a8b0fe0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a64a6dd678d0c895e02e3c61c4ee0423d" id="r_a64a6dd678d0c895e02e3c61c4ee0423d"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:a64a6dd678d0c895e02e3c61c4ee0423d"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a64a6dd678d0c895e02e3c61c4ee0423d">operator*</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">typename</a> Object::ValueType <a class="el" href="classthermofem_1_1CudaBuffer.html">factor</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">value</a>)</td></tr>
+<tr class="memitem:a64a6dd678d0c895e02e3c61c4ee0423d"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a64a6dd678d0c895e02e3c61c4ee0423d">operator*</a> (typename Object::ValueType factor, const Object &amp;value)</td></tr>
 <tr class="memdesc:a64a6dd678d0c895e02e3c61c4ee0423d"><td class="mdescLeft">&#160;</td><td class="mdescRight">左乘标量。  <br /></td></tr>
 <tr class="separator:a64a6dd678d0c895e02e3c61c4ee0423d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2779f328eea86bc7871ceef695fdcef4" id="r_a2779f328eea86bc7871ceef695fdcef4"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:a2779f328eea86bc7871ceef695fdcef4"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a2779f328eea86bc7871ceef695fdcef4">operator/</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">value</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">typename</a> Object::ValueType <a class="el" href="classthermofem_1_1CudaBuffer.html">divisor</a>)</td></tr>
+<tr class="memitem:a2779f328eea86bc7871ceef695fdcef4"><td class="memTemplItemLeft" align="right" valign="top">Object&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a2779f328eea86bc7871ceef695fdcef4">operator/</a> (const Object &amp;value, typename Object::ValueType divisor)</td></tr>
 <tr class="memdesc:a2779f328eea86bc7871ceef695fdcef4"><td class="mdescLeft">&#160;</td><td class="mdescRight">除以标量。  <br /></td></tr>
 <tr class="separator:a2779f328eea86bc7871ceef695fdcef4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a998db6f7b367c6ad03a0bf0f24d95564" id="r_a998db6f7b367c6ad03a0bf0f24d95564"><td class="memTemplParams" colspan="2">template&lt;LinearObject Left, LinearObject Right&gt; <br />
-requires <a class="el" href="classthermofem_1_1CudaBuffer.html">requires</a>(<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Left</a>&amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">left</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Right</a>&amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">right</a>) { <a class="el" href="namespacethermofem_1_1linalg.html#a860c52bd3d7eec89e5a571dbe34a09f9">linalg::multiply</a>(<a class="el" href="classthermofem_1_1CudaBuffer.html">left</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">right</a>); }</td></tr>
-<tr class="memitem:a998db6f7b367c6ad03a0bf0f24d95564"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a998db6f7b367c6ad03a0bf0f24d95564">operator*</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Left</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">left</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Right</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">right</a>)</td></tr>
+requires requires(const Left&amp; left, const Right&amp; right) { <a class="el" href="namespacethermofem_1_1linalg.html#a860c52bd3d7eec89e5a571dbe34a09f9">linalg::multiply</a>(left, right); }</td></tr>
+<tr class="memitem:a998db6f7b367c6ad03a0bf0f24d95564"><td class="memTemplItemLeft" align="right" valign="top">auto&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a998db6f7b367c6ad03a0bf0f24d95564">operator*</a> (const Left &amp;left, const Right &amp;right)</td></tr>
 <tr class="memdesc:a998db6f7b367c6ad03a0bf0f24d95564"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算支持的代数乘积，向量乘向量为内积，矩阵乘法非逐项乘法。  <br /></td></tr>
 <tr class="separator:a998db6f7b367c6ad03a0bf0f24d95564"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2ee91d1db8b1f4019459448b9dc6afa0" id="r_a2ee91d1db8b1f4019459448b9dc6afa0"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:a2ee91d1db8b1f4019459448b9dc6afa0"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a2ee91d1db8b1f4019459448b9dc6afa0">operator+=</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">left</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">right</a>)</td></tr>
+<tr class="memitem:a2ee91d1db8b1f4019459448b9dc6afa0"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a2ee91d1db8b1f4019459448b9dc6afa0">operator+=</a> (Object &amp;left, const Object &amp;right)</td></tr>
 <tr class="memdesc:a2ee91d1db8b1f4019459448b9dc6afa0"><td class="mdescLeft">&#160;</td><td class="mdescRight">相加后覆盖左对象。  <br /></td></tr>
 <tr class="separator:a2ee91d1db8b1f4019459448b9dc6afa0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a914feb12f198fa9043a4de815b67ef92" id="r_a914feb12f198fa9043a4de815b67ef92"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:a914feb12f198fa9043a4de815b67ef92"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a914feb12f198fa9043a4de815b67ef92">operator-=</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">left</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">right</a>)</td></tr>
+<tr class="memitem:a914feb12f198fa9043a4de815b67ef92"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a914feb12f198fa9043a4de815b67ef92">operator-=</a> (Object &amp;left, const Object &amp;right)</td></tr>
 <tr class="memdesc:a914feb12f198fa9043a4de815b67ef92"><td class="mdescLeft">&#160;</td><td class="mdescRight">相减后覆盖左对象。  <br /></td></tr>
 <tr class="separator:a914feb12f198fa9043a4de815b67ef92"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa279cdefb7833bcc7097c1f89c772ae0" id="r_aa279cdefb7833bcc7097c1f89c772ae0"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:aa279cdefb7833bcc7097c1f89c772ae0"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#aa279cdefb7833bcc7097c1f89c772ae0">operator*=</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">value</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">typename</a> Object::ValueType <a class="el" href="classthermofem_1_1CudaBuffer.html">factor</a>)</td></tr>
+<tr class="memitem:aa279cdefb7833bcc7097c1f89c772ae0"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#aa279cdefb7833bcc7097c1f89c772ae0">operator*=</a> (Object &amp;value, typename Object::ValueType factor)</td></tr>
 <tr class="memdesc:aa279cdefb7833bcc7097c1f89c772ae0"><td class="mdescLeft">&#160;</td><td class="mdescRight">缩放并覆盖对象。  <br /></td></tr>
 <tr class="separator:aa279cdefb7833bcc7097c1f89c772ae0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8793261dbfc32cb9f645cfed3b8fca32" id="r_a8793261dbfc32cb9f645cfed3b8fca32"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
-<tr class="memitem:a8793261dbfc32cb9f645cfed3b8fca32"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a8793261dbfc32cb9f645cfed3b8fca32">operator/=</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">value</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">typename</a> Object::ValueType <a class="el" href="classthermofem_1_1CudaBuffer.html">divisor</a>)</td></tr>
+<tr class="memitem:a8793261dbfc32cb9f645cfed3b8fca32"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a8793261dbfc32cb9f645cfed3b8fca32">operator/=</a> (Object &amp;value, typename Object::ValueType divisor)</td></tr>
 <tr class="memdesc:a8793261dbfc32cb9f645cfed3b8fca32"><td class="mdescLeft">&#160;</td><td class="mdescRight">除以标量并覆盖对象。  <br /></td></tr>
 <tr class="separator:a8793261dbfc32cb9f645cfed3b8fca32"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a34f7ed295309e3fd6f5995a0de8b7ccc" id="r_a34f7ed295309e3fd6f5995a0de8b7ccc"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; <br />
-requires <a class="el" href="classthermofem_1_1CudaBuffer.html">requires</a>(<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a>&amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">left</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a>&amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">right</a>) { { <a class="el" href="namespacethermofem_1_1linalg.html#a860c52bd3d7eec89e5a571dbe34a09f9">linalg::multiply</a>(<a class="el" href="classthermofem_1_1CudaBuffer.html">left</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">right</a>) } -&gt; std::same_as&lt;<a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a>&gt;; }</td></tr>
-<tr class="memitem:a34f7ed295309e3fd6f5995a0de8b7ccc"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a34f7ed295309e3fd6f5995a0de8b7ccc">operator*=</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">left</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">right</a>)</td></tr>
+requires requires(const Object&amp; left, const Object&amp; right) { { <a class="el" href="namespacethermofem_1_1linalg.html#a860c52bd3d7eec89e5a571dbe34a09f9">linalg::multiply</a>(left, right) } -&gt; std::same_as&lt;Object&gt;; }</td></tr>
+<tr class="memitem:a34f7ed295309e3fd6f5995a0de8b7ccc"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a34f7ed295309e3fd6f5995a0de8b7ccc">operator*=</a> (Object &amp;left, const Object &amp;right)</td></tr>
 <tr class="memdesc:a34f7ed295309e3fd6f5995a0de8b7ccc"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩阵乘法后覆盖左矩阵。  <br /></td></tr>
 <tr class="separator:a34f7ed295309e3fd6f5995a0de8b7ccc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a44dbcbcdefb794a72e80d6d0cb91e404" id="r_a44dbcbcdefb794a72e80d6d0cb91e404"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1Version.html">Version</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a44dbcbcdefb794a72e80d6d0cb91e404">version</a> () <a class="el" href="classthermofem_1_1CudaBuffer.html">noexcept</a></td></tr>
+<tr class="memitem:a44dbcbcdefb794a72e80d6d0cb91e404" id="r_a44dbcbcdefb794a72e80d6d0cb91e404"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1Version.html">Version</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a44dbcbcdefb794a72e80d6d0cb91e404">version</a> () noexcept</td></tr>
 <tr class="memdesc:a44dbcbcdefb794a72e80d6d0cb91e404"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询当前链接的 ThermoFEM 库版本。  <br /></td></tr>
 <tr class="separator:a44dbcbcdefb794a72e80d6d0cb91e404"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -282,7 +309,7 @@ requires <a class="el" href="classthermofem_1_1CudaBuffer.html">requires</a>(<a 
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">using</a> <a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">thermofem::MemoryStrategy</a> = <a class="el" href="classthermofem_1_1CudaBuffer.html">typedef</a> std::variant&lt;<a class="el" href="structthermofem_1_1GlobalMemory.html">GlobalMemory</a>, <a class="el" href="structthermofem_1_1PinnedMemory.html">PinnedMemory</a>, <a class="el" href="structthermofem_1_1MappedMemory.html">MappedMemory</a>, <a class="el" href="structthermofem_1_1ManagedMemory.html">ManagedMemory</a>&gt;</td>
+          <td class="memname">using <a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">thermofem::MemoryStrategy</a> = typedef std::variant&lt;<a class="el" href="structthermofem_1_1GlobalMemory.html">GlobalMemory</a>, <a class="el" href="structthermofem_1_1PinnedMemory.html">PinnedMemory</a>, <a class="el" href="structthermofem_1_1MappedMemory.html">MappedMemory</a>, <a class="el" href="structthermofem_1_1ManagedMemory.html">ManagedMemory</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -302,7 +329,7 @@ requires <a class="el" href="classthermofem_1_1CudaBuffer.html">requires</a>(<a 
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">enum</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">class</a> <a class="el" href="namespacethermofem.html#a9973cbad0d7a10d5629d8c9e0c69782b">thermofem::MemoryType</a></td>
+          <td class="memname">enum class <a class="el" href="namespacethermofem.html#a9973cbad0d7a10d5629d8c9e0c69782b">thermofem::MemoryType</a></td>
         </tr>
       </table>
   </td>
@@ -332,7 +359,7 @@ requires <a class="el" href="classthermofem_1_1CudaBuffer.html">requires</a>(<a 
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">enum</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">class</a> <a class="el" href="namespacethermofem.html#a3ab5e84cc7093089d0e7bfd4ff663c09">thermofem::SolveStatus</a></td>
+          <td class="memname">enum class <a class="el" href="namespacethermofem.html#a3ab5e84cc7093089d0e7bfd4ff663c09">thermofem::SolveStatus</a></td>
         </tr>
       </table>
   </td>
@@ -360,18 +387,18 @@ requires <a class="el" href="classthermofem_1_1CudaBuffer.html">requires</a>(<a 
 <div class="memproto">
 <div class="memtemplate">
 template&lt;LinearObject Left, LinearObject Right&gt; <br />
-requires <a class="el" href="classthermofem_1_1CudaBuffer.html">requires</a>(<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Left</a>&amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">left</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Right</a>&amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">right</a>) { <a class="el" href="namespacethermofem_1_1linalg.html#a860c52bd3d7eec89e5a571dbe34a09f9">linalg::multiply</a>(<a class="el" href="classthermofem_1_1CudaBuffer.html">left</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">right</a>); }</div>
+requires requires(const Left&amp; left, const Right&amp; right) { <a class="el" href="namespacethermofem_1_1linalg.html#a860c52bd3d7eec89e5a571dbe34a09f9">linalg::multiply</a>(left, right); }</div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">auto</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::operator</a>* </td>
+          <td class="memname">auto thermofem::operator* </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Left</a> &amp;&#160;</td>
+          <td class="paramtype">const Left &amp;&#160;</td>
           <td class="paramname"><em>left</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Right</a> &amp;&#160;</td>
+          <td class="paramtype">const Right &amp;&#160;</td>
           <td class="paramname"><em>right</em>&#160;</td>
         </tr>
         <tr>
@@ -398,8 +425,7 @@ requires <a class="el" href="classthermofem_1_1CudaBuffer.html">requires</a>(<a 
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>存在 <a class="el" href="namespacethermofem_1_1linalg.html#a860c52bd3d7eec89e5a571dbe34a09f9" title="以向量乘法表示实数内积。">linalg::multiply</a> 重载且满足其维度和设备限制。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>标量、向量或矩阵。 <div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">product</a> = matrix * <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">vector</a>; </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
+<dl class="section return"><dt>Returns</dt><dd>标量、向量或矩阵。 <div class="fragment"><div class="line"><span class="keyword">auto</span> product = matrix * vector; </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -413,15 +439,15 @@ requires <a class="el" href="classthermofem_1_1CudaBuffer.html">requires</a>(<a 
 template&lt;LinearObject Object&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::operator</a>* </td>
+          <td class="memname">Object thermofem::operator* </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td>
+          <td class="paramtype">const Object &amp;&#160;</td>
           <td class="paramname"><em>value</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">typename</a> Object::ValueType&#160;</td>
+          <td class="paramtype">typename Object::ValueType&#160;</td>
           <td class="paramname"><em>factor</em>&#160;</td>
         </tr>
         <tr>
@@ -447,7 +473,7 @@ template&lt;LinearObject Object&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>同 linalg::scale。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>缩放结果。<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">result</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a> * 2; </div>
+<dl class="section return"><dt>Returns</dt><dd>缩放结果。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = a * 2; </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -461,15 +487,15 @@ template&lt;LinearObject Object&gt; </div>
 template&lt;LinearObject Object&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::operator</a>* </td>
+          <td class="memname">Object thermofem::operator* </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">typename</a> Object::ValueType&#160;</td>
+          <td class="paramtype">typename Object::ValueType&#160;</td>
           <td class="paramname"><em>factor</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td>
+          <td class="paramtype">const Object &amp;&#160;</td>
           <td class="paramname"><em>value</em>&#160;</td>
         </tr>
         <tr>
@@ -495,7 +521,7 @@ template&lt;LinearObject Object&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>同 linalg::scale。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>缩放结果。<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">result</a> = 2 * <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a>; </div>
+<dl class="section return"><dt>Returns</dt><dd>缩放结果。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = 2 * a; </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -507,18 +533,18 @@ template&lt;LinearObject Object&gt; </div>
 <div class="memproto">
 <div class="memtemplate">
 template&lt;LinearObject Object&gt; <br />
-requires <a class="el" href="classthermofem_1_1CudaBuffer.html">requires</a>(<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a>&amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">left</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a>&amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">right</a>) { { <a class="el" href="namespacethermofem_1_1linalg.html#a860c52bd3d7eec89e5a571dbe34a09f9">linalg::multiply</a>(<a class="el" href="classthermofem_1_1CudaBuffer.html">left</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">right</a>) } -&gt; std::same_as&lt;<a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a>&gt;; }</div>
+requires requires(const Object&amp; left, const Object&amp; right) { { <a class="el" href="namespacethermofem_1_1linalg.html#a860c52bd3d7eec89e5a571dbe34a09f9">linalg::multiply</a>(left, right) } -&gt; std::same_as&lt;Object&gt;; }</div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::operator</a>*= </td>
+          <td class="memname">Object &amp; thermofem::operator*= </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td>
+          <td class="paramtype">Object &amp;&#160;</td>
           <td class="paramname"><em>left</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td>
+          <td class="paramtype">const Object &amp;&#160;</td>
           <td class="paramname"><em>right</em>&#160;</td>
         </tr>
         <tr>
@@ -544,7 +570,7 @@ requires <a class="el" href="classthermofem_1_1CudaBuffer.html">requires</a>(<a 
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>乘积类型与左对象一致，内维度匹配。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>左对象引用，结果可改变形状。 <div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a> *= <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">b</a>; </div>
+<dl class="section return"><dt>Returns</dt><dd>左对象引用，结果可改变形状。 <div class="fragment"><div class="line">a *= b; </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -558,15 +584,15 @@ requires <a class="el" href="classthermofem_1_1CudaBuffer.html">requires</a>(<a 
 template&lt;LinearObject Object&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::operator</a>*= </td>
+          <td class="memname">Object &amp; thermofem::operator*= </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td>
+          <td class="paramtype">Object &amp;&#160;</td>
           <td class="paramname"><em>value</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">typename</a> Object::ValueType&#160;</td>
+          <td class="paramtype">typename Object::ValueType&#160;</td>
           <td class="paramname"><em>factor</em>&#160;</td>
         </tr>
         <tr>
@@ -592,7 +618,7 @@ template&lt;LinearObject Object&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>同标量乘法。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>对象引用。<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a> *= 2; </div>
+<dl class="section return"><dt>Returns</dt><dd>对象引用。<div class="fragment"><div class="line">a *= 2; </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -606,15 +632,15 @@ template&lt;LinearObject Object&gt; </div>
 template&lt;LinearObject Object&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::operator</a>+ </td>
+          <td class="memname">Object thermofem::operator+ </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td>
+          <td class="paramtype">const Object &amp;&#160;</td>
           <td class="paramname"><em>left</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td>
+          <td class="paramtype">const Object &amp;&#160;</td>
           <td class="paramname"><em>right</em>&#160;</td>
         </tr>
         <tr>
@@ -640,7 +666,7 @@ template&lt;LinearObject Object&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>形状和设备匹配，满足 <a class="el" href="namespacethermofem_1_1linalg.html#aaa5a782d84a152a3a32cadacd12ce098" title="计算 x + beta*y。">linalg::add</a> 的限制。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用左策略的新对象。 <div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">result</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a> + <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">b</a>; </div>
+<dl class="section return"><dt>Returns</dt><dd>沿用左策略的新对象。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = a + b; </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -654,9 +680,9 @@ template&lt;LinearObject Object&gt; </div>
 template&lt;LinearObject Object&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::operator</a>+ </td>
+          <td class="memname">Object thermofem::operator+ </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td>
+          <td class="paramtype">const Object &amp;&#160;</td>
           <td class="paramname"><em>value</em></td><td>)</td>
           <td></td>
         </tr>
@@ -677,7 +703,7 @@ template&lt;LinearObject Object&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>外部访问已同步。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>深拷贝。<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">copy</a> = +<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a>; </div>
+<dl class="section return"><dt>Returns</dt><dd>深拷贝。<div class="fragment"><div class="line"><span class="keyword">auto</span> copy = +a; </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -691,15 +717,15 @@ template&lt;LinearObject Object&gt; </div>
 template&lt;LinearObject Object&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::operator</a>+= </td>
+          <td class="memname">Object &amp; thermofem::operator+= </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td>
+          <td class="paramtype">Object &amp;&#160;</td>
           <td class="paramname"><em>left</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td>
+          <td class="paramtype">const Object &amp;&#160;</td>
           <td class="paramname"><em>right</em>&#160;</td>
         </tr>
         <tr>
@@ -725,7 +751,7 @@ template&lt;LinearObject Object&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>同二元加法。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>左对象引用，保留左策略，底层地址可能改变。 <div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a> += <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">b</a>; </div>
+<dl class="section return"><dt>Returns</dt><dd>左对象引用，保留左策略，底层地址可能改变。 <div class="fragment"><div class="line">a += b; </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -739,15 +765,15 @@ template&lt;LinearObject Object&gt; </div>
 template&lt;LinearObject Object&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::operator</a>- </td>
+          <td class="memname">Object thermofem::operator- </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td>
+          <td class="paramtype">const Object &amp;&#160;</td>
           <td class="paramname"><em>left</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td>
+          <td class="paramtype">const Object &amp;&#160;</td>
           <td class="paramname"><em>right</em>&#160;</td>
         </tr>
         <tr>
@@ -773,7 +799,7 @@ template&lt;LinearObject Object&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>同 linalg::subtract。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用左策略的新对象。<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">result</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a> - <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">b</a>; </div>
+<dl class="section return"><dt>Returns</dt><dd>沿用左策略的新对象。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = a - b; </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -787,9 +813,9 @@ template&lt;LinearObject Object&gt; </div>
 template&lt;LinearObject Object&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::operator</a>- </td>
+          <td class="memname">Object thermofem::operator- </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td>
+          <td class="paramtype">const Object &amp;&#160;</td>
           <td class="paramname"><em>value</em></td><td>)</td>
           <td></td>
         </tr>
@@ -810,7 +836,7 @@ template&lt;LinearObject Object&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>同 linalg::scale。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用输入策略的新对象。<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">result</a> = -<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a>; </div>
+<dl class="section return"><dt>Returns</dt><dd>沿用输入策略的新对象。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = -a; </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -824,15 +850,15 @@ template&lt;LinearObject Object&gt; </div>
 template&lt;LinearObject Object&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::operator</a>-= </td>
+          <td class="memname">Object &amp; thermofem::operator-= </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td>
+          <td class="paramtype">Object &amp;&#160;</td>
           <td class="paramname"><em>left</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td>
+          <td class="paramtype">const Object &amp;&#160;</td>
           <td class="paramname"><em>right</em>&#160;</td>
         </tr>
         <tr>
@@ -858,7 +884,7 @@ template&lt;LinearObject Object&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>同二元减法。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>左对象引用。<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a> -= <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">b</a>; </div>
+<dl class="section return"><dt>Returns</dt><dd>左对象引用。<div class="fragment"><div class="line">a -= b; </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -872,15 +898,15 @@ template&lt;LinearObject Object&gt; </div>
 template&lt;LinearObject Object&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::operator</a>/ </td>
+          <td class="memname">Object thermofem::operator/ </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td>
+          <td class="paramtype">const Object &amp;&#160;</td>
           <td class="paramname"><em>value</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">typename</a> Object::ValueType&#160;</td>
+          <td class="paramtype">typename Object::ValueType&#160;</td>
           <td class="paramname"><em>divisor</em>&#160;</td>
         </tr>
         <tr>
@@ -906,7 +932,7 @@ template&lt;LinearObject Object&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>除数非零，否则抛 domain_error，其余同 linalg::scale。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>缩放结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">result</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a> / 2; </div>
+<dl class="section return"><dt>Returns</dt><dd>缩放结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = a / 2; </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -920,15 +946,15 @@ template&lt;LinearObject Object&gt; </div>
 template&lt;LinearObject Object&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::operator</a>/= </td>
+          <td class="memname">Object &amp; thermofem::operator/= </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">Object</a> &amp;&#160;</td>
+          <td class="paramtype">Object &amp;&#160;</td>
           <td class="paramname"><em>value</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">typename</a> Object::ValueType&#160;</td>
+          <td class="paramtype">typename Object::ValueType&#160;</td>
           <td class="paramname"><em>divisor</em>&#160;</td>
         </tr>
         <tr>
@@ -954,7 +980,7 @@ template&lt;LinearObject Object&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>除数非零，其余同标量除法。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>对象引用。<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a> /= 2; </div>
+<dl class="section return"><dt>Returns</dt><dd>对象引用。<div class="fragment"><div class="line">a /= 2; </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -984,8 +1010,8 @@ template&lt;LinearObject Object&gt; </div>
 
 <p>查询当前链接的 ThermoFEM 库版本。 </p>
 <p>无参数，不抛出异常。 </p><dl class="section pre"><dt>Precondition</dt><dd>无额外约束，不要求初始化 CUDA 设备。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>包含主版本号、次版本号和修订版本号的版本对象。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">currentVersion</a> = <a class="code hl_function" href="namespacethermofem.html#a44dbcbcdefb794a72e80d6d0cb91e404">thermofem::version</a>();</div>
-<div class="line"><span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">minorVersion</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">currentVersion</a>.minor_;</div>
+<dl class="section return"><dt>Returns</dt><dd>包含主版本号、次版本号和修订版本号的版本对象。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> currentVersion = <a class="code hl_function" href="namespacethermofem.html#a44dbcbcdefb794a72e80d6d0cb91e404">thermofem::version</a>();</div>
+<div class="line"><span class="keyword">const</span> <span class="keywordtype">int</span> minorVersion = currentVersion.minor_;</div>
 <div class="ttc" id="anamespacethermofem_html_a44dbcbcdefb794a72e80d6d0cb91e404"><div class="ttname"><a href="namespacethermofem.html#a44dbcbcdefb794a72e80d6d0cb91e404">thermofem::version</a></div><div class="ttdeci">Version version() noexcept</div><div class="ttdoc">查询当前链接的 ThermoFEM 库版本。</div><div class="ttdef"><b>Definition</b> version.cu:10</div></div>
 </div><!-- fragment --> </dd></dl>
 

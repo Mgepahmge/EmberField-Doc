@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -87,10 +94,10 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a3bf57d0ba009e325acf097da18b7f3ad" id="r_a3bf57d0ba009e325acf097da18b7f3ad"><td class="memTemplParams" colspan="2">template&lt;CsrIndex I&gt; </td></tr>
-<tr class="memitem:a3bf57d0ba009e325acf097da18b7f3ad"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classthermofem_1_1linalg_1_1CoarseLu.html#a3bf57d0ba009e325acf097da18b7f3ad">CoarseLu</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &amp;matrix)</td></tr>
+<tr class="memitem:a3bf57d0ba009e325acf097da18b7f3ad"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classthermofem_1_1linalg_1_1CoarseLu.html#a3bf57d0ba009e325acf097da18b7f3ad">CoarseLu</a> (const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix)</td></tr>
 <tr class="memdesc:a3bf57d0ba009e325acf097da18b7f3ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">下载并分解粗矩阵。  <br /></td></tr>
 <tr class="separator:a3bf57d0ba009e325acf097da18b7f3ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acb1289b9bb04e85f63dafaa9ad25f677" id="r_acb1289b9bb04e85f63dafaa9ad25f677"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1linalg_1_1CoarseLu.html#acb1289b9bb04e85f63dafaa9ad25f677">apply</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">rhs</a>, <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">x</a>)</td></tr>
+<tr class="memitem:acb1289b9bb04e85f63dafaa9ad25f677" id="r_acb1289b9bb04e85f63dafaa9ad25f677"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1linalg_1_1CoarseLu.html#acb1289b9bb04e85f63dafaa9ad25f677">apply</a> (const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:acb1289b9bb04e85f63dafaa9ad25f677"><td class="mdescLeft">&#160;</td><td class="mdescRight">用缓存因子求解。  <br /></td></tr>
 <tr class="separator:acb1289b9bb04e85f63dafaa9ad25f677"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -98,8 +105,8 @@ Public Member Functions</h2></td></tr>
 <div class="textblock"><div class="compoundTemplParams">template&lt;linalg::Scalar T&gt;<br />
 class thermofem::linalg::CoarseLu&lt; T &gt;</div><p>使用部分主元 LU 求解有界的小规模粗层系统；不依赖 cuSOLVER。 </p>
 <p>构造时将 CSR 累加为行主序稠密矩阵，记录逐步主元交换并原地保存 LU。 apply 仅应用交换、前代和回代，复用主机右端缓存；不会重新分解矩阵。 时间开销为构造 O(n^3)、每次求解 O(n^2)，空间 O(n^2)。本类不自行限定 n， 因而调用者必须在构造之前限制规模。AMG 使用独立的 GPU 粗层接口，不调用本类。 </p><dl class="section user"><dt>数值与所有权</dt><dd>不引用来源矩阵，因子由对象独占。主元相对全局最大元素过小或因子非有限时拒绝分解。 该检查不是条件数估计；病态系统可能需要更高精度或不同粗层策略。 </dd></dl>
-<dl class="section user"><dt>数据传输</dt><dd>apply 下载 rhs 到主机缓存并上传解，支持输入输出别名、保留输出策略与地址。 同一实例的主机缓存可变，不支持并发 apply；不承担外层收敛判断。 <div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">CoarseLu&lt;double&gt;</a> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">coarse</a>(matrix); <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">coarse</a>.apply(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">rhs</a>, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">x</a>); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
+<dl class="section user"><dt>数据传输</dt><dd>apply 下载 rhs 到主机缓存并上传解，支持输入输出别名、保留输出策略与地址。 同一实例的主机缓存可变，不支持并发 apply；不承担外层收敛判断。 <div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1linalg_1_1CoarseLu.html">CoarseLu&lt;double&gt;</a> coarse(matrix); coarse.apply(rhs, x); </div>
+<div class="ttc" id="aclassthermofem_1_1linalg_1_1CoarseLu_html"><div class="ttname"><a href="classthermofem_1_1linalg_1_1CoarseLu.html">thermofem::linalg::CoarseLu</a></div><div class="ttdoc">使用部分主元 LU 求解有界的小规模粗层系统；不依赖 cuSOLVER。</div><div class="ttdef"><b>Definition</b> CoarseLu.cuh:22</div></div>
 </div><!-- fragment --> </dd></dl>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a3bf57d0ba009e325acf097da18b7f3ad" name="a3bf57d0ba009e325acf097da18b7f3ad"></a>
@@ -118,7 +125,7 @@ template&lt;CsrIndex I&gt; </div>
         <tr>
           <td class="memname"><a class="el" href="classthermofem_1_1linalg_1_1CoarseLu.html">thermofem::linalg::CoarseLu</a>&lt; T &gt;::CoarseLu </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;&#160;</td>
           <td class="paramname"><em>matrix</em></td><td>)</td>
           <td></td>
         </tr>
@@ -144,7 +151,7 @@ template&lt;CsrIndex I&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>方阵，调用者已限制维度。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">CoarseLu&lt;double&gt;</a> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">lu</a>(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a>); </div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1linalg_1_1CoarseLu.html">CoarseLu&lt;double&gt;</a> lu(a); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -162,9 +169,9 @@ template&lt;linalg::Scalar T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> <a class="el" href="classthermofem_1_1linalg_1_1CoarseLu.html">thermofem::linalg::CoarseLu</a>&lt; T &gt;::apply </td>
+          <td class="memname">void <a class="el" href="classthermofem_1_1linalg_1_1CoarseLu.html">thermofem::linalg::CoarseLu</a>&lt; T &gt;::apply </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
           <td class="paramname"><em>rhs</em>, </td>
         </tr>
         <tr>
@@ -195,7 +202,7 @@ template&lt;linalg::Scalar T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>长度等于粗层维度且设备一致。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">coarse</a>.apply(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">b</a>, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">x</a>); </div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line">coarse.apply(b, x); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

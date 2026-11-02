@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -87,22 +94,22 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a5cea2b1026898d1eebe54c858d7d4741" id="r_a5cea2b1026898d1eebe54c858d7d4741"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a5cea2b1026898d1eebe54c858d7d4741">Impl</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &amp;<a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html#a387869cd28b45d0000b31000b0a3fdab">matrix</a>)</td></tr>
+<tr class="memitem:a5cea2b1026898d1eebe54c858d7d4741" id="r_a5cea2b1026898d1eebe54c858d7d4741"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a5cea2b1026898d1eebe54c858d7d4741">Impl</a> (const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;<a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html#a387869cd28b45d0000b31000b0a3fdab">matrix</a>)</td></tr>
 <tr class="memdesc:a5cea2b1026898d1eebe54c858d7d4741"><td class="mdescLeft">&#160;</td><td class="mdescRight">建立所有资源。  <br /></td></tr>
 <tr class="separator:a5cea2b1026898d1eebe54c858d7d4741"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5337c8e6d14b0b4cffdc419987bbe842" id="r_a5337c8e6d14b0b4cffdc419987bbe842"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a5337c8e6d14b0b4cffdc419987bbe842">release</a> () <a class="el" href="classthermofem_1_1CudaBuffer.html">noexcept</a></td></tr>
+<tr class="memitem:a5337c8e6d14b0b4cffdc419987bbe842" id="r_a5337c8e6d14b0b4cffdc419987bbe842"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a5337c8e6d14b0b4cffdc419987bbe842">release</a> () noexcept</td></tr>
 <tr class="memdesc:a5337c8e6d14b0b4cffdc419987bbe842"><td class="mdescLeft">&#160;</td><td class="mdescRight">释放句柄，无参数、无额外约束。  <br /></td></tr>
 <tr class="separator:a5337c8e6d14b0b4cffdc419987bbe842"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a22ccbc0f653718fd3fd3403cbb598933" id="r_a22ccbc0f653718fd3fd3403cbb598933"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a22ccbc0f653718fd3fd3403cbb598933">~Impl</a> () <a class="el" href="classthermofem_1_1CudaBuffer.html">noexcept</a></td></tr>
+<tr class="memitem:a22ccbc0f653718fd3fd3403cbb598933" id="r_a22ccbc0f653718fd3fd3403cbb598933"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a22ccbc0f653718fd3fd3403cbb598933">~Impl</a> () noexcept</td></tr>
 <tr class="memdesc:a22ccbc0f653718fd3fd3403cbb598933"><td class="mdescLeft">&#160;</td><td class="mdescRight">在所属设备释放资源，无参数、无额外约束。  <br /></td></tr>
 <tr class="separator:a22ccbc0f653718fd3fd3403cbb598933"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aaa79b3ba4e9a31c802dc75e9053bdade" id="r_aaa79b3ba4e9a31c802dc75e9053bdade"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#aaa79b3ba4e9a31c802dc75e9053bdade">validate</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">v</a>) <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a></td></tr>
+<tr class="memitem:aaa79b3ba4e9a31c802dc75e9053bdade" id="r_aaa79b3ba4e9a31c802dc75e9053bdade"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#aaa79b3ba4e9a31c802dc75e9053bdade">validate</a> (const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;v) const</td></tr>
 <tr class="memdesc:aaa79b3ba4e9a31c802dc75e9053bdade"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查工作向量。  <br /></td></tr>
 <tr class="separator:aaa79b3ba4e9a31c802dc75e9053bdade"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a6150c1dd812c2e12fa7d3590e5a51b82" id="r_a6150c1dd812c2e12fa7d3590e5a51b82"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a6150c1dd812c2e12fa7d3590e5a51b82">matrix_</a></td></tr>
+<tr class="memitem:a6150c1dd812c2e12fa7d3590e5a51b82" id="r_a6150c1dd812c2e12fa7d3590e5a51b82"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a6150c1dd812c2e12fa7d3590e5a51b82">matrix_</a></td></tr>
 <tr class="memdesc:a6150c1dd812c2e12fa7d3590e5a51b82"><td class="mdescLeft">&#160;</td><td class="mdescRight">规范化 global 矩阵。  <br /></td></tr>
 <tr class="separator:a6150c1dd812c2e12fa7d3590e5a51b82"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a70e55b0dbc8b1d07e989e8451ed83488" id="r_a70e55b0dbc8b1d07e989e8451ed83488"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a70e55b0dbc8b1d07e989e8451ed83488">input_</a></td></tr>
@@ -113,21 +120,21 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a4cf38dac86ccd94d66190f99e6a5a807" id="r_a4cf38dac86ccd94d66190f99e6a5a807"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; std::byte &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a4cf38dac86ccd94d66190f99e6a5a807">workspace_</a></td></tr>
 <tr class="memdesc:a4cf38dac86ccd94d66190f99e6a5a807"><td class="mdescLeft">&#160;</td><td class="mdescRight">SpMV 工作区。  <br /></td></tr>
 <tr class="separator:a4cf38dac86ccd94d66190f99e6a5a807"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aeeed714bf042e75afa711a04dff85bad" id="r_aeeed714bf042e75afa711a04dff85bad"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">cublasHandle_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#aeeed714bf042e75afa711a04dff85bad">blas_</a> {}</td></tr>
+<tr class="memitem:aeeed714bf042e75afa711a04dff85bad" id="r_aeeed714bf042e75afa711a04dff85bad"><td class="memItemLeft" align="right" valign="top">cublasHandle_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#aeeed714bf042e75afa711a04dff85bad">blas_</a> {}</td></tr>
 <tr class="memdesc:aeeed714bf042e75afa711a04dff85bad"><td class="mdescLeft">&#160;</td><td class="mdescRight">持久化 BLAS 句柄。  <br /></td></tr>
 <tr class="separator:aeeed714bf042e75afa711a04dff85bad"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a246428d50420e7cd37c3659ca3d8eb6b" id="r_a246428d50420e7cd37c3659ca3d8eb6b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">cusparseHandle_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a246428d50420e7cd37c3659ca3d8eb6b">sparse_</a> {}</td></tr>
+<tr class="memitem:a246428d50420e7cd37c3659ca3d8eb6b" id="r_a246428d50420e7cd37c3659ca3d8eb6b"><td class="memItemLeft" align="right" valign="top">cusparseHandle_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a246428d50420e7cd37c3659ca3d8eb6b">sparse_</a> {}</td></tr>
 <tr class="memdesc:a246428d50420e7cd37c3659ca3d8eb6b"><td class="mdescLeft">&#160;</td><td class="mdescRight">持久化稀疏句柄。  <br /></td></tr>
 <tr class="separator:a246428d50420e7cd37c3659ca3d8eb6b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ada61acd551ec91cfcdc2e3b4b8d71d9d" id="r_ada61acd551ec91cfcdc2e3b4b8d71d9d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">cusparseSpMatDescr_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#ada61acd551ec91cfcdc2e3b4b8d71d9d">a_</a> {}</td></tr>
+<tr class="memitem:ada61acd551ec91cfcdc2e3b4b8d71d9d" id="r_ada61acd551ec91cfcdc2e3b4b8d71d9d"><td class="memItemLeft" align="right" valign="top">cusparseSpMatDescr_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#ada61acd551ec91cfcdc2e3b4b8d71d9d">a_</a> {}</td></tr>
 <tr class="memdesc:ada61acd551ec91cfcdc2e3b4b8d71d9d"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩阵描述符。  <br /></td></tr>
 <tr class="separator:ada61acd551ec91cfcdc2e3b4b8d71d9d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a14ff26bbe9cc812cdaa9d359fa30b87d" id="r_a14ff26bbe9cc812cdaa9d359fa30b87d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">cusparseDnVecDescr_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a14ff26bbe9cc812cdaa9d359fa30b87d">x_</a> {}</td></tr>
+<tr class="memitem:a14ff26bbe9cc812cdaa9d359fa30b87d" id="r_a14ff26bbe9cc812cdaa9d359fa30b87d"><td class="memItemLeft" align="right" valign="top">cusparseDnVecDescr_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a14ff26bbe9cc812cdaa9d359fa30b87d">x_</a> {}</td></tr>
 <tr class="separator:a14ff26bbe9cc812cdaa9d359fa30b87d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad48d990904d9bb171eda7d3729760795" id="r_ad48d990904d9bb171eda7d3729760795"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">cusparseDnVecDescr_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#ad48d990904d9bb171eda7d3729760795">y_</a> {}</td></tr>
+<tr class="memitem:ad48d990904d9bb171eda7d3729760795" id="r_ad48d990904d9bb171eda7d3729760795"><td class="memItemLeft" align="right" valign="top">cusparseDnVecDescr_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#ad48d990904d9bb171eda7d3729760795">y_</a> {}</td></tr>
 <tr class="memdesc:ad48d990904d9bb171eda7d3729760795"><td class="mdescLeft">&#160;</td><td class="mdescRight">可重绑定的向量描述符。  <br /></td></tr>
 <tr class="separator:ad48d990904d9bb171eda7d3729760795"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a02fd124ded95fc1c990e8569e0c10422" id="r_a02fd124ded95fc1c990e8569e0c10422"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a02fd124ded95fc1c990e8569e0c10422">device_</a> {}</td></tr>
+<tr class="memitem:a02fd124ded95fc1c990e8569e0c10422" id="r_a02fd124ded95fc1c990e8569e0c10422"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a02fd124ded95fc1c990e8569e0c10422">device_</a> {}</td></tr>
 <tr class="memdesc:a02fd124ded95fc1c990e8569e0c10422"><td class="mdescLeft">&#160;</td><td class="mdescRight">资源所属设备。  <br /></td></tr>
 <tr class="separator:a02fd124ded95fc1c990e8569e0c10422"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -150,9 +157,9 @@ template&lt;Scalar T, CsrIndex I = int&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::Impl::Impl </td>
+          <td class="memname"><a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, I &gt;::Impl::Impl </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;&#160;</td>
           <td class="paramname"><em>matrix</em></td><td>)</td>
           <td></td>
         </tr>
@@ -189,7 +196,7 @@ template&lt;Scalar T, CsrIndex I = int&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::Impl::~Impl </td>
+          <td class="memname"><a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, I &gt;::Impl::~Impl </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -221,7 +228,7 @@ template&lt;Scalar T, CsrIndex I = int&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::Impl::release </td>
+          <td class="memname">void <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, I &gt;::Impl::release </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -252,9 +259,9 @@ template&lt;Scalar T, CsrIndex I = int&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::Impl::validate </td>
+          <td class="memname">void <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, I &gt;::Impl::validate </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
           <td class="paramname"><em>v</em></td><td>)</td>
           <td> const</td>
         </tr>
@@ -274,8 +281,7 @@ template&lt;Scalar T, CsrIndex I = int&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>无额外约束。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line">state.validate(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">v</a>); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line">state.validate(v); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -290,7 +296,7 @@ template&lt;Scalar T, CsrIndex I = int&gt; </div>
 template&lt;Scalar T, CsrIndex I = int&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">cusparseSpMatDescr_t</a> <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::Impl::a_ {}</td>
+          <td class="memname">cusparseSpMatDescr_t <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, I &gt;::Impl::a_ {}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -308,7 +314,7 @@ template&lt;Scalar T, CsrIndex I = int&gt; </div>
 template&lt;Scalar T, CsrIndex I = int&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">cublasHandle_t</a> <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::Impl::blas_ {}</td>
+          <td class="memname">cublasHandle_t <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, I &gt;::Impl::blas_ {}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -326,7 +332,7 @@ template&lt;Scalar T, CsrIndex I = int&gt; </div>
 template&lt;Scalar T, CsrIndex I = int&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::Impl::device_ {}</td>
+          <td class="memname">int <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, I &gt;::Impl::device_ {}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -344,7 +350,7 @@ template&lt;Scalar T, CsrIndex I = int&gt; </div>
 template&lt;Scalar T, CsrIndex I = int&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt;T&gt; <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::Impl::input_</td>
+          <td class="memname"><a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt;T&gt; <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, I &gt;::Impl::input_</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -360,7 +366,7 @@ template&lt;Scalar T, CsrIndex I = int&gt; </div>
 template&lt;Scalar T, CsrIndex I = int&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt;T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a>&gt; <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::Impl::matrix_</td>
+          <td class="memname"><a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt;T, I&gt; <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, I &gt;::Impl::matrix_</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -378,7 +384,7 @@ template&lt;Scalar T, CsrIndex I = int&gt; </div>
 template&lt;Scalar T, CsrIndex I = int&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt;T&gt; <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::Impl::output_</td>
+          <td class="memname"><a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt;T&gt; <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, I &gt;::Impl::output_</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -396,7 +402,7 @@ template&lt;Scalar T, CsrIndex I = int&gt; </div>
 template&lt;Scalar T, CsrIndex I = int&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">cusparseHandle_t</a> <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::Impl::sparse_ {}</td>
+          <td class="memname">cusparseHandle_t <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, I &gt;::Impl::sparse_ {}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -414,7 +420,7 @@ template&lt;Scalar T, CsrIndex I = int&gt; </div>
 template&lt;Scalar T, CsrIndex I = int&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt;std::byte&gt; <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::Impl::workspace_</td>
+          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt;std::byte&gt; <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, I &gt;::Impl::workspace_</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -432,7 +438,7 @@ template&lt;Scalar T, CsrIndex I = int&gt; </div>
 template&lt;Scalar T, CsrIndex I = int&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">cusparseDnVecDescr_t</a> <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::Impl::x_ {}</td>
+          <td class="memname">cusparseDnVecDescr_t <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, I &gt;::Impl::x_ {}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -448,7 +454,7 @@ template&lt;Scalar T, CsrIndex I = int&gt; </div>
 template&lt;Scalar T, CsrIndex I = int&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">cusparseDnVecDescr_t</a> <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::Impl::y_ {}</td>
+          <td class="memname">cusparseDnVecDescr_t <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html">thermofem::linalg::IterationContext</a>&lt; T, I &gt;::Impl::y_ {}</td>
         </tr>
       </table>
 </div><div class="memdoc">

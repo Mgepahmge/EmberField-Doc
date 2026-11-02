@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -96,89 +103,89 @@ Classes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:ac66b37f6636ba648b540eea23790f3ee" id="r_ac66b37f6636ba648b540eea23790f3ee"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:ac66b37f6636ba648b540eea23790f3ee"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#ac66b37f6636ba648b540eea23790f3ee">blasScale</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">count</a>, T <a class="el" href="classthermofem_1_1CudaBuffer.html">alpha</a>, T *values)</td></tr>
+<tr class="memitem:ac66b37f6636ba648b540eea23790f3ee"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#ac66b37f6636ba648b540eea23790f3ee">blasScale</a> (int count, T alpha, T *values)</td></tr>
 <tr class="memdesc:ac66b37f6636ba648b540eea23790f3ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">缩放设备数据。  <br /></td></tr>
 <tr class="separator:ac66b37f6636ba648b540eea23790f3ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4e4e57bccd64d7be89c7312011e7601f" id="r_a4e4e57bccd64d7be89c7312011e7601f"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a4e4e57bccd64d7be89c7312011e7601f"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a4e4e57bccd64d7be89c7312011e7601f">blasAxpy</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">count</a>, T <a class="el" href="classthermofem_1_1CudaBuffer.html">alpha</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *<a class="el" href="classthermofem_1_1CudaBuffer.html">x</a>, T *<a class="el" href="classthermofem_1_1CudaBuffer.html">y</a>)</td></tr>
+<tr class="memitem:a4e4e57bccd64d7be89c7312011e7601f"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a4e4e57bccd64d7be89c7312011e7601f">blasAxpy</a> (int count, T alpha, const T *x, T *y)</td></tr>
 <tr class="memdesc:a4e4e57bccd64d7be89c7312011e7601f"><td class="mdescLeft">&#160;</td><td class="mdescRight">累加 alpha*x 到 y。  <br /></td></tr>
 <tr class="separator:a4e4e57bccd64d7be89c7312011e7601f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a47197ba5e0bbb432258fda4682eae2af" id="r_a47197ba5e0bbb432258fda4682eae2af"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a47197ba5e0bbb432258fda4682eae2af"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a47197ba5e0bbb432258fda4682eae2af">blasDot</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">count</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *<a class="el" href="classthermofem_1_1CudaBuffer.html">x</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *<a class="el" href="classthermofem_1_1CudaBuffer.html">y</a>)</td></tr>
+<tr class="memitem:a47197ba5e0bbb432258fda4682eae2af"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a47197ba5e0bbb432258fda4682eae2af">blasDot</a> (int count, const T *x, const T *y)</td></tr>
 <tr class="memdesc:a47197ba5e0bbb432258fda4682eae2af"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算点积。  <br /></td></tr>
 <tr class="separator:a47197ba5e0bbb432258fda4682eae2af"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a728d0a17a68db20fe604f2913109f86b" id="r_a728d0a17a68db20fe604f2913109f86b"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a728d0a17a68db20fe604f2913109f86b"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a728d0a17a68db20fe604f2913109f86b">blasNorm</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">count</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *<a class="el" href="classthermofem_1_1CudaBuffer.html">x</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">bool</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">oneNorm</a>)</td></tr>
+<tr class="memitem:a728d0a17a68db20fe604f2913109f86b"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a728d0a17a68db20fe604f2913109f86b">blasNorm</a> (int count, const T *x, bool oneNorm)</td></tr>
 <tr class="memdesc:a728d0a17a68db20fe604f2913109f86b"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算范数。  <br /></td></tr>
 <tr class="separator:a728d0a17a68db20fe604f2913109f86b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3c59a8d405ed268cddef20a3fa9a213c" id="r_a3c59a8d405ed268cddef20a3fa9a213c"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a3c59a8d405ed268cddef20a3fa9a213c"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a3c59a8d405ed268cddef20a3fa9a213c">blasTranspose</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">rows</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">columns</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *<a class="el" href="classthermofem_1_1CudaBuffer.html">input</a>, T *<a class="el" href="classthermofem_1_1CudaBuffer.html">output</a>)</td></tr>
+<tr class="memitem:a3c59a8d405ed268cddef20a3fa9a213c"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a3c59a8d405ed268cddef20a3fa9a213c">blasTranspose</a> (int rows, int columns, const T *input, T *output)</td></tr>
 <tr class="memdesc:a3c59a8d405ed268cddef20a3fa9a213c"><td class="mdescLeft">&#160;</td><td class="mdescRight">转置行主序矩阵。  <br /></td></tr>
 <tr class="separator:a3c59a8d405ed268cddef20a3fa9a213c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a93e19d39024e35d6a7fe3da8ab168096" id="r_a93e19d39024e35d6a7fe3da8ab168096"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a93e19d39024e35d6a7fe3da8ab168096"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a93e19d39024e35d6a7fe3da8ab168096">blasGemv</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">rows</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">columns</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *matrix, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *<a class="el" href="classthermofem_1_1CudaBuffer.html">x</a>, T *<a class="el" href="classthermofem_1_1CudaBuffer.html">y</a>)</td></tr>
+<tr class="memitem:a93e19d39024e35d6a7fe3da8ab168096"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a93e19d39024e35d6a7fe3da8ab168096">blasGemv</a> (int rows, int columns, const T *matrix, const T *x, T *y)</td></tr>
 <tr class="memdesc:a93e19d39024e35d6a7fe3da8ab168096"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算行主序矩阵向量积。  <br /></td></tr>
 <tr class="separator:a93e19d39024e35d6a7fe3da8ab168096"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a96f4540939d73ec0ad3752b46245f8f2" id="r_a96f4540939d73ec0ad3752b46245f8f2"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a96f4540939d73ec0ad3752b46245f8f2"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a96f4540939d73ec0ad3752b46245f8f2">blasGemm</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">rows</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">columns</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">inner</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *<a class="el" href="classthermofem_1_1CudaBuffer.html">a</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *<a class="el" href="classthermofem_1_1CudaBuffer.html">b</a>, T *<a class="el" href="classthermofem_1_1CudaBuffer.html">c</a>)</td></tr>
+<tr class="memitem:a96f4540939d73ec0ad3752b46245f8f2"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a96f4540939d73ec0ad3752b46245f8f2">blasGemm</a> (int rows, int columns, int inner, const T *a, const T *b, T *c)</td></tr>
 <tr class="memdesc:a96f4540939d73ec0ad3752b46245f8f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算行主序矩阵乘积。  <br /></td></tr>
 <tr class="separator:a96f4540939d73ec0ad3752b46245f8f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a00c75125bd06477fb8c5e334f9d8ab2c" id="r_a00c75125bd06477fb8c5e334f9d8ab2c"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
-<tr class="memitem:a00c75125bd06477fb8c5e334f9d8ab2c"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a00c75125bd06477fb8c5e334f9d8ab2c">sparseMv</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &amp;matrix, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *<a class="el" href="classthermofem_1_1CudaBuffer.html">x</a>, T *<a class="el" href="classthermofem_1_1CudaBuffer.html">y</a>)</td></tr>
+<tr class="memitem:a00c75125bd06477fb8c5e334f9d8ab2c"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a00c75125bd06477fb8c5e334f9d8ab2c">sparseMv</a> (const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix, const T *x, T *y)</td></tr>
 <tr class="memdesc:a00c75125bd06477fb8c5e334f9d8ab2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 计算 CSR 向量积。  <br /></td></tr>
 <tr class="separator:a00c75125bd06477fb8c5e334f9d8ab2c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa56fc6f31c217ed65c6b3faf829e6402" id="r_aa56fc6f31c217ed65c6b3faf829e6402"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
-<tr class="memitem:aa56fc6f31c217ed65c6b3faf829e6402"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#aa56fc6f31c217ed65c6b3faf829e6402">sparseMm</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &amp;matrix, std::size_t <a class="el" href="classthermofem_1_1CudaBuffer.html">columns</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *<a class="el" href="classthermofem_1_1CudaBuffer.html">b</a>, T *<a class="el" href="classthermofem_1_1CudaBuffer.html">c</a>)</td></tr>
+<tr class="memitem:aa56fc6f31c217ed65c6b3faf829e6402"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#aa56fc6f31c217ed65c6b3faf829e6402">sparseMm</a> (const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix, std::size_t columns, const T *b, T *c)</td></tr>
 <tr class="memdesc:aa56fc6f31c217ed65c6b3faf829e6402"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 计算 CSR 与行主序矩阵乘积。  <br /></td></tr>
 <tr class="separator:aa56fc6f31c217ed65c6b3faf829e6402"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a97c6c393c848e982a29e5add85dee0f8" id="r_a97c6c393c848e982a29e5add85dee0f8"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a97c6c393c848e982a29e5add85dee0f8"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a97c6c393c848e982a29e5add85dee0f8">sparseAdd</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">a</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">b</a>, T <a class="el" href="classthermofem_1_1CudaBuffer.html">beta</a>)</td></tr>
+<tr class="memitem:a97c6c393c848e982a29e5add85dee0f8"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a97c6c393c848e982a29e5add85dee0f8">sparseAdd</a> (const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;a, const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;b, T beta)</td></tr>
 <tr class="memdesc:a97c6c393c848e982a29e5add85dee0f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 合并两个 CSR。  <br /></td></tr>
 <tr class="separator:a97c6c393c848e982a29e5add85dee0f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a11a78af3ff5f71b33e6ff8411a8aa298" id="r_a11a78af3ff5f71b33e6ff8411a8aa298"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a11a78af3ff5f71b33e6ff8411a8aa298"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a11a78af3ff5f71b33e6ff8411a8aa298">sparseTranspose</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> &gt; &amp;matrix)</td></tr>
+<tr class="memitem:a11a78af3ff5f71b33e6ff8411a8aa298"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a11a78af3ff5f71b33e6ff8411a8aa298">sparseTranspose</a> (const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;matrix)</td></tr>
 <tr class="memdesc:a11a78af3ff5f71b33e6ff8411a8aa298"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 转置 CSR。  <br /></td></tr>
 <tr class="separator:a11a78af3ff5f71b33e6ff8411a8aa298"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af92e41527e40c5980a6707e618b2de73" id="r_af92e41527e40c5980a6707e618b2de73"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:af92e41527e40c5980a6707e618b2de73"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#af92e41527e40c5980a6707e618b2de73">sparseGemm</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">a</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">b</a>)</td></tr>
+<tr class="memitem:af92e41527e40c5980a6707e618b2de73"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#af92e41527e40c5980a6707e618b2de73">sparseGemm</a> (const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;a, const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;b)</td></tr>
 <tr class="memdesc:af92e41527e40c5980a6707e618b2de73"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 计算稀疏乘积。  <br /></td></tr>
 <tr class="separator:af92e41527e40c5980a6707e618b2de73"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a98cc8c821b5cd8ba10afffb0589afbfa" id="r_a98cc8c821b5cd8ba10afffb0589afbfa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a98cc8c821b5cd8ba10afffb0589afbfa">commonDevice</a> (std::initializer_list&lt; <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> &gt; <a class="el" href="classthermofem_1_1CudaBuffer.html">devices</a>)</td></tr>
+<tr class="memitem:a98cc8c821b5cd8ba10afffb0589afbfa" id="r_a98cc8c821b5cd8ba10afffb0589afbfa"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a98cc8c821b5cd8ba10afffb0589afbfa">commonDevice</a> (std::initializer_list&lt; int &gt; devices)</td></tr>
 <tr class="memdesc:a98cc8c821b5cd8ba10afffb0589afbfa"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查操作数设备是否一致。  <br /></td></tr>
 <tr class="separator:a98cc8c821b5cd8ba10afffb0589afbfa"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5ab53b3e494236ea48eb5c34f1c1039f" id="r_a5ab53b3e494236ea48eb5c34f1c1039f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a5ab53b3e494236ea48eb5c34f1c1039f">librarySize</a> (std::size_t <a class="el" href="classthermofem_1_1CudaBuffer.html">count</a>)</td></tr>
+<tr class="memitem:a5ab53b3e494236ea48eb5c34f1c1039f" id="r_a5ab53b3e494236ea48eb5c34f1c1039f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a5ab53b3e494236ea48eb5c34f1c1039f">librarySize</a> (std::size_t count)</td></tr>
 <tr class="memdesc:a5ab53b3e494236ea48eb5c34f1c1039f"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查 32 位库接口的尺寸。  <br /></td></tr>
 <tr class="separator:a5ab53b3e494236ea48eb5c34f1c1039f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0725a9523f3c69827b6fce75fbd5d2bd" id="r_a0725a9523f3c69827b6fce75fbd5d2bd"><td class="memTemplParams" colspan="2">template&lt;BufferElement T&gt; </td></tr>
-<tr class="memitem:a0725a9523f3c69827b6fce75fbd5d2bd"><td class="memTemplItemLeft" align="right" valign="top">std::vector&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a0725a9523f3c69827b6fce75fbd5d2bd">hostCopy</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">buffer</a>)</td></tr>
+<tr class="memitem:a0725a9523f3c69827b6fce75fbd5d2bd"><td class="memTemplItemLeft" align="right" valign="top">std::vector&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a0725a9523f3c69827b6fce75fbd5d2bd">hostCopy</a> (const <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;buffer)</td></tr>
 <tr class="memdesc:a0725a9523f3c69827b6fce75fbd5d2bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">下载存储数据。  <br /></td></tr>
 <tr class="separator:a0725a9523f3c69827b6fce75fbd5d2bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2b16d30e162a911be8366a8c3467a6ac" id="r_a2b16d30e162a911be8366a8c3467a6ac"><td class="memTemplParams" colspan="2">template&lt;BufferElement T&gt; </td></tr>
-<tr class="memitem:a2b16d30e162a911be8366a8c3467a6ac"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a2b16d30e162a911be8366a8c3467a6ac">deviceCopy</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">buffer</a>)</td></tr>
+<tr class="memitem:a2b16d30e162a911be8366a8c3467a6ac"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a2b16d30e162a911be8366a8c3467a6ac">deviceCopy</a> (const <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;buffer)</td></tr>
 <tr class="memdesc:a2b16d30e162a911be8366a8c3467a6ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建 global 深拷贝。  <br /></td></tr>
 <tr class="separator:a2b16d30e162a911be8366a8c3467a6ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4f62f0f7f2dd00dd68b7c7f6c2e760a2" id="r_a4f62f0f7f2dd00dd68b7c7f6c2e760a2"><td class="memTemplParams" colspan="2">template&lt;BufferElement T&gt; </td></tr>
-<tr class="memitem:a4f62f0f7f2dd00dd68b7c7f6c2e760a2"><td class="memTemplItemLeft" align="right" valign="top">std::vector&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a4f62f0f7f2dd00dd68b7c7f6c2e760a2">hostCopy</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">vector</a>)</td></tr>
+<tr class="memitem:a4f62f0f7f2dd00dd68b7c7f6c2e760a2"><td class="memTemplItemLeft" align="right" valign="top">std::vector&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a4f62f0f7f2dd00dd68b7c7f6c2e760a2">hostCopy</a> (const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;vector)</td></tr>
 <tr class="memdesc:a4f62f0f7f2dd00dd68b7c7f6c2e760a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">显式下载向量的内部存储。  <br /></td></tr>
 <tr class="separator:a4f62f0f7f2dd00dd68b7c7f6c2e760a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad5d45e453ac351fb48fe1317019484c7" id="r_ad5d45e453ac351fb48fe1317019484c7"><td class="memTemplParams" colspan="2">template&lt;BufferElement T&gt; </td></tr>
-<tr class="memitem:ad5d45e453ac351fb48fe1317019484c7"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#ad5d45e453ac351fb48fe1317019484c7">deviceCopy</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">vector</a>)</td></tr>
+<tr class="memitem:ad5d45e453ac351fb48fe1317019484c7"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#ad5d45e453ac351fb48fe1317019484c7">deviceCopy</a> (const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;vector)</td></tr>
 <tr class="memdesc:ad5d45e453ac351fb48fe1317019484c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">显式复制向量的内部存储至 global。  <br /></td></tr>
 <tr class="separator:ad5d45e453ac351fb48fe1317019484c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a06ecc12b05f93509c147e7c681fa328c" id="r_a06ecc12b05f93509c147e7c681fa328c"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a06ecc12b05f93509c147e7c681fa328c"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a06ecc12b05f93509c147e7c681fa328c">zero</a> (T *<a class="el" href="classthermofem_1_1CudaBuffer.html">pointer</a>, std::size_t <a class="el" href="classthermofem_1_1CudaBuffer.html">count</a>)</td></tr>
+<tr class="memitem:a06ecc12b05f93509c147e7c681fa328c"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a06ecc12b05f93509c147e7c681fa328c">zero</a> (T *pointer, std::size_t count)</td></tr>
 <tr class="memdesc:a06ecc12b05f93509c147e7c681fa328c"><td class="mdescLeft">&#160;</td><td class="mdescRight">将设备输出清零。  <br /></td></tr>
 <tr class="separator:a06ecc12b05f93509c147e7c681fa328c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a405f505def17be85f5515a96749ac0be" id="r_a405f505def17be85f5515a96749ac0be"><td class="memTemplParams" colspan="2">template&lt;CsrIndex Out, Scalar T, CsrIndex I&gt; </td></tr>
-<tr class="memitem:a405f505def17be85f5515a96749ac0be"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">Out</a> &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a405f505def17be85f5515a96749ac0be">canonical</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &amp;matrix)</td></tr>
+<tr class="memitem:a405f505def17be85f5515a96749ac0be"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, Out &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a405f505def17be85f5515a96749ac0be">canonical</a> (const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix)</td></tr>
 <tr class="memdesc:a405f505def17be85f5515a96749ac0be"><td class="mdescLeft">&#160;</td><td class="mdescRight">规范化 CSR 并转换索引，主机排序及合并重复项后上传。  <br /></td></tr>
 <tr class="separator:a405f505def17be85f5515a96749ac0be"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6344e157240baa6e3ccbcece70e1f2de" id="r_a6344e157240baa6e3ccbcece70e1f2de"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
-<tr class="memitem:a6344e157240baa6e3ccbcece70e1f2de"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a6344e157240baa6e3ccbcece70e1f2de">emptySparse</a> (std::size_t <a class="el" href="classthermofem_1_1CudaBuffer.html">rows</a>, std::size_t <a class="el" href="classthermofem_1_1CudaBuffer.html">columns</a>, <a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">strategy</a>)</td></tr>
+<tr class="memitem:a6344e157240baa6e3ccbcece70e1f2de"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#a6344e157240baa6e3ccbcece70e1f2de">emptySparse</a> (std::size_t rows, std::size_t columns, <a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a> strategy)</td></tr>
 <tr class="memdesc:a6344e157240baa6e3ccbcece70e1f2de"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造空稀疏结果，保留形状与策略。  <br /></td></tr>
 <tr class="separator:a6344e157240baa6e3ccbcece70e1f2de"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab0270f78688ff61b8272e47f623283c4" id="r_ab0270f78688ff61b8272e47f623283c4"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
-<tr class="memitem:ab0270f78688ff61b8272e47f623283c4"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#ab0270f78688ff61b8272e47f623283c4">restoreSparse</a> (std::size_t <a class="el" href="classthermofem_1_1CudaBuffer.html">rows</a>, std::size_t <a class="el" href="classthermofem_1_1CudaBuffer.html">columns</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt; &amp;data, <a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">strategy</a>)</td></tr>
+<tr class="memitem:ab0270f78688ff61b8272e47f623283c4"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg_1_1detail.html#ab0270f78688ff61b8272e47f623283c4">restoreSparse</a> (std::size_t rows, std::size_t columns, const <a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt; &amp;data, <a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a> strategy)</td></tr>
 <tr class="memdesc:ab0270f78688ff61b8272e47f623283c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">将库的主机 CSR 结果恢复为目标索引与策略。  <br /></td></tr>
 <tr class="separator:ab0270f78688ff61b8272e47f623283c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -194,9 +201,9 @@ Functions</h2></td></tr>
 template&lt;Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> thermofem::linalg::detail::blasAxpy </td>
+          <td class="memname">void thermofem::linalg::detail::blasAxpy </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td>
+          <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>count</em>, </td>
         </tr>
         <tr>
@@ -208,7 +215,7 @@ template&lt;Scalar T&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *&#160;</td>
+          <td class="paramtype">const T *&#160;</td>
           <td class="paramname"><em>x</em>, </td>
         </tr>
         <tr>
@@ -236,8 +243,7 @@ template&lt;Scalar T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>地址有效且所属当前设备。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a4e4e57bccd64d7be89c7312011e7601f">blasAxpy</a>(3, 2.0, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">x</a>, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">y</a>); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a4e4e57bccd64d7be89c7312011e7601f">blasAxpy</a>(3, 2.0, x, y); </div>
 <div class="ttc" id="anamespacethermofem_1_1linalg_1_1detail_html_a4e4e57bccd64d7be89c7312011e7601f"><div class="ttname"><a href="namespacethermofem_1_1linalg_1_1detail.html#a4e4e57bccd64d7be89c7312011e7601f">thermofem::linalg::detail::blasAxpy</a></div><div class="ttdeci">void blasAxpy(int count, T alpha, const T *x, T *y)</div><div class="ttdoc">累加 alpha*x 到 y。</div><div class="ttdef"><b>Definition</b> Backend.cu:141</div></div>
 </div><!-- fragment --> </dd></dl>
 
@@ -254,19 +260,19 @@ template&lt;Scalar T&gt; </div>
         <tr>
           <td class="memname">T thermofem::linalg::detail::blasDot </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td>
+          <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>count</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *&#160;</td>
+          <td class="paramtype">const T *&#160;</td>
           <td class="paramname"><em>x</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *&#160;</td>
+          <td class="paramtype">const T *&#160;</td>
           <td class="paramname"><em>y</em>&#160;</td>
         </tr>
         <tr>
@@ -287,7 +293,7 @@ template&lt;Scalar T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>地址有效且所属当前设备。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>点积。<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">value</a> = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a47197ba5e0bbb432258fda4682eae2af">blasDot</a>(3, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">x</a>, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">y</a>); </div>
+<dl class="section return"><dt>Returns</dt><dd>点积。<div class="fragment"><div class="line"><span class="keyword">auto</span> value = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a47197ba5e0bbb432258fda4682eae2af">blasDot</a>(3, x, y); </div>
 <div class="ttc" id="anamespacethermofem_1_1linalg_1_1detail_html_a47197ba5e0bbb432258fda4682eae2af"><div class="ttname"><a href="namespacethermofem_1_1linalg_1_1detail.html#a47197ba5e0bbb432258fda4682eae2af">thermofem::linalg::detail::blasDot</a></div><div class="ttdeci">T blasDot(int count, const T *x, const T *y)</div><div class="ttdoc">计算点积。</div><div class="ttdef"><b>Definition</b> Backend.cu:153</div></div>
 </div><!-- fragment --> </dd></dl>
 
@@ -302,33 +308,33 @@ template&lt;Scalar T&gt; </div>
 template&lt;Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> thermofem::linalg::detail::blasGemm </td>
+          <td class="memname">void thermofem::linalg::detail::blasGemm </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td>
+          <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>rows</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td>
+          <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>columns</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td>
+          <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>inner</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *&#160;</td>
+          <td class="paramtype">const T *&#160;</td>
           <td class="paramname"><em>a</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *&#160;</td>
+          <td class="paramtype">const T *&#160;</td>
           <td class="paramname"><em>b</em>, </td>
         </tr>
         <tr>
@@ -358,7 +364,7 @@ template&lt;Scalar T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>维度正且地址有效。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a96f4540939d73ec0ad3752b46245f8f2">blasGemm</a>(2, 4, 3, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a>, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">b</a>, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">c</a>); </div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a96f4540939d73ec0ad3752b46245f8f2">blasGemm</a>(2, 4, 3, a, b, c); </div>
 <div class="ttc" id="anamespacethermofem_1_1linalg_1_1detail_html_a96f4540939d73ec0ad3752b46245f8f2"><div class="ttname"><a href="namespacethermofem_1_1linalg_1_1detail.html#a96f4540939d73ec0ad3752b46245f8f2">thermofem::linalg::detail::blasGemm</a></div><div class="ttdeci">void blasGemm(int rows, int columns, int inner, const T *a, const T *b, T *c)</div><div class="ttdoc">计算行主序矩阵乘积。</div><div class="ttdef"><b>Definition</b> Backend.cu:217</div></div>
 </div><!-- fragment --> </dd></dl>
 
@@ -373,27 +379,27 @@ template&lt;Scalar T&gt; </div>
 template&lt;Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> thermofem::linalg::detail::blasGemv </td>
+          <td class="memname">void thermofem::linalg::detail::blasGemv </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td>
+          <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>rows</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td>
+          <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>columns</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *&#160;</td>
+          <td class="paramtype">const T *&#160;</td>
           <td class="paramname"><em>matrix</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *&#160;</td>
+          <td class="paramtype">const T *&#160;</td>
           <td class="paramname"><em>x</em>, </td>
         </tr>
         <tr>
@@ -422,7 +428,7 @@ template&lt;Scalar T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>维度正且地址有效。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a93e19d39024e35d6a7fe3da8ab168096">blasGemv</a>(2, 3, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a>, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">x</a>, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">y</a>); </div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a93e19d39024e35d6a7fe3da8ab168096">blasGemv</a>(2, 3, a, x, y); </div>
 <div class="ttc" id="anamespacethermofem_1_1linalg_1_1detail_html_a93e19d39024e35d6a7fe3da8ab168096"><div class="ttname"><a href="namespacethermofem_1_1linalg_1_1detail.html#a93e19d39024e35d6a7fe3da8ab168096">thermofem::linalg::detail::blasGemv</a></div><div class="ttdeci">void blasGemv(int rows, int columns, const T *matrix, const T *x, T *y)</div><div class="ttdoc">计算行主序矩阵向量积。</div><div class="ttdef"><b>Definition</b> Backend.cu:202</div></div>
 </div><!-- fragment --> </dd></dl>
 
@@ -439,19 +445,19 @@ template&lt;Scalar T&gt; </div>
         <tr>
           <td class="memname">T thermofem::linalg::detail::blasNorm </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td>
+          <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>count</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *&#160;</td>
+          <td class="paramtype">const T *&#160;</td>
           <td class="paramname"><em>x</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">bool</a>&#160;</td>
+          <td class="paramtype">bool&#160;</td>
           <td class="paramname"><em>oneNorm</em>&#160;</td>
         </tr>
         <tr>
@@ -472,7 +478,7 @@ template&lt;Scalar T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>地址有效且所属当前设备。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>范数。<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">value</a> = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a728d0a17a68db20fe604f2913109f86b">blasNorm</a>(3, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">x</a>, <span class="keyword">false</span>); </div>
+<dl class="section return"><dt>Returns</dt><dd>范数。<div class="fragment"><div class="line"><span class="keyword">auto</span> value = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a728d0a17a68db20fe604f2913109f86b">blasNorm</a>(3, x, <span class="keyword">false</span>); </div>
 <div class="ttc" id="anamespacethermofem_1_1linalg_1_1detail_html_a728d0a17a68db20fe604f2913109f86b"><div class="ttname"><a href="namespacethermofem_1_1linalg_1_1detail.html#a728d0a17a68db20fe604f2913109f86b">thermofem::linalg::detail::blasNorm</a></div><div class="ttdeci">T blasNorm(int count, const T *x, bool oneNorm)</div><div class="ttdoc">计算范数。</div><div class="ttdef"><b>Definition</b> Backend.cu:167</div></div>
 </div><!-- fragment --> </dd></dl>
 
@@ -487,9 +493,9 @@ template&lt;Scalar T&gt; </div>
 template&lt;Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> thermofem::linalg::detail::blasScale </td>
+          <td class="memname">void thermofem::linalg::detail::blasScale </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td>
+          <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>count</em>, </td>
         </tr>
         <tr>
@@ -522,7 +528,7 @@ template&lt;Scalar T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>count 非负，地址有效，当前设备正确。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#ac66b37f6636ba648b540eea23790f3ee">blasScale</a>(3, 2.0, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">pointer</a>); </div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#ac66b37f6636ba648b540eea23790f3ee">blasScale</a>(3, 2.0, pointer); </div>
 <div class="ttc" id="anamespacethermofem_1_1linalg_1_1detail_html_ac66b37f6636ba648b540eea23790f3ee"><div class="ttname"><a href="namespacethermofem_1_1linalg_1_1detail.html#ac66b37f6636ba648b540eea23790f3ee">thermofem::linalg::detail::blasScale</a></div><div class="ttdeci">void blasScale(int count, T alpha, T *values)</div><div class="ttdoc">缩放设备数据。</div><div class="ttdef"><b>Definition</b> Backend.cu:129</div></div>
 </div><!-- fragment --> </dd></dl>
 
@@ -537,21 +543,21 @@ template&lt;Scalar T&gt; </div>
 template&lt;Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> thermofem::linalg::detail::blasTranspose </td>
+          <td class="memname">void thermofem::linalg::detail::blasTranspose </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td>
+          <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>rows</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td>
+          <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>columns</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *&#160;</td>
+          <td class="paramtype">const T *&#160;</td>
           <td class="paramname"><em>input</em>, </td>
         </tr>
         <tr>
@@ -579,7 +585,7 @@ template&lt;Scalar T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>维度正且地址有效，输入输出不重叠。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a3c59a8d405ed268cddef20a3fa9a213c">blasTranspose</a>(2, 3, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a>, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">b</a>); </div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a3c59a8d405ed268cddef20a3fa9a213c">blasTranspose</a>(2, 3, a, b); </div>
 <div class="ttc" id="anamespacethermofem_1_1linalg_1_1detail_html_a3c59a8d405ed268cddef20a3fa9a213c"><div class="ttname"><a href="namespacethermofem_1_1linalg_1_1detail.html#a3c59a8d405ed268cddef20a3fa9a213c">thermofem::linalg::detail::blasTranspose</a></div><div class="ttdeci">void blasTranspose(int rows, int columns, const T *input, T *output)</div><div class="ttdoc">转置行主序矩阵。</div><div class="ttdef"><b>Definition</b> Backend.cu:185</div></div>
 </div><!-- fragment --> </dd></dl>
 
@@ -594,9 +600,9 @@ template&lt;Scalar T&gt; </div>
 template&lt;CsrIndex Out, Scalar T, CsrIndex I&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">Out</a> &gt; thermofem::linalg::detail::canonical </td>
+          <td class="memname"><a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, Out &gt; thermofem::linalg::detail::canonical </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;&#160;</td>
           <td class="paramname"><em>matrix</em></td><td>)</td>
           <td></td>
         </tr>
@@ -619,7 +625,7 @@ template&lt;CsrIndex Out, Scalar T, CsrIndex I&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>所有尺寸均能由 Out 表示，当前设备正确。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>有序且无重复的 global CSR。 <div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">input</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">canonical&lt;int&gt;</a>(matrix); </div>
+<dl class="section return"><dt>Returns</dt><dd>有序且无重复的 global CSR。 <div class="fragment"><div class="line"><span class="keyword">auto</span> input = canonical&lt;int&gt;(matrix); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -634,9 +640,9 @@ template&lt;CsrIndex Out, Scalar T, CsrIndex I&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> thermofem::linalg::detail::commonDevice </td>
+          <td class="memname">int thermofem::linalg::detail::commonDevice </td>
           <td>(</td>
-          <td class="paramtype">std::initializer_list&lt; <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> &gt;&#160;</td>
+          <td class="paramtype">std::initializer_list&lt; int &gt;&#160;</td>
           <td class="paramname"><em>devices</em></td><td>)</td>
           <td></td>
         </tr>
@@ -656,8 +662,7 @@ template&lt;CsrIndex Out, Scalar T, CsrIndex I&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>无额外约束，不一致时抛异常。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>公共设备或 -1。 <div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">device</a> = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a98cc8c821b5cd8ba10afffb0589afbfa">commonDevice</a>({<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">x</a>.<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#af422f5033177449f51a5186b03051d05">deviceId</a>(), <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">y</a>.<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#af422f5033177449f51a5186b03051d05">deviceId</a>()}); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html_af422f5033177449f51a5186b03051d05"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html#af422f5033177449f51a5186b03051d05">thermofem::CudaBuffer::deviceId</a></div><div class="ttdeci">int deviceId() const noexcept</div><div class="ttdoc">查询分配所属设备，无参数、无额外约束。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:113</div></div>
+<dl class="section return"><dt>Returns</dt><dd>公共设备或 -1。 <div class="fragment"><div class="line"><span class="keyword">auto</span> device = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a98cc8c821b5cd8ba10afffb0589afbfa">commonDevice</a>({x.deviceId(), y.deviceId()}); </div>
 <div class="ttc" id="anamespacethermofem_1_1linalg_1_1detail_html_a98cc8c821b5cd8ba10afffb0589afbfa"><div class="ttname"><a href="namespacethermofem_1_1linalg_1_1detail.html#a98cc8c821b5cd8ba10afffb0589afbfa">thermofem::linalg::detail::commonDevice</a></div><div class="ttdeci">int commonDevice(std::initializer_list&lt; int &gt; devices)</div><div class="ttdoc">检查操作数设备是否一致。</div><div class="ttdef"><b>Definition</b> Operations.cuh:20</div></div>
 </div><!-- fragment --> </dd></dl>
 
@@ -674,7 +679,7 @@ template&lt;BufferElement T&gt; </div>
         <tr>
           <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; thermofem::linalg::detail::deviceCopy </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;&#160;</td>
           <td class="paramname"><em>buffer</em></td><td>)</td>
           <td></td>
         </tr>
@@ -695,7 +700,7 @@ template&lt;BufferElement T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>当前设备为所属设备。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>设备缓冲区。<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">copy</a> = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a2b16d30e162a911be8366a8c3467a6ac">deviceCopy</a>(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>); </div>
+<dl class="section return"><dt>Returns</dt><dd>设备缓冲区。<div class="fragment"><div class="line"><span class="keyword">auto</span> copy = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a2b16d30e162a911be8366a8c3467a6ac">deviceCopy</a>(buffer); </div>
 <div class="ttc" id="anamespacethermofem_1_1linalg_1_1detail_html_a2b16d30e162a911be8366a8c3467a6ac"><div class="ttname"><a href="namespacethermofem_1_1linalg_1_1detail.html#a2b16d30e162a911be8366a8c3467a6ac">thermofem::linalg::detail::deviceCopy</a></div><div class="ttdeci">CudaBuffer&lt; T &gt; deviceCopy(const CudaBuffer&lt; T &gt; &amp;buffer)</div><div class="ttdoc">创建 global 深拷贝。</div><div class="ttdef"><b>Definition</b> Operations.cuh:55</div></div>
 </div><!-- fragment --> </dd></dl>
 
@@ -712,7 +717,7 @@ template&lt;BufferElement T&gt; </div>
         <tr>
           <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; thermofem::linalg::detail::deviceCopy </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
           <td class="paramname"><em>vector</em></td><td>)</td>
           <td></td>
         </tr>
@@ -733,7 +738,7 @@ template&lt;BufferElement T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>当前设备为所属设备。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>设备缓冲区。<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">copy</a> = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a2b16d30e162a911be8366a8c3467a6ac">deviceCopy</a>(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">x</a>); </div>
+<dl class="section return"><dt>Returns</dt><dd>设备缓冲区。<div class="fragment"><div class="line"><span class="keyword">auto</span> copy = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a2b16d30e162a911be8366a8c3467a6ac">deviceCopy</a>(x); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -747,7 +752,7 @@ template&lt;BufferElement T&gt; </div>
 template&lt;Scalar T, CsrIndex I&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; thermofem::linalg::detail::emptySparse </td>
+          <td class="memname"><a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; thermofem::linalg::detail::emptySparse </td>
           <td>(</td>
           <td class="paramtype">std::size_t&#160;</td>
           <td class="paramname"><em>rows</em>, </td>
@@ -789,7 +794,7 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>尺寸可表示。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>空 CSR。<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">result</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">emptySparse&lt;double, int&gt;</a>(2, 3, <a class="code hl_struct" href="structthermofem_1_1GlobalMemory.html">GlobalMemory</a>{}); </div>
+<dl class="section return"><dt>Returns</dt><dd>空 CSR。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = emptySparse&lt;double, int&gt;(2, 3, <a class="code hl_struct" href="structthermofem_1_1GlobalMemory.html">GlobalMemory</a>{}); </div>
 <div class="ttc" id="astructthermofem_1_1GlobalMemory_html"><div class="ttname"><a href="structthermofem_1_1GlobalMemory.html">thermofem::GlobalMemory</a></div><div class="ttdoc">使用 cudaMalloc 分配设备全局内存的策略。</div><div class="ttdef"><b>Definition</b> Memory.cuh:22</div></div>
 </div><!-- fragment --> </dd></dl>
 
@@ -806,7 +811,7 @@ template&lt;BufferElement T&gt; </div>
         <tr>
           <td class="memname">std::vector&lt; T &gt; thermofem::linalg::detail::hostCopy </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;&#160;</td>
           <td class="paramname"><em>buffer</em></td><td>)</td>
           <td></td>
         </tr>
@@ -827,7 +832,7 @@ template&lt;BufferElement T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>外部操作已同步。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>主机数组。<div class="fragment"><div class="line"><span class="keyword">auto</span> values = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a0725a9523f3c69827b6fce75fbd5d2bd">hostCopy</a>(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>); </div>
+<dl class="section return"><dt>Returns</dt><dd>主机数组。<div class="fragment"><div class="line"><span class="keyword">auto</span> values = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a0725a9523f3c69827b6fce75fbd5d2bd">hostCopy</a>(buffer); </div>
 <div class="ttc" id="anamespacethermofem_1_1linalg_1_1detail_html_a0725a9523f3c69827b6fce75fbd5d2bd"><div class="ttname"><a href="namespacethermofem_1_1linalg_1_1detail.html#a0725a9523f3c69827b6fce75fbd5d2bd">thermofem::linalg::detail::hostCopy</a></div><div class="ttdeci">std::vector&lt; T &gt; hostCopy(const CudaBuffer&lt; T &gt; &amp;buffer)</div><div class="ttdoc">下载存储数据。</div><div class="ttdef"><b>Definition</b> Operations.cuh:46</div></div>
 </div><!-- fragment --> </dd></dl>
 
@@ -844,7 +849,7 @@ template&lt;BufferElement T&gt; </div>
         <tr>
           <td class="memname">std::vector&lt; T &gt; thermofem::linalg::detail::hostCopy </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
           <td class="paramname"><em>vector</em></td><td>)</td>
           <td></td>
         </tr>
@@ -865,7 +870,7 @@ template&lt;BufferElement T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>外部访问已同步。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>主机数组。<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">host</a> = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a0725a9523f3c69827b6fce75fbd5d2bd">hostCopy</a>(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">x</a>); </div>
+<dl class="section return"><dt>Returns</dt><dd>主机数组。<div class="fragment"><div class="line"><span class="keyword">auto</span> host = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a0725a9523f3c69827b6fce75fbd5d2bd">hostCopy</a>(x); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -880,7 +885,7 @@ template&lt;BufferElement T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> thermofem::linalg::detail::librarySize </td>
+          <td class="memname">int thermofem::linalg::detail::librarySize </td>
           <td>(</td>
           <td class="paramtype">std::size_t&#160;</td>
           <td class="paramname"><em>count</em></td><td>)</td>
@@ -902,8 +907,7 @@ template&lt;BufferElement T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>无额外约束，超范围抛 length_error。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>int 尺寸。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keywordtype">int</span> size = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a5ab53b3e494236ea48eb5c34f1c1039f">librarySize</a>(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">vector</a>.<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#ac74f66a01fd72957015317b96e9b2662">size</a>()); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html_ac74f66a01fd72957015317b96e9b2662"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html#ac74f66a01fd72957015317b96e9b2662">thermofem::CudaBuffer::size</a></div><div class="ttdeci">std::size_t size() const noexcept</div><div class="ttdoc">查询元素数，无参数、无额外约束。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:101</div></div>
+<dl class="section return"><dt>Returns</dt><dd>int 尺寸。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keywordtype">int</span> size = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a5ab53b3e494236ea48eb5c34f1c1039f">librarySize</a>(vector.size()); </div>
 <div class="ttc" id="anamespacethermofem_1_1linalg_1_1detail_html_a5ab53b3e494236ea48eb5c34f1c1039f"><div class="ttname"><a href="namespacethermofem_1_1linalg_1_1detail.html#a5ab53b3e494236ea48eb5c34f1c1039f">thermofem::linalg::detail::librarySize</a></div><div class="ttdeci">int librarySize(std::size_t count)</div><div class="ttdoc">检查 32 位库接口的尺寸。</div><div class="ttdef"><b>Definition</b> Operations.cuh:36</div></div>
 </div><!-- fragment --> </dd></dl>
 
@@ -918,7 +922,7 @@ template&lt;BufferElement T&gt; </div>
 template&lt;Scalar T, CsrIndex I&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; thermofem::linalg::detail::restoreSparse </td>
+          <td class="memname"><a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; thermofem::linalg::detail::restoreSparse </td>
           <td>(</td>
           <td class="paramtype">std::size_t&#160;</td>
           <td class="paramname"><em>rows</em>, </td>
@@ -932,7 +936,7 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt; &amp;&#160;</td>
           <td class="paramname"><em>data</em>, </td>
         </tr>
         <tr>
@@ -967,7 +971,7 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>尺寸合法。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>CSR 结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">result</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">restoreSparse&lt;double, long&gt;</a>(2, 3, data, <a class="code hl_struct" href="structthermofem_1_1GlobalMemory.html">GlobalMemory</a>{}); </div>
+<dl class="section return"><dt>Returns</dt><dd>CSR 结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = restoreSparse&lt;double, long&gt;(2, 3, data, <a class="code hl_struct" href="structthermofem_1_1GlobalMemory.html">GlobalMemory</a>{}); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -983,13 +987,13 @@ template&lt;Scalar T&gt; </div>
         <tr>
           <td class="memname"><a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt; thermofem::linalg::detail::sparseAdd </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;&#160;</td>
           <td class="paramname"><em>a</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;&#160;</td>
           <td class="paramname"><em>b</em>, </td>
         </tr>
         <tr>
@@ -1016,7 +1020,7 @@ template&lt;Scalar T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>形状相同，结构有序且无重复，索引为 int。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>主机结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">result</a> = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a97c6c393c848e982a29e5add85dee0f8">sparseAdd</a>(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a>, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">b</a>, 1.0); </div>
+<dl class="section return"><dt>Returns</dt><dd>主机结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a97c6c393c848e982a29e5add85dee0f8">sparseAdd</a>(a, b, 1.0); </div>
 <div class="ttc" id="anamespacethermofem_1_1linalg_1_1detail_html_a97c6c393c848e982a29e5add85dee0f8"><div class="ttname"><a href="namespacethermofem_1_1linalg_1_1detail.html#a97c6c393c848e982a29e5add85dee0f8">thermofem::linalg::detail::sparseAdd</a></div><div class="ttdeci">SparseHostData&lt; T &gt; sparseAdd(const CsrMatrix&lt; T, int &gt; &amp;a, const CsrMatrix&lt; T, int &gt; &amp;b, T beta)</div><div class="ttdoc">用 cuSPARSE 合并两个 CSR。</div><div class="ttdef"><b>Definition</b> Backend.cu:284</div></div>
 </div><!-- fragment --> </dd></dl>
 
@@ -1033,13 +1037,13 @@ template&lt;Scalar T&gt; </div>
         <tr>
           <td class="memname"><a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt; thermofem::linalg::detail::sparseGemm </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;&#160;</td>
           <td class="paramname"><em>a</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;&#160;</td>
           <td class="paramname"><em>b</em>&#160;</td>
         </tr>
         <tr>
@@ -1059,7 +1063,7 @@ template&lt;Scalar T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>内维度匹配，规范化的非零 int 索引矩阵属于当前设备。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>主机结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">result</a> = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#af92e41527e40c5980a6707e618b2de73">sparseGemm</a>(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a>, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">b</a>); </div>
+<dl class="section return"><dt>Returns</dt><dd>主机结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#af92e41527e40c5980a6707e618b2de73">sparseGemm</a>(a, b); </div>
 <div class="ttc" id="anamespacethermofem_1_1linalg_1_1detail_html_af92e41527e40c5980a6707e618b2de73"><div class="ttname"><a href="namespacethermofem_1_1linalg_1_1detail.html#af92e41527e40c5980a6707e618b2de73">thermofem::linalg::detail::sparseGemm</a></div><div class="ttdeci">SparseHostData&lt; T &gt; sparseGemm(const CsrMatrix&lt; T, int &gt; &amp;a, const CsrMatrix&lt; T, int &gt; &amp;b)</div><div class="ttdoc">用 cuSPARSE 计算稀疏乘积。</div><div class="ttdef"><b>Definition</b> Backend.cu:369</div></div>
 </div><!-- fragment --> </dd></dl>
 
@@ -1074,9 +1078,9 @@ template&lt;Scalar T&gt; </div>
 template&lt;Scalar T, CsrIndex I&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> thermofem::linalg::detail::sparseMm </td>
+          <td class="memname">void thermofem::linalg::detail::sparseMm </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;&#160;</td>
           <td class="paramname"><em>matrix</em>, </td>
         </tr>
         <tr>
@@ -1088,7 +1092,7 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *&#160;</td>
+          <td class="paramtype">const T *&#160;</td>
           <td class="paramname"><em>b</em>, </td>
         </tr>
         <tr>
@@ -1116,7 +1120,7 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>非零矩阵及指针属于当前设备。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#aa56fc6f31c217ed65c6b3faf829e6402">sparseMm</a>(matrix, 3, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">b</a>, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">c</a>); </div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#aa56fc6f31c217ed65c6b3faf829e6402">sparseMm</a>(matrix, 3, b, c); </div>
 <div class="ttc" id="anamespacethermofem_1_1linalg_1_1detail_html_aa56fc6f31c217ed65c6b3faf829e6402"><div class="ttname"><a href="namespacethermofem_1_1linalg_1_1detail.html#aa56fc6f31c217ed65c6b3faf829e6402">thermofem::linalg::detail::sparseMm</a></div><div class="ttdeci">void sparseMm(const CsrMatrix&lt; T, I &gt; &amp;matrix, std::size_t columns, const T *b, T *c)</div><div class="ttdoc">用 cuSPARSE 计算 CSR 与行主序矩阵乘积。</div><div class="ttdef"><b>Definition</b> Backend.cu:257</div></div>
 </div><!-- fragment --> </dd></dl>
 
@@ -1131,15 +1135,15 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
 template&lt;Scalar T, CsrIndex I&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> thermofem::linalg::detail::sparseMv </td>
+          <td class="memname">void thermofem::linalg::detail::sparseMv </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;&#160;</td>
           <td class="paramname"><em>matrix</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *&#160;</td>
+          <td class="paramtype">const T *&#160;</td>
           <td class="paramname"><em>x</em>, </td>
         </tr>
         <tr>
@@ -1166,7 +1170,7 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>非零矩阵及指针属于当前设备。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a00c75125bd06477fb8c5e334f9d8ab2c">sparseMv</a>(matrix, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">x</a>, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">y</a>); </div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a00c75125bd06477fb8c5e334f9d8ab2c">sparseMv</a>(matrix, x, y); </div>
 <div class="ttc" id="anamespacethermofem_1_1linalg_1_1detail_html_a00c75125bd06477fb8c5e334f9d8ab2c"><div class="ttname"><a href="namespacethermofem_1_1linalg_1_1detail.html#a00c75125bd06477fb8c5e334f9d8ab2c">thermofem::linalg::detail::sparseMv</a></div><div class="ttdeci">void sparseMv(const CsrMatrix&lt; T, I &gt; &amp;matrix, const T *x, T *y)</div><div class="ttdoc">用 cuSPARSE 计算 CSR 向量积。</div><div class="ttdef"><b>Definition</b> Backend.cu:236</div></div>
 </div><!-- fragment --> </dd></dl>
 
@@ -1183,7 +1187,7 @@ template&lt;Scalar T&gt; </div>
         <tr>
           <td class="memname"><a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt; thermofem::linalg::detail::sparseTranspose </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;&#160;</td>
           <td class="paramname"><em>matrix</em></td><td>)</td>
           <td></td>
         </tr>
@@ -1198,7 +1202,7 @@ template&lt;Scalar T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>非零且属于当前设备。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>主机结果。<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">result</a> = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a11a78af3ff5f71b33e6ff8411a8aa298">sparseTranspose</a>(matrix); </div>
+<dl class="section return"><dt>Returns</dt><dd>主机结果。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a11a78af3ff5f71b33e6ff8411a8aa298">sparseTranspose</a>(matrix); </div>
 <div class="ttc" id="anamespacethermofem_1_1linalg_1_1detail_html_a11a78af3ff5f71b33e6ff8411a8aa298"><div class="ttname"><a href="namespacethermofem_1_1linalg_1_1detail.html#a11a78af3ff5f71b33e6ff8411a8aa298">thermofem::linalg::detail::sparseTranspose</a></div><div class="ttdeci">SparseHostData&lt; T &gt; sparseTranspose(const CsrMatrix&lt; T, int &gt; &amp;matrix)</div><div class="ttdoc">用 cuSPARSE 转置 CSR。</div><div class="ttdef"><b>Definition</b> Backend.cu:345</div></div>
 </div><!-- fragment --> </dd></dl>
 
@@ -1213,7 +1217,7 @@ template&lt;Scalar T&gt; </div>
 template&lt;Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> thermofem::linalg::detail::zero </td>
+          <td class="memname">void thermofem::linalg::detail::zero </td>
           <td>(</td>
           <td class="paramtype">T *&#160;</td>
           <td class="paramname"><em>pointer</em>, </td>
@@ -1247,7 +1251,7 @@ template&lt;Scalar T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>地址有效且属于当前设备。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a06ecc12b05f93509c147e7c681fa328c">zero</a>(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">pointer</a>, 3); </div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1linalg_1_1detail.html#a06ecc12b05f93509c147e7c681fa328c">zero</a>(pointer, 3); </div>
 <div class="ttc" id="anamespacethermofem_1_1linalg_1_1detail_html_a06ecc12b05f93509c147e7c681fa328c"><div class="ttname"><a href="namespacethermofem_1_1linalg_1_1detail.html#a06ecc12b05f93509c147e7c681fa328c">thermofem::linalg::detail::zero</a></div><div class="ttdeci">void zero(T *pointer, std::size_t count)</div><div class="ttdoc">将设备输出清零。</div><div class="ttdef"><b>Definition</b> Operations.cuh:76</div></div>
 </div><!-- fragment --> </dd></dl>
 

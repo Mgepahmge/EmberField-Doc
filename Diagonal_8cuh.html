@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -83,7 +90,7 @@ $(function() {
 
 <p>提供独立的 CSR 逆对角线提取接口。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Operations_8cuh_source.html">LinearAlgebra/Operations.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="LinearAlgebra_2Operations_8cuh_source.html">LinearAlgebra/Operations.cuh</a>&gt;</code><br />
 <code>#include &lt;cmath&gt;</code><br />
 </div>
 <p><a href="Diagonal_8cuh_source.html">Go to the source code of this file.</a></p>
@@ -100,7 +107,7 @@ Namespaces</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:aab36bb2c70ebb3a94f5ef40caed052e6" id="r_aab36bb2c70ebb3a94f5ef40caed052e6"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
-<tr class="memitem:aab36bb2c70ebb3a94f5ef40caed052e6"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg.html#aab36bb2c70ebb3a94f5ef40caed052e6">thermofem::linalg::inverseDiagonal</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &amp;matrix)</td></tr>
+<tr class="memitem:aab36bb2c70ebb3a94f5ef40caed052e6"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1linalg.html#aab36bb2c70ebb3a94f5ef40caed052e6">thermofem::linalg::inverseDiagonal</a> (const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix)</td></tr>
 <tr class="memdesc:aab36bb2c70ebb3a94f5ef40caed052e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">提取并校验方阵的逆对角线，合并重复项。  <br /></td></tr>
 <tr class="separator:aab36bb2c70ebb3a94f5ef40caed052e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>

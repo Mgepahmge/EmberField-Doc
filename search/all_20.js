@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['平滑器_0',['Jacobi 平滑器',['../md_docs_2solver.html#autotoc_md26',1,'']]]
+  ['几何、局部热运算与条件准备_0',['几何、局部热运算与条件准备',['../md_docs_2thermal-preparation.html',1,'']]],
+  ['几何、条件与局部热运算_1',['几何、条件与局部热运算',['../index.html#autotoc_md4',1,'']]]
 ];

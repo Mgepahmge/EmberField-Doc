@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['valuetype_0',['valuetype',['../classthermofem_1_1CsrMatrix.html#a530db50fe105ff9d22286e6ac25dc811',1,'thermofem::CsrMatrix::ValueType'],['../classthermofem_1_1DenseMatrix.html#a29cbacd9611dce99b9eeb0a6130328a2',1,'thermofem::DenseMatrix::ValueType'],['../classthermofem_1_1Vector.html#a19f3a38eb31e5a12b784a548b3152014',1,'thermofem::Vector::ValueType']]]
+  ['dofindex_0',['DofIndex',['../namespacethermofem_1_1fem.html#a9a5971c3d085c86efdf19563621119f9',1,'thermofem::fem']]],
+  ['doflist_1',['DofList',['../namespacethermofem_1_1assembly.html#acae1c2bc93a4b79840545c0173a0af50',1,'thermofem::assembly']]]
 ];

@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -74,13 +81,25 @@ $(function() {
 
 <h3><a id="index_a" name="index_a"></a>- a -</h3><ul>
 <li>a_&#160;:&#160;<a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#ada61acd551ec91cfcdc2e3b4b8d71d9d">thermofem::linalg::IterationContext&lt; T, I &gt;::Impl</a></li>
-<li>absoluteTolerance_&#160;:&#160;<a class="el" href="structthermofem_1_1BiCgStabOptions.html#aeabd6abb9770296732035be6003bd1d9">thermofem::BiCgStabOptions&lt; T &gt;</a>, <a class="el" href="structthermofem_1_1CgOptions.html#acb8d6385a86045ba929c702602d99ebd">thermofem::CgOptions&lt; T &gt;</a></li>
+<li>absoluteDeterminant()&#160;:&#160;<a class="el" href="classthermofem_1_1fem_1_1AffineCellGeometry.html#a0732eaa4b27db800b6131a7403464491">thermofem::fem::AffineCellGeometry</a></li>
+<li>absoluteLoad_&#160;:&#160;<a class="el" href="structthermofem_1_1problem_1_1ComponentCheck.html#a06c31a5c11c2f6a626bd4a98708e4a56">thermofem::problem::ComponentCheck</a></li>
+<li>absoluteTolerance_&#160;:&#160;<a class="el" href="structthermofem_1_1BiCgStabOptions.html#aeabd6abb9770296732035be6003bd1d9">thermofem::BiCgStabOptions&lt; T &gt;</a>, <a class="el" href="structthermofem_1_1CgOptions.html#acb8d6385a86045ba929c702602d99ebd">thermofem::CgOptions&lt; T &gt;</a>, <a class="el" href="structthermofem_1_1problem_1_1LinearOptions.html#a7f7f9471b6527fab4aab87677b294644">thermofem::problem::LinearOptions</a></li>
 <li>absorbSingletons_&#160;:&#160;<a class="el" href="structthermofem_1_1AmgOptions.html#a10b842b7b71f5524d1ec542cb2f74db7">thermofem::AmgOptions&lt; T &gt;</a></li>
+<li>active_&#160;:&#160;<a class="el" href="structthermofem_1_1problem_1_1BindingData.html#a053489769bf2c98c739e1382c3f26f83">thermofem::problem::BindingData</a></li>
+<li>add()&#160;:&#160;<a class="el" href="classthermofem_1_1problem_1_1Diagnostics.html#a023bd503c50584d05a01c68dd97d6312">thermofem::problem::Diagnostics</a>, <a class="el" href="classthermofem_1_1thermal_1_1detail_1_1GpuBatchAccess.html#af0fefc35236784c2504a029aedd746fb">thermofem::thermal::detail::GpuBatchAccess</a></li>
+<li>addMatrix()&#160;:&#160;<a class="el" href="classthermofem_1_1assembly_1_1AssemblyAccumulator.html#acb0079b35baa068a40638b5c658a4cf9">thermofem::assembly::AssemblyAccumulator</a></li>
+<li>addVector()&#160;:&#160;<a class="el" href="classthermofem_1_1assembly_1_1AssemblyAccumulator.html#a62e238b30d5de624b69e779fe31f7e4e">thermofem::assembly::AssemblyAccumulator</a></li>
+<li>affine_&#160;:&#160;<a class="el" href="structthermofem_1_1mesh_1_1PeriodicLink.html#a9cea5d79b0e540324044c08fb3db4cdd">thermofem::mesh::PeriodicLink</a></li>
 <li>aggregate()&#160;:&#160;<a class="el" href="classthermofem_1_1multigrid_1_1GpuAggregation.html#a1b59d0bcc1d3892ca28849c48976a18c">thermofem::multigrid::GpuAggregation</a></li>
 <li>aggregate_&#160;:&#160;<a class="el" href="structthermofem_1_1multigrid_1_1AggregateTransfer.html#ac28df99920b747968395ea05e72bc278">thermofem::multigrid::AggregateTransfer</a></li>
 <li>aggregateSizes_&#160;:&#160;<a class="el" href="structthermofem_1_1AmgLevelStatistics.html#ac2c0e49c7d8e4c66c77b7972e262c948">thermofem::AmgLevelStatistics</a></li>
+<li>ambientTemperature_&#160;:&#160;<a class="el" href="structthermofem_1_1problem_1_1ConvectionBoundary.html#a4b82a65447eadef84a552e0ef7e7c860">thermofem::problem::ConvectionBoundary</a></li>
 <li>Amg()&#160;:&#160;<a class="el" href="classthermofem_1_1Amg.html#ad55f55d4dc60bf7284191b064bc507ff">thermofem::Amg&lt; T, I &gt;</a></li>
+<li>analysis_&#160;:&#160;<a class="el" href="structthermofem_1_1problem_1_1CaseDefinition.html#af7062a71590fb15080b72640e839275b">thermofem::problem::CaseDefinition</a></li>
+<li>anchored()&#160;:&#160;<a class="el" href="structthermofem_1_1problem_1_1ComponentCheck.html#a29c55794d60ce0778918d1b6f59fa71b">thermofem::problem::ComponentCheck</a></li>
+<li>append()&#160;:&#160;<a class="el" href="classthermofem_1_1problem_1_1Diagnostics.html#a3948903106c2aef7bd4c3d97f79ee504">thermofem::problem::Diagnostics</a></li>
 <li>apply()&#160;:&#160;<a class="el" href="classthermofem_1_1Amg.html#a4e481c9b2fa42952c2bdd96a83a34667">thermofem::Amg&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1BiCgStab.html#a4444f897265f067ce6e9a9001fa97e76">thermofem::BiCgStab&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1Cg.html#a30f498c6285401d48950ba44baf23622">thermofem::Cg&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1Identity.html#abf01a1aab6980bac91bd3924a154c509">thermofem::Identity&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1Jacobi.html#ad8d05768f27c9ca4148da6e678270fb0">thermofem::Jacobi&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1linalg_1_1CoarseLu.html#acb1289b9bb04e85f63dafaa9ad25f677">thermofem::linalg::CoarseLu&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1Preconditioner.html#a472fd36c1165c2f89a5cb9b2c6e34db6">thermofem::Preconditioner&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1Smoother.html#aa6065bf089a50238ea2d6826c2ead092">thermofem::Smoother&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1Solver.html#a763bd953e5de224ccd589edb12069f0b">thermofem::Solver&lt; T, I &gt;</a></li>
+<li>AssemblyAccumulator()&#160;:&#160;<a class="el" href="classthermofem_1_1assembly_1_1AssemblyAccumulator.html#a96dc42c0f940a62db67f589b58169888">thermofem::assembly::AssemblyAccumulator</a></li>
 <li>at()&#160;:&#160;<a class="el" href="classthermofem_1_1DenseMatrix.html#afa639afb19f7cd15c131e75e0153593e">thermofem::DenseMatrix&lt; T &gt;</a></li>
 <li>axpy()&#160;:&#160;<a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html#abd875c284193fdbf6ce6a22079c33987">thermofem::linalg::IterationContext&lt; T, I &gt;</a></li>
 </ul>

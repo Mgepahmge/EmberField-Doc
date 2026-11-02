@@ -1,8 +1,9 @@
 var searchData=
 [
-  ['indices_5f_0',['indices_',['../structthermofem_1_1io_1_1HostCsr.html#a480605ccd0e47482be3244e5c88c7ee4',1,'thermofem::io::HostCsr']]],
-  ['input_5f_1',['input_',['../structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a70e55b0dbc8b1d07e989e8451ed83488',1,'thermofem::linalg::IterationContext::Impl']]],
-  ['inputkeys_5f_2',['inputKeys_',['../GpuAggregation_8cu.html#ab0bfeba73c23e181b85874633bd6d7b5',1,'GpuAggregation.cu']]],
-  ['inputvalues_5f_3',['inputValues_',['../GpuAggregation_8cu.html#aba41d7bf79169289d4d48535c7edf8c2',1,'GpuAggregation.cu']]],
-  ['iterations_5f_4',['iterations_',['../structthermofem_1_1SolveResult.html#a46b9a14ce02ee35b8a391be9465cc79b',1,'thermofem::SolveResult']]]
+  ['geometrytolerance_5f_0',['geometryTolerance_',['../structthermofem_1_1problem_1_1Analysis.html#a5063e5d30797527922f093bdddacfe23',1,'thermofem::problem::Analysis']]],
+  ['ghostelements_5f_1',['ghostElements_',['../structthermofem_1_1mesh_1_1MeshData.html#a860fdc94e565426a5ac6ceab7b9420ef',1,'thermofem::mesh::MeshData']]],
+  ['ghostentities_5f_2',['ghostEntities_',['../structthermofem_1_1mesh_1_1MeshData.html#a8157af47d246644684bfec64c75bbd5d',1,'thermofem::mesh::MeshData']]],
+  ['ghostpartitions_5f_3',['ghostPartitions_',['../structthermofem_1_1mesh_1_1ElementPartition.html#a070c3916de1defb37c57a78290c1829c',1,'thermofem::mesh::ElementPartition']]],
+  ['gpulimits_5f_4',['gpuLimits_',['../structthermofem_1_1problem_1_1ThermalAssemblyOptions.html#a0043a4efbed928d5ad972c0d43868012',1,'thermofem::problem::ThermalAssemblyOptions']]],
+  ['gradients_5f_5',['gradients_',['../structthermofem_1_1fem_1_1BasisTable.html#a7dc2fc348afab15caa8a897b9eba1ac4',1,'thermofem::fem::BasisTable']]]
 ];

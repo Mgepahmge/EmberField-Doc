@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['用户手册_0',['Matrix Market 用户手册',['../md_docs_2matrix-market.html',1,'']]]
+  ['文档目录_0',['文档目录',['../md_docs_2index.html',1,'']]]
 ];

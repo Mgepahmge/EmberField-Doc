@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -73,7 +80,7 @@ $(function() {
   <div class="headertitle"><div class="title">文档目录</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="autotoc_md18"></a> 项目文档描述当前系统的设计、接口契约和使用方法。代码中的 Doxygen 注释提供 就近的 API 说明；本目录提供跨组件设计和用户操作说明。</p>
+<div class="textblock"><p><a class="anchor" id="autotoc_md41"></a> 项目文档描述当前系统的设计、接口契约和使用方法。代码中的 Doxygen 注释提供 就近的 API 说明；本目录提供跨组件设计和用户操作说明。</p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">文档   </th><th class="markdownTableHeadNone">内容    </th></tr>
@@ -84,7 +91,17 @@ $(function() {
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><a class="el" href="md_docs_2solver.html">求解组件设计</a>   </td><td class="markdownTableBodyNone">平滑器、预条件子、求解器及 AMG 循环的架构和契约    </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><a class="el" href="md_docs_2matrix-market.html">Matrix Market 用户手册</a>   </td><td class="markdownTableBodyNone">矩阵读取、命令行求解、参数、输出与退出码   </td></tr>
+<td class="markdownTableBodyNone"><a class="el" href="md_docs_2matrix-market.html">Matrix Market 用户手册</a>   </td><td class="markdownTableBodyNone">矩阵读取、命令行求解、参数、输出与退出码    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><a class="el" href="mesh_8md.html">网格与MSH</a>   </td><td class="markdownTableBodyNone">网格拓扑及文件读写    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><a class="el" href="md_docs_2case.html">完整算例配置</a>   </td><td class="markdownTableBodyNone">物理参数、区域绑定和JSON契约    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><a class="el" href="md_docs_2finite-element-space.html">有限元空间</a>   </td><td class="markdownTableBodyNone">形函数、自由度与局部映射    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><a class="el" href="md_docs_2thermal-preparation.html">离散准备</a>   </td><td class="markdownTableBodyNone">几何、积分、条件与GPU局部热算子    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><a class="el" href="md_docs_2assembly-system.html">全局组装与线性系统</a>   </td><td class="markdownTableBodyNone">GPU稳定散加、稳态、后向Euler与对称消元   </td></tr>
 </table>
 <p>构建、安装和 Doxygen 生成方法见项目根目录的 <a class="el" href="index.html#md_README">README</a>。 文档只维护设计和使用所需的信息，不收录开发日志、修复经过、阶段进度或逐次测试记录。 </p>
 </div></div><!-- contents -->

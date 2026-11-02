@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -86,26 +93,25 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a8b106229603d2b01b40b6e544e6c4fab" id="r_a8b106229603d2b01b40b6e544e6c4fab"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1io_1_1HostCsr.html#a8b106229603d2b01b40b6e544e6c4fab">rows_</a> {}</td></tr>
+<tr class="memitem:a8b106229603d2b01b40b6e544e6c4fab" id="r_a8b106229603d2b01b40b6e544e6c4fab"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1io_1_1HostCsr.html#a8b106229603d2b01b40b6e544e6c4fab">rows_</a> {}</td></tr>
 <tr class="memdesc:a8b106229603d2b01b40b6e544e6c4fab"><td class="mdescLeft">&#160;</td><td class="mdescRight">行数。  <br /></td></tr>
 <tr class="separator:a8b106229603d2b01b40b6e544e6c4fab"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9f0b7c7cef24c7ab91be31cb31f5e728" id="r_a9f0b7c7cef24c7ab91be31cb31f5e728"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1io_1_1HostCsr.html#a9f0b7c7cef24c7ab91be31cb31f5e728">columns_</a> {}</td></tr>
+<tr class="memitem:a9f0b7c7cef24c7ab91be31cb31f5e728" id="r_a9f0b7c7cef24c7ab91be31cb31f5e728"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1io_1_1HostCsr.html#a9f0b7c7cef24c7ab91be31cb31f5e728">columns_</a> {}</td></tr>
 <tr class="memdesc:a9f0b7c7cef24c7ab91be31cb31f5e728"><td class="mdescLeft">&#160;</td><td class="mdescRight">列数。  <br /></td></tr>
 <tr class="separator:a9f0b7c7cef24c7ab91be31cb31f5e728"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a865c041bdcb41fe5358f1e50296e4c4e" id="r_a865c041bdcb41fe5358f1e50296e4c4e"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1io_1_1HostCsr.html#a865c041bdcb41fe5358f1e50296e4c4e">offsets_</a></td></tr>
+<tr class="memitem:a865c041bdcb41fe5358f1e50296e4c4e" id="r_a865c041bdcb41fe5358f1e50296e4c4e"><td class="memItemLeft" align="right" valign="top">std::vector&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1io_1_1HostCsr.html#a865c041bdcb41fe5358f1e50296e4c4e">offsets_</a></td></tr>
 <tr class="memdesc:a865c041bdcb41fe5358f1e50296e4c4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">CSR 行偏移。  <br /></td></tr>
 <tr class="separator:a865c041bdcb41fe5358f1e50296e4c4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a480605ccd0e47482be3244e5c88c7ee4" id="r_a480605ccd0e47482be3244e5c88c7ee4"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1io_1_1HostCsr.html#a480605ccd0e47482be3244e5c88c7ee4">indices_</a></td></tr>
+<tr class="memitem:a480605ccd0e47482be3244e5c88c7ee4" id="r_a480605ccd0e47482be3244e5c88c7ee4"><td class="memItemLeft" align="right" valign="top">std::vector&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1io_1_1HostCsr.html#a480605ccd0e47482be3244e5c88c7ee4">indices_</a></td></tr>
 <tr class="memdesc:a480605ccd0e47482be3244e5c88c7ee4"><td class="mdescLeft">&#160;</td><td class="mdescRight">零基列索引。  <br /></td></tr>
 <tr class="separator:a480605ccd0e47482be3244e5c88c7ee4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a592c919b981dd09e09fd0d592e083b22" id="r_a592c919b981dd09e09fd0d592e083b22"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="classthermofem_1_1CudaBuffer.html">double</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1io_1_1HostCsr.html#a592c919b981dd09e09fd0d592e083b22">values_</a></td></tr>
+<tr class="memitem:a592c919b981dd09e09fd0d592e083b22" id="r_a592c919b981dd09e09fd0d592e083b22"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1io_1_1HostCsr.html#a592c919b981dd09e09fd0d592e083b22">values_</a></td></tr>
 <tr class="memdesc:a592c919b981dd09e09fd0d592e083b22"><td class="mdescLeft">&#160;</td><td class="mdescRight">实数条目值。  <br /></td></tr>
 <tr class="separator:a592c919b981dd09e09fd0d592e083b22"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>保存主机端双精度、32 位索引 CSR 数据。 </p>
-<p>输入坐标可乱序或重复，读取后按行整理，重复项保留供后续规范化。 </p><div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">host</a> = <a class="code hl_function" href="namespacethermofem_1_1io.html#afc41374552d44d4aa9a62d1fd961397c">readMatrixMarket</a>(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">stream</a>); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
+<p>输入坐标可乱序或重复，读取后按行整理，重复项保留供后续规范化。 </p><div class="fragment"><div class="line"><span class="keyword">auto</span> host = <a class="code hl_function" href="namespacethermofem_1_1io.html#afc41374552d44d4aa9a62d1fd961397c">readMatrixMarket</a>(stream); </div>
 <div class="ttc" id="anamespacethermofem_1_1io_html_afc41374552d44d4aa9a62d1fd961397c"><div class="ttname"><a href="namespacethermofem_1_1io.html#afc41374552d44d4aa9a62d1fd961397c">thermofem::io::readMatrixMarket</a></div><div class="ttdeci">HostCsr readMatrixMarket(std::istream &amp;input)</div><div class="ttdoc">解析 Matrix Market coordinate real/integer general/symmetric。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cu:35</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a9f0b7c7cef24c7ab91be31cb31f5e728" name="a9f0b7c7cef24c7ab91be31cb31f5e728"></a>
@@ -115,7 +121,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> thermofem::io::HostCsr::columns_ {}</td>
+          <td class="memname">int thermofem::io::HostCsr::columns_ {}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -131,7 +137,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt;<a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&gt; thermofem::io::HostCsr::indices_</td>
+          <td class="memname">std::vector&lt;int&gt; thermofem::io::HostCsr::indices_</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -147,7 +153,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt;<a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&gt; thermofem::io::HostCsr::offsets_</td>
+          <td class="memname">std::vector&lt;int&gt; thermofem::io::HostCsr::offsets_</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -163,7 +169,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> thermofem::io::HostCsr::rows_ {}</td>
+          <td class="memname">int thermofem::io::HostCsr::rows_ {}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -179,7 +185,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt;<a class="el" href="classthermofem_1_1CudaBuffer.html">double</a>&gt; thermofem::io::HostCsr::values_</td>
+          <td class="memname">std::vector&lt;double&gt; thermofem::io::HostCsr::values_</td>
         </tr>
       </table>
 </div><div class="memdoc">

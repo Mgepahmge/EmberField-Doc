@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -95,21 +102,20 @@ Inheritance diagram for thermofem::Smoother&lt; T, I &gt;:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:aae886cdc7c42c7ed3ec533699524f886" id="r_aae886cdc7c42c7ed3ec533699524f886"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">virtual</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Smoother.html#aae886cdc7c42c7ed3ec533699524f886">~Smoother</a> ()=<a class="el" href="classthermofem_1_1CudaBuffer.html">default</a></td></tr>
+<tr class="memitem:aae886cdc7c42c7ed3ec533699524f886" id="r_aae886cdc7c42c7ed3ec533699524f886"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Smoother.html#aae886cdc7c42c7ed3ec533699524f886">~Smoother</a> ()=default</td></tr>
 <tr class="memdesc:aae886cdc7c42c7ed3ec533699524f886"><td class="mdescLeft">&#160;</td><td class="mdescRight">多态释放资源，无参数、无额外约束。  <br /></td></tr>
 <tr class="separator:aae886cdc7c42c7ed3ec533699524f886"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a17116bb97631624d9a2fb2703302faec" id="r_a17116bb97631624d9a2fb2703302faec"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">virtual</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Smoother.html#a17116bb97631624d9a2fb2703302faec">setup</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &amp;matrix)=0</td></tr>
+<tr class="memitem:a17116bb97631624d9a2fb2703302faec" id="r_a17116bb97631624d9a2fb2703302faec"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Smoother.html#a17116bb97631624d9a2fb2703302faec">setup</a> (const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix)=0</td></tr>
 <tr class="memdesc:a17116bb97631624d9a2fb2703302faec"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存矩阵并建立缓存。  <br /></td></tr>
 <tr class="separator:a17116bb97631624d9a2fb2703302faec"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa6065bf089a50238ea2d6826c2ead092" id="r_aa6065bf089a50238ea2d6826c2ead092"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">virtual</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Smoother.html#aa6065bf089a50238ea2d6826c2ead092">apply</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">rhs</a>, <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">x</a>)=0</td></tr>
+<tr class="memitem:aa6065bf089a50238ea2d6826c2ead092" id="r_aa6065bf089a50238ea2d6826c2ead092"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Smoother.html#aa6065bf089a50238ea2d6826c2ead092">apply</a> (const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x)=0</td></tr>
 <tr class="memdesc:aa6065bf089a50238ea2d6826c2ead092"><td class="mdescLeft">&#160;</td><td class="mdescRight">对初值执行平滑。  <br /></td></tr>
 <tr class="separator:aa6065bf089a50238ea2d6826c2ead092"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;linalg::Scalar T, CsrIndex I = int&gt;<br />
 class thermofem::Smoother&lt; T, I &gt;</div><p>迭代平滑器接口，apply 从传入初值更新近似解。 </p>
-<p>继承仅表达算法角色；矩阵、工作区等资源由具体实现组合持有。 setup 建立与矩阵关联的状态，apply 修改近似解但不改变右端项。 平滑器不判断全局收敛，也不拥有外层 AMG；扫描参数由具体实现配置。 </p><dl class="section note"><dt>Note</dt><dd>实现必须说明初值、别名、设备、同步及 setup 失败后的状态约定。 <div class="fragment"><div class="line">std::unique_ptr&lt;Smoother&lt;double&gt;&gt; <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">smoother</a> = std::make_unique&lt;Jacobi&lt;double&gt;&gt;(); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
+<p>继承仅表达算法角色；矩阵、工作区等资源由具体实现组合持有。 setup 建立与矩阵关联的状态，apply 修改近似解但不改变右端项。 平滑器不判断全局收敛，也不拥有外层 AMG；扫描参数由具体实现配置。 </p><dl class="section note"><dt>Note</dt><dd>实现必须说明初值、别名、设备、同步及 setup 失败后的状态约定。 <div class="fragment"><div class="line">std::unique_ptr&lt;Smoother&lt;double&gt;&gt; smoother = std::make_unique&lt;Jacobi&lt;double&gt;&gt;(); </div>
 </div><!-- fragment --> </dd></dl>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="aae886cdc7c42c7ed3ec533699524f886" name="aae886cdc7c42c7ed3ec533699524f886"></a>
@@ -124,7 +130,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">virtual</a> <a class="el" href="classthermofem_1_1Smoother.html">thermofem::Smoother</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::~<a class="el" href="classthermofem_1_1Smoother.html">Smoother</a> </td>
+          <td class="memname">virtual <a class="el" href="classthermofem_1_1Smoother.html">thermofem::Smoother</a>&lt; T, I &gt;::~<a class="el" href="classthermofem_1_1Smoother.html">Smoother</a> </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -138,7 +144,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 </div><div class="memdoc">
 
 <p>多态释放资源，无参数、无额外约束。 </p>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">smoother</a>.reset(); </div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">smoother.reset(); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -156,9 +162,9 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">virtual</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> <a class="el" href="classthermofem_1_1Smoother.html">thermofem::Smoother</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::apply </td>
+          <td class="memname">virtual void <a class="el" href="classthermofem_1_1Smoother.html">thermofem::Smoother</a>&lt; T, I &gt;::apply </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
           <td class="paramname"><em>rhs</em>, </td>
         </tr>
         <tr>
@@ -189,7 +195,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>setup 成功，尺寸设备匹配。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">smoother</a>.apply(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">rhs</a>, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">x</a>); </div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line">smoother.apply(rhs, x); </div>
 </div><!-- fragment --> </dd></dl>
 
 <p>Implemented in <a class="el" href="classthermofem_1_1Jacobi.html#ad8d05768f27c9ca4148da6e678270fb0">thermofem::Jacobi&lt; T, I &gt;</a>.</p>
@@ -208,9 +214,9 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">virtual</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> <a class="el" href="classthermofem_1_1Smoother.html">thermofem::Smoother</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::setup </td>
+          <td class="memname">virtual void <a class="el" href="classthermofem_1_1Smoother.html">thermofem::Smoother</a>&lt; T, I &gt;::setup </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;&#160;</td>
           <td class="paramname"><em>matrix</em></td><td>)</td>
           <td></td>
         </tr>
@@ -230,7 +236,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>非空有限值方阵。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">smoother</a>.setup(matrix); </div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line">smoother.setup(matrix); </div>
 </div><!-- fragment --> </dd></dl>
 
 <p>Implemented in <a class="el" href="classthermofem_1_1Jacobi.html#a42c495e071abe45e5751f2ffa6ea802a">thermofem::Jacobi&lt; T, I &gt;</a>.</p>

@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -84,16 +91,15 @@ $(function() {
 <div class="fragment"><div class="line"><span class="keyword">template</span>&lt;<span class="keyword">class</span> O&gt;</div>
 <div class="line"><span class="keyword">concept </span><a class="code hl_concept" href="conceptthermofem_1_1multigrid_1_1CycleOperations.html">thermofem::multigrid::CycleOperations</a> =  <span class="keyword">requires</span>(O&amp; operations, std::size_t level) {</div>
 <div class="line">        { operations.isCoarsest(level) } -&gt; std::convertible_to&lt;bool&gt;;</div>
-<div class="line">        <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">operations</a>.begin(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">level</a>);</div>
-<div class="line">        <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">operations</a>.clear(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">level</a>);</div>
-<div class="line">        <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">operations</a>.coarseSolve(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">level</a>);</div>
-<div class="line">        <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">operations</a>.preSmooth(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">level</a>);</div>
-<div class="line">        <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">operations</a>.postSmooth(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">level</a>);</div>
-<div class="line">        <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">operations</a>.restrictRhs(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">level</a>);</div>
-<div class="line">        <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">operations</a>.restrictResidual(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">level</a>);</div>
-<div class="line">        <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">operations</a>.prolong(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">level</a>);</div>
+<div class="line">        operations.begin(level);</div>
+<div class="line">        operations.clear(level);</div>
+<div class="line">        operations.coarseSolve(level);</div>
+<div class="line">        operations.preSmooth(level);</div>
+<div class="line">        operations.postSmooth(level);</div>
+<div class="line">        operations.restrictRhs(level);</div>
+<div class="line">        operations.restrictResidual(level);</div>
+<div class="line">        operations.prolong(level);</div>
 <div class="line">    }</div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
 <div class="ttc" id="aconceptthermofem_1_1multigrid_1_1CycleOperations_html"><div class="ttname"><a href="conceptthermofem_1_1multigrid_1_1CycleOperations.html">thermofem::multigrid::CycleOperations</a></div><div class="ttdoc">约束独立层运算，不要求继承或特定存储。</div><div class="ttdef"><b>Definition</b> Cycle.cuh:16</div></div>
 </div><!-- fragment --><a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>约束独立层运算，不要求继承或特定存储。 </p>

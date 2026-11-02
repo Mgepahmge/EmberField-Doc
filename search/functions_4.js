@@ -1,6 +1,23 @@
 var searchData=
 [
-  ['empty_0',['empty',['../classthermofem_1_1CudaBuffer.html#a0b103421c0d9a36b1de9093182d95288',1,'thermofem::CudaBuffer::empty()'],['../classthermofem_1_1Vector.html#a42bdefe2566667ceef5145681cdded45',1,'thermofem::Vector::empty()']]],
-  ['emptysparse_1',['emptySparse',['../namespacethermofem_1_1linalg_1_1detail.html#a6344e157240baa6e3ccbcece70e1f2de',1,'thermofem::linalg::detail']]],
-  ['executecycle_2',['executeCycle',['../namespacethermofem_1_1multigrid.html#ad58a81eeda26d1557f24da239922f8e7',1,'thermofem::multigrid']]]
+  ['edgescale_0',['edgeScale',['../classthermofem_1_1fem_1_1AffineCellGeometry.html#a19cfde7a2974f0fe1acf772f88613f99',1,'thermofem::fem::AffineCellGeometry']]],
+  ['elementkey_1',['elementKey',['../classthermofem_1_1fem_1_1FiniteElementSpace.html#af3fc1b9abb4d941b7cc9e33a4af36060',1,'thermofem::fem::FiniteElementSpace']]],
+  ['empty_2',['empty',['../classthermofem_1_1CudaBuffer.html#a0b103421c0d9a36b1de9093182d95288',1,'thermofem::CudaBuffer::empty()'],['../classthermofem_1_1Vector.html#a42bdefe2566667ceef5145681cdded45',1,'thermofem::Vector::empty()']]],
+  ['emptysparse_3',['emptySparse',['../namespacethermofem_1_1linalg_1_1detail.html#a6344e157240baa6e3ccbcece70e1f2de',1,'thermofem::linalg::detail']]],
+  ['entries_4',['entries',['../classthermofem_1_1problem_1_1Diagnostics.html#ae701257e8667adfe2a0d9469012f1354',1,'thermofem::problem::Diagnostics::entries()'],['../classthermofem_1_1thermal_1_1LocalMatrix.html#a4b485aa6e435e43c685c753b430310c6',1,'thermofem::thermal::LocalMatrix::entries()'],['../classthermofem_1_1thermal_1_1LocalVector.html#ae047ed34b04f0904ac75d1310da2c423',1,'thermofem::thermal::LocalVector::entries()']]],
+  ['errorflag_5',['ErrorFlag',['../classthermofem_1_1device_1_1ErrorFlag.html#ae686f8b3d876a4ae196d9c4749ede4e8',1,'thermofem::device::ErrorFlag']]],
+  ['evaluate_6',['evaluate',['../namespacethermofem_1_1problem.html#a10211ba939673ffd6bc1a9a98cffd470',1,'thermofem::problem']]],
+  ['evaluatebasis_7',['evaluateBasis',['../namespacethermofem_1_1fem.html#aafc9b29cdc416284be53ebe0f2225b36',1,'thermofem::fem']]],
+  ['evaluateboundarybatch_8',['evaluateBoundaryBatch',['../namespacethermofem_1_1problem.html#aba28b58accb5ae190c76d841520e475b',1,'thermofem::problem']]],
+  ['evaluateboundaryterm_9',['evaluateBoundaryTerm',['../namespacethermofem_1_1problem.html#a4e0ca2f823ba4f170f74869063a3e12c',1,'thermofem::problem']]],
+  ['evaluatecellbatch_10',['evaluateCellBatch',['../namespacethermofem_1_1problem.html#ae14bc04fd4017e8b130316d27d560685',1,'thermofem::problem']]],
+  ['evaluatecellintegration_11',['evaluateCellIntegration',['../namespacethermofem_1_1fem.html#af8a71fc4a25ef3e01d907f2f4c19abc7',1,'thermofem::fem']]],
+  ['evaluatecellterms_12',['evaluateCellTerms',['../namespacethermofem_1_1problem.html#a8aae5dbcda6fe3a9945106aac1c443c4',1,'thermofem::problem']]],
+  ['evaluatefacetintegration_13',['evaluateFacetIntegration',['../namespacethermofem_1_1fem.html#a0d6378c0a48981b4271e117d74a7deb0',1,'thermofem::fem']]],
+  ['evaluationcodename_14',['evaluationCodeName',['../namespacethermofem_1_1fem.html#adb8846b5dbfe4594735069c73e005496',1,'thermofem::fem']]],
+  ['evaluationerror_15',['EvaluationError',['../classthermofem_1_1fem_1_1EvaluationError.html#a654e207186d9395902828e0d8ab3e50b',1,'thermofem::fem::EvaluationError']]],
+  ['exactdegree_16',['exactdegree',['../classthermofem_1_1thermal_1_1GpuElementBatch.html#ac4c5790353a645b3b65638da75d6f6c1',1,'thermofem::thermal::GpuElementBatch::exactDegree()'],['../classthermofem_1_1fem_1_1QuadratureRule.html#a4003f0e3030e605b4b34320e62fbd7d3',1,'thermofem::fem::QuadratureRule::exactDegree()'],['../classthermofem_1_1fem_1_1FacetIntegrationData.html#ac2dc3d0ab21e19e336c4de08b58c7ffc',1,'thermofem::fem::FacetIntegrationData::exactDegree()'],['../classthermofem_1_1fem_1_1CellIntegrationData.html#a3c5d2d4f09431bb7bb120ef0c73fb5a4',1,'thermofem::fem::CellIntegrationData::exactDegree()']]],
+  ['executable_17',['executable',['../structthermofem_1_1problem_1_1CapabilityReport.html#a629fdc6abe26296cf2b2bffc5b204b95',1,'thermofem::problem::CapabilityReport']]],
+  ['executecycle_18',['executeCycle',['../namespacethermofem_1_1multigrid.html#ad58a81eeda26d1557f24da239922f8e7',1,'thermofem::multigrid']]],
+  ['exteriorfacet_19',['exteriorFacet',['../classthermofem_1_1fem_1_1PreparedGeometry.html#aaaa473eb15a941e3cf242c3f1ba27f55',1,'thermofem::fem::PreparedGeometry']]]
 ];

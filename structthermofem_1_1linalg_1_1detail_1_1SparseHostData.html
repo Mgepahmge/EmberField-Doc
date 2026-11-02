@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -86,10 +93,10 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a625ce24a008dd808f62b665d38866cda" id="r_a625ce24a008dd808f62b665d38866cda"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html#a625ce24a008dd808f62b665d38866cda">offsets_</a></td></tr>
+<tr class="memitem:a625ce24a008dd808f62b665d38866cda" id="r_a625ce24a008dd808f62b665d38866cda"><td class="memItemLeft" align="right" valign="top">std::vector&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html#a625ce24a008dd808f62b665d38866cda">offsets_</a></td></tr>
 <tr class="memdesc:a625ce24a008dd808f62b665d38866cda"><td class="mdescLeft">&#160;</td><td class="mdescRight">按行排列的偏移。  <br /></td></tr>
 <tr class="separator:a625ce24a008dd808f62b665d38866cda"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2722b0e97125a74ce194613f1dc2a209" id="r_a2722b0e97125a74ce194613f1dc2a209"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html#a2722b0e97125a74ce194613f1dc2a209">columns_</a></td></tr>
+<tr class="memitem:a2722b0e97125a74ce194613f1dc2a209" id="r_a2722b0e97125a74ce194613f1dc2a209"><td class="memItemLeft" align="right" valign="top">std::vector&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html#a2722b0e97125a74ce194613f1dc2a209">columns_</a></td></tr>
 <tr class="memdesc:a2722b0e97125a74ce194613f1dc2a209"><td class="mdescLeft">&#160;</td><td class="mdescRight">非零元素列索引。  <br /></td></tr>
 <tr class="separator:a2722b0e97125a74ce194613f1dc2a209"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9ca629b8bc45db271785ba2c0405a7c7" id="r_a9ca629b8bc45db271785ba2c0405a7c7"><td class="memItemLeft" align="right" valign="top">std::vector&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html#a9ca629b8bc45db271785ba2c0405a7c7">values_</a></td></tr>
@@ -101,8 +108,8 @@ Public Attributes</h2></td></tr>
 struct thermofem::linalg::detail::SparseHostData&lt; T &gt;</div><p>保存 cuSPARSE 生成的主机端 CSR 结果，结构索引使用 int。 </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>浮点精度。 <div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">SparseHostData&lt;double&gt;</a> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">result</a>; </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
+    <tr><td class="paramname">T</td><td>浮点精度。 <div class="fragment"><div class="line"><a class="code hl_struct" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData&lt;double&gt;</a> result; </div>
+<div class="ttc" id="astructthermofem_1_1linalg_1_1detail_1_1SparseHostData_html"><div class="ttname"><a href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">thermofem::linalg::detail::SparseHostData</a></div><div class="ttdoc">保存 cuSPARSE 生成的主机端 CSR 结果，结构索引使用 int。</div><div class="ttdef"><b>Definition</b> Backend.cuh:39</div></div>
 </div><!-- fragment --> </td></tr>
   </table>
   </dd>
@@ -117,7 +124,7 @@ struct thermofem::linalg::detail::SparseHostData&lt; T &gt;</div><p>保存 cuSPA
 template&lt;Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt;<a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&gt; <a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">thermofem::linalg::detail::SparseHostData</a>&lt; T &gt;::columns_</td>
+          <td class="memname">std::vector&lt;int&gt; <a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">thermofem::linalg::detail::SparseHostData</a>&lt; T &gt;::columns_</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -135,7 +142,7 @@ template&lt;Scalar T&gt; </div>
 template&lt;Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt;<a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&gt; <a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">thermofem::linalg::detail::SparseHostData</a>&lt; T &gt;::offsets_</td>
+          <td class="memname">std::vector&lt;int&gt; <a class="el" href="structthermofem_1_1linalg_1_1detail_1_1SparseHostData.html">thermofem::linalg::detail::SparseHostData</a>&lt; T &gt;::offsets_</td>
         </tr>
       </table>
 </div><div class="memdoc">

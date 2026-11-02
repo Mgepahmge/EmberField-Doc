@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -73,7 +80,31 @@ $(function() {
 <div class="textblock">Here is a list of all class members with links to the classes they belong to:</div>
 
 <h3><a id="index_e" name="index_e"></a>- e -</h3><ul>
+<li>edgeScale()&#160;:&#160;<a class="el" href="classthermofem_1_1fem_1_1AffineCellGeometry.html#a19cfde7a2974f0fe1acf772f88613f99">thermofem::fem::AffineCellGeometry</a></li>
+<li>element_&#160;:&#160;<a class="el" href="structthermofem_1_1mesh_1_1CellRef.html#ac81cbb304238568caa462667bce89e04">thermofem::mesh::CellRef</a></li>
+<li>elementKey()&#160;:&#160;<a class="el" href="classthermofem_1_1fem_1_1FiniteElementSpace.html#af3fc1b9abb4d941b7cc9e33a4af36060">thermofem::fem::FiniteElementSpace</a></li>
+<li>elementPartitions_&#160;:&#160;<a class="el" href="structthermofem_1_1mesh_1_1MeshData.html#ab3780b19698b796662ddf1df6fbbcce1">thermofem::mesh::MeshData</a></li>
+<li>elements_&#160;:&#160;<a class="el" href="structthermofem_1_1mesh_1_1MeshData.html#a1cc02ff0cd9a632f320ffde115076e15">thermofem::mesh::MeshData</a></li>
+<li>elementTag_&#160;:&#160;<a class="el" href="structthermofem_1_1mesh_1_1ElementPartition.html#a104a1d007786b3ff533c4f16c7605abc">thermofem::mesh::ElementPartition</a>, <a class="el" href="structthermofem_1_1mesh_1_1GhostElement.html#a6bbbfba257b0310fd934ad4b3bdc4e54">thermofem::mesh::GhostElement</a></li>
+<li>embedded_&#160;:&#160;<a class="el" href="structthermofem_1_1mesh_1_1Entity.html#ae2e8a9c7b490752e2f421e6a4166f235">thermofem::mesh::Entity</a></li>
 <li>empty()&#160;:&#160;<a class="el" href="classthermofem_1_1CudaBuffer.html#a0b103421c0d9a36b1de9093182d95288">thermofem::CudaBuffer&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1Vector.html#a42bdefe2566667ceef5145681cdded45">thermofem::Vector&lt; T &gt;</a></li>
+<li>end_&#160;:&#160;<a class="el" href="structthermofem_1_1problem_1_1TimeOptions.html#adc7e05c386a75c97f564d39a3ffec92f">thermofem::problem::TimeOptions</a>, <a class="el" href="structthermofem_1_1problem_1_1TimeStep.html#a6a581cc2ad0e89ebaf7e02c2a725a1a9">thermofem::problem::TimeStep</a></li>
+<li>entities_&#160;:&#160;<a class="el" href="structthermofem_1_1mesh_1_1MeshData.html#a55c259cbf018f1e726afd8c26959981f">thermofem::mesh::MeshData</a></li>
+<li>entity_&#160;:&#160;<a class="el" href="structthermofem_1_1mesh_1_1OrientedEntity.html#a1a009b335cca72ae13afb98c84edc487">thermofem::mesh::OrientedEntity</a>, <a class="el" href="structthermofem_1_1mesh_1_1Parametrization.html#a2e15c9db29d8a0f62fb0e86541b9a602">thermofem::mesh::Parametrization</a></li>
+<li>entries()&#160;:&#160;<a class="el" href="classthermofem_1_1problem_1_1Diagnostics.html#ae701257e8667adfe2a0d9469012f1354">thermofem::problem::Diagnostics</a>, <a class="el" href="classthermofem_1_1thermal_1_1LocalMatrix.html#a4b485aa6e435e43c685c753b430310c6">thermofem::thermal::LocalMatrix</a>, <a class="el" href="classthermofem_1_1thermal_1_1LocalVector.html#ae047ed34b04f0904ac75d1310da2c423">thermofem::thermal::LocalVector</a></li>
+<li>error_&#160;:&#160;<a class="el" href="structthermofem_1_1fem_1_1SpaceIssue.html#ab5c4eae15e596c2e45e8ddb4b92522ec">thermofem::fem::SpaceIssue</a></li>
+<li>ErrorFlag()&#160;:&#160;<a class="el" href="classthermofem_1_1device_1_1ErrorFlag.html#ae686f8b3d876a4ae196d9c4749ede4e8">thermofem::device::ErrorFlag</a></li>
+<li>evaluateBoundaryBatch&#160;:&#160;<a class="el" href="classthermofem_1_1problem_1_1GpuThermalBoundaryTerms.html#a03d30b933a6ac83f7bc28341f8906092">thermofem::problem::GpuThermalBoundaryTerms</a></li>
+<li>evaluateCellBatch&#160;:&#160;<a class="el" href="classthermofem_1_1problem_1_1GpuThermalCellTerms.html#a774ebbf6f85258d4e7e083bb909e32f1">thermofem::problem::GpuThermalCellTerms</a></li>
+<li>evaluateCellIntegration&#160;:&#160;<a class="el" href="classthermofem_1_1fem_1_1CellIntegrationData.html#aa43fab067f26903af5b619a711175a20">thermofem::fem::CellIntegrationData</a></li>
+<li>evaluateCellTerms&#160;:&#160;<a class="el" href="classthermofem_1_1problem_1_1ThermalCellTerms.html#af88b9220bc53680af8b38984975468ce">thermofem::problem::ThermalCellTerms</a></li>
+<li>evaluateFacetIntegration&#160;:&#160;<a class="el" href="classthermofem_1_1fem_1_1FacetIntegrationData.html#ad4e97f8e1c74c81d120e8f60200ae73f">thermofem::fem::FacetIntegrationData</a></li>
+<li>EvaluationError()&#160;:&#160;<a class="el" href="classthermofem_1_1fem_1_1EvaluationError.html#a654e207186d9395902828e0d8ab3e50b">thermofem::fem::EvaluationError</a></li>
+<li>everySteps_&#160;:&#160;<a class="el" href="structthermofem_1_1problem_1_1OutputOptions.html#a75dbf13141f685133d31c7bf77d7e59a">thermofem::problem::OutputOptions</a></li>
+<li>exactDegree()&#160;:&#160;<a class="el" href="classthermofem_1_1fem_1_1CellIntegrationData.html#a3c5d2d4f09431bb7bb120ef0c73fb5a4">thermofem::fem::CellIntegrationData</a>, <a class="el" href="classthermofem_1_1fem_1_1FacetIntegrationData.html#ac2dc3d0ab21e19e336c4de08b58c7ffc">thermofem::fem::FacetIntegrationData</a>, <a class="el" href="classthermofem_1_1fem_1_1QuadratureRule.html#a4003f0e3030e605b4b34320e62fbd7d3">thermofem::fem::QuadratureRule</a>, <a class="el" href="classthermofem_1_1thermal_1_1GpuElementBatch.html#ac4c5790353a645b3b65638da75d6f6c1">thermofem::thermal::GpuElementBatch</a></li>
+<li>executable()&#160;:&#160;<a class="el" href="structthermofem_1_1problem_1_1CapabilityReport.html#a629fdc6abe26296cf2b2bffc5b204b95">thermofem::problem::CapabilityReport</a></li>
+<li>extensions_&#160;:&#160;<a class="el" href="structthermofem_1_1io_1_1MshDocument.html#a03c1129b2338f19ae98eb8ac5c057af1">thermofem::io::MshDocument</a></li>
+<li>exteriorFacet()&#160;:&#160;<a class="el" href="classthermofem_1_1fem_1_1PreparedGeometry.html#aaaa473eb15a941e3cf242c3f1ba27f55">thermofem::fem::PreparedGeometry</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

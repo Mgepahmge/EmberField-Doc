@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['cycle_0',['Cycle',['../namespacethermofem_1_1multigrid.html#aef40ddff5887860506eb59d40a754ff9',1,'thermofem::multigrid']]]
+  ['analysistype_0',['AnalysisType',['../namespacethermofem_1_1problem.html#a2b4ed5cb4869888baa9fbdf6d265a0f3',1,'thermofem::problem']]]
 ];

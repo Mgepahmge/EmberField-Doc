@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -76,6 +83,7 @@ $(function() {
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
+<a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">thermofem::io Namespace Reference</div></div>
 </div><!--header-->
@@ -86,19 +94,299 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1io_1_1CaseReadResult.html">CaseReadResult</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">加载结果；非法输入不返回部分定义。  <a href="structthermofem_1_1io_1_1CaseReadResult.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1io_1_1HostCsr.html">HostCsr</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存主机端双精度、32 位索引 CSR 数据。  <a href="structthermofem_1_1io_1_1HostCsr.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1io_1_1MshDocument.html">MshDocument</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">文件文档组合拥有中立网格及兼容性信息。  <a href="structthermofem_1_1io_1_1MshDocument.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1io_1_1MshLimits.html">MshLimits</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">文件读取的资源限额，可按算例规模显式提高。  <a href="structthermofem_1_1io_1_1MshLimits.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1io_1_1MshSection.html">MshSection</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存未知ASCII扩展段，属于文件而不是拓扑。  <a href="structthermofem_1_1io_1_1MshSection.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1io_1_1SourceLocation.html">SourceLocation</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置节点的来源位置，独立于物理模型。  <a href="structthermofem_1_1io_1_1SourceLocation.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerations</h2></td></tr>
+<tr class="memitem:a37350b3e5c0b5f3b6e33ebf891a373a9" id="r_a37350b3e5c0b5f3b6e33ebf891a373a9"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9">MshEncoding</a> { <a class="el" href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9a76b8d0dcd02ccaf203c167ced6d7ef31">Ascii</a>
+, <a class="el" href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9a6ce976e8f061b2b5cfe4d0c50c3405dd">Binary</a>
+ }</td></tr>
+<tr class="memdesc:a37350b3e5c0b5f3b6e33ebf891a373a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">MSH输出编码。  <a href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9">More...</a><br /></td></tr>
+<tr class="separator:a37350b3e5c0b5f3b6e33ebf891a373a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4015d3cb77014f50a0977ce6f99d385b" id="r_a4015d3cb77014f50a0977ce6f99d385b"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#a4015d3cb77014f50a0977ce6f99d385b">MshVersion</a> { <a class="el" href="namespacethermofem_1_1io.html#a4015d3cb77014f50a0977ce6f99d385ba4e1785b25798a95e6dc2c14ea7a11d41">V22</a>
+, <a class="el" href="namespacethermofem_1_1io.html#a4015d3cb77014f50a0977ce6f99d385ba4d96868eccc243bcb7a56481c269c444">V41</a>
+ }</td></tr>
+<tr class="memdesc:a4015d3cb77014f50a0977ce6f99d385b"><td class="mdescLeft">&#160;</td><td class="mdescRight">输出格式版本；旧版保留逐单元标签，4.1保留丰富实体元数据。  <a href="namespacethermofem_1_1io.html#a4015d3cb77014f50a0977ce6f99d385b">More...</a><br /></td></tr>
+<tr class="separator:a4015d3cb77014f50a0977ce6f99d385b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:afc41374552d44d4aa9a62d1fd961397c" id="r_afc41374552d44d4aa9a62d1fd961397c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1io_1_1HostCsr.html">HostCsr</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#afc41374552d44d4aa9a62d1fd961397c">readMatrixMarket</a> (std::istream &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">input</a>)</td></tr>
+<tr class="memitem:a6ae3f43f5b95a98cb8809292cc5bd457" id="r_a6ae3f43f5b95a98cb8809292cc5bd457"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1io_1_1CaseReadResult.html">CaseReadResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#a6ae3f43f5b95a98cb8809292cc5bd457">readCase</a> (std::istream &amp;input, const std::filesystem::path &amp;baseDirectory, std::string source={}, <a class="el" href="structthermofem_1_1problem_1_1CaseLimits.html">problem::CaseLimits</a> limits={})</td></tr>
+<tr class="memdesc:a6ae3f43f5b95a98cb8809292cc5bd457"><td class="mdescLeft">&#160;</td><td class="mdescRight">从流读取严格UTF-8 JSON，使用随项目分发的picojson。  <br /></td></tr>
+<tr class="separator:a6ae3f43f5b95a98cb8809292cc5bd457"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1245a484ed585c5ba29173617199390b" id="r_a1245a484ed585c5ba29173617199390b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1io_1_1CaseReadResult.html">CaseReadResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#a1245a484ed585c5ba29173617199390b">loadCase</a> (const std::filesystem::path &amp;path, <a class="el" href="structthermofem_1_1problem_1_1CaseLimits.html">problem::CaseLimits</a> limits={})</td></tr>
+<tr class="memdesc:a1245a484ed585c5ba29173617199390b"><td class="mdescLeft">&#160;</td><td class="mdescRight">以配置文件所在目录为基准加载，不依赖运行目录解析内部路径。  <br /></td></tr>
+<tr class="separator:a1245a484ed585c5ba29173617199390b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afc41374552d44d4aa9a62d1fd961397c" id="r_afc41374552d44d4aa9a62d1fd961397c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1io_1_1HostCsr.html">HostCsr</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#afc41374552d44d4aa9a62d1fd961397c">readMatrixMarket</a> (std::istream &amp;input)</td></tr>
 <tr class="memdesc:afc41374552d44d4aa9a62d1fd961397c"><td class="mdescLeft">&#160;</td><td class="mdescRight">解析 Matrix Market coordinate real/integer general/symmetric。  <br /></td></tr>
 <tr class="separator:afc41374552d44d4aa9a62d1fd961397c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a64b6fa0189431b22dca4ac6642bbd778" id="r_a64b6fa0189431b22dca4ac6642bbd778"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1io_1_1MshDocument.html">MshDocument</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#a64b6fa0189431b22dca4ac6642bbd778">readMsh</a> (std::istream &amp;input, <a class="el" href="structthermofem_1_1io_1_1MshLimits.html">MshLimits</a> limits={})</td></tr>
+<tr class="memdesc:a64b6fa0189431b22dca4ac6642bbd778"><td class="mdescLeft">&#160;</td><td class="mdescRight">解析MSH4.1 ASCII/二进制或MSH2.2 ASCII/二进制。  <br /></td></tr>
+<tr class="separator:a64b6fa0189431b22dca4ac6642bbd778"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a42ed9b4ebc2cdfac816b1d46f1030091" id="r_a42ed9b4ebc2cdfac816b1d46f1030091"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#a42ed9b4ebc2cdfac816b1d46f1030091">writeMsh</a> (std::ostream &amp;output, const <a class="el" href="structthermofem_1_1io_1_1MshDocument.html">MshDocument</a> &amp;document, <a class="el" href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9">MshEncoding</a> encoding=<a class="el" href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9a76b8d0dcd02ccaf203c167ced6d7ef31">MshEncoding::Ascii</a>, <a class="el" href="namespacethermofem_1_1io.html#a4015d3cb77014f50a0977ce6f99d385b">MshVersion</a> <a class="el" href="namespacethermofem.html#a44dbcbcdefb794a72e80d6d0cb91e404">version</a>=<a class="el" href="namespacethermofem_1_1io.html#a4015d3cb77014f50a0977ce6f99d385ba4d96868eccc243bcb7a56481c269c444">MshVersion::V41</a>)</td></tr>
+<tr class="memdesc:a42ed9b4ebc2cdfac816b1d46f1030091"><td class="mdescLeft">&#160;</td><td class="mdescRight">将文档写为所选MSH版本，写入前验证可表示性，不静默降级。  <br /></td></tr>
+<tr class="separator:a42ed9b4ebc2cdfac816b1d46f1030091"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a33a21324c9d94b8133676aef49634750" id="r_a33a21324c9d94b8133676aef49634750"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1io_1_1MshDocument.html">MshDocument</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#a33a21324c9d94b8133676aef49634750">loadMsh</a> (const std::filesystem::path &amp;path, <a class="el" href="structthermofem_1_1io_1_1MshLimits.html">MshLimits</a> limits={})</td></tr>
+<tr class="memdesc:a33a21324c9d94b8133676aef49634750"><td class="mdescLeft">&#160;</td><td class="mdescRight">从二进制方式打开的文件加载网格。  <br /></td></tr>
+<tr class="separator:a33a21324c9d94b8133676aef49634750"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a814b080d2120b1d161ba4c5513575912" id="r_a814b080d2120b1d161ba4c5513575912"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#a814b080d2120b1d161ba4c5513575912">saveMsh</a> (const std::filesystem::path &amp;path, const <a class="el" href="structthermofem_1_1io_1_1MshDocument.html">MshDocument</a> &amp;document, <a class="el" href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9">MshEncoding</a> encoding=<a class="el" href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9a76b8d0dcd02ccaf203c167ced6d7ef31">MshEncoding::Ascii</a>, <a class="el" href="namespacethermofem_1_1io.html#a4015d3cb77014f50a0977ce6f99d385b">MshVersion</a> <a class="el" href="namespacethermofem.html#a44dbcbcdefb794a72e80d6d0cb91e404">version</a>=<a class="el" href="namespacethermofem_1_1io.html#a4015d3cb77014f50a0977ce6f99d385ba4d96868eccc243bcb7a56481c269c444">MshVersion::V41</a>)</td></tr>
+<tr class="memdesc:a814b080d2120b1d161ba4c5513575912"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存文件，格式验证完成后才打开目标文件。  <br /></td></tr>
+<tr class="separator:a814b080d2120b1d161ba4c5513575912"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3c31195c565e6ca35ee1633be4bde258" id="r_a3c31195c565e6ca35ee1633be4bde258"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structthermofem_1_1mesh_1_1ElementType.html">mesh::ElementType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1io.html#a3c31195c565e6ca35ee1633be4bde258">mshElementType</a> (int code)</td></tr>
+<tr class="memdesc:a3c31195c565e6ca35ee1633be4bde258"><td class="mdescLeft">&#160;</td><td class="mdescRight">将Gmsh类型编号映射为中立参考单元描述。  <br /></td></tr>
+<tr class="separator:a3c31195c565e6ca35ee1633be4bde258"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>提供文件格式解析，与 CUDA 存储及求解组件解耦。 </p>
-</div><h2 class="groupheader">Function Documentation</h2>
+<p>提供网格格式适配，不把编码或版本状态放入Mesh。 </p>
+</div><h2 class="groupheader">Enumeration Type Documentation</h2>
+<a id="a37350b3e5c0b5f3b6e33ebf891a373a9" name="a37350b3e5c0b5f3b6e33ebf891a373a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a37350b3e5c0b5f3b6e33ebf891a373a9">&#9670;&#160;</a></span>MshEncoding</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9">thermofem::io::MshEncoding</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>MSH输出编码。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a37350b3e5c0b5f3b6e33ebf891a373a9a76b8d0dcd02ccaf203c167ced6d7ef31" name="a37350b3e5c0b5f3b6e33ebf891a373a9a76b8d0dcd02ccaf203c167ced6d7ef31"></a>Ascii&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a37350b3e5c0b5f3b6e33ebf891a373a9a6ce976e8f061b2b5cfe4d0c50c3405dd" name="a37350b3e5c0b5f3b6e33ebf891a373a9a6ce976e8f061b2b5cfe4d0c50c3405dd"></a>Binary&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a id="a4015d3cb77014f50a0977ce6f99d385b" name="a4015d3cb77014f50a0977ce6f99d385b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4015d3cb77014f50a0977ce6f99d385b">&#9670;&#160;</a></span>MshVersion</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespacethermofem_1_1io.html#a4015d3cb77014f50a0977ce6f99d385b">thermofem::io::MshVersion</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>输出格式版本；旧版保留逐单元标签，4.1保留丰富实体元数据。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a4015d3cb77014f50a0977ce6f99d385ba4e1785b25798a95e6dc2c14ea7a11d41" name="a4015d3cb77014f50a0977ce6f99d385ba4e1785b25798a95e6dc2c14ea7a11d41"></a>V22&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a4015d3cb77014f50a0977ce6f99d385ba4d96868eccc243bcb7a56481c269c444" name="a4015d3cb77014f50a0977ce6f99d385ba4d96868eccc243bcb7a56481c269c444"></a>V41&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<h2 class="groupheader">Function Documentation</h2>
+<a id="a1245a484ed585c5ba29173617199390b" name="a1245a484ed585c5ba29173617199390b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1245a484ed585c5ba29173617199390b">&#9670;&#160;</a></span>loadCase()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structthermofem_1_1io_1_1CaseReadResult.html">CaseReadResult</a> thermofem::io::loadCase </td>
+          <td>(</td>
+          <td class="paramtype">const std::filesystem::path &amp;&#160;</td>
+          <td class="paramname"><em>path</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structthermofem_1_1problem_1_1CaseLimits.html">problem::CaseLimits</a>&#160;</td>
+          <td class="paramname"><em>limits</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>以配置文件所在目录为基准加载，不依赖运行目录解析内部路径。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">path</td><td>配置路径。</td></tr>
+    <tr><td class="paramname">limits</td><td>限额。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>限额为正。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>定义或包含IO_ERROR的诊断；不加载网格、不创建输出目录。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespacethermofem_1_1io.html#a1245a484ed585c5ba29173617199390b">loadCase</a>(<span class="stringliteral">&quot;cases/plate.json&quot;</span>); </div>
+<div class="ttc" id="anamespacethermofem_1_1io_html_a1245a484ed585c5ba29173617199390b"><div class="ttname"><a href="namespacethermofem_1_1io.html#a1245a484ed585c5ba29173617199390b">thermofem::io::loadCase</a></div><div class="ttdeci">CaseReadResult loadCase(const std::filesystem::path &amp;path, problem::CaseLimits limits={})</div><div class="ttdoc">以配置文件所在目录为基准加载，不依赖运行目录解析内部路径。</div><div class="ttdef"><b>Definition</b> Case.cu:811</div></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="a33a21324c9d94b8133676aef49634750" name="a33a21324c9d94b8133676aef49634750"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33a21324c9d94b8133676aef49634750">&#9670;&#160;</a></span>loadMsh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structthermofem_1_1io_1_1MshDocument.html">MshDocument</a> thermofem::io::loadMsh </td>
+          <td>(</td>
+          <td class="paramtype">const std::filesystem::path &amp;&#160;</td>
+          <td class="paramname"><em>path</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structthermofem_1_1io_1_1MshLimits.html">MshLimits</a>&#160;</td>
+          <td class="paramname"><em>limits</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>从二进制方式打开的文件加载网格。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">path</td><td>文件路径。</td></tr>
+    <tr><td class="paramname">limits</td><td>限额。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>可读取。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>独立文档；打开失败抛runtime_error。<div class="fragment"><div class="line"><span class="keyword">auto</span> d=<a class="code hl_function" href="namespacethermofem_1_1io.html#a33a21324c9d94b8133676aef49634750">loadMsh</a>(<span class="stringliteral">&quot;mesh.msh&quot;</span>); </div>
+<div class="ttc" id="anamespacethermofem_1_1io_html_a33a21324c9d94b8133676aef49634750"><div class="ttname"><a href="namespacethermofem_1_1io.html#a33a21324c9d94b8133676aef49634750">thermofem::io::loadMsh</a></div><div class="ttdeci">MshDocument loadMsh(const std::filesystem::path &amp;path, MshLimits limits={})</div><div class="ttdoc">从二进制方式打开的文件加载网格。</div><div class="ttdef"><b>Definition</b> Msh.cu:1397</div></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="a3c31195c565e6ca35ee1633be4bde258" name="a3c31195c565e6ca35ee1633be4bde258"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c31195c565e6ca35ee1633be4bde258">&#9670;&#160;</a></span>mshElementType()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structthermofem_1_1mesh_1_1ElementType.html">mesh::ElementType</a> thermofem::io::mshElementType </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>code</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>将Gmsh类型编号映射为中立参考单元描述。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">code</td><td>文件单元类型。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>为具有固定节点连接的已登记类型。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>描述符；未知或未定义二进制布局的类型抛runtime_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> type=<a class="code hl_function" href="namespacethermofem_1_1io.html#a3c31195c565e6ca35ee1633be4bde258">mshElementType</a>(9); </div>
+<div class="ttc" id="anamespacethermofem_1_1io_html_a3c31195c565e6ca35ee1633be4bde258"><div class="ttname"><a href="namespacethermofem_1_1io.html#a3c31195c565e6ca35ee1633be4bde258">thermofem::io::mshElementType</a></div><div class="ttdeci">mesh::ElementType mshElementType(int code)</div><div class="ttdoc">将Gmsh类型编号映射为中立参考单元描述。</div><div class="ttdef"><b>Definition</b> Msh.cu:742</div></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="a6ae3f43f5b95a98cb8809292cc5bd457" name="a6ae3f43f5b95a98cb8809292cc5bd457"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6ae3f43f5b95a98cb8809292cc5bd457">&#9670;&#160;</a></span>readCase()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structthermofem_1_1io_1_1CaseReadResult.html">CaseReadResult</a> thermofem::io::readCase </td>
+          <td>(</td>
+          <td class="paramtype">std::istream &amp;&#160;</td>
+          <td class="paramname"><em>input</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::filesystem::path &amp;&#160;</td>
+          <td class="paramname"><em>baseDirectory</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string&#160;</td>
+          <td class="paramname"><em>source</em> = <code>{}</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structthermofem_1_1problem_1_1CaseLimits.html">problem::CaseLimits</a>&#160;</td>
+          <td class="paramname"><em>limits</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>从流读取严格UTF-8 JSON，使用随项目分发的picojson。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">input</td><td>借用输入流。</td></tr>
+    <tr><td class="paramname">baseDirectory</td><td>相对文件路径的绝对基目录。 </td></tr>
+    <tr><td class="paramname">source</td><td>来源名；允许为空。</td></tr>
+    <tr><td class="paramname">limits</td><td>加载限额。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>baseDirectory为绝对路径；限额为正。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>完整定义或诊断；重复键、未知字段、整数精度丢失和非标准JSON均拒绝。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>非法调用前提；标准分配异常向上传递。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespacethermofem_1_1io.html#a6ae3f43f5b95a98cb8809292cc5bd457">readCase</a>(stream,std::filesystem::current_path(),<span class="stringliteral">&quot;case.json&quot;</span>); </div>
+<div class="ttc" id="anamespacethermofem_1_1io_html_a6ae3f43f5b95a98cb8809292cc5bd457"><div class="ttname"><a href="namespacethermofem_1_1io.html#a6ae3f43f5b95a98cb8809292cc5bd457">thermofem::io::readCase</a></div><div class="ttdeci">CaseReadResult readCase(std::istream &amp;input, const std::filesystem::path &amp;baseDirectory, std::string source={}, problem::CaseLimits limits={})</div><div class="ttdoc">从流读取严格UTF-8 JSON，使用随项目分发的picojson。</div><div class="ttdef"><b>Definition</b> Case.cu:716</div></div>
+</div><!-- fragment --> </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="afc41374552d44d4aa9a62d1fd961397c" name="afc41374552d44d4aa9a62d1fd961397c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afc41374552d44d4aa9a62d1fd961397c">&#9670;&#160;</a></span>readMatrixMarket()</h2>
 
@@ -130,17 +418,168 @@ Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-<p>拒绝 array、complex、pattern 等未支持格式，避免误解释输入。 使用逐行结构解析，忽略空行及注释；对称输入要求只提供同一侧三角。 空间为 O(rows+nnz)，允许重复项但不合并；不依赖 CUDA，便于独立单元测试。 </p><div class="fragment"><div class="line">std::ifstream <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">file</a>(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">path</a>); <span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">host</a> = <a class="code hl_function" href="namespacethermofem_1_1io.html#afc41374552d44d4aa9a62d1fd961397c">readMatrixMarket</a>(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">file</a>); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
+<p>拒绝 array、complex、pattern 等未支持格式，避免误解释输入。 使用逐行结构解析，忽略空行及注释；对称输入要求只提供同一侧三角。 空间为 O(rows+nnz)，允许重复项但不合并；不依赖 CUDA，便于独立单元测试。 </p><div class="fragment"><div class="line">std::ifstream file(path); <span class="keyword">auto</span> host = <a class="code hl_function" href="namespacethermofem_1_1io.html#afc41374552d44d4aa9a62d1fd961397c">readMatrixMarket</a>(file); </div>
 <div class="ttc" id="anamespacethermofem_1_1io_html_afc41374552d44d4aa9a62d1fd961397c"><div class="ttname"><a href="namespacethermofem_1_1io.html#afc41374552d44d4aa9a62d1fd961397c">thermofem::io::readMatrixMarket</a></div><div class="ttdeci">HostCsr readMatrixMarket(std::istream &amp;input)</div><div class="ttdoc">解析 Matrix Market coordinate real/integer general/symmetric。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cu:35</div></div>
-</div><!-- fragment --> <p>保存单条坐标，转换期间独占。 </p><div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">Entry</a> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">entry</a>{0, 1, 2.0}; </div>
+</div><!-- fragment --> <p>保存单条坐标，转换期间独占。 </p><div class="fragment"><div class="line">Entry entry{0, 1, 2.0}; </div>
 </div><!-- fragment --><p>&lt; 零基行。</p>
 <p>&lt; 零基列。</p>
 <p>&lt; 数值。</p>
-<p>保存单条坐标，转换期间独占。 </p><div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">Entry</a> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">entry</a>{0, 1, 2.0}; </div>
+<p>保存单条坐标，转换期间独占。 </p><div class="fragment"><div class="line">Entry entry{0, 1, 2.0}; </div>
 </div><!-- fragment --><p>&lt; 零基行。</p>
 <p>&lt; 零基列。</p>
 <p>&lt; 数值。</p>
+
+</div>
+</div>
+<a id="a64b6fa0189431b22dca4ac6642bbd778" name="a64b6fa0189431b22dca4ac6642bbd778"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64b6fa0189431b22dca4ac6642bbd778">&#9670;&#160;</a></span>readMsh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structthermofem_1_1io_1_1MshDocument.html">MshDocument</a> thermofem::io::readMsh </td>
+          <td>(</td>
+          <td class="paramtype">std::istream &amp;&#160;</td>
+          <td class="paramname"><em>input</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structthermofem_1_1io_1_1MshLimits.html">MshLimits</a>&#160;</td>
+          <td class="paramname"><em>limits</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>解析MSH4.1 ASCII/二进制或MSH2.2 ASCII/二进制。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">input</td><td>借用输入流。</td></tr>
+    <tr><td class="paramname">limits</td><td>资源限额。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入满足支持的格式；二进制流不得经过文本换行转换。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>独立拥有的网格文档；非法或不支持输入抛runtime_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> document=<a class="code hl_function" href="namespacethermofem_1_1io.html#a64b6fa0189431b22dca4ac6642bbd778">readMsh</a>(input); </div>
+<div class="ttc" id="anamespacethermofem_1_1io_html_a64b6fa0189431b22dca4ac6642bbd778"><div class="ttname"><a href="namespacethermofem_1_1io.html#a64b6fa0189431b22dca4ac6642bbd778">thermofem::io::readMsh</a></div><div class="ttdeci">MshDocument readMsh(std::istream &amp;input, MshLimits limits={})</div><div class="ttdoc">解析MSH4.1 ASCII/二进制或MSH2.2 ASCII/二进制。</div><div class="ttdef"><b>Definition</b> Msh.cu:603</div></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="a814b080d2120b1d161ba4c5513575912" name="a814b080d2120b1d161ba4c5513575912"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a814b080d2120b1d161ba4c5513575912">&#9670;&#160;</a></span>saveMsh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void thermofem::io::saveMsh </td>
+          <td>(</td>
+          <td class="paramtype">const std::filesystem::path &amp;&#160;</td>
+          <td class="paramname"><em>path</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structthermofem_1_1io_1_1MshDocument.html">MshDocument</a> &amp;&#160;</td>
+          <td class="paramname"><em>document</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9">MshEncoding</a>&#160;</td>
+          <td class="paramname"><em>encoding</em> = <code><a class="el" href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9a76b8d0dcd02ccaf203c167ced6d7ef31">MshEncoding::Ascii</a></code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacethermofem_1_1io.html#a4015d3cb77014f50a0977ce6f99d385b">MshVersion</a>&#160;</td>
+          <td class="paramname"><em>version</em> = <code><a class="el" href="namespacethermofem_1_1io.html#a4015d3cb77014f50a0977ce6f99d385ba4d96868eccc243bcb7a56481c269c444">MshVersion::V41</a></code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>保存文件，格式验证完成后才打开目标文件。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">path</td><td>输出路径。</td></tr>
+    <tr><td class="paramname">document</td><td>文档。</td></tr>
+    <tr><td class="paramname">encoding</td><td>编码。 </td></tr>
+    <tr><td class="paramname">version</td><td>目标版本，默认4.1。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>可写；覆盖现有文件。</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>无返回值，失败抛runtime_error；磁盘写失败可能留下部分文件。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1io.html#a814b080d2120b1d161ba4c5513575912">saveMsh</a>(<span class="stringliteral">&quot;copy.msh&quot;</span>,document); </div>
+<div class="ttc" id="anamespacethermofem_1_1io_html_a814b080d2120b1d161ba4c5513575912"><div class="ttname"><a href="namespacethermofem_1_1io.html#a814b080d2120b1d161ba4c5513575912">thermofem::io::saveMsh</a></div><div class="ttdeci">void saveMsh(const std::filesystem::path &amp;path, const MshDocument &amp;document, MshEncoding encoding=MshEncoding::Ascii, MshVersion version=MshVersion::V41)</div><div class="ttdoc">保存文件，格式验证完成后才打开目标文件。</div><div class="ttdef"><b>Definition</b> Msh.cu:1404</div></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="a42ed9b4ebc2cdfac816b1d46f1030091" name="a42ed9b4ebc2cdfac816b1d46f1030091"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a42ed9b4ebc2cdfac816b1d46f1030091">&#9670;&#160;</a></span>writeMsh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void thermofem::io::writeMsh </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;&#160;</td>
+          <td class="paramname"><em>output</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structthermofem_1_1io_1_1MshDocument.html">MshDocument</a> &amp;&#160;</td>
+          <td class="paramname"><em>document</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9">MshEncoding</a>&#160;</td>
+          <td class="paramname"><em>encoding</em> = <code><a class="el" href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9a76b8d0dcd02ccaf203c167ced6d7ef31">MshEncoding::Ascii</a></code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacethermofem_1_1io.html#a4015d3cb77014f50a0977ce6f99d385b">MshVersion</a>&#160;</td>
+          <td class="paramname"><em>version</em> = <code><a class="el" href="namespacethermofem_1_1io.html#a4015d3cb77014f50a0977ce6f99d385ba4d96868eccc243bcb7a56481c269c444">MshVersion::V41</a></code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>将文档写为所选MSH版本，写入前验证可表示性，不静默降级。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">output</td><td>借用输出流。</td></tr>
+    <tr><td class="paramname">document</td><td>网格及文件元数据。</td></tr>
+    <tr><td class="paramname">encoding</td><td>输出编码。 </td></tr>
+    <tr><td class="paramname">version</td><td>目标版本；默认4.1，2.2写出要求可无损保留旧版模型。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输出有效，网格可由目标版本无损表示；遗留标签不得包含不能表示的信息。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>无返回值；格式约束或流错误抛runtime_error；流写入错误可能已部分输出。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1io.html#a42ed9b4ebc2cdfac816b1d46f1030091">writeMsh</a>(output,document,<a class="code hl_enumvalue" href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9a6ce976e8f061b2b5cfe4d0c50c3405dd">MshEncoding::Binary</a>); </div>
+<div class="ttc" id="anamespacethermofem_1_1io_html_a37350b3e5c0b5f3b6e33ebf891a373a9a6ce976e8f061b2b5cfe4d0c50c3405dd"><div class="ttname"><a href="namespacethermofem_1_1io.html#a37350b3e5c0b5f3b6e33ebf891a373a9a6ce976e8f061b2b5cfe4d0c50c3405dd">thermofem::io::MshEncoding::Binary</a></div><div class="ttdeci">@ Binary</div></div>
+<div class="ttc" id="anamespacethermofem_1_1io_html_a42ed9b4ebc2cdfac816b1d46f1030091"><div class="ttname"><a href="namespacethermofem_1_1io.html#a42ed9b4ebc2cdfac816b1d46f1030091">thermofem::io::writeMsh</a></div><div class="ttdeci">void writeMsh(std::ostream &amp;output, const MshDocument &amp;document, MshEncoding encoding=MshEncoding::Ascii, MshVersion version=MshVersion::V41)</div><div class="ttdoc">将文档写为所选MSH版本，写入前验证可表示性，不静默降级。</div><div class="ttdef"><b>Definition</b> Msh.cu:1063</div></div>
+</div><!-- fragment --> </dd></dl>
 
 </div>
 </div>

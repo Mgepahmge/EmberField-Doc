@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -86,25 +93,24 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a289868886c9b8d93a1bc73bfc23e0305" id="r_a289868886c9b8d93a1bc73bfc23e0305"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; <a class="el" href="classthermofem_1_1CudaBuffer.html">double</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1multigrid_1_1CoarseFactor.html#a289868886c9b8d93a1bc73bfc23e0305">lu_</a></td></tr>
+<tr class="memitem:a289868886c9b8d93a1bc73bfc23e0305" id="r_a289868886c9b8d93a1bc73bfc23e0305"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1multigrid_1_1CoarseFactor.html#a289868886c9b8d93a1bc73bfc23e0305">lu_</a></td></tr>
 <tr class="memdesc:a289868886c9b8d93a1bc73bfc23e0305"><td class="mdescLeft">&#160;</td><td class="mdescRight">最多 64 阶稠密 LU，以 double 累积。  <br /></td></tr>
 <tr class="separator:a289868886c9b8d93a1bc73bfc23e0305"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a569e3b76fb722a426e6da400200f278c" id="r_a569e3b76fb722a426e6da400200f278c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1multigrid_1_1CoarseFactor.html#a569e3b76fb722a426e6da400200f278c">pivots_</a></td></tr>
+<tr class="memitem:a569e3b76fb722a426e6da400200f278c" id="r_a569e3b76fb722a426e6da400200f278c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1multigrid_1_1CoarseFactor.html#a569e3b76fb722a426e6da400200f278c">pivots_</a></td></tr>
 <tr class="memdesc:a569e3b76fb722a426e6da400200f278c"><td class="mdescLeft">&#160;</td><td class="mdescRight">逐步行交换主元。  <br /></td></tr>
 <tr class="separator:a569e3b76fb722a426e6da400200f278c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3855697854f0c32569ce70a000fd78c7" id="r_a3855697854f0c32569ce70a000fd78c7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1multigrid_1_1CoarseFactor.html#a3855697854f0c32569ce70a000fd78c7">factored_</a> {<a class="el" href="classthermofem_1_1CudaBuffer.html">false</a>}</td></tr>
+<tr class="memitem:a3855697854f0c32569ce70a000fd78c7" id="r_a3855697854f0c32569ce70a000fd78c7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1multigrid_1_1CoarseFactor.html#a3855697854f0c32569ce70a000fd78c7">factored_</a> {false}</td></tr>
 <tr class="separator:a3855697854f0c32569ce70a000fd78c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a07935400f798406801acad056c5e9a88" id="r_a07935400f798406801acad056c5e9a88"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1multigrid_1_1CoarseFactor.html#a07935400f798406801acad056c5e9a88">singular_</a> {<a class="el" href="classthermofem_1_1CudaBuffer.html">false</a>}</td></tr>
+<tr class="memitem:a07935400f798406801acad056c5e9a88" id="r_a07935400f798406801acad056c5e9a88"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1multigrid_1_1CoarseFactor.html#a07935400f798406801acad056c5e9a88">singular_</a> {false}</td></tr>
 <tr class="memdesc:a07935400f798406801acad056c5e9a88"><td class="mdescLeft">&#160;</td><td class="mdescRight">成功与奇异标志。  <br /></td></tr>
 <tr class="separator:a07935400f798406801acad056c5e9a88"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8623c82290cdf686848617f473121945" id="r_a8623c82290cdf686848617f473121945"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1multigrid_1_1CoarseFactor.html#a8623c82290cdf686848617f473121945">rows_</a> {}</td></tr>
+<tr class="memitem:a8623c82290cdf686848617f473121945" id="r_a8623c82290cdf686848617f473121945"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1multigrid_1_1CoarseFactor.html#a8623c82290cdf686848617f473121945">rows_</a> {}</td></tr>
 <tr class="memdesc:a8623c82290cdf686848617f473121945"><td class="mdescLeft">&#160;</td><td class="mdescRight">因子维度。  <br /></td></tr>
 <tr class="separator:a8623c82290cdf686848617f473121945"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>GPU 小规模部分主元 LU 的所有者，失败时保留状态供调用方选择 Jacobi。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">factor</a> = <a class="code hl_function" href="namespacethermofem_1_1multigrid.html#a6b5d8c826f49d501845fc08ecee84503">factorCoarse</a>(matrix); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
+<div class="fragment"><div class="line"><span class="keyword">auto</span> factor = <a class="code hl_function" href="namespacethermofem_1_1multigrid.html#a6b5d8c826f49d501845fc08ecee84503">factorCoarse</a>(matrix); </div>
 <div class="ttc" id="anamespacethermofem_1_1multigrid_html_a6b5d8c826f49d501845fc08ecee84503"><div class="ttname"><a href="namespacethermofem_1_1multigrid.html#a6b5d8c826f49d501845fc08ecee84503">thermofem::multigrid::factorCoarse</a></div><div class="ttdeci">CoarseFactor factorCoarse(const CsrMatrix&lt; double &gt; &amp;a)</div><div class="ttdoc">GPU 部分主元 LU，阈值为 64*epsilon(double)*max(abs(A))。</div><div class="ttdef"><b>Definition</b> GpuAggregation.cu:1068</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a3855697854f0c32569ce70a000fd78c7" name="a3855697854f0c32569ce70a000fd78c7"></a>
@@ -114,7 +120,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">bool</a> thermofem::multigrid::CoarseFactor::factored_ {<a class="el" href="classthermofem_1_1CudaBuffer.html">false</a>}</td>
+          <td class="memname">bool thermofem::multigrid::CoarseFactor::factored_ {false}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -128,7 +134,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt;<a class="el" href="classthermofem_1_1CudaBuffer.html">double</a>&gt; thermofem::multigrid::CoarseFactor::lu_</td>
+          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt;double&gt; thermofem::multigrid::CoarseFactor::lu_</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -144,7 +150,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt;<a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&gt; thermofem::multigrid::CoarseFactor::pivots_</td>
+          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt;int&gt; thermofem::multigrid::CoarseFactor::pivots_</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -160,7 +166,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> thermofem::multigrid::CoarseFactor::rows_ {}</td>
+          <td class="memname">int thermofem::multigrid::CoarseFactor::rows_ {}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -176,7 +182,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">bool</a> thermofem::multigrid::CoarseFactor::singular_ {<a class="el" href="classthermofem_1_1CudaBuffer.html">false</a>}</td>
+          <td class="memname">bool thermofem::multigrid::CoarseFactor::singular_ {false}</td>
         </tr>
       </table>
 </div><div class="memdoc">

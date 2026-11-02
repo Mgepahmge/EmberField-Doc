@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -80,6 +87,9 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="files" name="files"></a>
 Files</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top"><span class="icondoc"></span>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="case-inspect_8cu.html">case-inspect.cu</a></td></tr>
+<tr class="memdesc:case-inspect_8cu"><td class="mdescLeft">&#160;</td><td class="mdescRight">展示独立配置加载、MSH读取与算例绑定，输出阶段诊断而不伪装执行求解。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top"><span class="icondoc"></span>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="example-1_8cu.html">example-1.cu</a></td></tr>
 <tr class="memdesc:example-1_8cu"><td class="mdescLeft">&#160;</td><td class="mdescRight">演示通过公共头文件调用 ThermoFEM 库版本查询接口。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -92,8 +102,20 @@ Files</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top"><span class="icondoc"></span>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="example-4_8cu.html">example-4.cu</a></td></tr>
 <tr class="memdesc:example-4_8cu"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用 Jacobi、AMG、BiCGStab 求解二维 Poisson 五点离散系统。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top"><span class="icondoc"></span>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="mesh-roundtrip_8cu.html">mesh-roundtrip.cu</a></td></tr>
+<tr class="memdesc:mesh-roundtrip_8cu"><td class="mdescLeft">&#160;</td><td class="mdescRight">展示独立网格文件适配器的加载、保存及无求解器网格访问。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top"><span class="icondoc"></span>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="prepare-inspect_8cu.html">prepare-inspect.cu</a></td></tr>
+<tr class="memdesc:prepare-inspect_8cu"><td class="mdescLeft">&#160;</td><td class="mdescRight">从完整算例检查几何、物理条件和流式主机/GPU局部贡献，不生成全局矩阵。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top"><span class="icondoc"></span>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="solve-case_8cu.html">solve-case.cu</a></td></tr>
+<tr class="memdesc:solve-case_8cu"><td class="mdescLeft">&#160;</td><td class="mdescRight">加载完整JSON与MSH，GPU组装稳态或多步后向Euler系统并调用已有求解器。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top"><span class="icondoc"></span>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="solve-matrix_8cu.html">solve-matrix.cu</a></td></tr>
 <tr class="memdesc:solve-matrix_8cu"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取真实稀疏矩阵，通过构造已知解验证求解器的收敛与前向误差。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top"><span class="icondoc"></span>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="space-inspect_8cu.html">space-inspect.cu</a></td></tr>
+<tr class="memdesc:space-inspect_8cu"><td class="mdescLeft">&#160;</td><td class="mdescRight">从算例配置建立并检查有限元空间，可验证MSH保存重载后的持久身份映射。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 </div><!-- contents -->

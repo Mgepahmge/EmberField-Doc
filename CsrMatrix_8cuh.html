@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -114,7 +121,7 @@ Concepts</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:af12787627227147620dc91242cb539e7" id="r_af12787627227147620dc91242cb539e7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1detail.html#af12787627227147620dc91242cb539e7">thermofem::detail::validateDeviceCsr</a> (std::size_t <a class="el" href="classthermofem_1_1CudaBuffer.html">rows</a>, std::size_t <a class="el" href="classthermofem_1_1CudaBuffer.html">columns</a>, std::size_t <a class="el" href="classthermofem_1_1CudaBuffer.html">count</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> *<a class="el" href="classthermofem_1_1CudaBuffer.html">offsets</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> *<a class="el" href="classthermofem_1_1CudaBuffer.html">indices</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">bool</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">wide</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">device</a>)</td></tr>
+<tr class="memitem:af12787627227147620dc91242cb539e7" id="r_af12787627227147620dc91242cb539e7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1detail.html#af12787627227147620dc91242cb539e7">thermofem::detail::validateDeviceCsr</a> (std::size_t rows, std::size_t columns, std::size_t count, const void *offsets, const void *indices, bool wide, int device)</td></tr>
 <tr class="memdesc:af12787627227147620dc91242cb539e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">在设备端验证 CSR 结构，仅回传错误标志。  <br /></td></tr>
 <tr class="separator:af12787627227147620dc91242cb539e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>

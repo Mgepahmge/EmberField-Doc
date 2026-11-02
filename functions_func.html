@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -73,146 +80,18 @@ $(function() {
 <div class="textblock">Here is a list of all functions with links to the classes they belong to:</div>
 
 <h3><a id="index_a" name="index_a"></a>- a -</h3><ul>
+<li>absoluteDeterminant()&#160;:&#160;<a class="el" href="classthermofem_1_1fem_1_1AffineCellGeometry.html#a0732eaa4b27db800b6131a7403464491">thermofem::fem::AffineCellGeometry</a></li>
+<li>add()&#160;:&#160;<a class="el" href="classthermofem_1_1problem_1_1Diagnostics.html#a023bd503c50584d05a01c68dd97d6312">thermofem::problem::Diagnostics</a>, <a class="el" href="classthermofem_1_1thermal_1_1detail_1_1GpuBatchAccess.html#af0fefc35236784c2504a029aedd746fb">thermofem::thermal::detail::GpuBatchAccess</a></li>
+<li>addMatrix()&#160;:&#160;<a class="el" href="classthermofem_1_1assembly_1_1AssemblyAccumulator.html#acb0079b35baa068a40638b5c658a4cf9">thermofem::assembly::AssemblyAccumulator</a></li>
+<li>addVector()&#160;:&#160;<a class="el" href="classthermofem_1_1assembly_1_1AssemblyAccumulator.html#a62e238b30d5de624b69e779fe31f7e4e">thermofem::assembly::AssemblyAccumulator</a></li>
 <li>aggregate()&#160;:&#160;<a class="el" href="classthermofem_1_1multigrid_1_1GpuAggregation.html#a1b59d0bcc1d3892ca28849c48976a18c">thermofem::multigrid::GpuAggregation</a></li>
 <li>Amg()&#160;:&#160;<a class="el" href="classthermofem_1_1Amg.html#ad55f55d4dc60bf7284191b064bc507ff">thermofem::Amg&lt; T, I &gt;</a></li>
+<li>anchored()&#160;:&#160;<a class="el" href="structthermofem_1_1problem_1_1ComponentCheck.html#a29c55794d60ce0778918d1b6f59fa71b">thermofem::problem::ComponentCheck</a></li>
+<li>append()&#160;:&#160;<a class="el" href="classthermofem_1_1problem_1_1Diagnostics.html#a3948903106c2aef7bd4c3d97f79ee504">thermofem::problem::Diagnostics</a></li>
 <li>apply()&#160;:&#160;<a class="el" href="classthermofem_1_1Amg.html#a4e481c9b2fa42952c2bdd96a83a34667">thermofem::Amg&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1BiCgStab.html#a4444f897265f067ce6e9a9001fa97e76">thermofem::BiCgStab&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1Cg.html#a30f498c6285401d48950ba44baf23622">thermofem::Cg&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1Identity.html#abf01a1aab6980bac91bd3924a154c509">thermofem::Identity&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1Jacobi.html#ad8d05768f27c9ca4148da6e678270fb0">thermofem::Jacobi&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1linalg_1_1CoarseLu.html#acb1289b9bb04e85f63dafaa9ad25f677">thermofem::linalg::CoarseLu&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1Preconditioner.html#a472fd36c1165c2f89a5cb9b2c6e34db6">thermofem::Preconditioner&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1Smoother.html#aa6065bf089a50238ea2d6826c2ead092">thermofem::Smoother&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1Solver.html#a763bd953e5de224ccd589edb12069f0b">thermofem::Solver&lt; T, I &gt;</a></li>
+<li>AssemblyAccumulator()&#160;:&#160;<a class="el" href="classthermofem_1_1assembly_1_1AssemblyAccumulator.html#a96dc42c0f940a62db67f589b58169888">thermofem::assembly::AssemblyAccumulator</a></li>
 <li>at()&#160;:&#160;<a class="el" href="classthermofem_1_1DenseMatrix.html#afa639afb19f7cd15c131e75e0153593e">thermofem::DenseMatrix&lt; T &gt;</a></li>
 <li>axpy()&#160;:&#160;<a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html#abd875c284193fdbf6ce6a22079c33987">thermofem::linalg::IterationContext&lt; T, I &gt;</a></li>
-</ul>
-
-
-<h3><a id="index_b" name="index_b"></a>- b -</h3><ul>
-<li>BiCgStab()&#160;:&#160;<a class="el" href="classthermofem_1_1BiCgStab.html#a22a4de13f73417909a9aa7dd64b7680c">thermofem::BiCgStab&lt; T, I &gt;</a></li>
-</ul>
-
-
-<h3><a id="index_c" name="index_c"></a>- c -</h3><ul>
-<li>canonical()&#160;:&#160;<a class="el" href="classthermofem_1_1multigrid_1_1GpuAggregation.html#af0f02417fa2a33025cc871e21cec7e78">thermofem::multigrid::GpuAggregation</a></li>
-<li>Cg()&#160;:&#160;<a class="el" href="classthermofem_1_1Cg.html#a78c29212780e1b7045e1b9711b5adbe6">thermofem::Cg&lt; T, I &gt;</a></li>
-<li>changeMemoryType()&#160;:&#160;<a class="el" href="classthermofem_1_1CsrMatrix.html#a73eaa53724bb20434f615bf4c8d2caf7">thermofem::CsrMatrix&lt; T, Index &gt;</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html#a304b3a271d1749e0e465379bc256d7bc">thermofem::CudaBuffer&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1DenseMatrix.html#ada31199dea0e43f68afd04144e36d040">thermofem::DenseMatrix&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1Vector.html#a1533ba315096e9e1b8219db89cad2899">thermofem::Vector&lt; T &gt;</a></li>
-<li>clear()&#160;:&#160;<a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html#a9cebae27c7f3be70a704cd53dfb7dba5">thermofem::linalg::IterationContext&lt; T, I &gt;</a></li>
-<li>CoarseLu()&#160;:&#160;<a class="el" href="classthermofem_1_1linalg_1_1CoarseLu.html#a3bf57d0ba009e325acf097da18b7f3ad">thermofem::linalg::CoarseLu&lt; T &gt;</a></li>
-<li>coarseSolver()&#160;:&#160;<a class="el" href="classthermofem_1_1Amg.html#a89540025442668793280a31d464970d7">thermofem::Amg&lt; T, I &gt;</a></li>
-<li>code()&#160;:&#160;<a class="el" href="classthermofem_1_1CudaError.html#af322c9dbaa2bb3525ae5c8183ae7253e">thermofem::CudaError</a></li>
-<li>columnCount()&#160;:&#160;<a class="el" href="classthermofem_1_1CsrMatrix.html#a440814672aa709f598e18a60429ab3b7">thermofem::CsrMatrix&lt; T, Index &gt;</a>, <a class="el" href="classthermofem_1_1DenseMatrix.html#ac418bebad2a1d20d926bb927641611ff">thermofem::DenseMatrix&lt; T &gt;</a></li>
-<li>columnIndices()&#160;:&#160;<a class="el" href="classthermofem_1_1CsrMatrix.html#ab409f030055e95f352591d7d654a2806">thermofem::CsrMatrix&lt; T, Index &gt;</a></li>
-<li>copyDataFrom()&#160;:&#160;<a class="el" href="classthermofem_1_1CudaBuffer.html#a8ee906434b797171f5d4e2c921656c8a">thermofem::CudaBuffer&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1DenseMatrix.html#afbd31eaa8609dfaafde2990835584dc8">thermofem::DenseMatrix&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1Vector.html#a68d7ec81276a28e516a4fd3b056483ef">thermofem::Vector&lt; T &gt;</a></li>
-<li>copyFromHost()&#160;:&#160;<a class="el" href="classthermofem_1_1CudaBuffer.html#a3b1b5bca2174068f26b1245af234c013">thermofem::CudaBuffer&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1DenseMatrix.html#a9a3d3f80b49ac4ce61bf5b074a0eb8c1">thermofem::DenseMatrix&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1Vector.html#ab4a3c34c2e9dc8b12b253388961f0ca0">thermofem::Vector&lt; T &gt;</a></li>
-<li>copyToHost()&#160;:&#160;<a class="el" href="classthermofem_1_1CudaBuffer.html#a9e5b93252f555e1224c29f4bf4db0b07">thermofem::CudaBuffer&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1DenseMatrix.html#abda90aa5cdf7eb8f6fe21c7e2b66c92a">thermofem::DenseMatrix&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1Vector.html#ae235f391aa26238f7ff9482bb2b208a9">thermofem::Vector&lt; T &gt;</a></li>
-<li>copyValuesFrom()&#160;:&#160;<a class="el" href="classthermofem_1_1DenseMatrix.html#a79f26d90444c5062e397a7094628db4c">thermofem::DenseMatrix&lt; T &gt;</a></li>
-<li>copyValuesFromHost()&#160;:&#160;<a class="el" href="classthermofem_1_1CsrMatrix.html#a45e49561add0cb5121db09cbfc94cb7e">thermofem::CsrMatrix&lt; T, Index &gt;</a></li>
-<li>CsrMatrix()&#160;:&#160;<a class="el" href="classthermofem_1_1CsrMatrix.html#ae811f677d2f663a043d695a624318f9e">thermofem::CsrMatrix&lt; T, Index &gt;</a></li>
-<li>CudaBuffer()&#160;:&#160;<a class="el" href="classthermofem_1_1CudaBuffer.html#a90423bef83d55c78f6f4086939aaeed4">thermofem::CudaBuffer&lt; T &gt;</a></li>
-<li>CudaError()&#160;:&#160;<a class="el" href="classthermofem_1_1CudaError.html#a15fd698e82dc4dd72ba0625b3cc0e0c7">thermofem::CudaError</a></li>
-</ul>
-
-
-<h3><a id="index_d" name="index_d"></a>- d -</h3><ul>
-<li>data()&#160;:&#160;<a class="el" href="classthermofem_1_1CudaBuffer.html#a0939987a6024f7267ac99585c2165d78">thermofem::CudaBuffer&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1Vector.html#a8a775b6efcfa0fa7c3469d423a4f9671">thermofem::Vector&lt; T &gt;</a></li>
-<li>DenseMatrix()&#160;:&#160;<a class="el" href="classthermofem_1_1DenseMatrix.html#a16af4a7cf280ff98a346779f050d433a">thermofem::DenseMatrix&lt; T &gt;</a></li>
-<li>deviceData()&#160;:&#160;<a class="el" href="classthermofem_1_1CudaBuffer.html#aaaf22b32038e45ecca4e05da105671ea">thermofem::CudaBuffer&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1DenseMatrix.html#a0b4b1d81363678f3f5e3d6b88405ce47">thermofem::DenseMatrix&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1Vector.html#a251ad5614b17df9dd4e4e48ff2bfc852">thermofem::Vector&lt; T &gt;</a></li>
-<li>deviceId()&#160;:&#160;<a class="el" href="classthermofem_1_1CudaBuffer.html#af422f5033177449f51a5186b03051d05">thermofem::CudaBuffer&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1Vector.html#ac09cff975466595dea9dc523802bd637">thermofem::Vector&lt; T &gt;</a></li>
-<li>deviceValues()&#160;:&#160;<a class="el" href="classthermofem_1_1CsrMatrix.html#acc5b53ffb6ca26a858f121b9904ad162">thermofem::CsrMatrix&lt; T, Index &gt;</a></li>
-<li>dot()&#160;:&#160;<a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html#a0d9bc49490314076b29e3b2ae22af8c9">thermofem::linalg::IterationContext&lt; T, I &gt;</a></li>
-</ul>
-
-
-<h3><a id="index_e" name="index_e"></a>- e -</h3><ul>
-<li>empty()&#160;:&#160;<a class="el" href="classthermofem_1_1CudaBuffer.html#a0b103421c0d9a36b1de9093182d95288">thermofem::CudaBuffer&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1Vector.html#a42bdefe2566667ceef5145681cdded45">thermofem::Vector&lt; T &gt;</a></li>
-</ul>
-
-
-<h3><a id="index_f" name="index_f"></a>- f -</h3><ul>
-<li>fromBuffers()&#160;:&#160;<a class="el" href="classthermofem_1_1CsrMatrix.html#a3b440816bea2b7f6645ee93fbdb9cee5">thermofem::CsrMatrix&lt; T, Index &gt;</a></li>
-</ul>
-
-
-<h3><a id="index_g" name="index_g"></a>- g -</h3><ul>
-<li>galerkin()&#160;:&#160;<a class="el" href="classthermofem_1_1multigrid_1_1GpuAggregation.html#a478cb467b639b24691e1213473c9d2be">thermofem::multigrid::GpuAggregation</a></li>
-<li>GpuAggregation()&#160;:&#160;<a class="el" href="classthermofem_1_1multigrid_1_1GpuAggregation.html#a24c253535ce2ee8efebd1224d790f168">thermofem::multigrid::GpuAggregation</a></li>
-</ul>
-
-
-<h3><a id="index_h" name="index_h"></a>- h -</h3><ul>
-<li>hostData()&#160;:&#160;<a class="el" href="classthermofem_1_1CudaBuffer.html#a5b61b44cec4a07d5934d50236078c705">thermofem::CudaBuffer&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1Vector.html#ad0790ba44d6fea1777dd9d59977eaaf2">thermofem::Vector&lt; T &gt;</a></li>
-</ul>
-
-
-<h3><a id="index_i" name="index_i"></a>- i -</h3><ul>
-<li>Impl()&#160;:&#160;<a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a5cea2b1026898d1eebe54c858d7d4741">thermofem::linalg::IterationContext&lt; T, I &gt;::Impl</a>, <a class="el" href="structthermofem_1_1multigrid_1_1GpuAggregation_1_1Impl.html#a70302b0f5759b3b3a1294326290d9920">thermofem::multigrid::GpuAggregation::Impl</a></li>
-<li>IterationContext()&#160;:&#160;<a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html#a6f5562a4e88ffbf195530feadc249e5c">thermofem::linalg::IterationContext&lt; T, I &gt;</a></li>
-</ul>
-
-
-<h3><a id="index_j" name="index_j"></a>- j -</h3><ul>
-<li>Jacobi()&#160;:&#160;<a class="el" href="classthermofem_1_1Jacobi.html#ad6b7ef02024e4e7fbdb4b6a29162b772">thermofem::Jacobi&lt; T, I &gt;</a></li>
-<li>jacobi()&#160;:&#160;<a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html#a1cca730ff1d8432a82e8c7e36f2db894">thermofem::linalg::IterationContext&lt; T, I &gt;</a></li>
-</ul>
-
-
-<h3><a id="index_l" name="index_l"></a>- l -</h3><ul>
-<li>lastCycleVisits()&#160;:&#160;<a class="el" href="classthermofem_1_1Amg.html#a6c1abaf86af79587459d4b6564d92d2a">thermofem::Amg&lt; T, I &gt;</a></li>
-<li>levelCount()&#160;:&#160;<a class="el" href="classthermofem_1_1Amg.html#a82c1ea6f57df9e2455700a931a44becf">thermofem::Amg&lt; T, I &gt;</a></li>
-<li>levelStatistics()&#160;:&#160;<a class="el" href="classthermofem_1_1Amg.html#a0dd69ab80961f26075426ab66c84c4a2">thermofem::Amg&lt; T, I &gt;</a></li>
-</ul>
-
-
-<h3><a id="index_m" name="index_m"></a>- m -</h3><ul>
-<li>matrix()&#160;:&#160;<a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html#a387869cd28b45d0000b31000b0a3fdab">thermofem::linalg::IterationContext&lt; T, I &gt;</a></li>
-<li>memoryStrategy()&#160;:&#160;<a class="el" href="classthermofem_1_1CudaBuffer.html#a7f441d063c6db88ed3666d9fa3184f23">thermofem::CudaBuffer&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1Vector.html#a0906f976470d0feac150c44d98d6ec04">thermofem::Vector&lt; T &gt;</a></li>
-<li>memoryType()&#160;:&#160;<a class="el" href="classthermofem_1_1CsrMatrix.html#ac09e4238da8974413a6b7893ee2b50ff">thermofem::CsrMatrix&lt; T, Index &gt;</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html#a2ad04bef3d208266b29e6e49601e6015">thermofem::CudaBuffer&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1DenseMatrix.html#a893711a02b4b2250c0c9ee0902c50e8f">thermofem::DenseMatrix&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1Vector.html#ab43c87c3086342e2c865da95390b77b3">thermofem::Vector&lt; T &gt;</a></li>
-<li>multiply()&#160;:&#160;<a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html#a5a1c920300523e3683204b4e2c4649c2">thermofem::linalg::IterationContext&lt; T, I &gt;</a></li>
-</ul>
-
-
-<h3><a id="index_n" name="index_n"></a>- n -</h3><ul>
-<li>nonZeroCount()&#160;:&#160;<a class="el" href="classthermofem_1_1CsrMatrix.html#a87bf9dc075cdf89eaaba01cbe2120920">thermofem::CsrMatrix&lt; T, Index &gt;</a></li>
-<li>norm()&#160;:&#160;<a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html#ad9291e8dc51a0212cd2ff7da99d87d6a">thermofem::linalg::IterationContext&lt; T, I &gt;</a></li>
-</ul>
-
-
-<h3><a id="index_o" name="index_o"></a>- o -</h3><ul>
-<li>OperationScope()&#160;:&#160;<a class="el" href="classthermofem_1_1linalg_1_1detail_1_1OperationScope.html#ae22ee69eebd610920b73a825eec3fc73">thermofem::linalg::detail::OperationScope</a></li>
-<li>operator=()&#160;:&#160;<a class="el" href="classthermofem_1_1CsrMatrix.html#ae6ce838d1a679f9448e41f01143e590a">thermofem::CsrMatrix&lt; T, Index &gt;</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html#af332f61170d3e3edc14f28063d2bbd71">thermofem::CudaBuffer&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1DenseMatrix.html#a6c39d4c8fb54d131fda170566a34500f">thermofem::DenseMatrix&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1linalg_1_1detail_1_1OperationScope.html#a1c08f0b11cb95a73cd973b7133459cd6">thermofem::linalg::detail::OperationScope</a>, <a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html#a854282cf947bb50fd86f3cc35134b55b">thermofem::linalg::IterationContext&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1multigrid_1_1GpuAggregation.html#a58b79f6215f5b01b054dc8a4956ced98">thermofem::multigrid::GpuAggregation</a>, <a class="el" href="classthermofem_1_1Vector.html#a69859404f08c0a625e99dbdb80ff59e4">thermofem::Vector&lt; T &gt;</a></li>
-</ul>
-
-
-<h3><a id="index_r" name="index_r"></a>- r -</h3><ul>
-<li>release()&#160;:&#160;<a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a5337c8e6d14b0b4cffdc419987bbe842">thermofem::linalg::IterationContext&lt; T, I &gt;::Impl</a></li>
-<li>residual()&#160;:&#160;<a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html#a772f1b994558f55e8905a41203fd2a04">thermofem::linalg::IterationContext&lt; T, I &gt;</a></li>
-<li>rowCount()&#160;:&#160;<a class="el" href="classthermofem_1_1CsrMatrix.html#a02cbc1c5fa3b53ec5382747a53dbd1b9">thermofem::CsrMatrix&lt; T, Index &gt;</a>, <a class="el" href="classthermofem_1_1DenseMatrix.html#a0e8f0afa9654732c355893d14d7b534c">thermofem::DenseMatrix&lt; T &gt;</a></li>
-<li>rowOffsets()&#160;:&#160;<a class="el" href="classthermofem_1_1CsrMatrix.html#ad0c49aa52703d5d332bbfc3e378d5ebb">thermofem::CsrMatrix&lt; T, Index &gt;</a></li>
-</ul>
-
-
-<h3><a id="index_s" name="index_s"></a>- s -</h3><ul>
-<li>scale()&#160;:&#160;<a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html#a440207fbe9173ddd27eaeaef91cc8acc">thermofem::linalg::IterationContext&lt; T, I &gt;</a></li>
-<li>setup()&#160;:&#160;<a class="el" href="classthermofem_1_1Amg.html#ad14901fd19ef78b0eff40726dec931ad">thermofem::Amg&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1BiCgStab.html#ac8730ffcdb46f4a13aeee1c8b7844b8d">thermofem::BiCgStab&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1Cg.html#a07cbcc9e75180367bc0cf854047d5742">thermofem::Cg&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1Identity.html#aafeb4e928426bb847a625c495b4eca4e">thermofem::Identity&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1Jacobi.html#a42c495e071abe45e5751f2ffa6ea802a">thermofem::Jacobi&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1Preconditioner.html#ae78ee4b1a208c2ca769fdbaf5c14526f">thermofem::Preconditioner&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1Smoother.html#a17116bb97631624d9a2fb2703302faec">thermofem::Smoother&lt; T, I &gt;</a>, <a class="el" href="classthermofem_1_1Solver.html#abafe994ba2beac94874fb366a09054d6">thermofem::Solver&lt; T, I &gt;</a></li>
-<li>size()&#160;:&#160;<a class="el" href="classthermofem_1_1CudaBuffer.html#ac74f66a01fd72957015317b96e9b2662">thermofem::CudaBuffer&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1Vector.html#aaa680aae707ce80e483af007076ff1be">thermofem::Vector&lt; T &gt;</a></li>
-<li>sizeBytes()&#160;:&#160;<a class="el" href="classthermofem_1_1CudaBuffer.html#a907f4b12ed428cda226672e2a5a56f1e">thermofem::CudaBuffer&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1Vector.html#a8aae54bbdb5fccfbe05bec5c495b0295">thermofem::Vector&lt; T &gt;</a></li>
-<li>stopReason()&#160;:&#160;<a class="el" href="classthermofem_1_1Amg.html#a3b691ffd4fd9121fc7258a3af1f98951">thermofem::Amg&lt; T, I &gt;</a></li>
-<li>strength()&#160;:&#160;<a class="el" href="classthermofem_1_1multigrid_1_1GpuAggregation.html#ae681bb298955103d000e8e84a92a9506">thermofem::multigrid::GpuAggregation</a></li>
-<li>swap()&#160;:&#160;<a class="el" href="classthermofem_1_1CsrMatrix.html#a9e0a3e5e23a8152bc768c7b853f68da5">thermofem::CsrMatrix&lt; T, Index &gt;</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html#abd9b4eb1d963c494a322ee012338e0e6">thermofem::CudaBuffer&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1DenseMatrix.html#a30390778338d28f1d3905fac704385b5">thermofem::DenseMatrix&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1Vector.html#ae2143491d48aec40cb5d69ae30783995">thermofem::Vector&lt; T &gt;</a></li>
-</ul>
-
-
-<h3><a id="index_v" name="index_v"></a>- v -</h3><ul>
-<li>validate()&#160;:&#160;<a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#aaa79b3ba4e9a31c802dc75e9053bdade">thermofem::linalg::IterationContext&lt; T, I &gt;::Impl</a>, <a class="el" href="classthermofem_1_1multigrid_1_1GpuAggregation.html#abe0db6877d340f8a242d1a780338789a">thermofem::multigrid::GpuAggregation</a></li>
-<li>values()&#160;:&#160;<a class="el" href="classthermofem_1_1CsrMatrix.html#a144231943b5e0f3960609c9d936d9350">thermofem::CsrMatrix&lt; T, Index &gt;</a>, <a class="el" href="classthermofem_1_1DenseMatrix.html#a36d8a5a730cf5ccb835e2c1a86c0a352">thermofem::DenseMatrix&lt; T &gt;</a>, <a class="el" href="classthermofem_1_1Vector.html#af99e8ff905a312576a6a531ae348cdb7">thermofem::Vector&lt; T &gt;</a></li>
-<li>Vector()&#160;:&#160;<a class="el" href="classthermofem_1_1Vector.html#a062932206c04348b56ceb435b13da70d">thermofem::Vector&lt; T &gt;</a></li>
-</ul>
-
-
-<h3><a id="index__7E" name="index__7E"></a>- ~ -</h3><ul>
-<li>~CudaBuffer()&#160;:&#160;<a class="el" href="classthermofem_1_1CudaBuffer.html#aae923455effae3b4d8a4a530fe2420d1">thermofem::CudaBuffer&lt; T &gt;</a></li>
-<li>~GpuAggregation()&#160;:&#160;<a class="el" href="classthermofem_1_1multigrid_1_1GpuAggregation.html#af539efacb8d915665abdf2435f037b4c">thermofem::multigrid::GpuAggregation</a></li>
-<li>~Impl()&#160;:&#160;<a class="el" href="structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a22ccbc0f653718fd3fd3403cbb598933">thermofem::linalg::IterationContext&lt; T, I &gt;::Impl</a></li>
-<li>~IterationContext()&#160;:&#160;<a class="el" href="classthermofem_1_1linalg_1_1IterationContext.html#a384b034c9c7bdb74138e820d43c70cdc">thermofem::linalg::IterationContext&lt; T, I &gt;</a></li>
-<li>~OperationScope()&#160;:&#160;<a class="el" href="classthermofem_1_1linalg_1_1detail_1_1OperationScope.html#abfaebe120c0400f376aa0679587b8b8b">thermofem::linalg::detail::OperationScope</a></li>
-<li>~Preconditioner()&#160;:&#160;<a class="el" href="classthermofem_1_1Preconditioner.html#a22dc519ece89beaa3745f6145d353807">thermofem::Preconditioner&lt; T, I &gt;</a></li>
-<li>~Smoother()&#160;:&#160;<a class="el" href="classthermofem_1_1Smoother.html#aae886cdc7c42c7ed3ec533699524f886">thermofem::Smoother&lt; T, I &gt;</a></li>
-<li>~Solver()&#160;:&#160;<a class="el" href="classthermofem_1_1Solver.html#a9248049b47c2260a7efc6ac7889be46b">thermofem::Solver&lt; T, I &gt;</a></li>
-<li>~Vector()&#160;:&#160;<a class="el" href="classthermofem_1_1Vector.html#a2b2ab28b1e49470ad7b65f19c261c9b8">thermofem::Vector&lt; T &gt;</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

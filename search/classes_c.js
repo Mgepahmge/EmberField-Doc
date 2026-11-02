@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['vector_0',['Vector',['../classthermofem_1_1Vector.html',1,'thermofem']]],
-  ['version_1',['Version',['../structthermofem_1_1Version.html',1,'thermofem']]]
+  ['naturalboundaryterm_0',['NaturalBoundaryTerm',['../classthermofem_1_1problem_1_1NaturalBoundaryTerm.html',1,'thermofem::problem']]],
+  ['node_1',['Node',['../structthermofem_1_1mesh_1_1Node.html',1,'thermofem::mesh']]]
 ];

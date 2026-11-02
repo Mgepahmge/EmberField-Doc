@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -86,21 +93,20 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a954e24dc2b37f1784f598d8a19231f8e" id="r_a954e24dc2b37f1784f598d8a19231f8e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1Version.html#a954e24dc2b37f1784f598d8a19231f8e">major_</a> {}</td></tr>
+<tr class="memitem:a954e24dc2b37f1784f598d8a19231f8e" id="r_a954e24dc2b37f1784f598d8a19231f8e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1Version.html#a954e24dc2b37f1784f598d8a19231f8e">major_</a> {}</td></tr>
 <tr class="memdesc:a954e24dc2b37f1784f598d8a19231f8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">主版本号，表示不兼容的接口变更。  <br /></td></tr>
 <tr class="separator:a954e24dc2b37f1784f598d8a19231f8e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6e6ff8f1a14beb949a53ad0b2efa244c" id="r_a6e6ff8f1a14beb949a53ad0b2efa244c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1Version.html#a6e6ff8f1a14beb949a53ad0b2efa244c">minor_</a> {}</td></tr>
+<tr class="memitem:a6e6ff8f1a14beb949a53ad0b2efa244c" id="r_a6e6ff8f1a14beb949a53ad0b2efa244c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1Version.html#a6e6ff8f1a14beb949a53ad0b2efa244c">minor_</a> {}</td></tr>
 <tr class="memdesc:a6e6ff8f1a14beb949a53ad0b2efa244c"><td class="mdescLeft">&#160;</td><td class="mdescRight">次版本号，表示向后兼容的功能扩展。  <br /></td></tr>
 <tr class="separator:a6e6ff8f1a14beb949a53ad0b2efa244c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abffc868bea24dd4ed946b093fa47cec3" id="r_abffc868bea24dd4ed946b093fa47cec3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1Version.html#abffc868bea24dd4ed946b093fa47cec3">patch_</a> {}</td></tr>
+<tr class="memitem:abffc868bea24dd4ed946b093fa47cec3" id="r_abffc868bea24dd4ed946b093fa47cec3"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1Version.html#abffc868bea24dd4ed946b093fa47cec3">patch_</a> {}</td></tr>
 <tr class="memdesc:abffc868bea24dd4ed946b093fa47cec3"><td class="mdescLeft">&#160;</td><td class="mdescRight">修订版本号，表示向后兼容的问题修复。  <br /></td></tr>
 <tr class="separator:abffc868bea24dd4ed946b093fa47cec3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>保存语义化版本号的主版本、次版本和修订版本。 </p>
-<p>此类型仅持有整数值，无需管理外部资源。 </p><div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">currentVersion</a> = <a class="code hl_function" href="namespacethermofem.html#a44dbcbcdefb794a72e80d6d0cb91e404">thermofem::version</a>();</div>
-<div class="line"><span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">majorVersion</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">currentVersion</a>.major_;</div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
+<p>此类型仅持有整数值，无需管理外部资源。 </p><div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> currentVersion = <a class="code hl_function" href="namespacethermofem.html#a44dbcbcdefb794a72e80d6d0cb91e404">thermofem::version</a>();</div>
+<div class="line"><span class="keyword">const</span> <span class="keywordtype">int</span> majorVersion = currentVersion.major_;</div>
 <div class="ttc" id="anamespacethermofem_html_a44dbcbcdefb794a72e80d6d0cb91e404"><div class="ttname"><a href="namespacethermofem.html#a44dbcbcdefb794a72e80d6d0cb91e404">thermofem::version</a></div><div class="ttdeci">Version version() noexcept</div><div class="ttdoc">查询当前链接的 ThermoFEM 库版本。</div><div class="ttdef"><b>Definition</b> version.cu:10</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a954e24dc2b37f1784f598d8a19231f8e" name="a954e24dc2b37f1784f598d8a19231f8e"></a>
@@ -110,7 +116,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> thermofem::Version::major_ {}</td>
+          <td class="memname">int thermofem::Version::major_ {}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -126,7 +132,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> thermofem::Version::minor_ {}</td>
+          <td class="memname">int thermofem::Version::minor_ {}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -142,7 +148,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> thermofem::Version::patch_ {}</td>
+          <td class="memname">int thermofem::Version::patch_ {}</td>
         </tr>
       </table>
 </div><div class="memdoc">

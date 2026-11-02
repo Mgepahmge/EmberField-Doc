@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -86,7 +93,7 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:af12787627227147620dc91242cb539e7" id="r_af12787627227147620dc91242cb539e7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1detail.html#af12787627227147620dc91242cb539e7">validateDeviceCsr</a> (std::size_t <a class="el" href="classthermofem_1_1CudaBuffer.html">rows</a>, std::size_t <a class="el" href="classthermofem_1_1CudaBuffer.html">columns</a>, std::size_t <a class="el" href="classthermofem_1_1CudaBuffer.html">count</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> *<a class="el" href="classthermofem_1_1CudaBuffer.html">offsets</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> *<a class="el" href="classthermofem_1_1CudaBuffer.html">indices</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">bool</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">wide</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">device</a>)</td></tr>
+<tr class="memitem:af12787627227147620dc91242cb539e7" id="r_af12787627227147620dc91242cb539e7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1detail.html#af12787627227147620dc91242cb539e7">validateDeviceCsr</a> (std::size_t rows, std::size_t columns, std::size_t count, const void *offsets, const void *indices, bool wide, int device)</td></tr>
 <tr class="memdesc:af12787627227147620dc91242cb539e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">在设备端验证 CSR 结构，仅回传错误标志。  <br /></td></tr>
 <tr class="separator:af12787627227147620dc91242cb539e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -100,7 +107,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> thermofem::detail::validateDeviceCsr </td>
+          <td class="memname">void thermofem::detail::validateDeviceCsr </td>
           <td>(</td>
           <td class="paramtype">std::size_t&#160;</td>
           <td class="paramname"><em>rows</em>, </td>
@@ -120,25 +127,25 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> *&#160;</td>
+          <td class="paramtype">const void *&#160;</td>
           <td class="paramname"><em>offsets</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> *&#160;</td>
+          <td class="paramtype">const void *&#160;</td>
           <td class="paramname"><em>indices</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">bool</a>&#160;</td>
+          <td class="paramtype">bool&#160;</td>
           <td class="paramname"><em>wide</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td>
+          <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>device</em>&#160;</td>
         </tr>
         <tr>
@@ -163,8 +170,7 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>地址有效。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值，非法结构抛异常。<div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1detail.html#af12787627227147620dc91242cb539e7">validateDeviceCsr</a>(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">n</a>,<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">n</a>,<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">nz</a>,<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">rp</a>,<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">ci</a>,<span class="keyword">false</span>,<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">device</a>); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
+<dl class="section note"><dt>Note</dt><dd>无返回值，非法结构抛异常。<div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1detail.html#af12787627227147620dc91242cb539e7">validateDeviceCsr</a>(n,n,nz,rp,ci,<span class="keyword">false</span>,device); </div>
 <div class="ttc" id="anamespacethermofem_1_1detail_html_af12787627227147620dc91242cb539e7"><div class="ttname"><a href="namespacethermofem_1_1detail.html#af12787627227147620dc91242cb539e7">thermofem::detail::validateDeviceCsr</a></div><div class="ttdeci">void validateDeviceCsr(std::size_t rows, std::size_t columns, std::size_t count, const void *offsets, const void *indices, bool wide, int device)</div><div class="ttdoc">在设备端验证 CSR 结构，仅回传错误标志。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cu:33</div></div>
 </div><!-- fragment --> </dd></dl>
 

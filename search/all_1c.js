@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['向量与稠密矩阵_0',['向量与稠密矩阵',['../md_docs_2data-structures.html#autotoc_md15',1,'']]]
+  ['代码格式_0',['代码格式',['../index.html#autotoc_md9',1,'']]]
 ];

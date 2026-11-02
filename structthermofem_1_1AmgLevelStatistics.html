@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -91,14 +98,13 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a70d5ddaab93cd2cc8f9a3401097a0d52" id="r_a70d5ddaab93cd2cc8f9a3401097a0d52"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgLevelStatistics.html#a70d5ddaab93cd2cc8f9a3401097a0d52">nonzeros_</a> {}</td></tr>
 <tr class="memdesc:a70d5ddaab93cd2cc8f9a3401097a0d52"><td class="mdescLeft">&#160;</td><td class="mdescRight">本层维度与非零数。  <br /></td></tr>
 <tr class="separator:a70d5ddaab93cd2cc8f9a3401097a0d52"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac2c0e49c7d8e4c66c77b7972e262c948" id="r_ac2c0e49c7d8e4c66c77b7972e262c948"><td class="memItemLeft" align="right" valign="top">std::array&lt; <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>, 4 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgLevelStatistics.html#ac2c0e49c7d8e4c66c77b7972e262c948">aggregateSizes_</a> {}</td></tr>
+<tr class="memitem:ac2c0e49c7d8e4c66c77b7972e262c948" id="r_ac2c0e49c7d8e4c66c77b7972e262c948"><td class="memItemLeft" align="right" valign="top">std::array&lt; int, 4 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgLevelStatistics.html#ac2c0e49c7d8e4c66c77b7972e262c948">aggregateSizes_</a> {}</td></tr>
 <tr class="memdesc:ac2c0e49c7d8e4c66c77b7972e262c948"><td class="mdescLeft">&#160;</td><td class="mdescRight">一到四成员聚合数。  <br /></td></tr>
 <tr class="separator:ac2c0e49c7d8e4c66c77b7972e262c948"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>每层规模和聚合统计。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">n</a>=<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">amg</a>.levelStatistics()[0].rows_; </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
+<div class="fragment"><div class="line"><span class="keyword">auto</span> n=amg.levelStatistics()[0].rows_; </div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="ac2c0e49c7d8e4c66c77b7972e262c948" name="ac2c0e49c7d8e4c66c77b7972e262c948"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac2c0e49c7d8e4c66c77b7972e262c948">&#9670;&#160;</a></span>aggregateSizes_</h2>
@@ -107,7 +113,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::array&lt;<a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>, 4&gt; thermofem::AmgLevelStatistics::aggregateSizes_ {}</td>
+          <td class="memname">std::array&lt;int, 4&gt; thermofem::AmgLevelStatistics::aggregateSizes_ {}</td>
         </tr>
       </table>
 </div><div class="memdoc">

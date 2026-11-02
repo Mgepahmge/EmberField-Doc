@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -126,11 +133,11 @@ Enumerations</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a2387c751c063dc8d9c75b086818bcae9" id="r_a2387c751c063dc8d9c75b086818bcae9"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T, CsrIndex I&gt; </td></tr>
-<tr class="memitem:a2387c751c063dc8d9c75b086818bcae9"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1iteration.html#a2387c751c063dc8d9c75b086818bcae9">thermofem::iteration::validateMatrix</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &amp;matrix)</td></tr>
+<tr class="memitem:a2387c751c063dc8d9c75b086818bcae9"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1iteration.html#a2387c751c063dc8d9c75b086818bcae9">thermofem::iteration::validateMatrix</a> (const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix)</td></tr>
 <tr class="memdesc:a2387c751c063dc8d9c75b086818bcae9"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查非空方阵。  <br /></td></tr>
 <tr class="separator:a2387c751c063dc8d9c75b086818bcae9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a331a7eeaa46cdfd143b493bc0c6e247a" id="r_a331a7eeaa46cdfd143b493bc0c6e247a"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T&gt; </td></tr>
-<tr class="memitem:a331a7eeaa46cdfd143b493bc0c6e247a"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1iteration.html#a331a7eeaa46cdfd143b493bc0c6e247a">thermofem::iteration::validateVectors</a> (std::size_t <a class="el" href="classthermofem_1_1CudaBuffer.html">n</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">device</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">rhs</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">x</a>)</td></tr>
+<tr class="memitem:a331a7eeaa46cdfd143b493bc0c6e247a"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1iteration.html#a331a7eeaa46cdfd143b493bc0c6e247a">thermofem::iteration::validateVectors</a> (std::size_t n, int device, const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:a331a7eeaa46cdfd143b493bc0c6e247a"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查向量尺寸与设备。  <br /></td></tr>
 <tr class="separator:a331a7eeaa46cdfd143b493bc0c6e247a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>

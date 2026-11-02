@@ -1,5 +1,24 @@
 var searchData=
 [
-  ['uniquekeys_5f_0',['uniqueKeys_',['../GpuAggregation_8cu.html#aeb5f817fc98a2aa93f4be370c489f684',1,'GpuAggregation.cu']]],
-  ['uniquevalues_5f_1',['uniqueValues_',['../GpuAggregation_8cu.html#ac8588ff9325aaddb816f4646096ea67c',1,'GpuAggregation.cu']]]
+  ['parameters_5f_0',['parameters_',['../structthermofem_1_1mesh_1_1Node.html#aaca335a56a9a0abcc2ff969f1132e419',1,'thermofem::mesh::Node']]],
+  ['parametrizations_5f_1',['parametrizations_',['../structthermofem_1_1mesh_1_1MeshData.html#a237684e94bb84c825f0a61caaf5ab1fb',1,'thermofem::mesh::MeshData']]],
+  ['parent_5f_2',['parent_',['../structthermofem_1_1mesh_1_1Entity.html#ad044f53a41a191eeae542a5d88900ec1',1,'thermofem::mesh::Entity']]],
+  ['partitioncount_5f_3',['partitionCount_',['../structthermofem_1_1mesh_1_1MeshData.html#a518a06da8df72322e3245ac3db7e7e03',1,'thermofem::mesh::MeshData']]],
+  ['partitionedentities_5f_4',['partitionedEntities_',['../structthermofem_1_1mesh_1_1MeshData.html#a2ccda889b9aad594843474c102d899bf',1,'thermofem::mesh::MeshData']]],
+  ['partitions_5f_5',['partitions_',['../structthermofem_1_1mesh_1_1Entity.html#a01d6ba998f0002bf7a72f91469d12373',1,'thermofem::mesh::Entity::partitions_'],['../structthermofem_1_1mesh_1_1ElementPartition.html#a0d54f51b81561b7bd229256125727792',1,'thermofem::mesh::ElementPartition::partitions_']]],
+  ['patch_5f_6',['patch_',['../structthermofem_1_1Version.html#abffc868bea24dd4ed946b093fa47cec3',1,'thermofem::Version']]],
+  ['path_5f_7',['path_',['../structthermofem_1_1problem_1_1MeshSource.html#a93f28ec2946fee7af76445e02acf4d63',1,'thermofem::problem::MeshSource::path_'],['../structthermofem_1_1problem_1_1Diagnostic.html#af17819bfbb6abf447b7c7ee2b73573a5',1,'thermofem::problem::Diagnostic::path_'],['../Case_8cu.html#a679ba61b4152f83a46a4bb88b1cd7ca1',1,'path_:&#160;Case.cu']]],
+  ['pending_5f_8',['pending_',['../structthermofem_1_1problem_1_1CapabilityReport.html#a084131de9518bb4c898ed0a5c3320479',1,'thermofem::problem::CapabilityReport']]],
+  ['periodic_5f_9',['periodic_',['../structthermofem_1_1mesh_1_1MeshData.html#a8d16eedb828b9f1eeb64101fa044052c',1,'thermofem::mesh::MeshData']]],
+  ['physicalgroups_5f_10',['physicalGroups_',['../structthermofem_1_1mesh_1_1MeshData.html#a4cceb98ee652bbb58f24f293da227c86',1,'thermofem::mesh::MeshData']]],
+  ['physicaltags_5f_11',['physicaltags_',['../structthermofem_1_1mesh_1_1ElementBlock.html#a18b533a207e535c4127d4d43a125d59b',1,'thermofem::mesh::ElementBlock::physicalTags_'],['../structthermofem_1_1mesh_1_1Entity.html#abf16c7779602a1f1c3c07d69a31a661c',1,'thermofem::mesh::Entity::physicalTags_']]],
+  ['pivots_5f_12',['pivots_',['../structthermofem_1_1multigrid_1_1CoarseFactor.html#a569e3b76fb722a426e6da400200f278c',1,'thermofem::multigrid::CoarseFactor']]],
+  ['planartolerance_5f_13',['planarTolerance_',['../structthermofem_1_1fem_1_1GeometryOptions.html#ac1a890b96372a5cc6818c6b162b3088c',1,'thermofem::fem::GeometryOptions']]],
+  ['pointcount_5f_14',['pointCount_',['../structthermofem_1_1fem_1_1BasisTable.html#a150097b39096f919d565034b71ee714c',1,'thermofem::fem::BasisTable']]],
+  ['position_5f_15',['position_',['../structthermofem_1_1mesh_1_1Node.html#ab539762ce1b6e7a24688c6dd24c7bafb',1,'thermofem::mesh::Node']]],
+  ['postsweeps_5f_16',['postSweeps_',['../structthermofem_1_1AmgOptions.html#a7dae44a07959274a002aac848778df2a',1,'thermofem::AmgOptions']]],
+  ['prefix_5f_17',['prefix_',['../GpuAggregation_8cu.html#a313bd646f435c6815ae8562b17ccd530',1,'GpuAggregation.cu']]],
+  ['presweeps_5f_18',['preSweeps_',['../structthermofem_1_1AmgOptions.html#a3753123b9ccedea75a131812a1e1ce1f',1,'thermofem::AmgOptions']]],
+  ['proposal_5f_19',['proposal_',['../GpuAggregation_8cu.html#ab4aae239c7dae60de826ff29ec10c64d',1,'GpuAggregation.cu']]],
+  ['proposalweight_5f_20',['proposalWeight_',['../GpuAggregation_8cu.html#a0688cc65916f8c44f273ba5272e0ca45',1,'GpuAggregation.cu']]]
 ];

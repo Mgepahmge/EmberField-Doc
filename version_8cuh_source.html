@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -98,7 +105,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    [[nodiscard]] Version <a class="code hl_function" href="namespacethermofem.html#a44dbcbcdefb794a72e80d6d0cb91e404">version</a>() noexcept;</div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>} <span class="comment">// namespace thermofem</span></div>
-<div class="ttc" id="anamespacethermofem_html"><div class="ttname"><a href="namespacethermofem.html">thermofem</a></div><div class="ttdoc">提供解耦的平滑、预条件与迭代求解组件。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:11</div></div>
+<div class="ttc" id="anamespacethermofem_html"><div class="ttname"><a href="namespacethermofem.html">thermofem</a></div><div class="ttdoc">提供解耦的平滑、预条件与迭代求解组件。</div><div class="ttdef"><b>Definition</b> Operations.cuh:8</div></div>
 <div class="ttc" id="anamespacethermofem_html_a44dbcbcdefb794a72e80d6d0cb91e404"><div class="ttname"><a href="namespacethermofem.html#a44dbcbcdefb794a72e80d6d0cb91e404">thermofem::version</a></div><div class="ttdeci">Version version() noexcept</div><div class="ttdoc">查询当前链接的 ThermoFEM 库版本。</div><div class="ttdef"><b>Definition</b> version.cu:10</div></div>
 <div class="ttc" id="astructthermofem_1_1Version_html"><div class="ttname"><a href="structthermofem_1_1Version.html">thermofem::Version</a></div><div class="ttdoc">保存语义化版本号的主版本、次版本和修订版本。</div><div class="ttdef"><b>Definition</b> version.cuh:20</div></div>
 <div class="ttc" id="astructthermofem_1_1Version_html_a6e6ff8f1a14beb949a53ad0b2efa244c"><div class="ttname"><a href="structthermofem_1_1Version.html#a6e6ff8f1a14beb949a53ad0b2efa244c">thermofem::Version::minor_</a></div><div class="ttdeci">int minor_</div><div class="ttdoc">次版本号，表示向后兼容的功能扩展。</div><div class="ttdef"><b>Definition</b> version.cuh:22</div></div>

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['内存策略与所有权_0',['内存策略与所有权',['../md_docs_2data-structures.html#autotoc_md13',1,'']]]
+  ['从算例准备空间_0',['从算例准备空间',['../md_docs_2finite-element-space.html#autotoc_md39',1,'']]]
 ];

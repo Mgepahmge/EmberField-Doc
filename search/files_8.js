@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['linear_2dalgebra_2emd_0',['linear-algebra.md',['../linear-algebra_8md.html',1,'']]],
-  ['linearalgebra_2ecuh_1',['LinearAlgebra.cuh',['../LinearAlgebra_8cuh.html',1,'']]]
+  ['jacobi_2ecuh_0',['Jacobi.cuh',['../Jacobi_8cuh.html',1,'']]]
 ];

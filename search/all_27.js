@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['环境要求_0',['环境要求',['../index.html#autotoc_md3',1,'']]]
+  ['安装_0',['安装',['../index.html#autotoc_md7',1,'']]]
 ];

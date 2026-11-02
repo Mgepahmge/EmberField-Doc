@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -82,8 +89,7 @@ $(function() {
  <a href="structthermofem_1_1MappedMemory.html#details">More...</a></p>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>使用 cudaHostAllocMapped 分配设备可映射主机内存的策略。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structthermofem_1_1MappedMemory.html">thermofem::MappedMemory</a> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">policy</a>; </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
+<div class="fragment"><div class="line"><a class="code hl_struct" href="structthermofem_1_1MappedMemory.html">thermofem::MappedMemory</a> policy; </div>
 <div class="ttc" id="astructthermofem_1_1MappedMemory_html"><div class="ttname"><a href="structthermofem_1_1MappedMemory.html">thermofem::MappedMemory</a></div><div class="ttdoc">使用 cudaHostAllocMapped 分配设备可映射主机内存的策略。</div><div class="ttdef"><b>Definition</b> Memory.cuh:30</div></div>
 </div><!-- fragment --> </div><hr/>The documentation for this struct was generated from the following file:<ul>
 <li>include/DataStructure/<a class="el" href="Memory_8cuh_source.html">Memory.cuh</a></li>

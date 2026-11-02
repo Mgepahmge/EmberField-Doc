@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -86,11 +93,11 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a2387c751c063dc8d9c75b086818bcae9" id="r_a2387c751c063dc8d9c75b086818bcae9"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T, CsrIndex I&gt; </td></tr>
-<tr class="memitem:a2387c751c063dc8d9c75b086818bcae9"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1iteration.html#a2387c751c063dc8d9c75b086818bcae9">validateMatrix</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &amp;matrix)</td></tr>
+<tr class="memitem:a2387c751c063dc8d9c75b086818bcae9"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1iteration.html#a2387c751c063dc8d9c75b086818bcae9">validateMatrix</a> (const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix)</td></tr>
 <tr class="memdesc:a2387c751c063dc8d9c75b086818bcae9"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查非空方阵。  <br /></td></tr>
 <tr class="separator:a2387c751c063dc8d9c75b086818bcae9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a331a7eeaa46cdfd143b493bc0c6e247a" id="r_a331a7eeaa46cdfd143b493bc0c6e247a"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T&gt; </td></tr>
-<tr class="memitem:a331a7eeaa46cdfd143b493bc0c6e247a"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1iteration.html#a331a7eeaa46cdfd143b493bc0c6e247a">validateVectors</a> (std::size_t <a class="el" href="classthermofem_1_1CudaBuffer.html">n</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">device</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">rhs</a>, <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">x</a>)</td></tr>
+<tr class="memitem:a331a7eeaa46cdfd143b493bc0c6e247a"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacethermofem_1_1iteration.html#a331a7eeaa46cdfd143b493bc0c6e247a">validateVectors</a> (std::size_t n, int device, const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:a331a7eeaa46cdfd143b493bc0c6e247a"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查向量尺寸与设备。  <br /></td></tr>
 <tr class="separator:a331a7eeaa46cdfd143b493bc0c6e247a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -106,9 +113,9 @@ Functions</h2></td></tr>
 template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> thermofem::iteration::validateMatrix </td>
+          <td class="memname">void thermofem::iteration::validateMatrix </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;&#160;</td>
           <td class="paramname"><em>matrix</em></td><td>)</td>
           <td></td>
         </tr>
@@ -145,7 +152,7 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
 template&lt;linalg::Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> thermofem::iteration::validateVectors </td>
+          <td class="memname">void thermofem::iteration::validateVectors </td>
           <td>(</td>
           <td class="paramtype">std::size_t&#160;</td>
           <td class="paramname"><em>n</em>, </td>
@@ -153,19 +160,19 @@ template&lt;linalg::Scalar T&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td>
+          <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>device</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
           <td class="paramname"><em>rhs</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
           <td class="paramname"><em>x</em>&#160;</td>
         </tr>
         <tr>
@@ -193,8 +200,7 @@ template&lt;linalg::Scalar T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>无额外约束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1iteration.html#a331a7eeaa46cdfd143b493bc0c6e247a">validateVectors</a>(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">n</a>, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">device</a>, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">rhs</a>, <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">x</a>); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespacethermofem_1_1iteration.html#a331a7eeaa46cdfd143b493bc0c6e247a">validateVectors</a>(n, device, rhs, x); </div>
 <div class="ttc" id="anamespacethermofem_1_1iteration_html_a331a7eeaa46cdfd143b493bc0c6e247a"><div class="ttname"><a href="namespacethermofem_1_1iteration.html#a331a7eeaa46cdfd143b493bc0c6e247a">thermofem::iteration::validateVectors</a></div><div class="ttdeci">void validateVectors(std::size_t n, int device, const Vector&lt; T &gt; &amp;rhs, const Vector&lt; T &gt; &amp;x)</div><div class="ttdoc">检查向量尺寸与设备。</div><div class="ttdef"><b>Definition</b> Interfaces.cuh:105</div></div>
 </div><!-- fragment --> </dd></dl>
 

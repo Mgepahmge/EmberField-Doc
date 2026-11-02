@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['独立运算接口_0',['独立运算接口',['../md_docs_2solver.html#autotoc_md31',1,'']]]
+  ['基础数据结构_0',['基础数据结构',['../md_docs_2data-structures.html',1,'']]]
 ];

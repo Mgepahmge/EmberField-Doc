@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -86,21 +93,21 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a89792b5ba1e1449455ea9c927eeca579" id="r_a89792b5ba1e1449455ea9c927eeca579"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#a89792b5ba1e1449455ea9c927eeca579">maxLevels_</a> {20}</td></tr>
+<tr class="memitem:a89792b5ba1e1449455ea9c927eeca579" id="r_a89792b5ba1e1449455ea9c927eeca579"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#a89792b5ba1e1449455ea9c927eeca579">maxLevels_</a> {20}</td></tr>
 <tr class="memdesc:a89792b5ba1e1449455ea9c927eeca579"><td class="mdescLeft">&#160;</td><td class="mdescRight">最大层数，1..20。  <br /></td></tr>
 <tr class="separator:a89792b5ba1e1449455ea9c927eeca579"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab495e684c366162b0b7930cc975a4dc2" id="r_ab495e684c366162b0b7930cc975a4dc2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#ab495e684c366162b0b7930cc975a4dc2">coarseRows_</a> {64}</td></tr>
+<tr class="memitem:ab495e684c366162b0b7930cc975a4dc2" id="r_ab495e684c366162b0b7930cc975a4dc2"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#ab495e684c366162b0b7930cc975a4dc2">coarseRows_</a> {64}</td></tr>
 <tr class="memdesc:ab495e684c366162b0b7930cc975a4dc2"><td class="mdescLeft">&#160;</td><td class="mdescRight">目标粗阶数，1..64。  <br /></td></tr>
 <tr class="separator:ab495e684c366162b0b7930cc975a4dc2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0038eb076f86bcb385e37dbf9e3c6604" id="r_a0038eb076f86bcb385e37dbf9e3c6604"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#a0038eb076f86bcb385e37dbf9e3c6604">matchingRounds_</a> {8}</td></tr>
+<tr class="memitem:a0038eb076f86bcb385e37dbf9e3c6604" id="r_a0038eb076f86bcb385e37dbf9e3c6604"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#a0038eb076f86bcb385e37dbf9e3c6604">matchingRounds_</a> {8}</td></tr>
 <tr class="memdesc:a0038eb076f86bcb385e37dbf9e3c6604"><td class="mdescLeft">&#160;</td><td class="mdescRight">每阶段同步匹配轮数，1..8。  <br /></td></tr>
 <tr class="separator:a0038eb076f86bcb385e37dbf9e3c6604"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3753123b9ccedea75a131812a1e1ce1f" id="r_a3753123b9ccedea75a131812a1e1ce1f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#a3753123b9ccedea75a131812a1e1ce1f">preSweeps_</a> {1}</td></tr>
+<tr class="memitem:a3753123b9ccedea75a131812a1e1ce1f" id="r_a3753123b9ccedea75a131812a1e1ce1f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#a3753123b9ccedea75a131812a1e1ce1f">preSweeps_</a> {1}</td></tr>
 <tr class="separator:a3753123b9ccedea75a131812a1e1ce1f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7dae44a07959274a002aac848778df2a" id="r_a7dae44a07959274a002aac848778df2a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#a7dae44a07959274a002aac848778df2a">postSweeps_</a> {1}</td></tr>
+<tr class="memitem:a7dae44a07959274a002aac848778df2a" id="r_a7dae44a07959274a002aac848778df2a"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#a7dae44a07959274a002aac848778df2a">postSweeps_</a> {1}</td></tr>
 <tr class="memdesc:a7dae44a07959274a002aac848778df2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">前后平滑次数，可为零。  <br /></td></tr>
 <tr class="separator:a7dae44a07959274a002aac848778df2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acc65a2a1166b78897b2a975965a36e17" id="r_acc65a2a1166b78897b2a975965a36e17"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#acc65a2a1166b78897b2a975965a36e17">coarseSweeps_</a> {8}</td></tr>
+<tr class="memitem:acc65a2a1166b78897b2a975965a36e17" id="r_acc65a2a1166b78897b2a975965a36e17"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#acc65a2a1166b78897b2a975965a36e17">coarseSweeps_</a> {8}</td></tr>
 <tr class="memdesc:acc65a2a1166b78897b2a975965a36e17"><td class="mdescLeft">&#160;</td><td class="mdescRight">LU 不可用时的固定 <a class="el" href="classthermofem_1_1Jacobi.html" title="复用逆对角线和向量缓存执行加权 Jacobi；实例不可并发调用。">Jacobi</a> 次数。  <br /></td></tr>
 <tr class="separator:acc65a2a1166b78897b2a975965a36e17"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6020076c767cdab984ac7d225308e4ba" id="r_a6020076c767cdab984ac7d225308e4ba"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#a6020076c767cdab984ac7d225308e4ba">jacobiWeight_</a> {T(0.75)}</td></tr>
@@ -109,10 +116,10 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:acc7718b387f45398c1af41850b99fe5d" id="r_acc7718b387f45398c1af41850b99fe5d"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#acc7718b387f45398c1af41850b99fe5d">strengthThreshold_</a> {T(0.25)}</td></tr>
 <tr class="memdesc:acc7718b387f45398c1af41850b99fe5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">相对行最大非对角阈值。  <br /></td></tr>
 <tr class="separator:acc7718b387f45398c1af41850b99fe5d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a10b842b7b71f5524d1ec542cb2f74db7" id="r_a10b842b7b71f5524d1ec542cb2f74db7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#a10b842b7b71f5524d1ec542cb2f74db7">absorbSingletons_</a> {<a class="el" href="classthermofem_1_1CudaBuffer.html">true</a>}</td></tr>
+<tr class="memitem:a10b842b7b71f5524d1ec542cb2f74db7" id="r_a10b842b7b71f5524d1ec542cb2f74db7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#a10b842b7b71f5524d1ec542cb2f74db7">absorbSingletons_</a> {true}</td></tr>
 <tr class="memdesc:a10b842b7b71f5524d1ec542cb2f74db7"><td class="mdescLeft">&#160;</td><td class="mdescRight">两轮单点吸收。  <br /></td></tr>
 <tr class="separator:a10b842b7b71f5524d1ec542cb2f74db7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acb2e29ba3c3ced7bd1ab7f8754f89c13" id="r_acb2e29ba3c3ced7bd1ab7f8754f89c13"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#acb2e29ba3c3ced7bd1ab7f8754f89c13">compactSortKeys_</a> {<a class="el" href="classthermofem_1_1CudaBuffer.html">false</a>}</td></tr>
+<tr class="memitem:acb2e29ba3c3ced7bd1ab7f8754f89c13" id="r_acb2e29ba3c3ced7bd1ab7f8754f89c13"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#acb2e29ba3c3ced7bd1ab7f8754f89c13">compactSortKeys_</a> {false}</td></tr>
 <tr class="memdesc:acb2e29ba3c3ced7bd1ab7f8754f89c13"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用紧凑坐标键。  <br /></td></tr>
 <tr class="separator:acb2e29ba3c3ced7bd1ab7f8754f89c13"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1119a349302fa34e208c574c399a813f" id="r_a1119a349302fa34e208c574c399a813f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacethermofem_1_1multigrid.html#aef40ddff5887860506eb59d40a754ff9">multigrid::Cycle</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1AmgOptions.html#a1119a349302fa34e208c574c399a813f">cycle_</a> {<a class="el" href="namespacethermofem_1_1multigrid.html#aef40ddff5887860506eb59d40a754ff9a5206560a306a2e085a437fd258eb57ce">multigrid::Cycle::V</a>}</td></tr>
@@ -122,9 +129,10 @@ Public Attributes</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;linalg::Scalar T&gt;<br />
 struct thermofem::AmgOptions&lt; T &gt;</div><p>配置 YHAMG-GPU 原生聚合层次和循环。 </p>
-<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">AmgOptions&lt;double&gt;</a> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">o</a>; <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">o</a>.cycle_=<a class="code hl_enumvalue" href="namespacethermofem_1_1multigrid.html#aef40ddff5887860506eb59d40a754ff9a61e9c06ea9a85a5088a499df6458d276">multigrid::Cycle::W</a>; </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
+<div class="fragment"><div class="line"><a class="code hl_struct" href="structthermofem_1_1AmgOptions.html">AmgOptions&lt;double&gt;</a> o; o.<a class="code hl_variable" href="structthermofem_1_1AmgOptions.html#a1119a349302fa34e208c574c399a813f">cycle_</a>=<a class="code hl_enumvalue" href="namespacethermofem_1_1multigrid.html#aef40ddff5887860506eb59d40a754ff9a61e9c06ea9a85a5088a499df6458d276">multigrid::Cycle::W</a>; </div>
 <div class="ttc" id="anamespacethermofem_1_1multigrid_html_aef40ddff5887860506eb59d40a754ff9a61e9c06ea9a85a5088a499df6458d276"><div class="ttname"><a href="namespacethermofem_1_1multigrid.html#aef40ddff5887860506eb59d40a754ff9a61e9c06ea9a85a5088a499df6458d276">thermofem::multigrid::Cycle::W</a></div><div class="ttdeci">@ W</div></div>
+<div class="ttc" id="astructthermofem_1_1AmgOptions_html"><div class="ttname"><a href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a></div><div class="ttdoc">配置 YHAMG-GPU 原生聚合层次和循环。</div><div class="ttdef"><b>Definition</b> Amg.cuh:14</div></div>
+<div class="ttc" id="astructthermofem_1_1AmgOptions_html_a1119a349302fa34e208c574c399a813f"><div class="ttname"><a href="structthermofem_1_1AmgOptions.html#a1119a349302fa34e208c574c399a813f">thermofem::AmgOptions::cycle_</a></div><div class="ttdeci">multigrid::Cycle cycle_</div><div class="ttdoc">循环类型。</div><div class="ttdef"><b>Definition</b> Amg.cuh:24</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a10b842b7b71f5524d1ec542cb2f74db7" name="a10b842b7b71f5524d1ec542cb2f74db7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a10b842b7b71f5524d1ec542cb2f74db7">&#9670;&#160;</a></span>absorbSingletons_</h2>
@@ -135,7 +143,7 @@ struct thermofem::AmgOptions&lt; T &gt;</div><p>配置 YHAMG-GPU 原生聚合层
 template&lt;linalg::Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">bool</a> <a class="el" href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a>&lt; T &gt;::absorbSingletons_ {<a class="el" href="classthermofem_1_1CudaBuffer.html">true</a>}</td>
+          <td class="memname">bool <a class="el" href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a>&lt; T &gt;::absorbSingletons_ {true}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -153,7 +161,7 @@ template&lt;linalg::Scalar T&gt; </div>
 template&lt;linalg::Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a>&lt; T &gt;::coarseRows_ {64}</td>
+          <td class="memname">int <a class="el" href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a>&lt; T &gt;::coarseRows_ {64}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -171,7 +179,7 @@ template&lt;linalg::Scalar T&gt; </div>
 template&lt;linalg::Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a>&lt; T &gt;::coarseSweeps_ {8}</td>
+          <td class="memname">int <a class="el" href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a>&lt; T &gt;::coarseSweeps_ {8}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -189,7 +197,7 @@ template&lt;linalg::Scalar T&gt; </div>
 template&lt;linalg::Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">bool</a> <a class="el" href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a>&lt; T &gt;::compactSortKeys_ {<a class="el" href="classthermofem_1_1CudaBuffer.html">false</a>}</td>
+          <td class="memname">bool <a class="el" href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a>&lt; T &gt;::compactSortKeys_ {false}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -243,7 +251,7 @@ template&lt;linalg::Scalar T&gt; </div>
 template&lt;linalg::Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a>&lt; T &gt;::matchingRounds_ {8}</td>
+          <td class="memname">int <a class="el" href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a>&lt; T &gt;::matchingRounds_ {8}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -261,7 +269,7 @@ template&lt;linalg::Scalar T&gt; </div>
 template&lt;linalg::Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a>&lt; T &gt;::maxLevels_ {20}</td>
+          <td class="memname">int <a class="el" href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a>&lt; T &gt;::maxLevels_ {20}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -279,7 +287,7 @@ template&lt;linalg::Scalar T&gt; </div>
 template&lt;linalg::Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a>&lt; T &gt;::postSweeps_ {1}</td>
+          <td class="memname">int <a class="el" href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a>&lt; T &gt;::postSweeps_ {1}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -297,7 +305,7 @@ template&lt;linalg::Scalar T&gt; </div>
 template&lt;linalg::Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a>&lt; T &gt;::preSweeps_ {1}</td>
+          <td class="memname">int <a class="el" href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a>&lt; T &gt;::preSweeps_ {1}</td>
         </tr>
       </table>
 </div><div class="memdoc">

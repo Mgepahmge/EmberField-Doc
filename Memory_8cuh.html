@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -130,7 +137,7 @@ Concepts</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
-<tr class="memitem:a20c9337ece75371611365c421dc7b9f1" id="r_a20c9337ece75371611365c421dc7b9f1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">using</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">thermofem::MemoryStrategy</a> = std::variant&lt; <a class="el" href="structthermofem_1_1GlobalMemory.html">GlobalMemory</a>, <a class="el" href="structthermofem_1_1PinnedMemory.html">PinnedMemory</a>, <a class="el" href="structthermofem_1_1MappedMemory.html">MappedMemory</a>, <a class="el" href="structthermofem_1_1ManagedMemory.html">ManagedMemory</a> &gt;</td></tr>
+<tr class="memitem:a20c9337ece75371611365c421dc7b9f1" id="r_a20c9337ece75371611365c421dc7b9f1"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">thermofem::MemoryStrategy</a> = std::variant&lt; <a class="el" href="structthermofem_1_1GlobalMemory.html">GlobalMemory</a>, <a class="el" href="structthermofem_1_1PinnedMemory.html">PinnedMemory</a>, <a class="el" href="structthermofem_1_1MappedMemory.html">MappedMemory</a>, <a class="el" href="structthermofem_1_1ManagedMemory.html">ManagedMemory</a> &gt;</td></tr>
 <tr class="memdesc:a20c9337ece75371611365c421dc7b9f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存运行时可切换的内存策略，通过静态重载分派实际分配操作。  <br /></td></tr>
 <tr class="separator:a20c9337ece75371611365c421dc7b9f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">

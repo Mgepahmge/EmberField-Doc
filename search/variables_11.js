@@ -1,4 +1,26 @@
 var searchData=
 [
-  ['workspace_5f_0',['workspace_',['../structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a4cf38dac86ccd94d66190f99e6a5a807',1,'thermofem::linalg::IterationContext::Impl::workspace_'],['../structthermofem_1_1multigrid_1_1GpuAggregation_1_1Impl.html#a7efe3e5bf057c4d3b2ad692d280330f7',1,'thermofem::multigrid::GpuAggregation::Impl::workspace_']]]
+  ['samples_5f_0',['samples_',['../structthermofem_1_1mesh_1_1Parametrization.html#af83b0a2de1e38f69f316fd644810168a',1,'thermofem::mesh::Parametrization']]],
+  ['schemaversion_5f_1',['schemaVersion_',['../structthermofem_1_1problem_1_1CaseDefinition.html#a24edd5eb704242ddcb0e45575519bfbb',1,'thermofem::problem::CaseDefinition']]],
+  ['scratch_5f_2',['scratch_',['../GpuAggregation_8cu.html#a3758cbbc214665186b29b57d8594ba6c',1,'GpuAggregation.cu']]],
+  ['severity_5f_3',['severity_',['../structthermofem_1_1problem_1_1Diagnostic.html#a06c12b7e52241052cb08be72f062c7ac',1,'thermofem::problem::Diagnostic']]],
+  ['sides_5f_4',['sides_',['../structthermofem_1_1thermal_1_1detail_1_1GpuBatchIdentity.html#a9a9793b9dbf7474dd3bd14e6f7d9ce4d',1,'thermofem::thermal::detail::GpuBatchIdentity']]],
+  ['singular_5f_5',['singular_',['../structthermofem_1_1multigrid_1_1CoarseFactor.html#a07935400f798406801acad056c5e9a88',1,'thermofem::multigrid::CoarseFactor']]],
+  ['sizes_5f_6',['sizes_',['../GpuAggregation_8cu.html#ae322ea61a68c0b58d318216b56865971',1,'GpuAggregation.cu']]],
+  ['slave_5f_7',['slave_',['../structthermofem_1_1mesh_1_1PeriodicLink.html#ae7251730e2a98ed219e596118d6c9532',1,'thermofem::mesh::PeriodicLink']]],
+  ['sortedkeys_5f_8',['sortedKeys_',['../GpuAggregation_8cu.html#a4e5239e606c08840c16e0957495736e3',1,'GpuAggregation.cu']]],
+  ['sortedvalues_5f_9',['sortedValues_',['../GpuAggregation_8cu.html#a7123310e721ced69651ab992ddbcff6b',1,'GpuAggregation.cu']]],
+  ['source_5f_10',['source_',['../structthermofem_1_1problem_1_1Diagnostic.html#a571c3a56af9200da43e85281285adc6c',1,'thermofem::problem::Diagnostic::source_'],['../structthermofem_1_1io_1_1SourceLocation.html#ab1e3e95e16e870a00fc52d4ffa818f72',1,'thermofem::io::SourceLocation::source_'],['../Case_8cu.html#a8a33f946936d2f21eb5bb6c4cdcb648a',1,'source_:&#160;Case.cu']]],
+  ['sources_5f_11',['sources_',['../structthermofem_1_1problem_1_1BindingData.html#a72ba06c8e912719a6a0d4bff76c9f949',1,'thermofem::problem::BindingData::sources_'],['../structthermofem_1_1problem_1_1CaseDefinition.html#ad10108c917fd6ee4e49cf287aadfff3f',1,'thermofem::problem::CaseDefinition::sources_']]],
+  ['sourceversion_5f_12',['sourceVersion_',['../structthermofem_1_1io_1_1MshDocument.html#a0fbc3010d8629e6285a4484461a2f088',1,'thermofem::io::MshDocument']]],
+  ['space_5f_13',['space_',['../structthermofem_1_1problem_1_1TemperatureSpaceResult.html#a7d9975a46e8d76c26ce473ea6c5273c4',1,'thermofem::problem::TemperatureSpaceResult::space_'],['../structthermofem_1_1thermal_1_1detail_1_1GpuBatchIdentity.html#a8dcc0acb4830368a4c761156cb4f9a2e',1,'thermofem::thermal::detail::GpuBatchIdentity::space_'],['../structthermofem_1_1fem_1_1SpaceBuildResult.html#a31307bf08ee3089922e950c5553d3a19',1,'thermofem::fem::SpaceBuildResult::space_'],['../structthermofem_1_1problem_1_1Analysis.html#a11562e5b10eb59170e04f3200289ca2e',1,'thermofem::problem::Analysis::space_']]],
+  ['sparse_5f_14',['sparse_',['../structthermofem_1_1linalg_1_1IterationContext_1_1Impl.html#a246428d50420e7cd37c3659ca3d8eb6b',1,'thermofem::linalg::IterationContext::Impl']]],
+  ['specificheat_5f_15',['specificHeat_',['../structthermofem_1_1problem_1_1Material.html#ae02bfbcc1a6fb49abe51feb516f54603',1,'thermofem::problem::Material']]],
+  ['start_5f_16',['start_',['../structthermofem_1_1problem_1_1TimeStep.html#abafadd51716164ba1c6d6f7e67cd2052',1,'thermofem::problem::TimeStep::start_'],['../structthermofem_1_1problem_1_1TimeOptions.html#a7028118a6906bd40a845077291f7190a',1,'thermofem::problem::TimeOptions::start_']]],
+  ['status_5f_17',['status_',['../structthermofem_1_1SolveResult.html#a3f6d42a90c14234cf5aeb564789ed0e4',1,'thermofem::SolveResult']]],
+  ['step_5f_18',['step_',['../structthermofem_1_1problem_1_1TimeOptions.html#a40482dac199515ad06d2385b00da9122',1,'thermofem::problem::TimeOptions']]],
+  ['stream_5f_19',['stream_',['../Msh_8cu.html#adbb0138ee23fb553ac094f9eac8768c7',1,'Msh.cu']]],
+  ['strengththreshold_5f_20',['strengthThreshold_',['../structthermofem_1_1AmgOptions.html#acc7718b387f45398c1af41850b99fe5d',1,'thermofem::AmgOptions']]],
+  ['suggestion_5f_21',['suggestion_',['../structthermofem_1_1problem_1_1Diagnostic.html#a13eead49b3d30acd104418635d580bf2',1,'thermofem::problem::Diagnostic']]],
+  ['swap_5f_22',['swap_',['../Msh_8cu.html#ad0fd89d5fcc4721a00faada712b0ee28',1,'Msh.cu']]]
 ];

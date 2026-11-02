@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['安装_0',['安装',['../index.html#autotoc_md5',1,'']]]
+  ['内存策略与所有权_0',['内存策略与所有权',['../md_docs_2data-structures.html#autotoc_md30',1,'']]]
 ];

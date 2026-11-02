@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['架构与扩展边界_0',['架构与扩展边界',['../md_docs_2solver.html#autotoc_md25',1,'']]]
+  ['向量与稠密矩阵_0',['向量与稠密矩阵',['../md_docs_2data-structures.html#autotoc_md32',1,'']]]
 ];

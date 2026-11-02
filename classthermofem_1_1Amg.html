@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -97,38 +104,38 @@ Inheritance diagram for thermofem::Amg&lt; T, I &gt;:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
-<tr class="memitem:a1a69e6b09d66cdb898fd7fb8ad421b3b" id="r_a1a69e6b09d66cdb898fd7fb8ad421b3b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">using</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html#a1a69e6b09d66cdb898fd7fb8ad421b3b">SmootherFactory</a> = std::function&lt; std::unique_ptr&lt; <a class="el" href="classthermofem_1_1Smoother.html">Smoother</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &gt;()&gt;</td></tr>
+<tr class="memitem:a1a69e6b09d66cdb898fd7fb8ad421b3b" id="r_a1a69e6b09d66cdb898fd7fb8ad421b3b"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html#a1a69e6b09d66cdb898fd7fb8ad421b3b">SmootherFactory</a> = std::function&lt; std::unique_ptr&lt; <a class="el" href="classthermofem_1_1Smoother.html">Smoother</a>&lt; T, I &gt; &gt;()&gt;</td></tr>
 <tr class="memdesc:a1a69e6b09d66cdb898fd7fb8ad421b3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">独立组件工厂。  <br /></td></tr>
 <tr class="separator:a1a69e6b09d66cdb898fd7fb8ad421b3b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ad55f55d4dc60bf7284191b064bc507ff" id="r_ad55f55d4dc60bf7284191b064bc507ff"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html#ad55f55d4dc60bf7284191b064bc507ff">Amg</a> (<a class="el" href="structthermofem_1_1AmgOptions.html">AmgOptions</a>&lt; T &gt; <a class="el" href="classthermofem_1_1CudaBuffer.html">options</a>={}, <a class="el" href="classthermofem_1_1Amg.html#a1a69e6b09d66cdb898fd7fb8ad421b3b">SmootherFactory</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">factory</a>={})</td></tr>
+<tr class="memitem:ad55f55d4dc60bf7284191b064bc507ff" id="r_ad55f55d4dc60bf7284191b064bc507ff"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html#ad55f55d4dc60bf7284191b064bc507ff">Amg</a> (<a class="el" href="structthermofem_1_1AmgOptions.html">AmgOptions</a>&lt; T &gt; options={}, <a class="el" href="classthermofem_1_1Amg.html#a1a69e6b09d66cdb898fd7fb8ad421b3b">SmootherFactory</a> factory={})</td></tr>
 <tr class="memdesc:ad55f55d4dc60bf7284191b064bc507ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存配置及可选工厂。  <br /></td></tr>
 <tr class="separator:ad55f55d4dc60bf7284191b064bc507ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad14901fd19ef78b0eff40726dec931ad" id="r_ad14901fd19ef78b0eff40726dec931ad"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html#ad14901fd19ef78b0eff40726dec931ad">setup</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &amp;matrix) <a class="el" href="classthermofem_1_1CudaBuffer.html">override</a></td></tr>
+<tr class="memitem:ad14901fd19ef78b0eff40726dec931ad" id="r_ad14901fd19ef78b0eff40726dec931ad"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html#ad14901fd19ef78b0eff40726dec931ad">setup</a> (const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix) override</td></tr>
 <tr class="memdesc:ad14901fd19ef78b0eff40726dec931ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">构建层次、因子、组件和缓存，失败保留旧状态。  <br /></td></tr>
 <tr class="separator:ad14901fd19ef78b0eff40726dec931ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4e481c9b2fa42952c2bdd96a83a34667" id="r_a4e481c9b2fa42952c2bdd96a83a34667"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html#a4e481c9b2fa42952c2bdd96a83a34667">apply</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">rhs</a>, <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">x</a>) <a class="el" href="classthermofem_1_1CudaBuffer.html">override</a></td></tr>
+<tr class="memitem:a4e481c9b2fa42952c2bdd96a83a34667" id="r_a4e481c9b2fa42952c2bdd96a83a34667"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html#a4e481c9b2fa42952c2bdd96a83a34667">apply</a> (const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x) override</td></tr>
 <tr class="memdesc:a4e481c9b2fa42952c2bdd96a83a34667"><td class="mdescLeft">&#160;</td><td class="mdescRight">从零执行配置的 V/W/F 循环，覆盖输出。  <br /></td></tr>
 <tr class="separator:a4e481c9b2fa42952c2bdd96a83a34667"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a82c1ea6f57df9e2455700a931a44becf" id="r_a82c1ea6f57df9e2455700a931a44becf"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html#a82c1ea6f57df9e2455700a931a44becf">levelCount</a> () <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">noexcept</a></td></tr>
+<tr class="memitem:a82c1ea6f57df9e2455700a931a44becf" id="r_a82c1ea6f57df9e2455700a931a44becf"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html#a82c1ea6f57df9e2455700a931a44becf">levelCount</a> () const noexcept</td></tr>
 <tr class="memdesc:a82c1ea6f57df9e2455700a931a44becf"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询层数，无参数、无约束。  <br /></td></tr>
 <tr class="separator:a82c1ea6f57df9e2455700a931a44becf"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0dd69ab80961f26075426ab66c84c4a2" id="r_a0dd69ab80961f26075426ab66c84c4a2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> std::vector&lt; <a class="el" href="structthermofem_1_1AmgLevelStatistics.html">AmgLevelStatistics</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html#a0dd69ab80961f26075426ab66c84c4a2">levelStatistics</a> () <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a></td></tr>
+<tr class="memitem:a0dd69ab80961f26075426ab66c84c4a2" id="r_a0dd69ab80961f26075426ab66c84c4a2"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="structthermofem_1_1AmgLevelStatistics.html">AmgLevelStatistics</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html#a0dd69ab80961f26075426ab66c84c4a2">levelStatistics</a> () const</td></tr>
 <tr class="memdesc:a0dd69ab80961f26075426ab66c84c4a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询层统计，无参数。  <br /></td></tr>
 <tr class="separator:a0dd69ab80961f26075426ab66c84c4a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3b691ffd4fd9121fc7258a3af1f98951" id="r_a3b691ffd4fd9121fc7258a3af1f98951"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html#a3b691ffd4fd9121fc7258a3af1f98951">stopReason</a> () <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a></td></tr>
+<tr class="memitem:a3b691ffd4fd9121fc7258a3af1f98951" id="r_a3b691ffd4fd9121fc7258a3af1f98951"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html#a3b691ffd4fd9121fc7258a3af1f98951">stopReason</a> () const</td></tr>
 <tr class="memdesc:a3b691ffd4fd9121fc7258a3af1f98951"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询停止原因，无参数。  <br /></td></tr>
 <tr class="separator:a3b691ffd4fd9121fc7258a3af1f98951"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a89540025442668793280a31d464970d7" id="r_a89540025442668793280a31d464970d7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html#a89540025442668793280a31d464970d7">coarseSolver</a> () <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a></td></tr>
+<tr class="memitem:a89540025442668793280a31d464970d7" id="r_a89540025442668793280a31d464970d7"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html#a89540025442668793280a31d464970d7">coarseSolver</a> () const</td></tr>
 <tr class="memdesc:a89540025442668793280a31d464970d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询粗层路径，无参数。  <br /></td></tr>
 <tr class="separator:a89540025442668793280a31d464970d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6c1abaf86af79587459d4b6564d92d2a" id="r_a6c1abaf86af79587459d4b6564d92d2a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> std::vector&lt; std::size_t &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html#a6c1abaf86af79587459d4b6564d92d2a">lastCycleVisits</a> () <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a></td></tr>
+<tr class="memitem:a6c1abaf86af79587459d4b6564d92d2a" id="r_a6c1abaf86af79587459d4b6564d92d2a"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; std::size_t &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Amg.html#a6c1abaf86af79587459d4b6564d92d2a">lastCycleVisits</a> () const</td></tr>
 <tr class="memdesc:a6c1abaf86af79587459d4b6564d92d2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询最近 apply 的每层访问数，无参数。  <br /></td></tr>
 <tr class="separator:a6c1abaf86af79587459d4b6564d92d2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classthermofem_1_1Preconditioner"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classthermofem_1_1Preconditioner')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classthermofem_1_1Preconditioner.html">thermofem::Preconditioner&lt; T, I &gt;</a></td></tr>
-<tr class="memitem:a22dc519ece89beaa3745f6145d353807 inherit pub_methods_classthermofem_1_1Preconditioner" id="r_a22dc519ece89beaa3745f6145d353807"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">virtual</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Preconditioner.html#a22dc519ece89beaa3745f6145d353807">~Preconditioner</a> ()=<a class="el" href="classthermofem_1_1CudaBuffer.html">default</a></td></tr>
+<tr class="memitem:a22dc519ece89beaa3745f6145d353807 inherit pub_methods_classthermofem_1_1Preconditioner" id="r_a22dc519ece89beaa3745f6145d353807"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1Preconditioner.html#a22dc519ece89beaa3745f6145d353807">~Preconditioner</a> ()=default</td></tr>
 <tr class="memdesc:a22dc519ece89beaa3745f6145d353807 inherit pub_methods_classthermofem_1_1Preconditioner"><td class="mdescLeft">&#160;</td><td class="mdescRight">多态释放资源，无参数、无额外约束。  <br /></td></tr>
 <tr class="separator:a22dc519ece89beaa3745f6145d353807 inherit pub_methods_classthermofem_1_1Preconditioner"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -145,9 +152,11 @@ class thermofem::Amg&lt; T, I &gt;</div><p>组合独立 GPU 运算的非平滑�
 <dl class="section user"><dt>算法与组件</dt><dd>使用用户非公开 YHAMG-GPU 原生路径：GPU 双向强图、两阶段同步互选匹配与图收缩、 两轮单点吸收、分片常数 P、直接归并 Ac=P^T*A*P。每聚合最多四点，粗矩阵非零数 不增加。不使用平滑延拓、截断、SpGEMM 或 cuSOLVER。GpuAggregation 负责独立 setup 运算，AggregateTransfer 拥有传输表，Cycle 只调度。Amg 组合这些元件与 每层独立 Smoother，不继承存储类型。 </dd></dl>
 <dl class="section user"><dt>粗层和停止</dt><dd>所有层验证有限数值、非零对角和有限倒数。目标阶数、最大层数、空强图或不能收缩 均可终止。粗层 &lt;=64 阶使用 GPU 部分主元 LU，阈值与参考一致；奇异 LU 或较大 终止层采用固定 coarseSweeps 次 Jacobi，保持参考的 fallback 行为。 </dd></dl>
 <dl class="section user"><dt>循环与初值</dt><dd>V 单次误差递归；W 对同一粗右端迭代两次且第二次保留第一次解；F 先限制原右端 递归生成初值、延拓覆盖、再作 V 修正，与参考 F 语义一致。apply 从零开始，允许 rhs/x 别名，保持输出策略和地址。固定层次与固定次数构成线性近似逆动作。 </dd></dl>
-<dl class="section user"><dt>生命周期与执行</dt><dd>setup 完整构建临时状态，成功才替换，失败保留旧状态。apply 复用缓存，不可并发。 原生 setup 使用 double/int；float/宽索引在 GPU 边界转换，结构受 int32 容量限制。 迭代计算使用 T/I。融合内核与 CUDA Graph 未绑定到组件，因此不承诺参考原版性能； 此处保留完整数值阶段，并用解耦运算支持三种调度。 <div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">AmgOptions&lt;double&gt;</a> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">o</a>; <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">o</a>.cycle_=<a class="code hl_enumvalue" href="namespacethermofem_1_1multigrid.html#aef40ddff5887860506eb59d40a754ff9a800618943025315f869e4e1f09471012">multigrid::Cycle::F</a>; <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">Amg&lt;double&gt;</a> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">amg</a>(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">o</a>); <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">amg</a>.setup(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a>); <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">amg</a>.apply(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">b</a>,<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">z</a>);</div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
+<dl class="section user"><dt>生命周期与执行</dt><dd>setup 完整构建临时状态，成功才替换，失败保留旧状态。apply 复用缓存，不可并发。 原生 setup 使用 double/int；float/宽索引在 GPU 边界转换，结构受 int32 容量限制。 迭代计算使用 T/I。融合内核与 CUDA Graph 未绑定到组件，因此不承诺参考原版性能； 此处保留完整数值阶段，并用解耦运算支持三种调度。 <div class="fragment"><div class="line"><a class="code hl_struct" href="structthermofem_1_1AmgOptions.html">AmgOptions&lt;double&gt;</a> o; o.<a class="code hl_variable" href="structthermofem_1_1AmgOptions.html#a1119a349302fa34e208c574c399a813f">cycle_</a>=<a class="code hl_enumvalue" href="namespacethermofem_1_1multigrid.html#aef40ddff5887860506eb59d40a754ff9a800618943025315f869e4e1f09471012">multigrid::Cycle::F</a>; <a class="code hl_class" href="classthermofem_1_1Amg.html">Amg&lt;double&gt;</a> amg(o); amg.setup(a); amg.apply(b,z);</div>
+<div class="ttc" id="aclassthermofem_1_1Amg_html"><div class="ttname"><a href="classthermofem_1_1Amg.html">thermofem::Amg</a></div><div class="ttdoc">组合独立 GPU 运算的非平滑聚合 AMG 预条件子。</div><div class="ttdef"><b>Definition</b> Amg.cuh:55</div></div>
 <div class="ttc" id="anamespacethermofem_1_1multigrid_html_aef40ddff5887860506eb59d40a754ff9a800618943025315f869e4e1f09471012"><div class="ttname"><a href="namespacethermofem_1_1multigrid.html#aef40ddff5887860506eb59d40a754ff9a800618943025315f869e4e1f09471012">thermofem::multigrid::Cycle::F</a></div><div class="ttdeci">@ F</div></div>
+<div class="ttc" id="astructthermofem_1_1AmgOptions_html"><div class="ttname"><a href="structthermofem_1_1AmgOptions.html">thermofem::AmgOptions</a></div><div class="ttdoc">配置 YHAMG-GPU 原生聚合层次和循环。</div><div class="ttdef"><b>Definition</b> Amg.cuh:14</div></div>
+<div class="ttc" id="astructthermofem_1_1AmgOptions_html_a1119a349302fa34e208c574c399a813f"><div class="ttname"><a href="structthermofem_1_1AmgOptions.html#a1119a349302fa34e208c574c399a813f">thermofem::AmgOptions::cycle_</a></div><div class="ttdeci">multigrid::Cycle cycle_</div><div class="ttdoc">循环类型。</div><div class="ttdef"><b>Definition</b> Amg.cuh:24</div></div>
 </div><!-- fragment --> </dd></dl>
 </div><h2 class="groupheader">Member Typedef Documentation</h2>
 <a id="a1a69e6b09d66cdb898fd7fb8ad421b3b" name="a1a69e6b09d66cdb898fd7fb8ad421b3b"></a>
@@ -159,7 +168,7 @@ class thermofem::Amg&lt; T, I &gt;</div><p>组合独立 GPU 运算的非平滑�
 template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">using</a> <a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::SmootherFactory =  std::function&lt;std::unique_ptr&lt;<a class="el" href="classthermofem_1_1Smoother.html">Smoother</a>&lt;T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a>&gt; &gt;()&gt;</td>
+          <td class="memname">using <a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg</a>&lt; T, I &gt;::SmootherFactory =  std::function&lt;std::unique_ptr&lt;<a class="el" href="classthermofem_1_1Smoother.html">Smoother</a>&lt;T, I&gt; &gt;()&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -181,7 +190,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::Amg </td>
+          <td class="memname"><a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg</a>&lt; T, I &gt;::Amg </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structthermofem_1_1AmgOptions.html">AmgOptions</a>&lt; T &gt;&#160;</td>
           <td class="paramname"><em>options</em> = <code>{}</code>, </td>
@@ -215,7 +224,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>配置合法；注入平滑器提供固定线性动作。</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值。</dd></dl>
-<p>默认使用独立 Jacobi，扫描数取 pre/postSweeps；注入工厂时扫描数由 返回组件定义。对应 sweeps 为零仍跳过阶段。粗层 fallback 不使用工厂。 </p><div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">Amg&lt;double&gt;</a> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">amg</a>(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">options</a>); </div>
+<p>默认使用独立 Jacobi，扫描数取 pre/postSweeps；注入工厂时扫描数由 返回组件定义。对应 sweeps 为零仍跳过阶段。粗层 fallback 不使用工厂。 </p><div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1Amg.html">Amg&lt;double&gt;</a> amg(options); </div>
 </div><!-- fragment --> 
 </div>
 </div>
@@ -232,9 +241,9 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> <a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::apply </td>
+          <td class="memname">void <a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg</a>&lt; T, I &gt;::apply </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
           <td class="paramname"><em>rhs</em>, </td>
         </tr>
         <tr>
@@ -266,7 +275,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>setup 成功，尺寸设备匹配，支持全部内存策略。</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值。</dd></dl>
-<p>先保存 rhs；调度逐层调用独立平滑、残差、限制、延拓及粗层求解接口。 不判断收敛容差，调用方求解器负责真实残差验证。</p><div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">amg</a>.apply(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">b</a>,<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">z</a>); </div>
+<p>先保存 rhs；调度逐层调用独立平滑、残差、限制、延拓及粗层求解接口。 不判断收敛容差，调用方求解器负责真实残差验证。</p><div class="fragment"><div class="line">amg.apply(b,z); </div>
 </div><!-- fragment --> 
 <p>Implements <a class="el" href="classthermofem_1_1Preconditioner.html#a472fd36c1165c2f89a5cb9b2c6e34db6">thermofem::Preconditioner&lt; T, I &gt;</a>.</p>
 
@@ -284,7 +293,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> std::string &amp; <a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::coarseSolver </td>
+          <td class="memname">const std::string &amp; <a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg</a>&lt; T, I &gt;::coarseSolver </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td> const</td>
@@ -299,7 +308,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 
 <p>查询粗层路径，无参数。 </p>
 <dl class="section pre"><dt>Precondition</dt><dd>setup 成功。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>描述。<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">amg</a>.coarseSolver(); </div>
+<dl class="section return"><dt>Returns</dt><dd>描述。<div class="fragment"><div class="line">amg.coarseSolver(); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -316,7 +325,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> std::vector&lt; std::size_t &gt; &amp; <a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::lastCycleVisits </td>
+          <td class="memname">const std::vector&lt; std::size_t &gt; &amp; <a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg</a>&lt; T, I &gt;::lastCycleVisits </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td> const</td>
@@ -331,7 +340,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 
 <p>查询最近 apply 的每层访问数，无参数。 </p>
 <dl class="section pre"><dt>Precondition</dt><dd>setup 成功。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>计数。<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">amg</a>.lastCycleVisits(); </div>
+<dl class="section return"><dt>Returns</dt><dd>计数。<div class="fragment"><div class="line">amg.lastCycleVisits(); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -348,7 +357,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::size_t <a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::levelCount </td>
+          <td class="memname">std::size_t <a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg</a>&lt; T, I &gt;::levelCount </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td> const</td>
@@ -362,7 +371,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 </div><div class="memdoc">
 
 <p>查询层数，无参数、无约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>层数。<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">amg</a>.levelCount(); </div>
+<dl class="section return"><dt>Returns</dt><dd>层数。<div class="fragment"><div class="line">amg.levelCount(); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -379,7 +388,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> std::vector&lt; <a class="el" href="structthermofem_1_1AmgLevelStatistics.html">AmgLevelStatistics</a> &gt; &amp; <a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::levelStatistics </td>
+          <td class="memname">const std::vector&lt; <a class="el" href="structthermofem_1_1AmgLevelStatistics.html">AmgLevelStatistics</a> &gt; &amp; <a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg</a>&lt; T, I &gt;::levelStatistics </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td> const</td>
@@ -394,7 +403,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 
 <p>查询层统计，无参数。 </p>
 <dl class="section pre"><dt>Precondition</dt><dd>setup 成功。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>只读统计。<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">amg</a>.levelStatistics(); </div>
+<dl class="section return"><dt>Returns</dt><dd>只读统计。<div class="fragment"><div class="line">amg.levelStatistics(); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -411,9 +420,9 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> <a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::setup </td>
+          <td class="memname">void <a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg</a>&lt; T, I &gt;::setup </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;&#160;</td>
           <td class="paramname"><em>matrix</em></td><td>)</td>
           <td></td>
         </tr>
@@ -437,7 +446,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">std::invalid_argument</td><td>非法数值、对角或空工厂。 </td></tr>
-    <tr><td class="paramname">std::length_error</td><td>原生图容量不足。<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">amg</a>.setup(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">a</a>); </div>
+    <tr><td class="paramname">std::length_error</td><td>原生图容量不足。<div class="fragment"><div class="line">amg.setup(a); </div>
 </div><!-- fragment --> </td></tr>
   </table>
   </dd>
@@ -459,7 +468,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> std::string &amp; <a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg</a>&lt; T, <a class="el" href="classthermofem_1_1CudaBuffer.html">I</a> &gt;::stopReason </td>
+          <td class="memname">const std::string &amp; <a class="el" href="classthermofem_1_1Amg.html">thermofem::Amg</a>&lt; T, I &gt;::stopReason </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td> const</td>
@@ -474,7 +483,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 
 <p>查询停止原因，无参数。 </p>
 <dl class="section pre"><dt>Precondition</dt><dd>setup 成功。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>描述。<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">amg</a>.stopReason(); </div>
+<dl class="section return"><dt>Returns</dt><dd>描述。<div class="fragment"><div class="line">amg.stopReason(); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

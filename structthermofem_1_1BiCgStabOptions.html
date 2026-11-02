@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -86,24 +93,25 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a1c29221c3933dee9608bacfba2d6f4f7" id="r_a1c29221c3933dee9608bacfba2d6f4f7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1BiCgStabOptions.html#a1c29221c3933dee9608bacfba2d6f4f7">maxIterations_</a> {1000}</td></tr>
+<tr class="memitem:a1c29221c3933dee9608bacfba2d6f4f7" id="r_a1c29221c3933dee9608bacfba2d6f4f7"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1BiCgStabOptions.html#a1c29221c3933dee9608bacfba2d6f4f7">maxIterations_</a> {1000}</td></tr>
 <tr class="memdesc:a1c29221c3933dee9608bacfba2d6f4f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">最大迭代数，零表示仅检查初值。  <br /></td></tr>
 <tr class="separator:a1c29221c3933dee9608bacfba2d6f4f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a84e517545a5dd93d988c915506a58c7d" id="r_a84e517545a5dd93d988c915506a58c7d"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1BiCgStabOptions.html#a84e517545a5dd93d988c915506a58c7d">relativeTolerance_</a> {std::same_as&lt;T, <a class="el" href="classthermofem_1_1CudaBuffer.html">float</a>&gt; ? T(1<a class="el" href="classthermofem_1_1CudaBuffer.html">e</a>-5) : T(1<a class="el" href="classthermofem_1_1CudaBuffer.html">e</a>-8)}</td></tr>
+<tr class="memitem:a84e517545a5dd93d988c915506a58c7d" id="r_a84e517545a5dd93d988c915506a58c7d"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1BiCgStabOptions.html#a84e517545a5dd93d988c915506a58c7d">relativeTolerance_</a> {std::same_as&lt;T, float&gt; ? T(1e-5) : T(1e-8)}</td></tr>
 <tr class="memdesc:a84e517545a5dd93d988c915506a58c7d"><td class="mdescLeft">&#160;</td><td class="mdescRight">相对右端项二范数的容差。  <br /></td></tr>
 <tr class="separator:a84e517545a5dd93d988c915506a58c7d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aeabd6abb9770296732035be6003bd1d9" id="r_aeabd6abb9770296732035be6003bd1d9"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1BiCgStabOptions.html#aeabd6abb9770296732035be6003bd1d9">absoluteTolerance_</a> {0}</td></tr>
 <tr class="memdesc:aeabd6abb9770296732035be6003bd1d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">绝对残差容差。  <br /></td></tr>
 <tr class="separator:aeabd6abb9770296732035be6003bd1d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a30cb19187fbcf7a322ab70a06268d8f1" id="r_a30cb19187fbcf7a322ab70a06268d8f1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1BiCgStabOptions.html#a30cb19187fbcf7a322ab70a06268d8f1">residualRefreshInterval_</a> {50}</td></tr>
+<tr class="memitem:a30cb19187fbcf7a322ab70a06268d8f1" id="r_a30cb19187fbcf7a322ab70a06268d8f1"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthermofem_1_1BiCgStabOptions.html#a30cb19187fbcf7a322ab70a06268d8f1">residualRefreshInterval_</a> {50}</td></tr>
 <tr class="memdesc:a30cb19187fbcf7a322ab70a06268d8f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">真实残差刷新并重启递推的间隔。  <br /></td></tr>
 <tr class="separator:a30cb19187fbcf7a322ab70a06268d8f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;linalg::Scalar T&gt;<br />
 struct thermofem::BiCgStabOptions&lt; T &gt;</div><p>配置求解容差、迭代上限及真实残差刷新周期。 </p>
-<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">BiCgStabOptions&lt;double&gt;</a> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">options</a>; <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">options</a>.relativeTolerance_ = 1<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">e</a>-10; </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
+<div class="fragment"><div class="line"><a class="code hl_struct" href="structthermofem_1_1BiCgStabOptions.html">BiCgStabOptions&lt;double&gt;</a> options; options.<a class="code hl_variable" href="structthermofem_1_1BiCgStabOptions.html#a84e517545a5dd93d988c915506a58c7d">relativeTolerance_</a> = 1e-10; </div>
+<div class="ttc" id="astructthermofem_1_1BiCgStabOptions_html"><div class="ttname"><a href="structthermofem_1_1BiCgStabOptions.html">thermofem::BiCgStabOptions</a></div><div class="ttdoc">配置求解容差、迭代上限及真实残差刷新周期。</div><div class="ttdef"><b>Definition</b> BiCgStab.cuh:12</div></div>
+<div class="ttc" id="astructthermofem_1_1BiCgStabOptions_html_a84e517545a5dd93d988c915506a58c7d"><div class="ttname"><a href="structthermofem_1_1BiCgStabOptions.html#a84e517545a5dd93d988c915506a58c7d">thermofem::BiCgStabOptions::relativeTolerance_</a></div><div class="ttdeci">T relativeTolerance_</div><div class="ttdoc">相对右端项二范数的容差。</div><div class="ttdef"><b>Definition</b> BiCgStab.cuh:14</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="aeabd6abb9770296732035be6003bd1d9" name="aeabd6abb9770296732035be6003bd1d9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aeabd6abb9770296732035be6003bd1d9">&#9670;&#160;</a></span>absoluteTolerance_</h2>
@@ -132,7 +140,7 @@ template&lt;linalg::Scalar T&gt; </div>
 template&lt;linalg::Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="structthermofem_1_1BiCgStabOptions.html">thermofem::BiCgStabOptions</a>&lt; T &gt;::maxIterations_ {1000}</td>
+          <td class="memname">int <a class="el" href="structthermofem_1_1BiCgStabOptions.html">thermofem::BiCgStabOptions</a>&lt; T &gt;::maxIterations_ {1000}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -150,7 +158,7 @@ template&lt;linalg::Scalar T&gt; </div>
 template&lt;linalg::Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">T <a class="el" href="structthermofem_1_1BiCgStabOptions.html">thermofem::BiCgStabOptions</a>&lt; T &gt;::relativeTolerance_ {std::same_as&lt;T, <a class="el" href="classthermofem_1_1CudaBuffer.html">float</a>&gt; ? T(1<a class="el" href="classthermofem_1_1CudaBuffer.html">e</a>-5) : T(1<a class="el" href="classthermofem_1_1CudaBuffer.html">e</a>-8)}</td>
+          <td class="memname">T <a class="el" href="structthermofem_1_1BiCgStabOptions.html">thermofem::BiCgStabOptions</a>&lt; T &gt;::relativeTolerance_ {std::same_as&lt;T, float&gt; ? T(1e-5) : T(1e-8)}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -168,7 +176,7 @@ template&lt;linalg::Scalar T&gt; </div>
 template&lt;linalg::Scalar T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="structthermofem_1_1BiCgStabOptions.html">thermofem::BiCgStabOptions</a>&lt; T &gt;::residualRefreshInterval_ {50}</td>
+          <td class="memname">int <a class="el" href="structthermofem_1_1BiCgStabOptions.html">thermofem::BiCgStabOptions</a>&lt; T &gt;::residualRefreshInterval_ {50}</td>
         </tr>
       </table>
 </div><div class="memdoc">

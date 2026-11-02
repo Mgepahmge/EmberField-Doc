@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -86,79 +93,79 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a90423bef83d55c78f6f4086939aaeed4" id="r_a90423bef83d55c78f6f4086939aaeed4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a90423bef83d55c78f6f4086939aaeed4">CudaBuffer</a> (<a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">strategy</a>=<a class="el" href="structthermofem_1_1GlobalMemory.html">GlobalMemory</a>{}) <a class="el" href="classthermofem_1_1CudaBuffer.html">noexcept</a></td></tr>
+<tr class="memitem:a90423bef83d55c78f6f4086939aaeed4" id="r_a90423bef83d55c78f6f4086939aaeed4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a90423bef83d55c78f6f4086939aaeed4">CudaBuffer</a> (<a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a> strategy=<a class="el" href="structthermofem_1_1GlobalMemory.html">GlobalMemory</a>{}) noexcept</td></tr>
 <tr class="memdesc:a90423bef83d55c78f6f4086939aaeed4"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建空缓冲区。  <br /></td></tr>
 <tr class="separator:a90423bef83d55c78f6f4086939aaeed4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac06ef98849bad719ff35e4b2bcbe2b5f" id="r_ac06ef98849bad719ff35e4b2bcbe2b5f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#ac06ef98849bad719ff35e4b2bcbe2b5f">CudaBuffer</a> (std::size_t <a class="el" href="classthermofem_1_1CudaBuffer.html">count</a>, <a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">strategy</a>=<a class="el" href="structthermofem_1_1GlobalMemory.html">GlobalMemory</a>{})</td></tr>
+<tr class="memitem:ac06ef98849bad719ff35e4b2bcbe2b5f" id="r_ac06ef98849bad719ff35e4b2bcbe2b5f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#ac06ef98849bad719ff35e4b2bcbe2b5f">CudaBuffer</a> (std::size_t count, <a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a> strategy=<a class="el" href="structthermofem_1_1GlobalMemory.html">GlobalMemory</a>{})</td></tr>
 <tr class="memdesc:ac06ef98849bad719ff35e4b2bcbe2b5f"><td class="mdescLeft">&#160;</td><td class="mdescRight">分配指定数量的未初始化元素。  <br /></td></tr>
 <tr class="separator:ac06ef98849bad719ff35e4b2bcbe2b5f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3107f3864b1312c8355fec84c91d0b67" id="r_a3107f3864b1312c8355fec84c91d0b67"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a3107f3864b1312c8355fec84c91d0b67">CudaBuffer</a> (std::span&lt; <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T &gt; values, <a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">strategy</a>=<a class="el" href="structthermofem_1_1GlobalMemory.html">GlobalMemory</a>{})</td></tr>
+<tr class="memitem:a3107f3864b1312c8355fec84c91d0b67" id="r_a3107f3864b1312c8355fec84c91d0b67"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a3107f3864b1312c8355fec84c91d0b67">CudaBuffer</a> (std::span&lt; const T &gt; values, <a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a> strategy=<a class="el" href="structthermofem_1_1GlobalMemory.html">GlobalMemory</a>{})</td></tr>
 <tr class="memdesc:a3107f3864b1312c8355fec84c91d0b67"><td class="mdescLeft">&#160;</td><td class="mdescRight">从主机数组构造缓冲区。  <br /></td></tr>
 <tr class="separator:a3107f3864b1312c8355fec84c91d0b67"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af173deee8e4cee49cecf48bde6cea7ad" id="r_af173deee8e4cee49cecf48bde6cea7ad"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#af173deee8e4cee49cecf48bde6cea7ad">CudaBuffer</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">other</a>)=<a class="el" href="classthermofem_1_1CudaBuffer.html">default</a></td></tr>
+<tr class="memitem:af173deee8e4cee49cecf48bde6cea7ad" id="r_af173deee8e4cee49cecf48bde6cea7ad"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#af173deee8e4cee49cecf48bde6cea7ad">CudaBuffer</a> (const <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp;other)=default</td></tr>
 <tr class="memdesc:af173deee8e4cee49cecf48bde6cea7ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">深拷贝数据及策略。  <br /></td></tr>
 <tr class="separator:af173deee8e4cee49cecf48bde6cea7ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abc1da3882403f1bb86c2ed7388158913" id="r_abc1da3882403f1bb86c2ed7388158913"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#abc1da3882403f1bb86c2ed7388158913">CudaBuffer</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp;&amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">other</a>) <a class="el" href="classthermofem_1_1CudaBuffer.html">noexcept</a>=<a class="el" href="classthermofem_1_1CudaBuffer.html">default</a></td></tr>
+<tr class="memitem:abc1da3882403f1bb86c2ed7388158913" id="r_abc1da3882403f1bb86c2ed7388158913"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#abc1da3882403f1bb86c2ed7388158913">CudaBuffer</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp;&amp;other) noexcept=default</td></tr>
 <tr class="memdesc:abc1da3882403f1bb86c2ed7388158913"><td class="mdescLeft">&#160;</td><td class="mdescRight">接管数据及策略。  <br /></td></tr>
 <tr class="separator:abc1da3882403f1bb86c2ed7388158913"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af332f61170d3e3edc14f28063d2bbd71" id="r_af332f61170d3e3edc14f28063d2bbd71"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#af332f61170d3e3edc14f28063d2bbd71">operator=</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">other</a>)=<a class="el" href="classthermofem_1_1CudaBuffer.html">default</a></td></tr>
+<tr class="memitem:af332f61170d3e3edc14f28063d2bbd71" id="r_af332f61170d3e3edc14f28063d2bbd71"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#af332f61170d3e3edc14f28063d2bbd71">operator=</a> (const <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp;other)=default</td></tr>
 <tr class="memdesc:af332f61170d3e3edc14f28063d2bbd71"><td class="mdescLeft">&#160;</td><td class="mdescRight">深拷贝并覆盖原内存类型。  <br /></td></tr>
 <tr class="separator:af332f61170d3e3edc14f28063d2bbd71"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0dc72eac9df4fd0aa5d749fb7a2af59f" id="r_a0dc72eac9df4fd0aa5d749fb7a2af59f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a0dc72eac9df4fd0aa5d749fb7a2af59f">operator=</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp;&amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">other</a>) <a class="el" href="classthermofem_1_1CudaBuffer.html">noexcept</a>=<a class="el" href="classthermofem_1_1CudaBuffer.html">default</a></td></tr>
+<tr class="memitem:a0dc72eac9df4fd0aa5d749fb7a2af59f" id="r_a0dc72eac9df4fd0aa5d749fb7a2af59f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a0dc72eac9df4fd0aa5d749fb7a2af59f">operator=</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp;&amp;other) noexcept=default</td></tr>
 <tr class="memdesc:a0dc72eac9df4fd0aa5d749fb7a2af59f"><td class="mdescLeft">&#160;</td><td class="mdescRight">移动并覆盖原内存类型。  <br /></td></tr>
 <tr class="separator:a0dc72eac9df4fd0aa5d749fb7a2af59f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aae923455effae3b4d8a4a530fe2420d1" id="r_aae923455effae3b4d8a4a530fe2420d1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#aae923455effae3b4d8a4a530fe2420d1">~CudaBuffer</a> ()=<a class="el" href="classthermofem_1_1CudaBuffer.html">default</a></td></tr>
+<tr class="memitem:aae923455effae3b4d8a4a530fe2420d1" id="r_aae923455effae3b4d8a4a530fe2420d1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#aae923455effae3b4d8a4a530fe2420d1">~CudaBuffer</a> ()=default</td></tr>
 <tr class="memdesc:aae923455effae3b4d8a4a530fe2420d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">自动释放资源，无参数。  <br /></td></tr>
 <tr class="separator:aae923455effae3b4d8a4a530fe2420d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8ee906434b797171f5d4e2c921656c8a" id="r_a8ee906434b797171f5d4e2c921656c8a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a8ee906434b797171f5d4e2c921656c8a">copyDataFrom</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">other</a>)</td></tr>
+<tr class="memitem:a8ee906434b797171f5d4e2c921656c8a" id="r_a8ee906434b797171f5d4e2c921656c8a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a8ee906434b797171f5d4e2c921656c8a">copyDataFrom</a> (const <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp;other)</td></tr>
 <tr class="memdesc:a8ee906434b797171f5d4e2c921656c8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">同步复制全部数据而保留目标类型及地址。  <br /></td></tr>
 <tr class="separator:a8ee906434b797171f5d4e2c921656c8a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a304b3a271d1749e0e465379bc256d7bc" id="r_a304b3a271d1749e0e465379bc256d7bc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a304b3a271d1749e0e465379bc256d7bc">changeMemoryType</a> (<a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">strategy</a>)</td></tr>
+<tr class="memitem:a304b3a271d1749e0e465379bc256d7bc" id="r_a304b3a271d1749e0e465379bc256d7bc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a304b3a271d1749e0e465379bc256d7bc">changeMemoryType</a> (<a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a> strategy)</td></tr>
 <tr class="memdesc:a304b3a271d1749e0e465379bc256d7bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">保留数据并转换内存类型，失败不改变对象。  <br /></td></tr>
 <tr class="separator:a304b3a271d1749e0e465379bc256d7bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3b1b5bca2174068f26b1245af234c013" id="r_a3b1b5bca2174068f26b1245af234c013"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a3b1b5bca2174068f26b1245af234c013">copyFromHost</a> (std::span&lt; <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T &gt; values)</td></tr>
+<tr class="memitem:a3b1b5bca2174068f26b1245af234c013" id="r_a3b1b5bca2174068f26b1245af234c013"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a3b1b5bca2174068f26b1245af234c013">copyFromHost</a> (std::span&lt; const T &gt; values)</td></tr>
 <tr class="memdesc:a3b1b5bca2174068f26b1245af234c013"><td class="mdescLeft">&#160;</td><td class="mdescRight">从主机同步导入全部元素。  <br /></td></tr>
 <tr class="separator:a3b1b5bca2174068f26b1245af234c013"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9e5b93252f555e1224c29f4bf4db0b07" id="r_a9e5b93252f555e1224c29f4bf4db0b07"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a9e5b93252f555e1224c29f4bf4db0b07">copyToHost</a> (std::span&lt; T &gt; values) <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a></td></tr>
+<tr class="memitem:a9e5b93252f555e1224c29f4bf4db0b07" id="r_a9e5b93252f555e1224c29f4bf4db0b07"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a9e5b93252f555e1224c29f4bf4db0b07">copyToHost</a> (std::span&lt; T &gt; values) const</td></tr>
 <tr class="memdesc:a9e5b93252f555e1224c29f4bf4db0b07"><td class="mdescLeft">&#160;</td><td class="mdescRight">同步导出全部元素至主机。  <br /></td></tr>
 <tr class="separator:a9e5b93252f555e1224c29f4bf4db0b07"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abd9b4eb1d963c494a322ee012338e0e6" id="r_abd9b4eb1d963c494a322ee012338e0e6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#abd9b4eb1d963c494a322ee012338e0e6">swap</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp;<a class="el" href="classthermofem_1_1CudaBuffer.html">other</a>) <a class="el" href="classthermofem_1_1CudaBuffer.html">noexcept</a></td></tr>
+<tr class="memitem:abd9b4eb1d963c494a322ee012338e0e6" id="r_abd9b4eb1d963c494a322ee012338e0e6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#abd9b4eb1d963c494a322ee012338e0e6">swap</a> (<a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp;other) noexcept</td></tr>
 <tr class="memdesc:abd9b4eb1d963c494a322ee012338e0e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">交换所有权及策略。  <br /></td></tr>
 <tr class="separator:abd9b4eb1d963c494a322ee012338e0e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac74f66a01fd72957015317b96e9b2662" id="r_ac74f66a01fd72957015317b96e9b2662"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#ac74f66a01fd72957015317b96e9b2662">size</a> () <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">noexcept</a></td></tr>
+<tr class="memitem:ac74f66a01fd72957015317b96e9b2662" id="r_ac74f66a01fd72957015317b96e9b2662"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#ac74f66a01fd72957015317b96e9b2662">size</a> () const noexcept</td></tr>
 <tr class="memdesc:ac74f66a01fd72957015317b96e9b2662"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询元素数，无参数、无额外约束。  <br /></td></tr>
 <tr class="separator:ac74f66a01fd72957015317b96e9b2662"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0b103421c0d9a36b1de9093182d95288" id="r_a0b103421c0d9a36b1de9093182d95288"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a0b103421c0d9a36b1de9093182d95288">empty</a> () <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">noexcept</a></td></tr>
+<tr class="memitem:a0b103421c0d9a36b1de9093182d95288" id="r_a0b103421c0d9a36b1de9093182d95288"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a0b103421c0d9a36b1de9093182d95288">empty</a> () const noexcept</td></tr>
 <tr class="memdesc:a0b103421c0d9a36b1de9093182d95288"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询是否为空，无参数、无额外约束。  <br /></td></tr>
 <tr class="separator:a0b103421c0d9a36b1de9093182d95288"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a907f4b12ed428cda226672e2a5a56f1e" id="r_a907f4b12ed428cda226672e2a5a56f1e"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a907f4b12ed428cda226672e2a5a56f1e">sizeBytes</a> () <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">noexcept</a></td></tr>
+<tr class="memitem:a907f4b12ed428cda226672e2a5a56f1e" id="r_a907f4b12ed428cda226672e2a5a56f1e"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a907f4b12ed428cda226672e2a5a56f1e">sizeBytes</a> () const noexcept</td></tr>
 <tr class="memdesc:a907f4b12ed428cda226672e2a5a56f1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询字节数，无参数、无额外约束。  <br /></td></tr>
 <tr class="separator:a907f4b12ed428cda226672e2a5a56f1e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af422f5033177449f51a5186b03051d05" id="r_af422f5033177449f51a5186b03051d05"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#af422f5033177449f51a5186b03051d05">deviceId</a> () <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">noexcept</a></td></tr>
+<tr class="memitem:af422f5033177449f51a5186b03051d05" id="r_af422f5033177449f51a5186b03051d05"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#af422f5033177449f51a5186b03051d05">deviceId</a> () const noexcept</td></tr>
 <tr class="memdesc:af422f5033177449f51a5186b03051d05"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询分配所属设备，无参数、无额外约束。  <br /></td></tr>
 <tr class="separator:af422f5033177449f51a5186b03051d05"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2ad04bef3d208266b29e6e49601e6015" id="r_a2ad04bef3d208266b29e6e49601e6015"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacethermofem.html#a9973cbad0d7a10d5629d8c9e0c69782b">MemoryType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a2ad04bef3d208266b29e6e49601e6015">memoryType</a> () <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">noexcept</a></td></tr>
+<tr class="memitem:a2ad04bef3d208266b29e6e49601e6015" id="r_a2ad04bef3d208266b29e6e49601e6015"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacethermofem.html#a9973cbad0d7a10d5629d8c9e0c69782b">MemoryType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a2ad04bef3d208266b29e6e49601e6015">memoryType</a> () const noexcept</td></tr>
 <tr class="memdesc:a2ad04bef3d208266b29e6e49601e6015"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询类型，无参数、无额外约束。  <br /></td></tr>
 <tr class="separator:a2ad04bef3d208266b29e6e49601e6015"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7f441d063c6db88ed3666d9fa3184f23" id="r_a7f441d063c6db88ed3666d9fa3184f23"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a7f441d063c6db88ed3666d9fa3184f23">memoryStrategy</a> () <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">noexcept</a></td></tr>
+<tr class="memitem:a7f441d063c6db88ed3666d9fa3184f23" id="r_a7f441d063c6db88ed3666d9fa3184f23"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a7f441d063c6db88ed3666d9fa3184f23">memoryStrategy</a> () const noexcept</td></tr>
 <tr class="memdesc:a7f441d063c6db88ed3666d9fa3184f23"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询策略，无参数、无额外约束。  <br /></td></tr>
 <tr class="separator:a7f441d063c6db88ed3666d9fa3184f23"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6a8f22632fe60acf4d691257cced147b" id="r_a6a8f22632fe60acf4d691257cced147b"><td class="memItemLeft" align="right" valign="top">T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a6a8f22632fe60acf4d691257cced147b">data</a> () <a class="el" href="classthermofem_1_1CudaBuffer.html">noexcept</a></td></tr>
+<tr class="memitem:a6a8f22632fe60acf4d691257cced147b" id="r_a6a8f22632fe60acf4d691257cced147b"><td class="memItemLeft" align="right" valign="top">T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a6a8f22632fe60acf4d691257cced147b">data</a> () noexcept</td></tr>
 <tr class="memdesc:a6a8f22632fe60acf4d691257cced147b"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取原始指针，无参数。  <br /></td></tr>
 <tr class="separator:a6a8f22632fe60acf4d691257cced147b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0939987a6024f7267ac99585c2165d78" id="r_a0939987a6024f7267ac99585c2165d78"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a0939987a6024f7267ac99585c2165d78">data</a> () <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">noexcept</a></td></tr>
+<tr class="memitem:a0939987a6024f7267ac99585c2165d78" id="r_a0939987a6024f7267ac99585c2165d78"><td class="memItemLeft" align="right" valign="top">const T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a0939987a6024f7267ac99585c2165d78">data</a> () const noexcept</td></tr>
 <tr class="memdesc:a0939987a6024f7267ac99585c2165d78"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取只读原始指针，无参数。  <br /></td></tr>
 <tr class="separator:a0939987a6024f7267ac99585c2165d78"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5b61b44cec4a07d5934d50236078c705" id="r_a5b61b44cec4a07d5934d50236078c705"><td class="memItemLeft" align="right" valign="top">T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a5b61b44cec4a07d5934d50236078c705">hostData</a> ()</td></tr>
 <tr class="memdesc:a5b61b44cec4a07d5934d50236078c705"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取主机地址，无参数。  <br /></td></tr>
 <tr class="separator:a5b61b44cec4a07d5934d50236078c705"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a17121abfb438477c52e7fd1ba08e9896" id="r_a17121abfb438477c52e7fd1ba08e9896"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a17121abfb438477c52e7fd1ba08e9896">hostData</a> () <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a></td></tr>
+<tr class="memitem:a17121abfb438477c52e7fd1ba08e9896" id="r_a17121abfb438477c52e7fd1ba08e9896"><td class="memItemLeft" align="right" valign="top">const T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a17121abfb438477c52e7fd1ba08e9896">hostData</a> () const</td></tr>
 <tr class="memdesc:a17121abfb438477c52e7fd1ba08e9896"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取只读主机地址，无参数。  <br /></td></tr>
 <tr class="separator:a17121abfb438477c52e7fd1ba08e9896"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a735b7157fdcc7e38c54b1cc23a2e1038" id="r_a735b7157fdcc7e38c54b1cc23a2e1038"><td class="memItemLeft" align="right" valign="top">T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#a735b7157fdcc7e38c54b1cc23a2e1038">deviceData</a> ()</td></tr>
 <tr class="memdesc:a735b7157fdcc7e38c54b1cc23a2e1038"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取设备地址，无参数。  <br /></td></tr>
 <tr class="separator:a735b7157fdcc7e38c54b1cc23a2e1038"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aaaf22b32038e45ecca4e05da105671ea" id="r_aaaf22b32038e45ecca4e05da105671ea"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#aaaf22b32038e45ecca4e05da105671ea">deviceData</a> () <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a></td></tr>
+<tr class="memitem:aaaf22b32038e45ecca4e05da105671ea" id="r_aaaf22b32038e45ecca4e05da105671ea"><td class="memItemLeft" align="right" valign="top">const T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthermofem_1_1CudaBuffer.html#aaaf22b32038e45ecca4e05da105671ea">deviceData</a> () const</td></tr>
 <tr class="memdesc:aaaf22b32038e45ecca4e05da105671ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取只读设备地址，无参数。  <br /></td></tr>
 <tr class="separator:aaaf22b32038e45ecca4e05da105671ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -213,7 +220,7 @@ template&lt;BufferElement T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>无额外约束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer&lt;double&gt;</a> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>; </div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer&lt;double&gt;</a> buffer; </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -263,7 +270,7 @@ template&lt;BufferElement T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>字节数不溢出，非零分配需要 CUDA。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer&lt;double&gt;</a> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>(10); </div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer&lt;double&gt;</a> buffer(10); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -282,7 +289,7 @@ template&lt;BufferElement T&gt; </div>
         <tr>
           <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::CudaBuffer </td>
           <td>(</td>
-          <td class="paramtype">std::span&lt; <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T &gt;&#160;</td>
+          <td class="paramtype">std::span&lt; const T &gt;&#160;</td>
           <td class="paramname"><em>values</em>, </td>
         </tr>
         <tr>
@@ -313,7 +320,7 @@ template&lt;BufferElement T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>values 有效，非零分配需要 CUDA。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer&lt;double&gt;</a> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>(std::span&lt;const double&gt;(values)); </div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer&lt;double&gt;</a> buffer(std::span&lt;const double&gt;(values)); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -332,7 +339,7 @@ template&lt;BufferElement T&gt; </div>
         <tr>
           <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::CudaBuffer </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;&#160;</td>
           <td class="paramname"><em>other</em></td><td>)</td>
           <td></td>
         </tr>
@@ -352,7 +359,7 @@ template&lt;BufferElement T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>异步访问已结束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">copy</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>; </div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><span class="keyword">auto</span> copy = buffer; </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -391,7 +398,7 @@ template&lt;BufferElement T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>无额外约束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">moved</a> = std::move(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>); </div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><span class="keyword">auto</span> moved = std::move(buffer); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -423,7 +430,7 @@ template&lt;BufferElement T&gt; </div>
 
 <p>自动释放资源，无参数。 </p>
 <dl class="section pre"><dt>Precondition</dt><dd>外部异步访问已结束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">{ <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer&lt;double&gt;</a> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>; } </div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">{ <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer&lt;double&gt;</a> buffer; } </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -441,7 +448,7 @@ template&lt;BufferElement T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::changeMemoryType </td>
+          <td class="memname">void <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::changeMemoryType </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a>&#160;</td>
           <td class="paramname"><em>strategy</em></td><td>)</td>
@@ -463,8 +470,7 @@ template&lt;BufferElement T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>异步访问已结束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>.<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#a304b3a271d1749e0e465379bc256d7bc">changeMemoryType</a>(<a class="code hl_struct" href="structthermofem_1_1MappedMemory.html">thermofem::MappedMemory</a>{}); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html_a304b3a271d1749e0e465379bc256d7bc"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html#a304b3a271d1749e0e465379bc256d7bc">thermofem::CudaBuffer::changeMemoryType</a></div><div class="ttdeci">void changeMemoryType(MemoryStrategy strategy)</div><div class="ttdoc">保留数据并转换内存类型，失败不改变对象。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:79</div></div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">buffer.changeMemoryType(<a class="code hl_struct" href="structthermofem_1_1MappedMemory.html">thermofem::MappedMemory</a>{}); </div>
 <div class="ttc" id="astructthermofem_1_1MappedMemory_html"><div class="ttname"><a href="structthermofem_1_1MappedMemory.html">thermofem::MappedMemory</a></div><div class="ttdoc">使用 cudaHostAllocMapped 分配设备可映射主机内存的策略。</div><div class="ttdef"><b>Definition</b> Memory.cuh:30</div></div>
 </div><!-- fragment --> </dd></dl>
 
@@ -482,9 +488,9 @@ template&lt;BufferElement T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::copyDataFrom </td>
+          <td class="memname">void <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::copyDataFrom </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;&#160;</td>
           <td class="paramname"><em>other</em></td><td>)</td>
           <td></td>
         </tr>
@@ -504,8 +510,7 @@ template&lt;BufferElement T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>元素数相同且非空存储属于同一设备，异步访问已结束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">target</a>.<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#a8ee906434b797171f5d4e2c921656c8a">copyDataFrom</a>(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">source</a>); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html_a8ee906434b797171f5d4e2c921656c8a"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html#a8ee906434b797171f5d4e2c921656c8a">thermofem::CudaBuffer::copyDataFrom</a></div><div class="ttdeci">void copyDataFrom(const CudaBuffer &amp;other)</div><div class="ttdoc">同步复制全部数据而保留目标类型及地址。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:74</div></div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">target.copyDataFrom(source); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -522,9 +527,9 @@ template&lt;BufferElement T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::copyFromHost </td>
+          <td class="memname">void <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::copyFromHost </td>
           <td>(</td>
-          <td class="paramtype">std::span&lt; <a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T &gt;&#160;</td>
+          <td class="paramtype">std::span&lt; const T &gt;&#160;</td>
           <td class="paramname"><em>values</em></td><td>)</td>
           <td></td>
         </tr>
@@ -544,8 +549,7 @@ template&lt;BufferElement T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>元素数相同，异步访问已结束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>.<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#a3b1b5bca2174068f26b1245af234c013">copyFromHost</a>(values); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html_a3b1b5bca2174068f26b1245af234c013"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html#a3b1b5bca2174068f26b1245af234c013">thermofem::CudaBuffer::copyFromHost</a></div><div class="ttdeci">void copyFromHost(std::span&lt; const T &gt; values)</div><div class="ttdoc">从主机同步导入全部元素。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:84</div></div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">buffer.copyFromHost(values); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -562,7 +566,7 @@ template&lt;BufferElement T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::copyToHost </td>
+          <td class="memname">void <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::copyToHost </td>
           <td>(</td>
           <td class="paramtype">std::span&lt; T &gt;&#160;</td>
           <td class="paramname"><em>values</em></td><td>)</td>
@@ -584,8 +588,7 @@ template&lt;BufferElement T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>元素数相同，异步访问已结束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>.<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#a9e5b93252f555e1224c29f4bf4db0b07">copyToHost</a>(values); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html_a9e5b93252f555e1224c29f4bf4db0b07"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html#a9e5b93252f555e1224c29f4bf4db0b07">thermofem::CudaBuffer::copyToHost</a></div><div class="ttdeci">void copyToHost(std::span&lt; T &gt; values) const</div><div class="ttdoc">同步导出全部元素至主机。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:91</div></div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">buffer.copyToHost(values); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -602,7 +605,7 @@ template&lt;BufferElement T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T * <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::data </td>
+          <td class="memname">const T * <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::data </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td> const</td>
@@ -617,8 +620,7 @@ template&lt;BufferElement T&gt; </div>
 
 <p>获取只读原始指针，无参数。 </p>
 <dl class="section pre"><dt>Precondition</dt><dd>按类型使用。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>只读原始地址。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>* <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">pointer</a> = std::as_const(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>).<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#a6a8f22632fe60acf4d691257cced147b">data</a>(); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html_a6a8f22632fe60acf4d691257cced147b"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html#a6a8f22632fe60acf4d691257cced147b">thermofem::CudaBuffer::data</a></div><div class="ttdeci">T * data() noexcept</div><div class="ttdoc">获取原始指针，无参数。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:125</div></div>
+<dl class="section return"><dt>Returns</dt><dd>只读原始地址。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>* pointer = std::as_const(buffer).data(); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -650,7 +652,7 @@ template&lt;BufferElement T&gt; </div>
 
 <p>获取原始指针，无参数。 </p>
 <dl class="section pre"><dt>Precondition</dt><dd>按内存类型在合适一端使用。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>原始地址。 <div class="fragment"><div class="line"><span class="keyword">auto</span>* <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">pointer</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>.<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#a6a8f22632fe60acf4d691257cced147b">data</a>(); </div>
+<dl class="section return"><dt>Returns</dt><dd>原始地址。 <div class="fragment"><div class="line"><span class="keyword">auto</span>* pointer = buffer.data(); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -682,8 +684,7 @@ template&lt;BufferElement T&gt; </div>
 
 <p>获取设备地址，无参数。 </p>
 <dl class="section pre"><dt>Precondition</dt><dd>非空 pinned 不可调用，内核使用分配所属设备。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>设备地址。<div class="fragment"><div class="line"><span class="keyword">auto</span>* <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">pointer</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>.<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#a735b7157fdcc7e38c54b1cc23a2e1038">deviceData</a>(); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html_a735b7157fdcc7e38c54b1cc23a2e1038"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html#a735b7157fdcc7e38c54b1cc23a2e1038">thermofem::CudaBuffer::deviceData</a></div><div class="ttdeci">T * deviceData()</div><div class="ttdoc">获取设备地址，无参数。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:141</div></div>
+<dl class="section return"><dt>Returns</dt><dd>设备地址。<div class="fragment"><div class="line"><span class="keyword">auto</span>* pointer = buffer.deviceData(); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -700,7 +701,7 @@ template&lt;BufferElement T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T * <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::deviceData </td>
+          <td class="memname">const T * <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::deviceData </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td> const</td>
@@ -715,7 +716,7 @@ template&lt;BufferElement T&gt; </div>
 
 <p>获取只读设备地址，无参数。 </p>
 <dl class="section pre"><dt>Precondition</dt><dd>同 <a class="el" href="classthermofem_1_1CudaBuffer.html#a735b7157fdcc7e38c54b1cc23a2e1038" title="获取设备地址，无参数。">deviceData()</a>。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>只读设备地址。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>* <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">pointer</a> = std::as_const(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>).<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#a735b7157fdcc7e38c54b1cc23a2e1038">deviceData</a>(); </div>
+<dl class="section return"><dt>Returns</dt><dd>只读设备地址。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>* pointer = std::as_const(buffer).deviceData(); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -732,7 +733,7 @@ template&lt;BufferElement T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">int</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::deviceId </td>
+          <td class="memname">int <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::deviceId </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td> const</td>
@@ -746,8 +747,7 @@ template&lt;BufferElement T&gt; </div>
 </div><div class="memdoc">
 
 <p>查询分配所属设备，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>设备编号，空缓冲区为 -1。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">device</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>.<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#af422f5033177449f51a5186b03051d05">deviceId</a>(); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html_af422f5033177449f51a5186b03051d05"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html#af422f5033177449f51a5186b03051d05">thermofem::CudaBuffer::deviceId</a></div><div class="ttdeci">int deviceId() const noexcept</div><div class="ttdoc">查询分配所属设备，无参数、无额外约束。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:113</div></div>
+<dl class="section return"><dt>Returns</dt><dd>设备编号，空缓冲区为 -1。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keywordtype">int</span> device = buffer.deviceId(); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -764,7 +764,7 @@ template&lt;BufferElement T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">bool</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::empty </td>
+          <td class="memname">bool <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::empty </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td> const</td>
@@ -778,8 +778,7 @@ template&lt;BufferElement T&gt; </div>
 </div><div class="memdoc">
 
 <p>查询是否为空，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>空时为真。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keywordtype">bool</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">isEmpty</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>.<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#a0b103421c0d9a36b1de9093182d95288">empty</a>(); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html_a0b103421c0d9a36b1de9093182d95288"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html#a0b103421c0d9a36b1de9093182d95288">thermofem::CudaBuffer::empty</a></div><div class="ttdeci">bool empty() const noexcept</div><div class="ttdoc">查询是否为空，无参数、无额外约束。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:105</div></div>
+<dl class="section return"><dt>Returns</dt><dd>空时为真。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keywordtype">bool</span> isEmpty = buffer.empty(); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -811,7 +810,7 @@ template&lt;BufferElement T&gt; </div>
 
 <p>获取主机地址，无参数。 </p>
 <dl class="section pre"><dt>Precondition</dt><dd>非空 global 不可调用，异步访问已结束。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>主机地址。<div class="fragment"><div class="line"><span class="keyword">auto</span>* <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">pointer</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>.<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#a5b61b44cec4a07d5934d50236078c705">hostData</a>(); </div>
+<dl class="section return"><dt>Returns</dt><dd>主机地址。<div class="fragment"><div class="line"><span class="keyword">auto</span>* pointer = buffer.hostData(); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -828,7 +827,7 @@ template&lt;BufferElement T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> T * <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::hostData </td>
+          <td class="memname">const T * <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::hostData </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td> const</td>
@@ -843,7 +842,7 @@ template&lt;BufferElement T&gt; </div>
 
 <p>获取只读主机地址，无参数。 </p>
 <dl class="section pre"><dt>Precondition</dt><dd>同 <a class="el" href="classthermofem_1_1CudaBuffer.html#a5b61b44cec4a07d5934d50236078c705" title="获取主机地址，无参数。">hostData()</a>。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>只读主机地址。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>* <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">pointer</a> = std::as_const(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>).<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#a5b61b44cec4a07d5934d50236078c705">hostData</a>(); </div>
+<dl class="section return"><dt>Returns</dt><dd>只读主机地址。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>* pointer = std::as_const(buffer).hostData(); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -860,7 +859,7 @@ template&lt;BufferElement T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a> &amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::memoryStrategy </td>
+          <td class="memname">const <a class="el" href="namespacethermofem.html#a20c9337ece75371611365c421dc7b9f1">MemoryStrategy</a> &amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::memoryStrategy </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td> const</td>
@@ -874,8 +873,7 @@ template&lt;BufferElement T&gt; </div>
 </div><div class="memdoc">
 
 <p>查询策略，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>策略常量引用。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>&amp; <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">strategy</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>.<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#a7f441d063c6db88ed3666d9fa3184f23">memoryStrategy</a>(); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html_a7f441d063c6db88ed3666d9fa3184f23"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html#a7f441d063c6db88ed3666d9fa3184f23">thermofem::CudaBuffer::memoryStrategy</a></div><div class="ttdeci">const MemoryStrategy &amp; memoryStrategy() const noexcept</div><div class="ttdoc">查询策略，无参数、无额外约束。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:121</div></div>
+<dl class="section return"><dt>Returns</dt><dd>策略常量引用。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>&amp; strategy = buffer.memoryStrategy(); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -906,8 +904,7 @@ template&lt;BufferElement T&gt; </div>
 </div><div class="memdoc">
 
 <p>查询类型，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>内存类别。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">type</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>.<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#a2ad04bef3d208266b29e6e49601e6015">memoryType</a>(); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html_a2ad04bef3d208266b29e6e49601e6015"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html#a2ad04bef3d208266b29e6e49601e6015">thermofem::CudaBuffer::memoryType</a></div><div class="ttdeci">MemoryType memoryType() const noexcept</div><div class="ttdoc">查询类型，无参数、无额外约束。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:117</div></div>
+<dl class="section return"><dt>Returns</dt><dd>内存类别。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> type = buffer.memoryType(); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -924,9 +921,9 @@ template&lt;BufferElement T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;<a class="el" href="classthermofem_1_1CudaBuffer.html#a90423bef83d55c78f6f4086939aaeed4">::operator</a>= </td>
+          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::operator= </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">const</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;&#160;</td>
           <td class="paramname"><em>other</em></td><td>)</td>
           <td></td>
         </tr>
@@ -946,7 +943,7 @@ template&lt;BufferElement T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>异步访问已结束。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>当前对象。<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">target</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">source</a>; </div>
+<dl class="section return"><dt>Returns</dt><dd>当前对象。<div class="fragment"><div class="line">target = source; </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -963,7 +960,7 @@ template&lt;BufferElement T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;<a class="el" href="classthermofem_1_1CudaBuffer.html#a90423bef83d55c78f6f4086939aaeed4">::operator</a>= </td>
+          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a> &amp; <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::operator= </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;&amp;&#160;</td>
           <td class="paramname"><em>other</em></td><td>)</td>
@@ -985,7 +982,7 @@ template&lt;BufferElement T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>异步访问已结束。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>当前对象。<div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">target</a> = std::move(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">source</a>); </div>
+<dl class="section return"><dt>Returns</dt><dd>当前对象。<div class="fragment"><div class="line">target = std::move(source); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1016,8 +1013,7 @@ template&lt;BufferElement T&gt; </div>
 </div><div class="memdoc">
 
 <p>查询元素数，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>元素数。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">count</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>.<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#ac74f66a01fd72957015317b96e9b2662">size</a>(); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html_ac74f66a01fd72957015317b96e9b2662"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html#ac74f66a01fd72957015317b96e9b2662">thermofem::CudaBuffer::size</a></div><div class="ttdeci">std::size_t size() const noexcept</div><div class="ttdoc">查询元素数，无参数、无额外约束。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:101</div></div>
+<dl class="section return"><dt>Returns</dt><dd>元素数。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> count = buffer.size(); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1048,8 +1044,7 @@ template&lt;BufferElement T&gt; </div>
 </div><div class="memdoc">
 
 <p>查询字节数，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>字节数。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">bytes</a> = <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">buffer</a>.<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#a907f4b12ed428cda226672e2a5a56f1e">sizeBytes</a>(); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html_a907f4b12ed428cda226672e2a5a56f1e"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html#a907f4b12ed428cda226672e2a5a56f1e">thermofem::CudaBuffer::sizeBytes</a></div><div class="ttdeci">std::size_t sizeBytes() const noexcept</div><div class="ttdoc">查询字节数，无参数、无额外约束。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:109</div></div>
+<dl class="section return"><dt>Returns</dt><dd>字节数。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> bytes = buffer.sizeBytes(); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1066,7 +1061,7 @@ template&lt;BufferElement T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classthermofem_1_1CudaBuffer.html">void</a> <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::swap </td>
+          <td class="memname">void <a class="el" href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a>&lt; T &gt;::swap </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="classthermofem_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;&#160;</td>
           <td class="paramname"><em>other</em></td><td>)</td>
@@ -1088,8 +1083,7 @@ template&lt;BufferElement T&gt; </div>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>无额外约束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">target</a>.<a class="code hl_function" href="classthermofem_1_1CudaBuffer.html#abd9b4eb1d963c494a322ee012338e0e6">swap</a>(<a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">source</a>); </div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html_abd9b4eb1d963c494a322ee012338e0e6"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html#abd9b4eb1d963c494a322ee012338e0e6">thermofem::CudaBuffer::swap</a></div><div class="ttdeci">void swap(CudaBuffer &amp;other) noexcept</div><div class="ttdoc">交换所有权及策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:97</div></div>
+<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">target.swap(source); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['smootherfactory_0',['SmootherFactory',['../classthermofem_1_1Amg.html#a1a69e6b09d66cdb898fd7fb8ad421b3b',1,'thermofem::Amg']]]
+  ['contribution_0',['Contribution',['../classthermofem_1_1problem_1_1GpuThermalBoundaryTerms.html#a1c7d192c4332ee8b9ee16328d56687d4',1,'thermofem::problem::GpuThermalBoundaryTerms']]]
 ];

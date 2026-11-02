@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -82,6 +89,9 @@ $(function() {
 Files</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top"><span class="icondoc"></span>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="Backend_8cu.html">Backend.cu</a></td></tr>
 <tr class="memdesc:Backend_8cu"><td class="mdescLeft">&#160;</td><td class="mdescRight">实现同步 cuBLAS/cuSPARSE 调用及其句柄、描述符的 RAII 管理。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top"><a href="DeviceChecks_8cuh_source.html"><span class="icondoc"></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="DeviceChecks_8cuh.html">DeviceChecks.cuh</a></td></tr>
+<tr class="memdesc:DeviceChecks_8cuh"><td class="mdescLeft">&#160;</td><td class="mdescRight">共享组装与系统运算的设备前提和候选数值状态检查。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top"><span class="icondoc"></span>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="IterationContext_8cu.html">IterationContext.cu</a></td></tr>
 <tr class="memdesc:IterationContext_8cu"><td class="mdescLeft">&#160;</td><td class="mdescRight">实现缓存句柄、SpMV 描述符及 Jacobi CUDA 更新内核。 <br /></td></tr>

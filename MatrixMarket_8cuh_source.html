@@ -12,6 +12,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -87,8 +94,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;istream&gt;</span></div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
 <div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
-<div class="foldopen" id="foldopen00009" data-start="{" data-end="}">
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="namespacethermofem_1_1io.html">    9</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacethermofem_1_1io.html">thermofem::io</a> {</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacethermofem_1_1io.html">thermofem::io</a> {</div>
 <div class="foldopen" id="foldopen00014" data-start="{" data-end="};">
 <div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="structthermofem_1_1io_1_1HostCsr.html">   14</a></span>    <span class="keyword">struct </span><a class="code hl_struct" href="structthermofem_1_1io_1_1HostCsr.html">HostCsr</a> {</div>
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="structthermofem_1_1io_1_1HostCsr.html#a8b106229603d2b01b40b6e544e6c4fab">   15</a></span>        <span class="keywordtype">int</span> <a class="code hl_variable" href="structthermofem_1_1io_1_1HostCsr.html#a8b106229603d2b01b40b6e544e6c4fab">rows_</a>{}; </div>
@@ -98,11 +104,9 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="structthermofem_1_1io_1_1HostCsr.html#a592c919b981dd09e09fd0d592e083b22">   19</a></span>        std::vector&lt;double&gt; <a class="code hl_variable" href="structthermofem_1_1io_1_1HostCsr.html#a592c919b981dd09e09fd0d592e083b22">values_</a>; </div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    };</div>
 </div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <a class="code hl_struct" href="structthermofem_1_1io_1_1HostCsr.html">HostCsr</a> <a class="code hl_function" href="namespacethermofem_1_1io.html#afc41374552d44d4aa9a62d1fd961397c">readMatrixMarket</a>(std::istream&amp; <a class="code hl_class" href="classthermofem_1_1CudaBuffer.html">input</a>);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <a class="code hl_struct" href="structthermofem_1_1io_1_1HostCsr.html">HostCsr</a> <a class="code hl_function" href="namespacethermofem_1_1io.html#afc41374552d44d4aa9a62d1fd961397c">readMatrixMarket</a>(std::istream&amp; input);</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>} <span class="comment">// namespace thermofem::io</span></div>
-</div>
-<div class="ttc" id="aclassthermofem_1_1CudaBuffer_html"><div class="ttname"><a href="classthermofem_1_1CudaBuffer.html">thermofem::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
-<div class="ttc" id="anamespacethermofem_1_1io_html"><div class="ttname"><a href="namespacethermofem_1_1io.html">thermofem::io</a></div><div class="ttdoc">提供文件格式解析，与 CUDA 存储及求解组件解耦。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cuh:9</div></div>
+<div class="ttc" id="anamespacethermofem_1_1io_html"><div class="ttname"><a href="namespacethermofem_1_1io.html">thermofem::io</a></div><div class="ttdoc">提供文件格式解析，与 CUDA 存储及求解组件解耦。</div><div class="ttdef"><b>Definition</b> Case.cuh:9</div></div>
 <div class="ttc" id="anamespacethermofem_1_1io_html_afc41374552d44d4aa9a62d1fd961397c"><div class="ttname"><a href="namespacethermofem_1_1io.html#afc41374552d44d4aa9a62d1fd961397c">thermofem::io::readMatrixMarket</a></div><div class="ttdeci">HostCsr readMatrixMarket(std::istream &amp;input)</div><div class="ttdoc">解析 Matrix Market coordinate real/integer general/symmetric。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cu:35</div></div>
 <div class="ttc" id="astructthermofem_1_1io_1_1HostCsr_html"><div class="ttname"><a href="structthermofem_1_1io_1_1HostCsr.html">thermofem::io::HostCsr</a></div><div class="ttdoc">保存主机端双精度、32 位索引 CSR 数据。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cuh:14</div></div>
 <div class="ttc" id="astructthermofem_1_1io_1_1HostCsr_html_a480605ccd0e47482be3244e5c88c7ee4"><div class="ttname"><a href="structthermofem_1_1io_1_1HostCsr.html#a480605ccd0e47482be3244e5c88c7ee4">thermofem::io::HostCsr::indices_</a></div><div class="ttdeci">std::vector&lt; int &gt; indices_</div><div class="ttdoc">零基列索引。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cuh:18</div></div>

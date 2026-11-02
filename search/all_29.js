@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['稀疏矩阵_0',['CSR 稀疏矩阵',['../md_docs_2data-structures.html#autotoc_md16',1,'']]]
+  ['平滑器_0',['Jacobi 平滑器',['../md_docs_2solver.html#autotoc_md53',1,'']]]
 ];
