@@ -80,8 +80,8 @@ $(function() {
   <div class="headertitle"><div class="title">有限元空间与自由度</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="autotoc_md29"></a> 当前有限元模块可以从只读Mesh、活动单元及有限元键构建未施加物理约束的标量空间。它独立于JSON、MSH文件、材料和CUDA存储；算例适配器负责将已绑定算例的离散意图转交本模块。</p>
-<h1><a class="anchor" id="autotoc_md30"></a>
+<div class="textblock"><p><a class="anchor" id="autotoc_md36"></a> 当前有限元模块可以从只读Mesh、活动单元及有限元键构建未施加物理约束的标量空间。它独立于JSON、MSH文件、材料和CUDA存储；算例适配器负责将已绑定算例的离散意图转交本模块。</p>
+<h1><a class="anchor" id="autotoc_md37"></a>
 支持范围</h1>
 <ul>
 <li>完整一阶Triangle3的连续Lagrange P1：每顶点一个温度自由度，参考形函数为<code>1-xi-eta, xi, eta</code>。</li>
@@ -89,7 +89,7 @@ $(function() {
 <li>每个空间只包含一种活动维数。高阶、自定义布局及其他单元明确报不支持，不截取角点降阶。</li>
 </ul>
 <p>几何阶次与温度阶次分别管理。当前两者均要求为一阶；不代表这两个概念相同。基函数求值返回参考梯度，不包含Jacobian、积分权重或物理坐标缩放。允许有限参考域外坐标进行显式外插，不裁剪。</p>
-<h1><a class="anchor" id="autotoc_md31"></a>
+<h1><a class="anchor" id="autotoc_md38"></a>
 独立使用</h1>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Space_8cuh.html">FEM/Space/Space.cuh</a>&gt;</span></div>
 <div class="line"> </div>
@@ -104,12 +104,12 @@ $(function() {
 <div class="ttc" id="aSpace_8cuh_html"><div class="ttname"><a href="Space_8cuh.html">Space.cuh</a></div><div class="ttdoc">定义只读连续P1有限元空间、限长诊断和独立编号接口。</div></div>
 <div class="ttc" id="anamespaceemberfield_html"><div class="ttname"><a href="namespaceemberfield.html">emberfield</a></div><div class="ttdoc">提供热传导有限元求解器的公共接口及其基础数据类型。</div><div class="ttdef"><b>Definition</b> Grid.cuh:9</div></div>
 </div><!-- fragment --><p><code>mesh</code>应为共享只读网格所有权。调用者必须保证网格共形、无悬挂节点；构建器不会从坐标证明全域共形、无重叠或Jacobian有效。不得通过其他可变别名修改、移动或替换底层网格。空间独立拥有映射和有限元键，发布后可并发只读查询。</p>
-<h1><a class="anchor" id="autotoc_md32"></a>
+<h1><a class="anchor" id="autotoc_md39"></a>
 编号与边界</h1>
 <p>节点tag、Mesh节点索引、单元局部DOF、空间全局DOF是不同身份。当前全局DOF按活动顶点的Mesh索引升序确定，保留每个单元的原始局部顺序；不依赖最大tag分配内存。活动单元顺序变化不改变同一Mesh中的节点编号；Mesh节点存储顺序变化可以改变编号，跨文件关联使用持久tag。</p>
 <p>同节点身份跨单元共享DOF，包括材料界面；同坐标但不同身份不自动合并。仅活动单元的顶点参与编号，未使用节点与独立边界单元不增加未知数。侧DOF按母单元的局部参考侧顺序返回，不使用用于匹配的排序节点表，不承诺实际外法向。</p>
 <p>保留所有活动DOF，包括未来Dirichlet节点；不执行消元、初温分配、共享条件冲突检查或纯Neumann可解性判定。周期、分区与ghost元数据在通用入口中产生未施加关系的警告，不建立周期或分布式编号。算例适配器更严格：包含周期信息的网格在尚未定义周期物理策略时被拒绝。</p>
-<h1><a class="anchor" id="autotoc_md33"></a>
+<h1><a class="anchor" id="autotoc_md40"></a>
 从算例准备空间</h1>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="TemperatureSpace_8cuh.html">Simulation/Case/TemperatureSpace.cuh</a>&gt;</span></div>
 <div class="line"><span class="keyword">auto</span> space = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#aab6c8632cc8eed9cc52d40ba87794962">emberfield::problem::buildTemperatureSpace</a>(*binding.bound_);</div>
@@ -119,7 +119,7 @@ $(function() {
 <div class="fragment"><div class="line">./build/example/space-inspect example/cases/steady.json</div>
 <div class="line">./build/example/space-inspect example/cases/transient.json</div>
 </div><!-- fragment --><p>可选第二个参数是MSH往返输出文件，会按原文件版本写入该路径；避免使用需要保留的已有文件。仍须满足现有MSH写出器的可表示性限制，例如2.2输出要求标签不超过int32；随附plate.msh故意含大标签用于输入验证，不能用2.2写出。程序核对活动顶点与映射，并在可写出的网格往返后按单元tag与局部DOF对应节点tag比较。退出0表示空间检查通过，不表示热传导求解完成。</p>
-<h1><a class="anchor" id="autotoc_md34"></a>
+<h1><a class="anchor" id="autotoc_md41"></a>
 错误与资源</h1>
 <p><code>SpaceLimits</code>默认上限为100万活动单元、400万局部DOF、400万全局DOF及100条诊断，可由调用者显式调整。输入不能自行提高上限。索引累加和转换仍独立检查溢出，不能因限额较大就省略。</p>
 <p>空活动集、错引用、重复活动单元、单元内重复节点、重复完整连接、不支持布局、维数不一致和超限通过稳定错误码返回；错误时空间为空，诊断截断也保留错误状态。非法零限额抛<code>invalid_argument</code>，系统分配异常向上传播。查询越界抛<code>out_of_range</code>。<code>DofIndex</code>为64位，未来转为GPU矩阵int索引必须另行检查，不允许静默截断。 </p>

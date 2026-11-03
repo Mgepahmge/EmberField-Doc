@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['稀疏矩阵_0',['CSR 稀疏矩阵',['../md_docs_2data-structures.html#autotoc_md27',1,'']]]
+  ['热量诊断_0',['热量诊断',['../md_docs_2results.html#autotoc_md63',1,'']]]
 ];

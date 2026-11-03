@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['基础数据结构_0',['基础数据结构',['../md_docs_2data-structures.html',1,'']]]
+  ['合并与验证_0',['合并与验证',['../md_docs_2resource-limits.html#autotoc_md56',1,'']]]
 ];

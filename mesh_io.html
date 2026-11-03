@@ -80,13 +80,13 @@ $(function() {
   <div class="headertitle"><div class="title">网格模型与MSH文件</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><h1><a class="anchor" id="autotoc_md41"></a>
+<div class="textblock"><h1><a class="anchor" id="autotoc_md48"></a>
 边界与依赖</h1>
 <p><code><a class="el" href="Mesh_8cuh.html" title="定义与文件编码和物理算例无关的宿主网格、分类实体和拓扑关联。">DataStructure/Mesh/Mesh.cuh</a></code> 定义宿主侧网格拓扑模型；<code><a class="el" href="Msh_8cuh.html" title="定义与网格本体分离的MSH格式适配、限额和文件文档容器。">IO/Mesh/Msh.cuh</a></code> 定义独立文件适配器。 网格可以直接由程序构造，不需要MSH文件、CUDA分配、材料参数、边界条件或求解器。 本模块不进行FEM组装、自由度编号、Jacobian有效性判断或温度场求解。</p>
 <p>节点持久标签和连续数组索引是不同概念：<code>Node::tag_</code> 保留身份，<code>ElementBlock::nodes_</code> 使用节点数组索引。局部连接次序不能排序；高阶节点的次序属于 <code>ElementType::referenceLayout_</code> 的契约，内置complete、edge-only、mini等布局沿用Gmsh参考单元次序。</p>
 <p><code>MeshData</code> 是可编辑构建值；<code>Mesh</code> 组合拥有经过验证的数据与标签索引，只提供只读访问。 修改时复制 <code>data()</code>、编辑并重新构造。复制独立持有所有数据；移动后来源为空网格； 复制赋值采用复制交换，分配失败时原对象保持有效。不同实例可独立使用，同一实例修改需要外部同步。</p>
 <p>支持混合维度/单元族、高阶单元、变长多边形/多面体连接、显式有向单元边界、 实体边界与嵌入关联、物理分组、参数坐标、周期映射、分区和幽灵信息。 允许局部网格引用文件外的分类实体；不凭缺失关联推断物理边界，也不要求网格是封闭流形。</p>
-<h1><a class="anchor" id="autotoc_md42"></a>
+<h1><a class="anchor" id="autotoc_md49"></a>
 读取与保存</h1>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Msh_8cuh.html">IO/Mesh/Msh.cuh</a>&gt;</span></div>
 <div class="line"> </div>
@@ -109,11 +109,11 @@ $(function() {
 <div class="line">    <a class="code hl_enumvalue" href="namespaceemberfield_1_1io.html#a842ee5c4459ebdeb6367d50e5fd00ba2a76b8d0dcd02ccaf203c167ced6d7ef31">emberfield::io::MshEncoding::Ascii</a>, <a class="code hl_enumvalue" href="namespaceemberfield_1_1io.html#a644e315fee52c7673193c06964fb5ffca4e1785b25798a95e6dc2c14ea7a11d41">emberfield::io::MshVersion::V22</a>);</div>
 <div class="ttc" id="anamespaceemberfield_1_1io_html_a644e315fee52c7673193c06964fb5ffca4e1785b25798a95e6dc2c14ea7a11d41"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a644e315fee52c7673193c06964fb5ffca4e1785b25798a95e6dc2c14ea7a11d41">emberfield::io::MshVersion::V22</a></div><div class="ttdeci">@ V22</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1io_html_a842ee5c4459ebdeb6367d50e5fd00ba2a76b8d0dcd02ccaf203c167ced6d7ef31"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a842ee5c4459ebdeb6367d50e5fd00ba2a76b8d0dcd02ccaf203c167ced6d7ef31">emberfield::io::MshEncoding::Ascii</a></div><div class="ttdeci">@ Ascii</div></div>
-</div><!-- fragment --><h1><a class="anchor" id="autotoc_md43"></a>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md50"></a>
 错误和资源限制</h1>
 <p><code>Mesh</code> 构造对重复/零节点或单元标签、非法连接偏移、越界索引、非有限数值、参数维度及 周期/分区关系等抛出 <code>std::invalid_argument</code>；查询不存在的标签或单元抛出 <code>std::out_of_range</code>。 验证不证明单元几何质量、物理单位一致性或高阶几何非退化。</p>
 <p>IO格式错误、不支持版本/布局、资源限额、打开和流错误抛出 <code>std::runtime_error</code>； 标准分配异常照常传播。<code>MshLimits</code> 默认每数组最多一亿记录、总输入2GiB，可由调用者调整。 编解码在宿主内存进行，输入和输出各可能有完整缓冲副本，不承诺流式常量空间。 保存会在打开目标文件之前完成可表示性检查和编码；磁盘写入失败仍可能留下不完整文件， 不提供文件系统事务替换保证。</p>
-<h1><a class="anchor" id="autotoc_md44"></a>
+<h1><a class="anchor" id="autotoc_md51"></a>
 示例与验证</h1>
 <div class="fragment"><div class="line">./build/example/mesh-roundtrip input.msh output.msh binary 4.1</div>
 <div class="line">./build/example/mesh-roundtrip legacy.msh legacy-copy.msh ascii 2.2</div>

@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['命令行与结果文件_0',['命令行与结果文件',['../md_docs_2results.html',1,'']]],
-  ['命令行示例_1',['命令行示例',['../md_docs_2matrix-market.html#autotoc_md39',1,'']]]
+  ['发布和故障_0',['发布和故障',['../md_docs_2results.html#autotoc_md64',1,'']]]
 ];

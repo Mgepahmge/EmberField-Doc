@@ -80,7 +80,7 @@ $(function() {
   <div class="headertitle"><div class="title">线性代数</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="autotoc_md36"></a> 包含 <code>&lt;<a class="el" href="LinearAlgebra_8cuh.html" title="引入数据结构、线性代数封装函数及其运算符的统一入口。">Numerics/LinearAlgebra/LinearAlgebra.cuh</a>&gt;</code>，命名函数位于 <code><a class="el" href="namespaceemberfield_1_1linalg.html" title="封装由 cuBLAS 与 cuSPARSE 执行的基础线性代数运算。">emberfield::linalg</a></code>， 运算符通过数据结构所在命名空间查找。支持 float、double 与 32/64 位有符号 CSR 索引。</p>
+<div class="textblock"><p><a class="anchor" id="autotoc_md43"></a> 包含 <code>&lt;<a class="el" href="LinearAlgebra_8cuh.html" title="引入数据结构、线性代数封装函数及其运算符的统一入口。">Numerics/LinearAlgebra/LinearAlgebra.cuh</a>&gt;</code>，命名函数位于 <code><a class="el" href="namespaceemberfield_1_1linalg.html" title="封装由 cuBLAS 与 cuSPARSE 执行的基础线性代数运算。">emberfield::linalg</a></code>， 运算符通过数据结构所在命名空间查找。支持 float、double 与 32/64 位有符号 CSR 索引。</p>
 <p>向量支持加减、缩放、点积、AXPY、一范数和二范数；稠密矩阵支持加减、缩放、 转置、矩阵向量积、矩阵乘积和 Frobenius 范数；CSR 还支持稀疏加减、 转置、稀疏乘积及稀疏与稠密矩阵相乘。稠密存储为行主序。 稠密运算使用 cuBLAS，稀疏运算使用 cuSPARSE。</p>
 <p><code>+</code>、<code>-</code>、标量 <code>*</code>、<code>/</code> 及对应复合赋值与命名接口一致。 向量之间的 <code>*</code> 表示点积，矩阵之间的 <code>*</code> 表示代数乘积。 结果继承左操作数内存策略；AXPY 的结果继承被累加向量的策略。 输入保持不变，尺寸、设备不兼容以及除零抛出异常。</p>
 <p>当前接口为同步接口，会暂存设备数据；CSR 输入在主机端排序并合并重复列。 SpMV、SpMM 支持 64 位索引；稀疏结构加减、转置、乘积受底层 32 位接口限制， 超出范围抛出异常。当前不支持复数及混合精度。</p>

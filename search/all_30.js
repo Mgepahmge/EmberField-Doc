@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['构建与运行_0',['构建与运行',['../index.html#autotoc_md4',1,'']]]
+  ['数值失败与资源_0',['数值失败与资源',['../md_docs_2thermal-preparation.html#autotoc_md78',1,'']]]
 ];

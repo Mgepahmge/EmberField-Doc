@@ -91,7 +91,8 @@ $(function() {
 
 <p>提供严格JSON算例读取，不向公开接口泄露第三方类型。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Validation_8cuh_source.html">Simulation/Case/Validation.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Simulation_2Case_2ResourceLimits_8cuh_source.html">Simulation/Case/ResourceLimits.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="Validation_8cuh_source.html">Simulation/Case/Validation.cuh</a>&gt;</code><br />
 <code>#include &lt;iosfwd&gt;</code><br />
 <code>#include &lt;map&gt;</code><br />
 </div>
@@ -112,17 +113,17 @@ Namespaces</h2></td></tr>
 <tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1io" id="r_namespaceemberfield_1_1io"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html">emberfield::io</a></td></tr>
-<tr class="memdesc:namespaceemberfield_1_1io"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供文件格式解析，与 CUDA 存储及求解组件解耦。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1io"><td class="mdescLeft">&#160;</td><td class="mdescRight">资源文件适配层，不向计算模块暴露JSON类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a55eb1f5979c0429a4bec45c40e83e6cf" id="r_a55eb1f5979c0429a4bec45c40e83e6cf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1io_1_1CaseReadResult.html">CaseReadResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#a55eb1f5979c0429a4bec45c40e83e6cf">emberfield::io::readCase</a> (std::istream &amp;input, const std::filesystem::path &amp;baseDirectory, std::string source={}, <a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">problem::CaseLimits</a> limits={})</td></tr>
-<tr class="memdesc:a55eb1f5979c0429a4bec45c40e83e6cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">从流读取严格UTF-8 JSON，使用随项目分发的picojson。  <br /></td></tr>
-<tr class="separator:a55eb1f5979c0429a4bec45c40e83e6cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a951566e71cecbd75847870f0e7f33fa6" id="r_a951566e71cecbd75847870f0e7f33fa6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1io_1_1CaseReadResult.html">CaseReadResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#a951566e71cecbd75847870f0e7f33fa6">emberfield::io::loadCase</a> (const std::filesystem::path &amp;path, <a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">problem::CaseLimits</a> limits={})</td></tr>
-<tr class="memdesc:a951566e71cecbd75847870f0e7f33fa6"><td class="mdescLeft">&#160;</td><td class="mdescRight">以配置文件所在目录为基准加载，不依赖运行目录解析内部路径。  <br /></td></tr>
-<tr class="separator:a951566e71cecbd75847870f0e7f33fa6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c45e56e44c65a7ca99d664038e5e8df" id="r_a1c45e56e44c65a7ca99d664038e5e8df"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1io_1_1CaseReadResult.html">CaseReadResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#a1c45e56e44c65a7ca99d664038e5e8df">emberfield::io::readCase</a> (std::istream &amp;input, const std::filesystem::path &amp;baseDirectory, std::string source={}, <a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">problem::CaseLimits</a> limits={}, const <a class="el" href="structemberfield_1_1problem_1_1OutputLimitOverrides.html">problem::OutputLimitOverrides</a> &amp;outputLimits={})</td></tr>
+<tr class="memdesc:a1c45e56e44c65a7ca99d664038e5e8df"><td class="mdescLeft">&#160;</td><td class="mdescRight">从流读取严格UTF-8 JSON，使用随项目分发的picojson。  <br /></td></tr>
+<tr class="separator:a1c45e56e44c65a7ca99d664038e5e8df"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4e49c785a81abbdc5d08094210261421" id="r_a4e49c785a81abbdc5d08094210261421"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1io_1_1CaseReadResult.html">CaseReadResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#a4e49c785a81abbdc5d08094210261421">emberfield::io::loadCase</a> (const std::filesystem::path &amp;path, <a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">problem::CaseLimits</a> limits={}, const <a class="el" href="structemberfield_1_1problem_1_1OutputLimitOverrides.html">problem::OutputLimitOverrides</a> &amp;outputLimits={})</td></tr>
+<tr class="memdesc:a4e49c785a81abbdc5d08094210261421"><td class="mdescLeft">&#160;</td><td class="mdescRight">以配置文件所在目录为基准加载，不依赖运行目录解析内部路径。  <br /></td></tr>
+<tr class="separator:a4e49c785a81abbdc5d08094210261421"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>提供严格JSON算例读取，不向公开接口泄露第三方类型。 </p>

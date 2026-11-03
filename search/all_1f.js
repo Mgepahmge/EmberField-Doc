@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['几何、局部热运算与条件准备_0',['几何、局部热运算与条件准备',['../md_docs_2thermal-preparation.html',1,'']]]
+  ['内存策略与所有权_0',['内存策略与所有权',['../md_docs_2data-structures.html#autotoc_md31',1,'']]]
 ];

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['安装_0',['安装',['../index.html#autotoc_md5',1,'']]]
+  ['向量与稠密矩阵_0',['向量与稠密矩阵',['../md_docs_2data-structures.html#autotoc_md33',1,'']]]
 ];

@@ -90,7 +90,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>提供文件格式解析，与 CUDA 存储及求解组件解耦。  
+<p>资源文件适配层，不向计算模块暴露JSON类型。  
 <a href="namespaceemberfield_1_1io.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
@@ -148,18 +148,24 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a55eb1f5979c0429a4bec45c40e83e6cf" id="r_a55eb1f5979c0429a4bec45c40e83e6cf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1io_1_1CaseReadResult.html">CaseReadResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#a55eb1f5979c0429a4bec45c40e83e6cf">readCase</a> (std::istream &amp;input, const std::filesystem::path &amp;baseDirectory, std::string source={}, <a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">problem::CaseLimits</a> limits={})</td></tr>
-<tr class="memdesc:a55eb1f5979c0429a4bec45c40e83e6cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">从流读取严格UTF-8 JSON，使用随项目分发的picojson。  <br /></td></tr>
-<tr class="separator:a55eb1f5979c0429a4bec45c40e83e6cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a951566e71cecbd75847870f0e7f33fa6" id="r_a951566e71cecbd75847870f0e7f33fa6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1io_1_1CaseReadResult.html">CaseReadResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#a951566e71cecbd75847870f0e7f33fa6">loadCase</a> (const std::filesystem::path &amp;path, <a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">problem::CaseLimits</a> limits={})</td></tr>
-<tr class="memdesc:a951566e71cecbd75847870f0e7f33fa6"><td class="mdescLeft">&#160;</td><td class="mdescRight">以配置文件所在目录为基准加载，不依赖运行目录解析内部路径。  <br /></td></tr>
-<tr class="separator:a951566e71cecbd75847870f0e7f33fa6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c45e56e44c65a7ca99d664038e5e8df" id="r_a1c45e56e44c65a7ca99d664038e5e8df"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1io_1_1CaseReadResult.html">CaseReadResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#a1c45e56e44c65a7ca99d664038e5e8df">readCase</a> (std::istream &amp;input, const std::filesystem::path &amp;baseDirectory, std::string source={}, <a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">problem::CaseLimits</a> limits={}, const <a class="el" href="structemberfield_1_1problem_1_1OutputLimitOverrides.html">problem::OutputLimitOverrides</a> &amp;outputLimits={})</td></tr>
+<tr class="memdesc:a1c45e56e44c65a7ca99d664038e5e8df"><td class="mdescLeft">&#160;</td><td class="mdescRight">从流读取严格UTF-8 JSON，使用随项目分发的picojson。  <br /></td></tr>
+<tr class="separator:a1c45e56e44c65a7ca99d664038e5e8df"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4e49c785a81abbdc5d08094210261421" id="r_a4e49c785a81abbdc5d08094210261421"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1io_1_1CaseReadResult.html">CaseReadResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#a4e49c785a81abbdc5d08094210261421">loadCase</a> (const std::filesystem::path &amp;path, <a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">problem::CaseLimits</a> limits={}, const <a class="el" href="structemberfield_1_1problem_1_1OutputLimitOverrides.html">problem::OutputLimitOverrides</a> &amp;outputLimits={})</td></tr>
+<tr class="memdesc:a4e49c785a81abbdc5d08094210261421"><td class="mdescLeft">&#160;</td><td class="mdescRight">以配置文件所在目录为基准加载，不依赖运行目录解析内部路径。  <br /></td></tr>
+<tr class="separator:a4e49c785a81abbdc5d08094210261421"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9110880d2359af2614b3e7279739ac98" id="r_a9110880d2359af2614b3e7279739ac98"><td class="memItemLeft" align="right" valign="top">std::filesystem::path&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#a9110880d2359af2614b3e7279739ac98">executableDirectory</a> ()</td></tr>
 <tr class="memdesc:a9110880d2359af2614b3e7279739ac98"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询当前实际可执行文件目录，无参数。  <br /></td></tr>
 <tr class="separator:a9110880d2359af2614b3e7279739ac98"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1700061a32302d91685da51724a3d467" id="r_a1700061a32302d91685da51724a3d467"><td class="memItemLeft" align="right" valign="top">std::filesystem::path&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#a1700061a32302d91685da51724a3d467">outputDirectory</a> (const std::filesystem::path &amp;input, const std::filesystem::path &amp;root, const std::optional&lt; std::string &gt; &amp;name={})</td></tr>
 <tr class="memdesc:a1700061a32302d91685da51724a3d467"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造单一安全输出目录。  <br /></td></tr>
 <tr class="separator:a1700061a32302d91685da51724a3d467"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea33c4d48a16d7bf6153f6184acff4ed" id="r_aea33c4d48a16d7bf6153f6184acff4ed"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1ResourceLimits.html">problem::ResourceLimits</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#aea33c4d48a16d7bf6153f6184acff4ed">readResourceLimits</a> (std::istream &amp;input, std::string source={})</td></tr>
+<tr class="memdesc:aea33c4d48a16d7bf6153f6184acff4ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">从流事务读取与文件接口相同的严格资源协议。  <br /></td></tr>
+<tr class="separator:aea33c4d48a16d7bf6153f6184acff4ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a363bd61ef5c39e8e9ca66d0df2c5a3f6" id="r_a363bd61ef5c39e8e9ca66d0df2c5a3f6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1ResourceLimits.html">problem::ResourceLimits</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#a363bd61ef5c39e8e9ca66d0df2c5a3f6">loadResourceLimits</a> (const std::filesystem::path &amp;path)</td></tr>
+<tr class="memdesc:a363bd61ef5c39e8e9ca66d0df2c5a3f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">事务读取资源文件，省略的预算保留模块默认值。  <br /></td></tr>
+<tr class="separator:a363bd61ef5c39e8e9ca66d0df2c5a3f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a53419ca066efa0fca3b1c84d165b9d15" id="r_a53419ca066efa0fca3b1c84d165b9d15"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#a53419ca066efa0fca3b1c84d165b9d15">serializeCase</a> (const <a class="el" href="structemberfield_1_1problem_1_1CaseDefinition.html">problem::CaseDefinition</a> &amp;definition)</td></tr>
 <tr class="memdesc:a53419ca066efa0fca3b1c84d165b9d15"><td class="mdescLeft">&#160;</td><td class="mdescRight">将完整有效配置序列化为JSON。  <br /></td></tr>
 <tr class="separator:a53419ca066efa0fca3b1c84d165b9d15"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -192,8 +198,9 @@ Functions</h2></td></tr>
 <tr class="separator:a4d046b6900e5fb91ada8babfca4f8cfd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>提供文件格式解析，与 CUDA 存储及求解组件解耦。 </p>
-<p>提供网格格式适配，不把编码或版本状态放入Mesh。 </p>
+<div class="textblock"><p>资源文件适配层，不向计算模块暴露JSON类型。 </p>
+<p>提供网格格式适配，不把编码或版本状态放入Mesh。</p>
+<p>提供文件格式解析，与 CUDA 存储及求解组件解耦。 </p>
 </div><h2 class="groupheader">Enumeration Type Documentation</h2>
 <a id="a842ee5c4459ebdeb6367d50e5fd00ba2" name="a842ee5c4459ebdeb6367d50e5fd00ba2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a842ee5c4459ebdeb6367d50e5fd00ba2">&#9670;&#160;</a></span>MshEncoding</h2>
@@ -303,8 +310,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a951566e71cecbd75847870f0e7f33fa6" name="a951566e71cecbd75847870f0e7f33fa6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a951566e71cecbd75847870f0e7f33fa6">&#9670;&#160;</a></span>loadCase()</h2>
+<a id="a4e49c785a81abbdc5d08094210261421" name="a4e49c785a81abbdc5d08094210261421"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4e49c785a81abbdc5d08094210261421">&#9670;&#160;</a></span>loadCase()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -319,7 +326,13 @@ Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype"><a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">problem::CaseLimits</a>&#160;</td>
-          <td class="paramname"><em>limits</em> = <code>{}</code>&#160;</td>
+          <td class="paramname"><em>limits</em> = <code>{}</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1problem_1_1OutputLimitOverrides.html">problem::OutputLimitOverrides</a> &amp;&#160;</td>
+          <td class="paramname"><em>outputLimits</em> = <code>{}</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -334,12 +347,13 @@ Functions</h2></td></tr>
   <table class="params">
     <tr><td class="paramname">path</td><td>配置路径。</td></tr>
     <tr><td class="paramname">limits</td><td>限额。</td></tr>
+    <tr><td class="paramname">outputLimits</td><td>验证前的输出预算覆盖。</td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>限额为正。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>定义或包含IO_ERROR的诊断；不加载网格、不创建输出目录。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1io.html#a951566e71cecbd75847870f0e7f33fa6">loadCase</a>(<span class="stringliteral">&quot;cases/plate.json&quot;</span>); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_a951566e71cecbd75847870f0e7f33fa6"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a951566e71cecbd75847870f0e7f33fa6">emberfield::io::loadCase</a></div><div class="ttdeci">CaseReadResult loadCase(const std::filesystem::path &amp;path, problem::CaseLimits limits={})</div><div class="ttdoc">以配置文件所在目录为基准加载，不依赖运行目录解析内部路径。</div><div class="ttdef"><b>Definition</b> Case.cu:946</div></div>
+<dl class="section return"><dt>Returns</dt><dd>定义或包含IO_ERROR的诊断；不加载网格、不创建输出目录。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1io.html#a4e49c785a81abbdc5d08094210261421">loadCase</a>(<span class="stringliteral">&quot;cases/plate.json&quot;</span>); </div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a4e49c785a81abbdc5d08094210261421"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a4e49c785a81abbdc5d08094210261421">emberfield::io::loadCase</a></div><div class="ttdeci">CaseReadResult loadCase(const std::filesystem::path &amp;path, problem::CaseLimits limits={}, const problem::OutputLimitOverrides &amp;outputLimits={})</div><div class="ttdoc">以配置文件所在目录为基准加载，不依赖运行目录解析内部路径。</div><div class="ttdef"><b>Definition</b> Case.cu:1040</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -381,6 +395,43 @@ Functions</h2></td></tr>
 <dl class="section pre"><dt>Precondition</dt><dd>可读取。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>独立文档；打开失败抛runtime_error。<div class="fragment"><div class="line"><span class="keyword">auto</span> d=<a class="code hl_function" href="namespaceemberfield_1_1io.html#ac8765008e232ea51aca188a262980522">loadMsh</a>(<span class="stringliteral">&quot;mesh.msh&quot;</span>); </div>
 <div class="ttc" id="anamespaceemberfield_1_1io_html_ac8765008e232ea51aca188a262980522"><div class="ttname"><a href="namespaceemberfield_1_1io.html#ac8765008e232ea51aca188a262980522">emberfield::io::loadMsh</a></div><div class="ttdeci">MshDocument loadMsh(const std::filesystem::path &amp;path, MshLimits limits={})</div><div class="ttdoc">从二进制方式打开的文件加载网格。</div><div class="ttdef"><b>Definition</b> Msh.cu:1397</div></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="a363bd61ef5c39e8e9ca66d0df2c5a3f6" name="a363bd61ef5c39e8e9ca66d0df2c5a3f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a363bd61ef5c39e8e9ca66d0df2c5a3f6">&#9670;&#160;</a></span>loadResourceLimits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structemberfield_1_1problem_1_1ResourceLimits.html">problem::ResourceLimits</a> emberfield::io::loadResourceLimits </td>
+          <td>(</td>
+          <td class="paramtype">const std::filesystem::path &amp;&#160;</td>
+          <td class="paramname"><em>path</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>事务读取资源文件，省略的预算保留模块默认值。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">path</td><td>UTF-8 JSON文件路径；相对路径按调用工作目录解释。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>文件可读；schemaVersion为1，计数字段是可表示的正整数字面量。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>独立组合策略；失败不返回部分结果，不访问CUDA或输出目录。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::runtime_error</td><td>文件错误、语法、重复/未知键、类型或预算错误，包含来源和字段路径。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>文件自身按固定16MiB、1000000值、128层和1MiB字符串解析，不能自行扩大解析预算。 标准分配异常向上传递。整数不经过double转换，最大支持INT64_MAX且须适合目标类型。 <div class="fragment"><div class="line"><span class="keyword">auto</span> limits=<a class="code hl_function" href="namespaceemberfield_1_1io.html#a363bd61ef5c39e8e9ca66d0df2c5a3f6">loadResourceLimits</a>(<span class="stringliteral">&quot;limits.json&quot;</span>); </div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a363bd61ef5c39e8e9ca66d0df2c5a3f6"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a363bd61ef5c39e8e9ca66d0df2c5a3f6">emberfield::io::loadResourceLimits</a></div><div class="ttdeci">problem::ResourceLimits loadResourceLimits(const std::filesystem::path &amp;path)</div><div class="ttdoc">事务读取资源文件，省略的预算保留模块默认值。</div><div class="ttdef"><b>Definition</b> Case.cu:1105</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -463,8 +514,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a55eb1f5979c0429a4bec45c40e83e6cf" name="a55eb1f5979c0429a4bec45c40e83e6cf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a55eb1f5979c0429a4bec45c40e83e6cf">&#9670;&#160;</a></span>readCase()</h2>
+<a id="a1c45e56e44c65a7ca99d664038e5e8df" name="a1c45e56e44c65a7ca99d664038e5e8df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c45e56e44c65a7ca99d664038e5e8df">&#9670;&#160;</a></span>readCase()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -491,7 +542,13 @@ Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype"><a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">problem::CaseLimits</a>&#160;</td>
-          <td class="paramname"><em>limits</em> = <code>{}</code>&#160;</td>
+          <td class="paramname"><em>limits</em> = <code>{}</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1problem_1_1OutputLimitOverrides.html">problem::OutputLimitOverrides</a> &amp;&#160;</td>
+          <td class="paramname"><em>outputLimits</em> = <code>{}</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -508,6 +565,7 @@ Functions</h2></td></tr>
     <tr><td class="paramname">baseDirectory</td><td>相对文件路径的绝对基目录。 </td></tr>
     <tr><td class="paramname">source</td><td>来源名；允许为空。</td></tr>
     <tr><td class="paramname">limits</td><td>加载限额。 </td></tr>
+    <tr><td class="paramname">outputLimits</td><td>调用者逐字段输出预算覆盖，在验证算例之前应用。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -515,8 +573,8 @@ Functions</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>完整定义或诊断；重复键、未知字段、整数精度丢失和非标准JSON均拒绝。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>非法调用前提；标准分配异常向上传递。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1io.html#a55eb1f5979c0429a4bec45c40e83e6cf">readCase</a>(stream,std::filesystem::current_path(),<span class="stringliteral">&quot;case.json&quot;</span>); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_a55eb1f5979c0429a4bec45c40e83e6cf"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a55eb1f5979c0429a4bec45c40e83e6cf">emberfield::io::readCase</a></div><div class="ttdeci">CaseReadResult readCase(std::istream &amp;input, const std::filesystem::path &amp;baseDirectory, std::string source={}, problem::CaseLimits limits={})</div><div class="ttdoc">从流读取严格UTF-8 JSON，使用随项目分发的picojson。</div><div class="ttdef"><b>Definition</b> Case.cu:851</div></div>
+    <tr><td class="paramname">std::invalid_argument</td><td>非法调用前提；标准分配异常向上传递。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1io.html#a1c45e56e44c65a7ca99d664038e5e8df">readCase</a>(stream,std::filesystem::current_path(),<span class="stringliteral">&quot;case.json&quot;</span>); </div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a1c45e56e44c65a7ca99d664038e5e8df"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a1c45e56e44c65a7ca99d664038e5e8df">emberfield::io::readCase</a></div><div class="ttdeci">CaseReadResult readCase(std::istream &amp;input, const std::filesystem::path &amp;baseDirectory, std::string source={}, problem::CaseLimits limits={}, const problem::OutputLimitOverrides &amp;outputLimits={})</div><div class="ttdoc">从流读取严格UTF-8 JSON，使用随项目分发的picojson。</div><div class="ttdef"><b>Definition</b> Case.cu:944</div></div>
 </div><!-- fragment --> </td></tr>
   </table>
   </dd>
@@ -606,6 +664,53 @@ Functions</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>独立拥有的网格文档；非法或不支持输入抛runtime_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> document=<a class="code hl_function" href="namespaceemberfield_1_1io.html#ab814ca6a05d6c9501214dfda1a19d465">readMsh</a>(input); </div>
 <div class="ttc" id="anamespaceemberfield_1_1io_html_ab814ca6a05d6c9501214dfda1a19d465"><div class="ttname"><a href="namespaceemberfield_1_1io.html#ab814ca6a05d6c9501214dfda1a19d465">emberfield::io::readMsh</a></div><div class="ttdeci">MshDocument readMsh(std::istream &amp;input, MshLimits limits={})</div><div class="ttdoc">解析MSH4.1 ASCII/二进制或MSH2.2 ASCII/二进制。</div><div class="ttdef"><b>Definition</b> Msh.cu:603</div></div>
 </div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="aea33c4d48a16d7bf6153f6184acff4ed" name="aea33c4d48a16d7bf6153f6184acff4ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea33c4d48a16d7bf6153f6184acff4ed">&#9670;&#160;</a></span>readResourceLimits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structemberfield_1_1problem_1_1ResourceLimits.html">problem::ResourceLimits</a> emberfield::io::readResourceLimits </td>
+          <td>(</td>
+          <td class="paramtype">std::istream &amp;&#160;</td>
+          <td class="paramname"><em>input</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string&#160;</td>
+          <td class="paramname"><em>source</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>从流事务读取与文件接口相同的严格资源协议。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">input</td><td>借用流。</td></tr>
+    <tr><td class="paramname">source</td><td>诊断来源标识，可为空。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>流可读。</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>完整策略；失败不发布部分结果。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::runtime_error</td><td>语法、协议、流读取或固定解析预算错误；分配异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> limits=<a class="code hl_function" href="namespaceemberfield_1_1io.html#aea33c4d48a16d7bf6153f6184acff4ed">readResourceLimits</a>(stream,<span class="stringliteral">&quot;limits.json&quot;</span>); </div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_aea33c4d48a16d7bf6153f6184acff4ed"><div class="ttname"><a href="namespaceemberfield_1_1io.html#aea33c4d48a16d7bf6153f6184acff4ed">emberfield::io::readResourceLimits</a></div><div class="ttdeci">problem::ResourceLimits readResourceLimits(std::istream &amp;input, std::string source={})</div><div class="ttdoc">从流事务读取与文件接口相同的严格资源协议。</div><div class="ttdef"><b>Definition</b> Case.cu:1063</div></div>
+</div><!-- fragment --> </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

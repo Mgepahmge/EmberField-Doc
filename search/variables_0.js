@@ -13,5 +13,6 @@ var searchData=
   ['aggregatesizes_5f_10',['aggregateSizes_',['../structemberfield_1_1AmgLevelStatistics.html#a3768cebf5cb984ab3acf161b0d65302b',1,'emberfield::AmgLevelStatistics']]],
   ['ambienttemperature_5f_11',['ambientTemperature_',['../structemberfield_1_1problem_1_1ConvectionBoundary.html#a86e0058c3d917cfc46e22a6d97bb5f42',1,'emberfield::problem::ConvectionBoundary']]],
   ['analysis_5f_12',['analysis_',['../structemberfield_1_1problem_1_1CaseDefinition.html#a32742b90d59f41827e32462743831426',1,'emberfield::problem::CaseDefinition']]],
-  ['array_5f_13',['array_',['../Vtu_8cu.html#a523a7b5e0bd5a15cb6576a442bb782f9',1,'Vtu.cu']]]
+  ['array_5f_13',['array_',['../Vtu_8cu.html#a523a7b5e0bd5a15cb6576a442bb782f9',1,'Vtu.cu']]],
+  ['assembly_5f_14',['assembly_',['../structemberfield_1_1problem_1_1ResourceLimits.html#ad6916e4dedf62c66fa0b7587123eeead',1,'emberfield::problem::ResourceLimits']]]
 ];

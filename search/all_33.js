@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['热量诊断_0',['热量诊断',['../md_docs_2results.html#autotoc_md49',1,'']]]
+  ['有限元空间与自由度_0',['有限元空间与自由度',['../md_docs_2finite-element-space.html',1,'']]]
 ];

@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['条件和初态_0',['条件和初态',['../md_docs_2thermal-preparation.html#autotoc_md62',1,'']]]
+  ['支持的物理子集_0',['支持的物理子集',['../md_docs_2case-conversion.html#autotoc_md20',1,'']]],
+  ['支持范围_1',['支持范围',['../md_docs_2finite-element-space.html#autotoc_md37',1,'']]]
 ];

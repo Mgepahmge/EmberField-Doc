@@ -90,7 +90,8 @@ $(function() {
 
 <p>从完整算例到结果目录的正式运行入口。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;csignal&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Simulation_2Case_2ResourceLimits_8cuh_source.html">Simulation/Case/ResourceLimits.cuh</a>&gt;</code><br />
+<code>#include &lt;csignal&gt;</code><br />
 <code>#include &lt;filesystem&gt;</code><br />
 </div>
 <p><a href="Run_8cuh_source.html">Go to the source code of this file.</a></p>
@@ -106,9 +107,9 @@ Namespaces</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a15d7298e3d5342377b5bf8a50b6d5273" id="r_a15d7298e3d5342377b5bf8a50b6d5273"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a15d7298e3d5342377b5bf8a50b6d5273">emberfield::problem::runCase</a> (const std::filesystem::path &amp;input, const std::filesystem::path &amp;output, const volatile std::sig_atomic_t *interrupted=nullptr)</td></tr>
-<tr class="memdesc:a15d7298e3d5342377b5bf8a50b6d5273"><td class="mdescLeft">&#160;</td><td class="mdescRight">加载、准备、GPU组装并求解，按配置发布结果。  <br /></td></tr>
-<tr class="separator:a15d7298e3d5342377b5bf8a50b6d5273"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a349725de5d741c086cd1d53ca598c56f" id="r_a349725de5d741c086cd1d53ca598c56f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a349725de5d741c086cd1d53ca598c56f">emberfield::problem::runCase</a> (const std::filesystem::path &amp;input, const std::filesystem::path &amp;output, const volatile std::sig_atomic_t *interrupted=nullptr, const <a class="el" href="structemberfield_1_1problem_1_1ResourceLimits.html">ResourceLimits</a> &amp;limits={})</td></tr>
+<tr class="memdesc:a349725de5d741c086cd1d53ca598c56f"><td class="mdescLeft">&#160;</td><td class="mdescRight">加载、准备、GPU组装并求解，按配置发布结果。  <br /></td></tr>
+<tr class="separator:a349725de5d741c086cd1d53ca598c56f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>从完整算例到结果目录的正式运行入口。 </p>

@@ -80,8 +80,8 @@ $(function() {
   <div class="headertitle"><div class="title">基础数据结构</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="autotoc_md23"></a> 公共头文件位于 <code>include/DataStructure/</code>，命名空间为 <code>emberfield</code>。链接 <code>EmberField::emberfield</code> 即可使用。</p>
-<h1><a class="anchor" id="autotoc_md24"></a>
+<div class="textblock"><p><a class="anchor" id="autotoc_md30"></a> 公共头文件位于 <code>include/DataStructure/</code>，命名空间为 <code>emberfield</code>。链接 <code>EmberField::emberfield</code> 即可使用。</p>
+<h1><a class="anchor" id="autotoc_md31"></a>
 内存策略与所有权</h1>
 <p><code>CudaBuffer&lt;T&gt;</code> 支持以下策略，并以 <code>MemoryStrategy</code>（<code>std::variant</code>）保存在对象中。 分配和释放通过受约束的策略访问器静态分派，不使用虚函数。</p>
 <table class="markdownTable">
@@ -122,11 +122,11 @@ $(function() {
 <div class="ttc" id="astructemberfield_1_1GlobalMemory_html"><div class="ttname"><a href="structemberfield_1_1GlobalMemory.html">emberfield::GlobalMemory</a></div><div class="ttdoc">使用 cudaMalloc 分配设备全局内存的策略。</div><div class="ttdef"><b>Definition</b> Memory.cuh:22</div></div>
 <div class="ttc" id="astructemberfield_1_1MappedMemory_html"><div class="ttname"><a href="structemberfield_1_1MappedMemory.html">emberfield::MappedMemory</a></div><div class="ttdoc">使用 cudaHostAllocMapped 分配设备可映射主机内存的策略。</div><div class="ttdef"><b>Definition</b> Memory.cuh:30</div></div>
 <div class="ttc" id="astructemberfield_1_1PinnedMemory_html"><div class="ttname"><a href="structemberfield_1_1PinnedMemory.html">emberfield::PinnedMemory</a></div><div class="ttdoc">使用 cudaMallocHost 分配页锁定主机内存的策略。</div><div class="ttdef"><b>Definition</b> Memory.cuh:26</div></div>
-</div><!-- fragment --><h1><a class="anchor" id="autotoc_md25"></a>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md32"></a>
 设备与同步边界</h1>
 <p>非空存储记录创建时的 CUDA 设备，可通过 <code>deviceId()</code> 查询。 复制、传输、类型转换和释放时自动切换至所属设备，并在退出时恢复调用方设备。 深拷贝始终在来源设备分配；<code>copyDataFrom</code> 明确拒绝不同设备的非空分配，尚不提供 peer copy。 发射内核之前由调用方选择存储所属设备。</p>
 <p>当前接口不提供 stream 或异步传输。调用方须在主机读写、数据复制、转换、覆盖及销毁前， 同步所有可能访问这些存储的外部内核或异步传输。尤其不能在 GPU 写 mapped/managed 内存时 直接在 CPU 上读写。<code>data()</code> 只提供原始分配地址，不保证它适用于两端； 使用 <code>hostData()</code> / <code>deviceData()</code> 表达访问意图。转换、赋值、移动或对象销毁后需重新获取指针。</p>
-<h1><a class="anchor" id="autotoc_md26"></a>
+<h1><a class="anchor" id="autotoc_md33"></a>
 向量与稠密矩阵</h1>
 <p><code>Vector&lt;T&gt;</code> 通过组合独占一个 <code>CudaBuffer&lt;T&gt;</code>，二者没有继承关系，也没有隐式转换。 向量长度直接取自存储，不维护重复的尺寸状态。复制与移动采用来源策略， 仅数据复制保留目标策略及地址，转换策略具有强异常保证。 常用存储操作由向量显式转发；跨存储抽象使用 <code>vector.values()</code>，该接口只读， 避免外部替换向量内部的 Buffer。需要 Buffer 接口时使用显式访问。 数值运算属于 <code>LinearAlgebra</code> 层，不放入存储类。</p>
 <p><code>DenseMatrix&lt;T&gt;</code> 使用行主序，元素 <code>(row, column)</code> 的偏移为 <code>row * columnCount() + column</code>。 构造时检查维度乘积与字节数是否溢出；<code>at(row, column)</code> 检查边界及主机可访问性。 <code>values()</code> 返回只读存储接口，保护元素数与维度一致；可通过传输接口和 <code>deviceData()</code> 修改数据。 <code>copyDataFrom</code> 还要求形状完全一致。复制赋值覆盖形状、数据及策略，移动后来源为 0 行 0 列。</p>
@@ -138,7 +138,7 @@ $(function() {
 <div class="ttc" id="aDenseMatrix_8cuh_html"><div class="ttname"><a href="DenseMatrix_8cuh.html">DenseMatrix.cuh</a></div><div class="ttdoc">定义行主序、连续存储的 CUDA 稠密矩阵。</div></div>
 <div class="ttc" id="aclassemberfield_1_1DenseMatrix_html"><div class="ttname"><a href="classemberfield_1_1DenseMatrix.html">emberfield::DenseMatrix</a></div><div class="ttdoc">按行主序存储稠密矩阵，并保持维度与缓冲区大小一致。</div><div class="ttdef"><b>Definition</b> DenseMatrix.cuh:20</div></div>
 <div class="ttc" id="aclassemberfield_1_1DenseMatrix_html_af845c17a6a914747103620d12343aa4f"><div class="ttname"><a href="classemberfield_1_1DenseMatrix.html#af845c17a6a914747103620d12343aa4f">emberfield::DenseMatrix::at</a></div><div class="ttdeci">T &amp; at(std::size_t row, std::size_t column)</div><div class="ttdoc">获取主机上的指定元素。</div><div class="ttdef"><b>Definition</b> DenseMatrix.cuh:124</div></div>
-</div><!-- fragment --><h1><a class="anchor" id="autotoc_md27"></a>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md34"></a>
 CSR 稀疏矩阵</h1>
 <p><code>CsrMatrix&lt;T, Index&gt;</code> 保存行数、列数和三个独立且策略一致的缓冲区： <code>rowOffsets()</code>、<code>columnIndices()</code> 和 <code>values()</code>。<code>Index</code> 默认为 <code>std::int32_t</code>， 受 <code>CsrIndex</code> 约束，支持 32 位或 64 位有符号整数。</p>
 <p>从主机数组构造时，在任何 CUDA 分配前检查：</p>
@@ -158,7 +158,7 @@ CSR 稀疏矩阵</h1>
 <div class="line"><a class="code hl_class" href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix&lt;double&gt;</a> matrix(2, 2, offsets, columns, values);</div>
 <div class="ttc" id="aCsrMatrix_8cuh_html"><div class="ttname"><a href="CsrMatrix_8cuh.html">CsrMatrix.cuh</a></div><div class="ttdoc">定义按行压缩的 CUDA 稀疏矩阵及其结构校验。</div></div>
 <div class="ttc" id="aclassemberfield_1_1CsrMatrix_html"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix</a></div><div class="ttdoc">使用独立缓冲区保存行偏移、列索引与非零元素的 CSR 矩阵。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:37</div></div>
-</div><!-- fragment --><h1><a class="anchor" id="autotoc_md28"></a>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md35"></a>
 运行示例</h1>
 <p><code>storage</code> 在 global、mapped 和 managed 内存上实际发射 CUDA 内核， 核对计算结果，并演示稠密矩阵和 CSR 存储。运行需要设备支持这三类内存：</p>
 <div class="fragment"><div class="line">cmake --build build --parallel</div>

@@ -203,6 +203,9 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1NodeMonitor.html">NodeMonitor</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">原始节点标签定位。  <a href="structemberfield_1_1problem_1_1NodeMonitor.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1OutputLimitOverrides.html">OutputLimitOverrides</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">调用者对算例输出预算的逐字段覆盖；空值保留算例值。  <a href="structemberfield_1_1problem_1_1OutputLimitOverrides.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1OutputLimits.html">OutputLimits</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">输出资源上限；仅约束输出模块增量资源。  <a href="structemberfield_1_1problem_1_1OutputLimits.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -238,6 +241,9 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1RegionSelector.html">RegionSelector</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">引用物理组或递归集合，差集operands依次为base与remove。  <a href="structemberfield_1_1problem_1_1RegionSelector.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ResourceLimits.html">ResourceLimits</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">组合各模块原生预算，供正式运行入口统一传递。  <a href="structemberfield_1_1problem_1_1ResourceLimits.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1SolvabilityReport.html">SolvabilityReport</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">分量诊断集合。  <a href="structemberfield_1_1problem_1_1SolvabilityReport.html#details">More...</a><br /></td></tr>
@@ -420,9 +426,9 @@ Functions</h2></td></tr>
 <tr class="memitem:ac9b847bad12f26f7e4f30b18de435936" id="r_ac9b847bad12f26f7e4f30b18de435936"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1RegionResult.html">RegionResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#ac9b847bad12f26f7e4f30b18de435936">resolveRegion</a> (const <a class="el" href="structemberfield_1_1problem_1_1RegionSelector.html">RegionSelector</a> &amp;selector, const <a class="el" href="structemberfield_1_1problem_1_1PhysicalMembership.html">PhysicalMembership</a> &amp;index, <a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">CaseLimits</a> limits={})</td></tr>
 <tr class="memdesc:ac9b847bad12f26f7e4f30b18de435936"><td class="mdescLeft">&#160;</td><td class="mdescRight">解析物理组与并交差集合，可独立于算例绑定使用。  <br /></td></tr>
 <tr class="separator:ac9b847bad12f26f7e4f30b18de435936"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a15d7298e3d5342377b5bf8a50b6d5273" id="r_a15d7298e3d5342377b5bf8a50b6d5273"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a15d7298e3d5342377b5bf8a50b6d5273">runCase</a> (const std::filesystem::path &amp;input, const std::filesystem::path &amp;output, const volatile std::sig_atomic_t *interrupted=nullptr)</td></tr>
-<tr class="memdesc:a15d7298e3d5342377b5bf8a50b6d5273"><td class="mdescLeft">&#160;</td><td class="mdescRight">加载、准备、GPU组装并求解，按配置发布结果。  <br /></td></tr>
-<tr class="separator:a15d7298e3d5342377b5bf8a50b6d5273"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a349725de5d741c086cd1d53ca598c56f" id="r_a349725de5d741c086cd1d53ca598c56f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a349725de5d741c086cd1d53ca598c56f">runCase</a> (const std::filesystem::path &amp;input, const std::filesystem::path &amp;output, const volatile std::sig_atomic_t *interrupted=nullptr, const <a class="el" href="structemberfield_1_1problem_1_1ResourceLimits.html">ResourceLimits</a> &amp;limits={})</td></tr>
+<tr class="memdesc:a349725de5d741c086cd1d53ca598c56f"><td class="mdescLeft">&#160;</td><td class="mdescRight">加载、准备、GPU组装并求解，按配置发布结果。  <br /></td></tr>
+<tr class="separator:a349725de5d741c086cd1d53ca598c56f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6bfc93ed85cd4eb1eec7365b015568de" id="r_a6bfc93ed85cd4eb1eec7365b015568de"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1SolvabilityReport.html">SolvabilityReport</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a6bfc93ed85cd4eb1eec7365b015568de">checkThermalSolvability</a> (const <a class="el" href="classemberfield_1_1problem_1_1AssembledThermalModel.html">AssembledThermalModel</a> &amp;model, double relativeTolerance=128 *std::numeric_limits&lt; double &gt;::epsilon(), double absoluteTolerance=0)</td></tr>
 <tr class="memdesc:a6bfc93ed85cd4eb1eec7365b015568de"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查各分量热锚定及纯Neumann平衡。  <br /></td></tr>
 <tr class="separator:a6bfc93ed85cd4eb1eec7365b015568de"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -449,6 +455,7 @@ Functions</h2></td></tr>
 <div class="textblock"><p>物理算例的组装适配，不承担通用稀疏运算。 </p>
 <p>提供不读取网格、不创建GPU资源的定义校验。</p>
 <p>组合热模型与独立线性系统操作。</p>
+<p>完整算例运行的组合策略，不改变各计算组件的独立接口。</p>
 <p>提供物理算例定义、校验与网格绑定，不承担文件编码和组装。</p>
 <p>提供类型化物理模型；数值统一使用SI与绝对温度K。 </p>
 </div><h2 class="groupheader">Typedef Documentation</h2>
@@ -1863,8 +1870,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a15d7298e3d5342377b5bf8a50b6d5273" name="a15d7298e3d5342377b5bf8a50b6d5273"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a15d7298e3d5342377b5bf8a50b6d5273">&#9670;&#160;</a></span>runCase()</h2>
+<a id="a349725de5d741c086cd1d53ca598c56f" name="a349725de5d741c086cd1d53ca598c56f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a349725de5d741c086cd1d53ca598c56f">&#9670;&#160;</a></span>runCase()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1885,7 +1892,13 @@ Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const volatile std::sig_atomic_t *&#160;</td>
-          <td class="paramname"><em>interrupted</em> = <code>nullptr</code>&#160;</td>
+          <td class="paramname"><em>interrupted</em> = <code>nullptr</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1problem_1_1ResourceLimits.html">ResourceLimits</a> &amp;&#160;</td>
+          <td class="paramname"><em>limits</em> = <code>{}</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -1901,13 +1914,14 @@ Functions</h2></td></tr>
     <tr><td class="paramname">input</td><td>配置路径。</td></tr>
     <tr><td class="paramname">output</td><td>最终输出目录，覆盖output.directory。 </td></tr>
     <tr><td class="paramname">interrupted</td><td>可选信号标志，只读借用，非零时在安全步边界中断。 </td></tr>
+    <tr><td class="paramname">limits</td><td>组合的读取、空间、准备、组装和输出预算；默认保留模块原生值。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>当前CUDA设备可用，来源文件可读。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>0成功，2输入失败，3数值失败，130中断，1资源或输出错误。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>会话建立前错误写stderr，其后失败保留已提交结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> code=<a class="code hl_function" href="namespaceemberfield_1_1problem.html#a15d7298e3d5342377b5bf8a50b6d5273">runCase</a>(<span class="stringliteral">&quot;case.json&quot;</span>,<span class="stringliteral">&quot;results/case&quot;</span>); </div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_html_a15d7298e3d5342377b5bf8a50b6d5273"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a15d7298e3d5342377b5bf8a50b6d5273">emberfield::problem::runCase</a></div><div class="ttdeci">int runCase(const std::filesystem::path &amp;input, const std::filesystem::path &amp;output, const volatile std::sig_atomic_t *interrupted=nullptr)</div><div class="ttdoc">加载、准备、GPU组装并求解，按配置发布结果。</div><div class="ttdef"><b>Definition</b> Run.cu:60</div></div>
+<dl class="section note"><dt>Note</dt><dd>会话建立前错误写stderr，其后失败保留已提交结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> code=<a class="code hl_function" href="namespaceemberfield_1_1problem.html#a349725de5d741c086cd1d53ca598c56f">runCase</a>(<span class="stringliteral">&quot;case.json&quot;</span>,<span class="stringliteral">&quot;results/case&quot;</span>); </div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a349725de5d741c086cd1d53ca598c56f"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a349725de5d741c086cd1d53ca598c56f">emberfield::problem::runCase</a></div><div class="ttdeci">int runCase(const std::filesystem::path &amp;input, const std::filesystem::path &amp;output, const volatile std::sig_atomic_t *interrupted=nullptr, const ResourceLimits &amp;limits={})</div><div class="ttdoc">加载、准备、GPU组装并求解，按配置发布结果。</div><div class="ttdef"><b>Definition</b> Run.cu:60</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

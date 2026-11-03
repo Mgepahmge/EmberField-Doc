@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['求解器_0',['求解器',['../md_docs_2solver.html#autotoc_md55',1,'BiCGStab 求解器'],['../md_docs_2solver.html#autotoc_md56',1,'CG 求解器']]],
-  ['求解组件_1',['求解组件',['../md_docs_2solver.html',1,'']]]
+  ['时间与执行_0',['时间与执行',['../md_docs_2assembly-system.html#autotoc_md15',1,'']]]
 ];

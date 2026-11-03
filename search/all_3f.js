@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['许可证_0',['许可证',['../index.html#autotoc_md9',1,'']]]
+  ['稀疏矩阵_0',['CSR 稀疏矩阵',['../md_docs_2data-structures.html#autotoc_md34',1,'']]]
 ];

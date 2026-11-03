@@ -80,8 +80,8 @@ $(function() {
   <div class="headertitle"><div class="title">Matrix Market 用户手册</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="autotoc_md37"></a> </p>
-<h1><a class="anchor" id="autotoc_md38"></a>
+<div class="textblock"><p><a class="anchor" id="autotoc_md44"></a> </p>
+<h1><a class="anchor" id="autotoc_md45"></a>
 输入格式</h1>
 <p><code>&lt;<a class="el" href="MatrixMarket_8cuh.html" title="提供独立的 Matrix Market 实数坐标矩阵读取接口。">IO/Matrix/MatrixMarket.cuh</a>&gt;</code> 提供 <code><a class="el" href="namespaceemberfield_1_1io.html#ab279832778d2c7e038717d2d13d018ac" title="解析 Matrix Market coordinate real/integer general/symmetric。">emberfield::io::readMatrixMarket</a></code>，从输入流读取 Matrix Market 坐标格式，返回主机端 <code>HostCsr</code>，供数据结构和求解组件使用。</p>
 <p>支持实数或整数条目，以及 general 和 symmetric 矩阵。读取时检查文件头、 维度、条目数量、索引范围和数值有限性；对称存储按其格式展开。 重复坐标可保留在主机 CSR 中，设备计算接口负责所需的规范化。</p>
@@ -101,7 +101,7 @@ $(function() {
 <div class="ttc" id="aclassemberfield_1_1CsrMatrix_html"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix</a></div><div class="ttdoc">使用独立缓冲区保存行偏移、列索引与非零元素的 CSR 矩阵。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:37</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1io_html_ab279832778d2c7e038717d2d13d018ac"><div class="ttname"><a href="namespaceemberfield_1_1io.html#ab279832778d2c7e038717d2d13d018ac">emberfield::io::readMatrixMarket</a></div><div class="ttdeci">HostCsr readMatrixMarket(std::istream &amp;input)</div><div class="ttdoc">解析 Matrix Market coordinate real/integer general/symmetric。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cu:35</div></div>
 </div><!-- fragment --><p>线性求解要求非空方阵。AMG 还要求各层对角非零且倒数有限，原生聚合结构受 32 位索引容量限制；具体配置和异常语义见 <a class="el" href="md_docs_2solver.html">求解组件设计</a>。</p>
-<h1><a class="anchor" id="autotoc_md39"></a>
+<h1><a class="anchor" id="autotoc_md46"></a>
 命令行示例</h1>
 <p>启用 <code>EMBERFIELD_BUILD_EXAMPLES</code> 时构建 <code>solve-matrix</code>。在项目根目录执行：</p>
 <div class="fragment"><div class="line">./build/example/solve-matrix data/matrix.mtx amg v</div>
@@ -114,7 +114,7 @@ $(function() {
 <div class="line">b = A*xExact</div>
 <div class="line">xInitial = 0</div>
 </div><!-- fragment --><p>计算采用 double 精度，相对容差为 <code>1e-8</code>，绝对容差为零，最大迭代数为 1000， 每 50 次迭代刷新真实残差。右端由主机端扩展精度累加得到，求解后独立重算残差和解误差。 读取实际右端项并求解业务问题时，应通过 <code>BiCgStab::setup/apply</code> 接口传入数据。</p>
-<h1><a class="anchor" id="autotoc_md40"></a>
+<h1><a class="anchor" id="autotoc_md47"></a>
 输出与退出码</h1>
 <p>程序输出矩阵规模、设备信息、读取及求解耗时、终止状态、迭代数、相对残差与解误差。 AMG 模式还输出循环类型、停止粗化的原因、粗层求解方式，以及每层规模和聚合统计。</p>
 <p>算子复杂度是所有层非零数之和除以最细层非零数；网格复杂度是所有层行数之和 除以最细层行数。耗时不包含独立主机误差校验，单次程序运行不构成稳定性能基准。</p>

@@ -80,16 +80,18 @@ $(function() {
   <div class="headertitle"><div class="title">命令行与结果文件</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="autotoc_md45"></a> </p>
-<h1><a class="anchor" id="autotoc_md46"></a>
+<div class="textblock"><p><a class="anchor" id="autotoc_md59"></a> </p>
+<h1><a class="anchor" id="autotoc_md60"></a>
 运行算例</h1>
 <div class="fragment"><div class="line">emberfield case.json</div>
 <div class="line">emberfield case.json --output-root /path/to/results --output plate</div>
+<div class="line">emberfield case.json --resource-limits limits.json</div>
 <div class="line">emberfield --help</div>
 <div class="line">emberfield --version</div>
 </div><!-- fragment --><p>必需位置参数是算例JSON路径。<code>--output-root</code>默认是操作系统查询的实际可执行文件目录， 相对路径按启动工作目录解释；<code>--output</code>是一个目录名，默认取配置文件名去掉最后的扩展名。 例如 <code>plate.v2.json</code> 默认在可执行文件目录下生成 <code>plate.v2/</code>。这两个参数组合为最终目录， 覆盖算例中的<code>output.directory</code>；求解方法、时间参数、输出内容和覆盖策略仍由配置决定。 <code>--output</code>禁止路径分隔符、<code>..</code>、控制字符及系统保留名字。</p>
-<p>退出码：0成功；2配置、绑定或离散准备失败；3求解不收敛或接受残差失败； 1资源、后处理或文件错误；130在步边界响应用户中断。参数语法错误使用CLI11退出码。 帮助及版本查询不初始化CUDA。SIGINT/SIGTERM只设置标志，不在信号处理器中访问CUDA或文件。</p>
-<h1><a class="anchor" id="autotoc_md47"></a>
+<p><code>--resource-limits</code>指定统一的资源限制JSON文件。项目根目录提供完整的<code>limits.json</code>示例； 程序不自动加载它。文件可分别设置读取、空间、准备、组装、GPU积分及输出预算， 省略的字段保留原值。输出预算优先于算例对应字段，其他输出设置仍由算例控制。 字段、默认值、合并顺序与限制范围见<a class="el" href="md_docs_2resource-limits.html">运行资源限制</a>。</p>
+<p>退出码：0成功；2配置、绑定或离散准备失败；3求解不收敛或接受残差失败； 1资源、后处理或文件错误；130在步边界响应用户中断。参数语法错误使用CLI11退出码； 资源配置语法或协议错误返回1，且不创建结果目录。 帮助及版本查询不初始化CUDA。SIGINT/SIGTERM只设置标志，不在信号处理器中访问CUDA或文件。</p>
+<h1><a class="anchor" id="autotoc_md61"></a>
 输出设置</h1>
 <p><code>output</code>兼容既有配置；所有对象继续拒绝未知键、重复键和错误类型。</p>
 <table class="markdownTable">
@@ -143,7 +145,7 @@ $(function() {
 <div class="line">   &quot;statistics&quot;:[&quot;temperatureMin&quot;,&quot;temperatureMax&quot;,&quot;temperatureMean&quot;,&quot;storedEnergy&quot;]}</div>
 <div class="line">]</div>
 </div><!-- fragment --><p>节点必须位于活动域。点坐标以米为单位，只在活动域闭包及给定定位容差内插值； 超出容差拒绝，不做任意最近点替代。多个单元命中时选择最小活动单元行。 区域选择器与算例协议一致，取非空活动交集；温度均值按体积积分，storedEnergy仅瞬态合法。</p>
-<h1><a class="anchor" id="autotoc_md48"></a>
+<h1><a class="anchor" id="autotoc_md62"></a>
 文件集合</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -165,10 +167,10 @@ $(function() {
 </table>
 <p>稳态只有step=0且无伪物理时间、无PVD。瞬态初态step=0，推进从1开始，实际末步可缩短。 VTU频率不影响每步CSV和监测。失败候选不作为普通温度场发布。</p>
 <p>VTU使用<code>UnstructuredGrid</code>、小端、UInt64块头；默认raw追加块是二进制载荷， 不能把整个文件交给普通XML文本解析器。可直接在ParaView中打开VTU或PVD。 温度在PointData，梯度和热流在CellData。来源节点tag、单元tag、DOF、活动行、材料、实体分类 及完整物理组CSR分别保存，不能把tag当连续索引。摘要中所有标签、计数、步号使用十进制字符串， 避免JSON消费者通过double损失精度；不可用数值是null，CSV中为空。</p>
-<h1><a class="anchor" id="autotoc_md49"></a>
+<h1><a class="anchor" id="autotoc_md63"></a>
 热量诊断</h1>
 <p>基于未消元方程<code>M dT/dt + S T = f</code>计算；反力是唯一规定温度DOF集合上的负残差和。 不同命名温度边界共享DOF时没有唯一功率分配，因此只输出整体反力，避免重复计数。 平衡误差为“储能变化率 + 规定外向通量 + 对流外向功率 + 温度反力外向功率 - 体热源功率”。 初态只报告储能，不虚构动态平衡；关闭诊断时热量字段为空。超容差写warning， 不把已经满足线性收敛和接受检查的解改判成失败。</p>
-<h1><a class="anchor" id="autotoc_md50"></a>
+<h1><a class="anchor" id="autotoc_md64"></a>
 发布和故障</h1>
 <p>操作前先获取结果目录旁的独占锁目录（后缀为 .emberfield-lock），已有锁拒绝并发运行。 显式覆盖将整个旧目录重命名为同级备份目录（后缀包含 backup 和运行ID），不递归删除任意非空目录。 输出路径禁止符号链接/重解析点，也不能包含输入配置或网格。 进程异常退出可能留下锁；确认没有运行中的写入者后才能人工处理，不自动抢占。</p>
 <p>VTU先写临时文件并关闭后重命名，随后更新PVD、追加完整CSV记录并flush，最后替换摘要。 <code>lastAcceptedStep</code>与<code>lastPersistedStep</code>分别表示数值接受和结果提交，可能不同。 CSV只将摘要中<code>committedBytes</code>和<code>committedRows</code>指定的前缀视为有效。 异常时尽力回退表格及PVD；孤立文件不属于摘要清单。目录内容不是跨文件原子事务， 也不保证断电级持久性；强杀或断电后仍可能保留running摘要。不得据此自动续写。</p>
