@@ -1,7 +1,9 @@
 var searchData=
 [
-  ['key_0',['key',['../classemberfield_1_1fem_1_1ReferenceElement.html#aff7870d0c7fee3700f24cb3d5caef417',1,'emberfield::fem::ReferenceElement']]],
-  ['key_5f_1',['key_',['../structemberfield_1_1mesh_1_1Entity.html#aee74c1f9950f5abbe8520cc4fa5bd0ad',1,'emberfield::mesh::Entity::key_'],['../structemberfield_1_1mesh_1_1PhysicalGroup.html#ae85ece39765a07e9d5d57cfab1cbf6a2',1,'emberfield::mesh::PhysicalGroup::key_']]],
-  ['kind_2',['kind',['../classemberfield_1_1field_1_1FieldSnapshot.html#a16cad7f7b1653021773baa7ddbcda31b',1,'emberfield::field::FieldSnapshot::kind()'],['../classemberfield_1_1thermal_1_1GpuElementBatch.html#a72fda57bb3b348bce461183694bdb9cb',1,'emberfield::thermal::GpuElementBatch::kind()']]],
-  ['kind_5f_3',['kind_',['../structemberfield_1_1fem_1_1DofInfo.html#a59b5943e3fbf63752999eb218d80f6d2',1,'emberfield::fem::DofInfo::kind_'],['../structemberfield_1_1io_1_1StepRecord.html#a28fdc884d5f2ea1385f5e4623be2de05',1,'emberfield::io::StepRecord::kind_'],['../structemberfield_1_1problem_1_1PendingCheck.html#af3f71a8fa0c1ace0d13248c3b3c27454',1,'emberfield::problem::PendingCheck::kind_'],['../structemberfield_1_1problem_1_1RegionSelector.html#a337fa722e2355db271ccfc22aabd2981',1,'emberfield::problem::RegionSelector::kind_'],['../structemberfield_1_1problem_1_1BoundaryPower.html#ab59495ef2664fad186647591a750eb37',1,'emberfield::problem::BoundaryPower::kind_'],['../structemberfield_1_1problem_1_1MonitorValue.html#ad1eb50787b0b7b0af8ea9dd73139cd49',1,'emberfield::problem::MonitorValue::kind_'],['../Vtu_8cu.html#a94bee89aa803ce5dd9d9e4d0d8ef3985',1,'kind_:&#160;Vtu.cu']]]
+  ['jacobi_0',['jacobi',['../classemberfield_1_1Jacobi.html',1,'emberfield::Jacobi&lt; T, I &gt;'],['../classemberfield_1_1Jacobi.html#aa69a3fe16de98971ca60c56e06dd9268',1,'emberfield::Jacobi::Jacobi()'],['../classemberfield_1_1linalg_1_1IterationContext.html#a04fb8215ea2e88b4bca6fcdd85dbc89d',1,'emberfield::linalg::IterationContext::jacobi()']]],
+  ['jacobi_20平滑器_1',['Jacobi 平滑器',['../md_docs_2solver.html#autotoc_md77',1,'']]],
+  ['jacobi_2ecuh_2',['Jacobi.cuh',['../Jacobi_8cuh.html',1,'']]],
+  ['jacobian_3',['jacobian',['../classemberfield_1_1fem_1_1AffineCellGeometry.html#ac4b104743e304cfb0e4e847309fc5af0',1,'emberfield::fem::AffineCellGeometry']]],
+  ['jacobiweight_5f_4',['jacobiWeight_',['../structemberfield_1_1AmgOptions.html#ac52905df6518477174704b94225946a8',1,'emberfield::AmgOptions']]],
+  ['json协议_5',['JSON协议',['../md_docs_2case.html#autotoc_md36',1,'']]]
 ];

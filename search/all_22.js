@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['区域选择与边界_0',['区域选择与边界',['../md_docs_2case.html#autotoc_md28',1,'']]]
+  ['几何、局部热运算与条件准备_0',['几何、局部热运算与条件准备',['../md_docs_2thermal-preparation.html',1,'']]]
 ];

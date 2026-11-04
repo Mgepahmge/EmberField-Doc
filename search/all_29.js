@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['基础数据结构_0',['基础数据结构',['../md_docs_2data-structures.html',1,'']]]
+  ['向量与稠密矩阵_0',['向量与稠密矩阵',['../md_docs_2data-structures.html#autotoc_md43',1,'']]]
 ];

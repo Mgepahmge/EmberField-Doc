@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['数值失败与资源_0',['数值失败与资源',['../md_docs_2thermal-preparation.html#autotoc_md78',1,'']]]
+  ['平滑器_0',['Jacobi 平滑器',['../md_docs_2solver.html#autotoc_md77',1,'']]]
 ];

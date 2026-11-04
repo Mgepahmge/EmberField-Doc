@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['热量诊断_0',['热量诊断',['../md_docs_2results.html#autotoc_md63',1,'']]]
+  ['条件和初态_0',['条件和初态',['../md_docs_2thermal-preparation.html#autotoc_md86',1,'']]]
 ];

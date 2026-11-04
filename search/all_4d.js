@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['错误与能力边界_0',['错误与能力边界',['../md_docs_2case.html#autotoc_md29',1,'']]],
-  ['错误与资源_1',['错误与资源',['../md_docs_2finite-element-space.html#autotoc_md41',1,'']]],
-  ['错误和资源限制_2',['错误和资源限制',['../mesh_io.html#autotoc_md50',1,'']]]
+  ['设备、失败与扩展_0',['设备、失败与扩展',['../md_docs_2assembly-system.html#autotoc_md26',1,'']]],
+  ['设备与同步边界_1',['设备与同步边界',['../md_docs_2data-structures.html#autotoc_md42',1,'']]]
 ];

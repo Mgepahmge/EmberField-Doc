@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['独立使用_0',['独立使用',['../md_docs_2finite-element-space.html#autotoc_md38',1,'']]]
+  ['架构与扩展边界_0',['架构与扩展边界',['../md_docs_2solver.html#autotoc_md76',1,'']]]
 ];

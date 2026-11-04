@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['条件和初态_0',['条件和初态',['../md_docs_2thermal-preparation.html#autotoc_md76',1,'']]]
+  ['数值失败与资源_0',['数值失败与资源',['../md_docs_2thermal-preparation.html#autotoc_md88',1,'']]]
 ];

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['几何、局部热运算与条件准备_0',['几何、局部热运算与条件准备',['../md_docs_2thermal-preparation.html',1,'']]]
+  ['公共_20api_0',['CUDA/C++20 公共 API',['../md_docs_2user-guide.html#autotoc_md100',1,'']]]
 ];

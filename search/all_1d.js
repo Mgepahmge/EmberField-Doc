@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['使用方法_0',['使用方法',['../md_docs_2case-conversion.html#autotoc_md19',1,'']]]
+  ['作为_20pcg_20预条件子的前提_0',['AMG 作为 PCG 预条件子的前提',['../md_docs_2solver.html#autotoc_md81',1,'']]]
 ];

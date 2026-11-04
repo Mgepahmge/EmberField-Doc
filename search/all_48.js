@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['贡献_0',['贡献',['../index.html#autotoc_md7',1,'']]]
+  ['线性代数_0',['线性代数',['../md_docs_2linear-algebra.html',1,'']]]
 ];

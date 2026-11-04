@@ -80,7 +80,8 @@ $(function() {
   <div class="headertitle"><div class="title">EmberField </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="md_README"></a> EmberField 是本科毕业设计“基于有限元的热力学仿真求解器设计与实现”的代码项目，采用 CUDA 和 C++20 开发。</p>
+<div class="textblock"><p><a class="anchor" id="md_README"></a> 中文 | <a class="el" href="md_README_8en.html">English</a></p>
+<p>EmberField 是本科毕业设计“基于有限元的热力学仿真求解器设计与实现”的代码项目，采用 CUDA 和 C++20 开发。</p>
 <h1><a class="anchor" id="autotoc_md1"></a>
 项目目标</h1>
 <ul>
@@ -143,7 +144,7 @@ $(function() {
 </div><!-- fragment --><p>测试与示例默认启用，可分别通过 <code>-DBUILD_TESTING=OFF</code> 和 <code>-DEMBERFIELD_BUILD_EXAMPLES=OFF</code> 关闭。首次自动获取 GoogleTest 需要 Git 和 GitHub 网络访问；离线构建时指定已有源码：</p>
 <div class="fragment"><div class="line">cmake -S . -B build \</div>
 <div class="line">  -DFETCHCONTENT_SOURCE_DIR_GOOGLETEST=/path/to/googletest</div>
-</div><!-- fragment --><p><code>emberfield &lt;算例.json&gt; [--output-root 路径] [--output 目录名]</code> 加载算例、求解并生成结果文件夹。<code>output-root</code> 默认是可执行文件所在目录，<code>output</code> 默认是算例配置文件名去掉扩展名；两者组合为最终输出目录，覆盖配置中的 <code>output.directory</code>。完整配置及输出字段见用户文档。</p>
+</div><!-- fragment --><p><code>emberfield &lt;算例.json&gt; [--output-root 路径] [--output 目录名]</code> 加载算例、求解并生成结果文件夹。<code>output-root</code> 默认是可执行文件所在目录，<code>output</code> 默认是算例配置文件名去掉扩展名；两者组合为最终输出目录，覆盖配置中的 <code>output.directory</code>。完整配置、资源策略及公共 API 见<a class="el" href="md_docs_2user-guide.html">用户手册</a>。</p>
 <h1><a class="anchor" id="autotoc_md5"></a>
 安装</h1>
 <div class="fragment"><div class="line">cmake --install build --prefix &quot;$PWD/install&quot;</div>

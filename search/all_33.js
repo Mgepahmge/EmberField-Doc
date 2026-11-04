@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['有限元空间与自由度_0',['有限元空间与自由度',['../md_docs_2finite-element-space.html',1,'']]]
+  ['支持的物理子集_0',['支持的物理子集',['../md_docs_2case-conversion.html#autotoc_md30',1,'']]],
+  ['支持范围_1',['支持范围',['../md_docs_2finite-element-space.html#autotoc_md47',1,'']]]
 ];

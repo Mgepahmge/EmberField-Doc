@@ -80,9 +80,9 @@ $(function() {
   <div class="headertitle"><div class="title">运行资源限制</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="autotoc_md55"></a> </p><div class="fragment"><div class="line">emberfield case.json --resource-limits limits.json</div>
+<div class="textblock"><p><a class="anchor" id="autotoc_md65"></a> </p><div class="fragment"><div class="line">emberfield case.json --resource-limits limits.json</div>
 </div><!-- fragment --><p>根目录的 <code>limits.json</code> 是随项目版本管理的完整示例，填写模块默认值。程序不会自动搜索或加载它。 安装时该示例同时放在安装前缀的 <code>share/EmberField/limits.json</code> 中（随平台的数据目录约定调整）。 相对路径按启动工作目录解析；资源文件只管理执行预算，物理模型和求解设置仍来自算例文件。 不指定参数时保留原行为。文件只支持 <code>schemaVersion: 1</code>，版本字段必填，其他分组和字段均可省略。</p>
-<h1><a class="anchor" id="autotoc_md56"></a>
+<h1><a class="anchor" id="autotoc_md66"></a>
 合并与验证</h1>
 <ul>
 <li><code>case</code>、<code>mesh</code>、<code>space</code>、<code>preparation</code>、<code>assembly</code>、<code>integration</code> 中省略的字段保留模块默认值。</li>
@@ -98,7 +98,7 @@ $(function() {
 <div class="line">  &quot;case&quot;: {&quot;maxValues&quot;: 5000000},</div>
 <div class="line">  &quot;output&quot;: {&quot;maxHostBytes&quot;: 4294967296, &quot;maxDeviceBytes&quot;: 2147483648}</div>
 <div class="line">}</div>
-</div><!-- fragment --><h1><a class="anchor" id="autotoc_md57"></a>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md67"></a>
 字段</h1>
 <p>下表是模块原生默认值；<code>output</code> 未覆盖时优先保留算例中的值。字节字段以字节为单位，其余为计数或深度。</p>
 <table class="markdownTable">
@@ -165,7 +165,7 @@ $(function() {
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">output   </td><td class="markdownTableBodyNone">maxOutputBytes   </td><td class="markdownTableBodyNone">107374182400   </td><td class="markdownTableBodyNone">输出文件总字节   </td></tr>
 </table>
-<h1><a class="anchor" id="autotoc_md58"></a>
+<h1><a class="anchor" id="autotoc_md68"></a>
 资源语义</h1>
 <p>这些是各组件的独立拒绝阈值。后处理内存检查包含保守估计，不等同于实际分配量； 它们不能保证整个程序的主机内存、显存或磁盘使用量。求解器和第三方库仍可能申请额外工作空间。 设置较大预算不会预分配对应内存，也不能避免分配失败。调用者负责根据机器和任务安排预算。</p>
 <p>GPU积分的实际批大小同时受内部批大小和积分预算限制；提高预算不会自动放大批大小。 <code>batchElements</code>、<code>batchCells</code>、物理/数值容差、迭代次数和时间步不属于本资源文件协议。 索引可表示性、溢出及输入合法性检查始终保留。 </p>
