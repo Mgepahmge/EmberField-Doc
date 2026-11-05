@@ -14,7 +14,7 @@ var searchData=
   ['globaldofs_11',['globalDofs',['../classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a960e7412f49d12b0559ae3ff41135726',1,'emberfield::problem::NaturalBoundaryTerm']]],
   ['globalmemory_12',['GlobalMemory',['../structemberfield_1_1GlobalMemory.html',1,'emberfield']]],
   ['goals_13',['Goals',['../md_README_8en.html#autotoc_md11',1,'']]],
-  ['gpu批处理_14',['GPU批处理',['../md_docs_2thermal-preparation.html#autotoc_md89',1,'']]],
+  ['gpu批处理_14',['GPU批处理',['../md_docs_2thermal-preparation.html#autotoc_md95',1,'']]],
   ['gpubatchaccess_15',['GpuBatchAccess',['../classemberfield_1_1thermal_1_1detail_1_1GpuBatchAccess.html',1,'emberfield::thermal::detail']]],
   ['gpubatchidentity_16',['GpuBatchIdentity',['../structemberfield_1_1thermal_1_1detail_1_1GpuBatchIdentity.html',1,'emberfield::thermal::detail']]],
   ['gpubatchkind_17',['GpuBatchKind',['../namespaceemberfield_1_1thermal.html#a86d45c59c3657c3d2a99466d573634dd',1,'emberfield::thermal']]],
@@ -33,8 +33,9 @@ var searchData=
   ['gradient_5f_30',['gradient_',['../structemberfield_1_1thermal_1_1P1CellValue.html#aa67b35768a45971ea09da64b91ac5443',1,'emberfield::thermal::P1CellValue']]],
   ['gradients_31',['gradients',['../classemberfield_1_1fem_1_1CellIntegrationData.html#a7708ebe562fc412e7bd1e88419bfefe0',1,'emberfield::fem::CellIntegrationData']]],
   ['gradients_5f_32',['gradients_',['../structemberfield_1_1thermal_1_1P1CellSample.html#a34e48b12a18c1613329f95df329e35d4',1,'emberfield::thermal::P1CellSample::gradients_'],['../structemberfield_1_1fem_1_1BasisTable.html#af91563bc045417a6c2e70dce7497cdb0',1,'emberfield::fem::BasisTable::gradients_']]],
-  ['grid_33',['grid',['../classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#a10bb2ec4f84975f111c0e5cadf9555e5',1,'emberfield::problem::ThermalPostprocessPlan::grid()'],['../classemberfield_1_1field_1_1FieldSnapshot.html#a10388c4b8e4e642c5e3f82347daf0c51',1,'emberfield::field::FieldSnapshot::grid()'],['../namespaceemberfield_1_1device.html#a6caa12e7fc03499826932052ac452a9e',1,'emberfield::device::grid()']]],
-  ['grid_2ecuh_34',['Grid.cuh',['../Grid_8cuh.html',1,'']]],
-  ['grid_5f_35',['grid_',['../structemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl.html#a567d02d56326b1f1bb70df34ab61c87a',1,'emberfield::problem::ThermalPostprocessPlan::Impl']]],
-  ['groupkey_36',['GroupKey',['../namespaceemberfield_1_1problem.html#a784397f383618a9f5eb63a318b931d34',1,'emberfield::problem']]]
+  ['green_33',['Green',['../namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bead382816a3cbeed082c9e216e7392eed1',1,'emberfield']]],
+  ['grid_34',['grid',['../classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#a10bb2ec4f84975f111c0e5cadf9555e5',1,'emberfield::problem::ThermalPostprocessPlan::grid()'],['../classemberfield_1_1field_1_1FieldSnapshot.html#a10388c4b8e4e642c5e3f82347daf0c51',1,'emberfield::field::FieldSnapshot::grid()'],['../namespaceemberfield_1_1device.html#a6caa12e7fc03499826932052ac452a9e',1,'emberfield::device::grid()']]],
+  ['grid_2ecuh_35',['Grid.cuh',['../Grid_8cuh.html',1,'']]],
+  ['grid_5f_36',['grid_',['../structemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl.html#a567d02d56326b1f1bb70df34ab61c87a',1,'emberfield::problem::ThermalPostprocessPlan::Impl']]],
+  ['groupkey_37',['GroupKey',['../namespaceemberfield_1_1problem.html#a784397f383618a9f5eb63a318b931d34',1,'emberfield::problem']]]
 ];

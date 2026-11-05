@@ -176,7 +176,7 @@ class emberfield::CsrMatrix&lt; T, Index &gt;</div><p>使用独立缓冲区保�
 <div class="line"><span class="keyword">const</span> <span class="keywordtype">int</span> columns[]{0, 1};</div>
 <div class="line"><span class="keyword">const</span> <span class="keywordtype">double</span> entries[]{2.0, 3.0};</div>
 <div class="line"><a class="code hl_class" href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix&lt;double&gt;</a> matrix(2, 2, offsets, columns, entries);</div>
-<div class="ttc" id="aclassemberfield_1_1CsrMatrix_html"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix</a></div><div class="ttdoc">使用独立缓冲区保存行偏移、列索引与非零元素的 CSR 矩阵。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:37</div></div>
+<div class="ttc" id="aclassemberfield_1_1CsrMatrix_html"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix</a></div><div class="ttdoc">使用独立缓冲区保存行偏移、列索引与非零元素的 CSR 矩阵。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:38</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Typedef Documentation</h2>
 <a id="a818152a4a5674aab3a80ce00876be9da" name="a818152a4a5674aab3a80ce00876be9da"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a818152a4a5674aab3a80ce00876be9da">&#9670;&#160;</a></span>ValueType</h2>
@@ -658,7 +658,7 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 <dl class="section pre"><dt>Precondition</dt><dd>缓冲区属于同一设备且为 global；结构合法，尺寸不超出 Index。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>拥有这些缓冲区的矩阵；校验失败不移动输入。</dd></dl>
 <p>在所属 GPU 校验偏移和列索引，允许重复、无序与显式零。 不检查数值有限性，这与主机构造接口一致。调用完成后恢复调用方设备。 </p><div class="fragment"><div class="line"><span class="keyword">auto</span> a = <a class="code hl_function" href="classemberfield_1_1CsrMatrix.html#abeb762f60941a4b8e560e75c9499a643">CsrMatrix&lt;double&gt;::fromBuffers</a>(n,n,std::move(rp),std::move(ci),std::move(v)); </div>
-<div class="ttc" id="aclassemberfield_1_1CsrMatrix_html_abeb762f60941a4b8e560e75c9499a643"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html#abeb762f60941a4b8e560e75c9499a643">emberfield::CsrMatrix::fromBuffers</a></div><div class="ttdeci">static CsrMatrix fromBuffers(std::size_t rows, std::size_t columns, CudaBuffer&lt; Index &gt; &amp;&amp;offsets, CudaBuffer&lt; Index &gt; &amp;&amp;indices, CudaBuffer&lt; T &gt; &amp;&amp;values)</div><div class="ttdoc">验证并接管 GPU 算法生成的三个 global 缓冲区，避免下载整个结构。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:52</div></div>
+<div class="ttc" id="aclassemberfield_1_1CsrMatrix_html_abeb762f60941a4b8e560e75c9499a643"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html#abeb762f60941a4b8e560e75c9499a643">emberfield::CsrMatrix::fromBuffers</a></div><div class="ttdeci">static CsrMatrix fromBuffers(std::size_t rows, std::size_t columns, CudaBuffer&lt; Index &gt; &amp;&amp;offsets, CudaBuffer&lt; Index &gt; &amp;&amp;indices, CudaBuffer&lt; T &gt; &amp;&amp;values)</div><div class="ttdoc">验证并接管 GPU 算法生成的三个 global 缓冲区，避免下载整个结构。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:53</div></div>
 </div><!-- fragment --> 
 </div>
 </div>

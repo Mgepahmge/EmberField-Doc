@@ -123,7 +123,7 @@ class emberfield::Jacobi&lt; T, I &gt;</div><p>复用逆对角线和向量缓存
 <p>setup 保存矩阵快照；失败后保留原状态。输入输出允许别名，支持所有内存策略。 </p><dl class="section user"><dt>算法与职责</dt><dd>每次扫描计算 product=A*x，然后执行 x+=weight*D^-1*(rhs-product)。 矩阵向量积和逐项更新由独立线性代数接口实现，平滑器仅组合扫描流程。 默认两次扫描、权重 2/3；它降低误差中的高频分量，不提供收敛判据。 对一般矩阵，合法的权重区间不等于收敛保证。 </dd></dl>
 <dl class="section user"><dt>状态与所有权</dt><dd>State 独占矩阵上下文、逆对角线和四个长度相关缓存。 setup 先建立完整的新状态再替换旧状态，来源矩阵可随后修改或销毁。 apply 先暂存 rhs 和初值，再迭代并将结果复制回 x，因此允许 rhs 与 x 相同。 </dd></dl>
 <dl class="section user"><dt>同步与失败</dt><dd>apply 同步返回，保留 x 的地址和策略；工作区使用矩阵设备上的 global 存储。 缺失或无效对角线在 setup 抛异常。执行期间 CUDA 错误向上传播；实例不可并发使用。 <div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1Jacobi.html">Jacobi&lt;double&gt;</a> smoother(2, 2.0/3); smoother.setup(a); smoother.apply(b, x); </div>
-<div class="ttc" id="aclassemberfield_1_1Jacobi_html"><div class="ttname"><a href="classemberfield_1_1Jacobi.html">emberfield::Jacobi</a></div><div class="ttdoc">复用逆对角线和向量缓存执行加权 Jacobi；实例不可并发调用。</div><div class="ttdef"><b>Definition</b> Jacobi.cuh:28</div></div>
+<div class="ttc" id="aclassemberfield_1_1Jacobi_html"><div class="ttname"><a href="classemberfield_1_1Jacobi.html">emberfield::Jacobi</a></div><div class="ttdoc">复用逆对角线和向量缓存执行加权 Jacobi；实例不可并发调用。</div><div class="ttdef"><b>Definition</b> Jacobi.cuh:29</div></div>
 </div><!-- fragment --> </dd></dl>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="aa69a3fe16de98971ca60c56e06dd9268" name="aa69a3fe16de98971ca60c56e06dd9268"></a>

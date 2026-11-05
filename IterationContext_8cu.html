@@ -90,7 +90,8 @@ $(function() {
 
 <p>实现缓存句柄、SpMV 描述符及 Jacobi CUDA 更新内核。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="IterationContext_8cuh_source.html">Numerics/LinearAlgebra/IterationContext.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="NVTXProfiler_8cuh_source.html">NVTXProfiler.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="IterationContext_8cuh_source.html">Numerics/LinearAlgebra/IterationContext.cuh</a>&gt;</code><br />
 <code>#include &lt;cmath&gt;</code><br />
 <code>#include &lt;cublas_v2.h&gt;</code><br />
 <code>#include &lt;cusparse.h&gt;</code><br />
@@ -104,7 +105,7 @@ Classes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
-<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">跨模块的性能分析范围工具。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1linalg" id="r_namespaceemberfield_1_1linalg"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html">emberfield::linalg</a></td></tr>
 <tr class="memdesc:namespaceemberfield_1_1linalg"><td class="mdescLeft">&#160;</td><td class="mdescRight">封装由 cuBLAS 与 cuSPARSE 执行的基础线性代数运算。 <br /></td></tr>

@@ -11,5 +11,6 @@ var searchData=
   ['norm2_8',['norm2',['../namespaceemberfield_1_1linalg.html#a0ca8e06f7aaee0d639ad6c9b83b2a52c',1,'emberfield::linalg']]],
   ['normal_9',['normal',['../classemberfield_1_1fem_1_1FacetGeometry.html#a83ce8833b82927c1b08929e8955b67fb',1,'emberfield::fem::FacetGeometry']]],
   ['normalizeddeterminant_10',['normalizedDeterminant',['../classemberfield_1_1fem_1_1AffineCellGeometry.html#ab3233fbcb8eef0baac6133a165b8f445',1,'emberfield::fem::AffineCellGeometry']]],
-  ['normals_11',['normals',['../classemberfield_1_1fem_1_1FacetIntegrationData.html#add32a19a6aef73e63e2171f6787e02f2',1,'emberfield::fem::FacetIntegrationData']]]
+  ['normals_11',['normals',['../classemberfield_1_1fem_1_1FacetIntegrationData.html#add32a19a6aef73e63e2171f6787e02f2',1,'emberfield::fem::FacetIntegrationData']]],
+  ['nvtxprofiler_12',['nvtxprofiler',['../classemberfield_1_1NvtxProfiler.html#acab3491ae1e5ea78424ba1a4653536e4',1,'emberfield::NvtxProfiler::NvtxProfiler(const char *name, ColorMode colorMode=ColorMode::None, std::uint32_t fixedColor=0xFFFFFFFF, bool countCalls=false)'],['../classemberfield_1_1NvtxProfiler.html#a8ac866e8902da63bce1cab1d3be68c54',1,'emberfield::NvtxProfiler::NvtxProfiler(const NvtxProfiler &amp;)=delete'],['../classemberfield_1_1NvtxProfiler.html#a4c771d7b06d9495665304195872d3dcf',1,'emberfield::NvtxProfiler::NvtxProfiler(NvtxProfiler &amp;&amp;)=delete']]]
 ];

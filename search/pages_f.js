@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['运行资源限制_0',['运行资源限制',['../md_docs_2resource-limits.html',1,'']]]
+  ['线性代数_0',['线性代数',['../md_docs_2linear-algebra.html',1,'']]]
 ];

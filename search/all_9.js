@@ -49,13 +49,14 @@ var searchData=
   ['intersection_46',['Intersection',['../namespaceemberfield_1_1problem.html#a357e666717dfdefa1de54bb3b4847a27aa06d31c2ee920b4d53e8c9c06d90ba24',1,'emberfield::problem']]],
   ['inversediagonal_47',['inverseDiagonal',['../namespaceemberfield_1_1linalg.html#a8362142dd88b0083bc755acadf32d3a7',1,'emberfield::linalg']]],
   ['inversejacobian_48',['inverseJacobian',['../classemberfield_1_1fem_1_1AffineCellGeometry.html#adc8be3388e7db110a32682cbb008ae89',1,'emberfield::fem::AffineCellGeometry']]],
-  ['iscoarsest_49',['isCoarsest',['../structemberfield_1_1Amg_1_1CycleAdapter.html#aa25440a19e884f808cbfdee5f55c8e17',1,'emberfield::Amg::CycleAdapter']]],
-  ['issue_50',['issue',['../namespaceemberfield_1_1problem_1_1detail.html#aac1c6a0d584fa4208034567977d656a3',1,'emberfield::problem::detail']]],
-  ['issues_5f_51',['issues_',['../structemberfield_1_1fem_1_1SpaceBuildResult.html#aa0b6358b50a015460652d7e152ef3cce',1,'emberfield::fem::SpaceBuildResult']]],
-  ['iterationcontext_52',['iterationcontext',['../classemberfield_1_1linalg_1_1IterationContext.html#a50c5deda3149e2ede425fc8d57783ba0',1,'emberfield::linalg::IterationContext::IterationContext(const IterationContext &amp;)=delete'],['../classemberfield_1_1linalg_1_1IterationContext.html#a531fa697fddf3420e5bfc91aec019e27',1,'emberfield::linalg::IterationContext::IterationContext(const CsrMatrix&lt; T, I &gt; &amp;matrix)'],['../classemberfield_1_1linalg_1_1IterationContext.html',1,'emberfield::linalg::IterationContext&lt; T, I &gt;']]],
-  ['iterationcontext_2ecu_53',['IterationContext.cu',['../IterationContext_8cu.html',1,'']]],
-  ['iterationcontext_2ecuh_54',['IterationContext.cuh',['../IterationContext_8cuh.html',1,'']]],
-  ['iterationcontext_3c_20t_2c_20i_20_3e_55',['IterationContext&lt; T, I &gt;',['../classemberfield_1_1linalg_1_1IterationContext.html',1,'emberfield::linalg']]],
-  ['iterations_5f_56',['iterations_',['../structemberfield_1_1SolveResult.html#a807b22139fe7704ae4c19b8e923f60a7',1,'emberfield::SolveResult']]],
-  ['iterationvalidation_2ecuh_57',['IterationValidation.cuh',['../IterationValidation_8cuh.html',1,'']]]
+  ['isactive_49',['isActive',['../classemberfield_1_1NvtxProfiler.html#af400525020d1bdd56eef8c9f747fa561',1,'emberfield::NvtxProfiler']]],
+  ['iscoarsest_50',['isCoarsest',['../structemberfield_1_1Amg_1_1CycleAdapter.html#aa25440a19e884f808cbfdee5f55c8e17',1,'emberfield::Amg::CycleAdapter']]],
+  ['issue_51',['issue',['../namespaceemberfield_1_1problem_1_1detail.html#aac1c6a0d584fa4208034567977d656a3',1,'emberfield::problem::detail']]],
+  ['issues_5f_52',['issues_',['../structemberfield_1_1fem_1_1SpaceBuildResult.html#aa0b6358b50a015460652d7e152ef3cce',1,'emberfield::fem::SpaceBuildResult']]],
+  ['iterationcontext_53',['iterationcontext',['../classemberfield_1_1linalg_1_1IterationContext.html#a50c5deda3149e2ede425fc8d57783ba0',1,'emberfield::linalg::IterationContext::IterationContext(const IterationContext &amp;)=delete'],['../classemberfield_1_1linalg_1_1IterationContext.html#a531fa697fddf3420e5bfc91aec019e27',1,'emberfield::linalg::IterationContext::IterationContext(const CsrMatrix&lt; T, I &gt; &amp;matrix)'],['../classemberfield_1_1linalg_1_1IterationContext.html',1,'emberfield::linalg::IterationContext&lt; T, I &gt;']]],
+  ['iterationcontext_2ecu_54',['IterationContext.cu',['../IterationContext_8cu.html',1,'']]],
+  ['iterationcontext_2ecuh_55',['IterationContext.cuh',['../IterationContext_8cuh.html',1,'']]],
+  ['iterationcontext_3c_20t_2c_20i_20_3e_56',['IterationContext&lt; T, I &gt;',['../classemberfield_1_1linalg_1_1IterationContext.html',1,'emberfield::linalg']]],
+  ['iterations_5f_57',['iterations_',['../structemberfield_1_1SolveResult.html#a807b22139fe7704ae4c19b8e923f60a7',1,'emberfield::SolveResult']]],
+  ['iterationvalidation_2ecuh_58',['IterationValidation.cuh',['../IterationValidation_8cuh.html',1,'']]]
 ];

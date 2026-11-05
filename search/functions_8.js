@@ -17,7 +17,8 @@ var searchData=
   ['interpolationpoints_14',['interpolationPoints',['../classemberfield_1_1fem_1_1ReferenceElement.html#a273be9de072ba5a9db41663489f6fd76',1,'emberfield::fem::ReferenceElement']]],
   ['inversediagonal_15',['inverseDiagonal',['../namespaceemberfield_1_1linalg.html#a8362142dd88b0083bc755acadf32d3a7',1,'emberfield::linalg']]],
   ['inversejacobian_16',['inverseJacobian',['../classemberfield_1_1fem_1_1AffineCellGeometry.html#adc8be3388e7db110a32682cbb008ae89',1,'emberfield::fem::AffineCellGeometry']]],
-  ['iscoarsest_17',['isCoarsest',['../structemberfield_1_1Amg_1_1CycleAdapter.html#aa25440a19e884f808cbfdee5f55c8e17',1,'emberfield::Amg::CycleAdapter']]],
-  ['issue_18',['issue',['../namespaceemberfield_1_1problem_1_1detail.html#aac1c6a0d584fa4208034567977d656a3',1,'emberfield::problem::detail']]],
-  ['iterationcontext_19',['iterationcontext',['../classemberfield_1_1linalg_1_1IterationContext.html#a50c5deda3149e2ede425fc8d57783ba0',1,'emberfield::linalg::IterationContext::IterationContext(const IterationContext &amp;)=delete'],['../classemberfield_1_1linalg_1_1IterationContext.html#a531fa697fddf3420e5bfc91aec019e27',1,'emberfield::linalg::IterationContext::IterationContext(const CsrMatrix&lt; T, I &gt; &amp;matrix)']]]
+  ['isactive_17',['isActive',['../classemberfield_1_1NvtxProfiler.html#af400525020d1bdd56eef8c9f747fa561',1,'emberfield::NvtxProfiler']]],
+  ['iscoarsest_18',['isCoarsest',['../structemberfield_1_1Amg_1_1CycleAdapter.html#aa25440a19e884f808cbfdee5f55c8e17',1,'emberfield::Amg::CycleAdapter']]],
+  ['issue_19',['issue',['../namespaceemberfield_1_1problem_1_1detail.html#aac1c6a0d584fa4208034567977d656a3',1,'emberfield::problem::detail']]],
+  ['iterationcontext_20',['iterationcontext',['../classemberfield_1_1linalg_1_1IterationContext.html#a531fa697fddf3420e5bfc91aec019e27',1,'emberfield::linalg::IterationContext::IterationContext(const CsrMatrix&lt; T, I &gt; &amp;matrix)'],['../classemberfield_1_1linalg_1_1IterationContext.html#a50c5deda3149e2ede425fc8d57783ba0',1,'emberfield::linalg::IterationContext::IterationContext(const IterationContext &amp;)=delete']]]
 ];

@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['错误与能力边界_0',['错误与能力边界',['../md_docs_2case.html#autotoc_md41',1,'']]],
-  ['错误与资源_1',['错误与资源',['../md_docs_2finite-element-space.html#autotoc_md53',1,'']]],
-  ['错误和资源限制_2',['错误和资源限制',['../mesh_io.html#autotoc_md62',1,'']]]
+  ['边界与依赖_0',['边界与依赖',['../mesh_io.html#autotoc_md60',1,'']]],
+  ['边界条件_1',['边界条件',['../md_docs_2user-guide.html#autotoc_md103',1,'']]]
 ];

@@ -80,14 +80,14 @@ $(function() {
   <div class="headertitle"><div class="title">EmberField 用户手册</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="autotoc_md91"></a> 本手册面向运行算例和在 CUDA/C++20 程序中调用 EmberField 的用户。当前可执行热模型为二维 Triangle3 或三维 Tet4 连续一阶温度场，支持稳态与固定步长后向 Euler 瞬态。MSH 读写器可表达更多网格类型，但读入成功不表示这些类型都能参与热求解。</p>
-<h1><a class="anchor" id="autotoc_md92"></a>
+<div class="textblock"><p><a class="anchor" id="autotoc_md97"></a> 本手册面向运行算例和在 CUDA/C++20 程序中调用 EmberField 的用户。当前可执行热模型为二维 Triangle3 或三维 Tet4 连续一阶温度场，支持稳态与固定步长后向 Euler 瞬态。MSH 读写器可表达更多网格类型，但读入成功不表示这些类型都能参与热求解。</p>
+<h1><a class="anchor" id="autotoc_md98"></a>
 快速开始</h1>
 <p>按根目录 <a class="el" href="index.html#md_README">README</a> 完成构建；下面的命令从项目根目录执行。示例网格与配置文件位于 <a href="../example/cases/">example/cases</a>。</p>
 <div class="fragment"><div class="line">./build/emberfield example/cases/steady.json --output-root ./results --output plate-steady</div>
 <div class="line">./build/emberfield example/cases/transient.json --output-root ./results --output plate-transient</div>
 </div><!-- fragment --><p>运行成功后查看结果目录中的 run-summary.json 和 steps.csv；温度场位于 fields/*.vtu。瞬态的 temperature.pvd 可直接在 ParaView 中打开并按物理时间浏览。已有非空结果目录默认不会被覆盖。</p>
-<h1><a class="anchor" id="autotoc_md93"></a>
+<h1><a class="anchor" id="autotoc_md99"></a>
 命令行</h1>
 <div class="fragment"><div class="line">emberfield &lt;case.json&gt; [--output-root PATH] [--output NAME] [--resource-limits PATH]</div>
 <div class="line">emberfield --help</div>
@@ -108,7 +108,7 @@ $(function() {
 </table>
 <p>最终目录始终由 &ndash;output-root 与 &ndash;output 组合，覆盖算例内的 output.directory；其他输出选项仍由算例决定。如果想复用同一算例，给每次运行不同的 &ndash;output 名称，或者在算例中显式设置 output.overwrite。资源文件只改变预算，不改变材料、时间步或求解容差。</p>
 <p>退出码：0 成功；2 输入、绑定或离散准备失败；3 线性求解或接受残差失败；1 资源、运行或输出错误；130 在安全步边界响应中断。参数语法错误沿用 CLI11 的退出码。程序同时在结果目录保留结构化运行记录；不要解析终端进度文本作为机器协议。</p>
-<h1><a class="anchor" id="autotoc_md94"></a>
+<h1><a class="anchor" id="autotoc_md100"></a>
 算例配置</h1>
 <p>配置为严格 UTF-8 JSON，根字段 schemaVersion 必须是整数 1。字段名和枚举值区分大小写；未知字段、重复键、非法数字与错误类型会被拒绝。示例 <a href="../example/cases/steady.json">steady.json</a> 与 <a href="../example/cases/transient.json">transient.json</a> 是可直接运行的完整配置。</p>
 <table class="markdownTable">
@@ -135,7 +135,7 @@ $(function() {
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">discretization、linearSolver、output   </td><td class="markdownTableBodyNone">可选   </td><td class="markdownTableBodyNone">离散、线性求解和结果发布选项。   </td></tr>
 </table>
-<h2><a class="anchor" id="autotoc_md95"></a>
+<h2><a class="anchor" id="autotoc_md101"></a>
 网格与活动域</h2>
 <div class="fragment"><div class="line">{</div>
 <div class="line">&quot;mesh&quot;: {&quot;path&quot;: &quot;plate.msh&quot;, &quot;format&quot;: &quot;msh&quot;, &quot;coordinateScale&quot;: 0.001},</div>
@@ -150,7 +150,7 @@ $(function() {
 <li>domain 选出参与求解的同维单元，不能仅凭整个 MSH 文件推断。当前热求解接受二维 Triangle3 和三维 Tet4；不支持的单元不会被悄悄降阶。</li>
 </ul>
 <p>区域选择器可用于 domain、材料分配、热源、边界、初始温度覆盖和区域监测。物理组叶节点为 {"kind":"physicalGroup","dimension":2,"tag":11}，也可将 tag 改为 name，二者只能选一个。并集/交集写作 {"kind":"union","items":[选择器,...]} 或 kind=intersection；差集写作 {"kind":"difference","base":选择器,"remove":选择器}。dimension 必须与目标单元的维度一致：三维域通常为 3，三维外表面边界通常为 2；二维域与边界分别通常为 2 和 1。选择结果为空是错误，持久 tag 不等于连续数组下标。</p>
-<h2><a class="anchor" id="autotoc_md96"></a>
+<h2><a class="anchor" id="autotoc_md102"></a>
 材料与热源</h2>
 <p>常量参数写为 {"kind":"constant","value":300}。瞬态热源、规定温度、外向热流、换热系数和环境温度还可使用时间表；材料和初态仍为常量，空间函数、温度依赖与张量尚不支持。</p>
 <div class="fragment"><div class="line">{&quot;kind&quot;:&quot;timeTable&quot;,&quot;interpolation&quot;:&quot;linear&quot;,&quot;outside&quot;:&quot;error&quot;,</div>
@@ -174,7 +174,7 @@ $(function() {
 <td class="markdownTableBodyNone">sources[]   </td><td class="markdownTableBodyNone">id、region、kind、value   </td><td class="markdownTableBodyNone">kind 仅 volumetric；value 是 W/m³，可正可负。多个源在交叠单元相加。   </td></tr>
 </table>
 <p>这里的体热源不是总功率 W；若已知总功率，调用者应按受热体积换算为 W/m³。所有输入采用 SI 单位和绝对温度 K，不自动转换摄氏度。</p>
-<h2><a class="anchor" id="autotoc_md97"></a>
+<h2><a class="anchor" id="autotoc_md103"></a>
 边界条件</h2>
 <p>boundaries[] 的每项包含唯一 id、外边界 region、kind 及对应参数。边界 region 必须匹配活动域的真实外侧；只给出一个低维物理组并不足以保证其有效。</p>
 <table class="markdownTable">
@@ -188,7 +188,7 @@ $(function() {
 <td class="markdownTableBodyNone">convection   </td><td class="markdownTableBodyNone">coefficient、ambientTemperature   </td><td class="markdownTableBodyNone">换热系数 W/(m² K) 非负；环境绝对温度 K 非负。   </td></tr>
 </table>
 <p>boundaryPolicy.defaultBoundary 目前仅能为 adiabatic（未指定外侧绝热）；naturalOverlap 默认为 error，也可设为 add，允许同一外侧的自然条件相加。指定温度与自然条件在同一外侧不能混用；共享自由度的指定温度必须相容。二维热流输入仍是 W/m²，积分时程序才计入 thickness。</p>
-<h2><a class="anchor" id="autotoc_md98"></a>
+<h2><a class="anchor" id="autotoc_md104"></a>
 瞬态与求解器</h2>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -212,7 +212,7 @@ $(function() {
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">linearSolver.maxIterations、initialGuess   </td><td class="markdownTableBodyNone">默认 1000、zero；瞬态可设 previousStep，以前一接受温度作为数值初猜。   </td></tr>
 </table>
-<h2><a class="anchor" id="autotoc_md99"></a>
+<h2><a class="anchor" id="autotoc_md105"></a>
 输出配置</h2>
 <div class="fragment"><div class="line">{</div>
 <div class="line">  &quot;output&quot;: {</div>
@@ -225,7 +225,7 @@ $(function() {
 <div class="line">}</div>
 </div><!-- fragment --><p>上例的 schedule、includeInitial 仅用于瞬态；稳态应删去它们。output.format 仅 vtu；encoding 为 appendedRaw（默认）或 ascii。fields 必须含 temperature，可额外选 temperatureGradient、heatFlux。overwrite 默认为 false；true 只允许备份并替换有效的 EmberField 旧结果目录，不能任意清空目录。瞬态 schedule 默认为每步，interval 必须为正；includeInitial、includeFinal 默认 true。关闭最终帧不会关闭逐步 CSV；关闭 energy.enabled 后热量字段为空。热量平衡超容差目前记录警告，不会将已收敛解改判为失败。</p>
 <p>monitors 可选数组，按 id 唯一标识：node 使用正的 nodeTag；point 使用米制 positionM 三元组及可选 toleranceM；region 使用 region 选择器与 statistics 数组，统计量可为 temperatureMin、temperatureMax、temperatureMean、storedEnergy（仅瞬态）。output.limits 可在算例中设置 maxPoints、maxCells、maxHostBytes、maxDeviceBytes、batchCells、maxFrames、maxMonitors、maxOutputBytes；具体默认值见下节，独立资源文件可覆盖除 batchCells 外的输出预算。</p>
-<h1><a class="anchor" id="autotoc_md100"></a>
+<h1><a class="anchor" id="autotoc_md106"></a>
 性能与资源配置</h1>
 <p>资源文件是可选的，项目根目录 <a href="../limits.json">limits.json</a> 是完整示例。它只设各阶段的拒绝阈值，不是总进程内存、显存或磁盘的硬隔离，也不会预分配所写的容量。配置错误在创建结果目录之前报告。</p>
 <div class="fragment"><div class="line">./build/emberfield example/cases/transient.json \</div>
@@ -256,10 +256,10 @@ $(function() {
 <div class="line">  &quot;output&quot;: {&quot;maxHostBytes&quot;: 4294967296}</div>
 <div class="line">}</div>
 </div><!-- fragment --><p>配置不会控制求解器内部或第三方库的全部工作空间。算例中的 output.limits.batchCells 默认 4096，控制后处理设备批大小，不属于 &ndash;resource-limits 协议。详细预算合并和错误规则见<a class="el" href="md_docs_2resource-limits.html">运行资源限制</a>。</p>
-<h1><a class="anchor" id="autotoc_md101"></a>
+<h1><a class="anchor" id="autotoc_md107"></a>
 查看结果</h1>
 <p>run-summary.json 包含有效配置、网格规模、输出清单、计时和终止状态；steps.csv 含每个接受步和失败尝试；启用监测时有 monitors.csv，启用热量诊断时有 boundary.csv；run.log 是人读日志。fields/ 下的 VTU 保存温度及所选派生场，瞬态 temperature.pvd 列出保存帧的物理时间。VTU 的温度单位 K，梯度 K/m，热流 W/m²。完整字段、提交前缀与故障语义见<a class="el" href="md_docs_2results.html">命令行与结果文件</a>。</p>
-<h1><a class="anchor" id="autotoc_md102"></a>
+<h1><a class="anchor" id="autotoc_md108"></a>
 CUDA/C++20 公共 API</h1>
 <p>CLI 是最简运行入口；库的公开头文件在 include/。安装后在消费者项目中查找并链接 CMake 目标：</p>
 <div class="fragment"><div class="line">cmake_minimum_required(VERSION 3.24)</div>
@@ -312,8 +312,8 @@ CUDA/C++20 公共 API</h1>
 <div class="line">}</div>
 <div class="ttc" id="aIO_2Case_2ResourceLimits_8cuh_html"><div class="ttname"><a href="IO_2Case_2ResourceLimits_8cuh.html">ResourceLimits.cuh</a></div><div class="ttdoc">严格读取独立于算例物理配置的资源预算JSON。</div></div>
 <div class="ttc" id="aRun_8cuh_html"><div class="ttname"><a href="Run_8cuh.html">Run.cuh</a></div><div class="ttdoc">从完整算例到结果目录的正式运行入口。</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_a363bd61ef5c39e8e9ca66d0df2c5a3f6"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a363bd61ef5c39e8e9ca66d0df2c5a3f6">emberfield::io::loadResourceLimits</a></div><div class="ttdeci">problem::ResourceLimits loadResourceLimits(const std::filesystem::path &amp;path)</div><div class="ttdoc">事务读取资源文件，省略的预算保留模块默认值。</div><div class="ttdef"><b>Definition</b> Case.cu:1144</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_html_a349725de5d741c086cd1d53ca598c56f"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a349725de5d741c086cd1d53ca598c56f">emberfield::problem::runCase</a></div><div class="ttdeci">int runCase(const std::filesystem::path &amp;input, const std::filesystem::path &amp;output, const volatile std::sig_atomic_t *interrupted=nullptr, const ResourceLimits &amp;limits={})</div><div class="ttdoc">加载、准备、GPU组装并求解，按配置发布结果。</div><div class="ttdef"><b>Definition</b> Run.cu:138</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a363bd61ef5c39e8e9ca66d0df2c5a3f6"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a363bd61ef5c39e8e9ca66d0df2c5a3f6">emberfield::io::loadResourceLimits</a></div><div class="ttdeci">problem::ResourceLimits loadResourceLimits(const std::filesystem::path &amp;path)</div><div class="ttdoc">事务读取资源文件，省略的预算保留模块默认值。</div><div class="ttdef"><b>Definition</b> Case.cu:1151</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a349725de5d741c086cd1d53ca598c56f"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a349725de5d741c086cd1d53ca598c56f">emberfield::problem::runCase</a></div><div class="ttdeci">int runCase(const std::filesystem::path &amp;input, const std::filesystem::path &amp;output, const volatile std::sig_atomic_t *interrupted=nullptr, const ResourceLimits &amp;limits={})</div><div class="ttdoc">加载、准备、GPU组装并求解，按配置发布结果。</div><div class="ttdef"><b>Definition</b> Run.cu:140</div></div>
 <div class="ttc" id="astorage_8cu_html_ae66f6b31b5ad750f1fe042a706a4e3d4"><div class="ttname"><a href="storage_8cu.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a></div><div class="ttdeci">int main()</div><div class="ttdoc">在三种设备可访问内存中运行向量内核，并验证稠密与稀疏矩阵存储。</div><div class="ttdef"><b>Definition</b> storage.cu:41</div></div>
 </div><!-- fragment --><p>如果只想检查输入并取得活动域自由度数，不必组装或求解：</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Case_8cuh.html">IO/Case/Case.cuh</a>&gt;</span></div>
@@ -347,11 +347,12 @@ CUDA/C++20 公共 API</h1>
 <div class="ttc" id="aCase_8cuh_html"><div class="ttname"><a href="Case_8cuh.html">Case.cuh</a></div><div class="ttdoc">提供严格JSON算例读取，不向公开接口泄露第三方类型。</div></div>
 <div class="ttc" id="aMsh_8cuh_html"><div class="ttname"><a href="Msh_8cuh.html">Msh.cuh</a></div><div class="ttdoc">定义与网格本体分离的MSH格式适配、限额和文件文档容器。</div></div>
 <div class="ttc" id="aTemperatureSpace_8cuh_html"><div class="ttname"><a href="TemperatureSpace_8cuh.html">TemperatureSpace.cuh</a></div><div class="ttdoc">将只读绑定算例适配为有限元温度空间，不施加物理条件或更改阶段报告。</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_a4e49c785a81abbdc5d08094210261421"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a4e49c785a81abbdc5d08094210261421">emberfield::io::loadCase</a></div><div class="ttdeci">CaseReadResult loadCase(const std::filesystem::path &amp;path, problem::CaseLimits limits={}, const problem::OutputLimitOverrides &amp;outputLimits={})</div><div class="ttdoc">以配置文件所在目录为基准加载，不依赖运行目录解析内部路径。</div><div class="ttdef"><b>Definition</b> Case.cu:1079</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_ac8765008e232ea51aca188a262980522"><div class="ttname"><a href="namespaceemberfield_1_1io.html#ac8765008e232ea51aca188a262980522">emberfield::io::loadMsh</a></div><div class="ttdeci">MshDocument loadMsh(const std::filesystem::path &amp;path, MshLimits limits={})</div><div class="ttdoc">从二进制方式打开的文件加载网格。</div><div class="ttdef"><b>Definition</b> Msh.cu:1397</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_html_a58f7268ec53ed602f9c9aa6db21f396b"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a58f7268ec53ed602f9c9aa6db21f396b">emberfield::problem::bindCase</a></div><div class="ttdeci">BindResult bindCase(const CaseDefinition &amp;definition, std::shared_ptr&lt; const mesh::Mesh &gt; mesh, CaseLimits limits={})</div><div class="ttdoc">静态校验后绑定活动域、材料和条件；不读取文件、不上传GPU。</div><div class="ttdef"><b>Definition</b> Binding.cu:47</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_html_aab6c8632cc8eed9cc52d40ba87794962"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#aab6c8632cc8eed9cc52d40ba87794962">emberfield::problem::buildTemperatureSpace</a></div><div class="ttdeci">TemperatureSpaceResult buildTemperatureSpace(const BoundCase &amp;bound, fem::SpaceLimits limits={})</div><div class="ttdoc">将活动域与温度阶次转交独立空间构建器，不读取文件、不上传GPU。</div><div class="ttdef"><b>Definition</b> TemperatureSpace.cu:8</div></div>
-</div><!-- fragment --><p>上面第二段只用退出码表示预期输入错误；实际程序还应输出 read.diagnostics_、binding.diagnostics_、space.diagnostics_ 里的诊断。完整的组装和求解调用见 <a href="../example/Simulation/solve-case.cu">solve-case.cu</a>。读取、绑定、空间构建各自只发布完整成功对象；调用者应先检查结果再访问。程序化构造 CaseDefinition 时先调用 validateCase，不能把解析成功视为几何、离散和求解能力已经全部得到证明。 </p>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a4e49c785a81abbdc5d08094210261421"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a4e49c785a81abbdc5d08094210261421">emberfield::io::loadCase</a></div><div class="ttdeci">CaseReadResult loadCase(const std::filesystem::path &amp;path, problem::CaseLimits limits={}, const problem::OutputLimitOverrides &amp;outputLimits={})</div><div class="ttdoc">以配置文件所在目录为基准加载，不依赖运行目录解析内部路径。</div><div class="ttdef"><b>Definition</b> Case.cu:1084</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_ac8765008e232ea51aca188a262980522"><div class="ttname"><a href="namespaceemberfield_1_1io.html#ac8765008e232ea51aca188a262980522">emberfield::io::loadMsh</a></div><div class="ttdeci">MshDocument loadMsh(const std::filesystem::path &amp;path, MshLimits limits={})</div><div class="ttdoc">从二进制方式打开的文件加载网格。</div><div class="ttdef"><b>Definition</b> Msh.cu:1409</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a58f7268ec53ed602f9c9aa6db21f396b"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a58f7268ec53ed602f9c9aa6db21f396b">emberfield::problem::bindCase</a></div><div class="ttdeci">BindResult bindCase(const CaseDefinition &amp;definition, std::shared_ptr&lt; const mesh::Mesh &gt; mesh, CaseLimits limits={})</div><div class="ttdoc">静态校验后绑定活动域、材料和条件；不读取文件、不上传GPU。</div><div class="ttdef"><b>Definition</b> Binding.cu:48</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_aab6c8632cc8eed9cc52d40ba87794962"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#aab6c8632cc8eed9cc52d40ba87794962">emberfield::problem::buildTemperatureSpace</a></div><div class="ttdeci">TemperatureSpaceResult buildTemperatureSpace(const BoundCase &amp;bound, fem::SpaceLimits limits={})</div><div class="ttdoc">将活动域与温度阶次转交独立空间构建器，不读取文件、不上传GPU。</div><div class="ttdef"><b>Definition</b> TemperatureSpace.cu:9</div></div>
+</div><!-- fragment --><p>上面第二段只用退出码表示预期输入错误；实际程序还应输出 read.diagnostics_、binding.diagnostics_、space.diagnostics_ 里的诊断。完整的组装和求解调用见 <a href="../example/Simulation/solve-case.cu">solve-case.cu</a>。读取、绑定、空间构建各自只发布完整成功对象；调用者应先检查结果再访问。程序化构造 CaseDefinition 时先调用 validateCase，不能把解析成功视为几何、离散和求解能力已经全部得到证明。</p>
+<p>性能分析使用可选的<a class="el" href="md_docs_2profiling.html">NVTX作用域标签</a>，其中说明构建开关、公共宏与Nsight Systems采集方式。 </p>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
 <!-- start footer part -->

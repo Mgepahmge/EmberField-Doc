@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['用户手册_0',['用户手册',['../md_docs_2user-guide.html',1,'EmberField 用户手册'],['../md_docs_2matrix-market.html',1,'Matrix Market 用户手册']]]
+  ['有限元空间与自由度_0',['有限元空间与自由度',['../md_docs_2finite-element-space.html',1,'']]]
 ];

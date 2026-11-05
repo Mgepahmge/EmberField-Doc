@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['线性代数_0',['线性代数',['../md_docs_2linear-algebra.html',1,'']]]
+  ['粒度与解释_0',['粒度与解释',['../md_docs_2profiling.html#autotoc_md72',1,'']]]
 ];

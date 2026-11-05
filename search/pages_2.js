@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['全局稀疏组装与最终线性系统_0',['全局稀疏组装与最终线性系统',['../md_docs_2assembly-system.html',1,'']]]
+  ['nvtx_20性能分析标签_0',['NVTX 性能分析标签',['../md_docs_2profiling.html',1,'']]]
 ];

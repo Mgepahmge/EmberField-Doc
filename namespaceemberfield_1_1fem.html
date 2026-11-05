@@ -507,7 +507,7 @@ Functions</h2></td></tr>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">std::invalid_argument</td><td>策略错误；out_of_range行错误；EvaluationError数值/几何失败。 <div class="fragment"><div class="line"><span class="keyword">auto</span> g=<a class="code hl_function" href="namespaceemberfield_1_1fem.html#a6152df6c5539464ceec9a65b8add536e">buildCellGeometry</a>(space,0,o); </div>
-<div class="ttc" id="anamespaceemberfield_1_1fem_html_a6152df6c5539464ceec9a65b8add536e"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#a6152df6c5539464ceec9a65b8add536e">emberfield::fem::buildCellGeometry</a></div><div class="ttdeci">AffineCellGeometry buildCellGeometry(const FiniteElementSpace &amp;space, std::size_t cellRow, const GeometryOptions &amp;options)</div><div class="ttdoc">构建单元映射。</div><div class="ttdef"><b>Definition</b> Geometry.cu:52</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1fem_html_a6152df6c5539464ceec9a65b8add536e"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#a6152df6c5539464ceec9a65b8add536e">emberfield::fem::buildCellGeometry</a></div><div class="ttdeci">AffineCellGeometry buildCellGeometry(const FiniteElementSpace &amp;space, std::size_t cellRow, const GeometryOptions &amp;options)</div><div class="ttdoc">构建单元映射。</div><div class="ttdef"><b>Definition</b> Geometry.cu:53</div></div>
 </div><!-- fragment --> </td></tr>
   </table>
   </dd>
@@ -565,7 +565,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>cell必须来自相同space与options。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>有序侧几何；非法参数/越界抛标准异常，数值失败抛EvaluationError。 <div class="fragment"><div class="line"><span class="keyword">auto</span> f=<a class="code hl_function" href="namespaceemberfield_1_1fem.html#a7dd03bead18e007826510c359758adfe">buildFacetGeometry</a>(space,g,1,o); </div>
-<div class="ttc" id="anamespaceemberfield_1_1fem_html_a7dd03bead18e007826510c359758adfe"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#a7dd03bead18e007826510c359758adfe">emberfield::fem::buildFacetGeometry</a></div><div class="ttdeci">FacetGeometry buildFacetGeometry(const FiniteElementSpace &amp;space, const AffineCellGeometry &amp;cell, std::size_t localSide, const GeometryOptions &amp;options)</div><div class="ttdoc">构建母单元侧及外向。</div><div class="ttdef"><b>Definition</b> Geometry.cu:174</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1fem_html_a7dd03bead18e007826510c359758adfe"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#a7dd03bead18e007826510c359758adfe">emberfield::fem::buildFacetGeometry</a></div><div class="ttdeci">FacetGeometry buildFacetGeometry(const FiniteElementSpace &amp;space, const AffineCellGeometry &amp;cell, std::size_t localSide, const GeometryOptions &amp;options)</div><div class="ttdoc">构建母单元侧及外向。</div><div class="ttdef"><b>Definition</b> Geometry.cu:175</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -623,7 +623,7 @@ Functions</h2></td></tr>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">std::invalid_argument</td><td>非法限额；标准资源异常传播。无设备操作。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1fem.html#a96b7faeb873217d1bbbbb8d40ed23719">buildFiniteElementSpace</a>(mesh,active,keys); </div>
-<div class="ttc" id="anamespaceemberfield_1_1fem_html_a96b7faeb873217d1bbbbb8d40ed23719"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#a96b7faeb873217d1bbbbb8d40ed23719">emberfield::fem::buildFiniteElementSpace</a></div><div class="ttdeci">SpaceBuildResult buildFiniteElementSpace(std::shared_ptr&lt; const mesh::Mesh &gt; mesh, std::span&lt; const mesh::CellRef &gt; active, std::span&lt; const ElementKey &gt; elements, SpaceLimits limits={})</div><div class="ttdoc">构建连续P1空间；不依赖Case/JSON/CUDA。</div><div class="ttdef"><b>Definition</b> Space.cu:60</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1fem_html_a96b7faeb873217d1bbbbb8d40ed23719"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#a96b7faeb873217d1bbbbb8d40ed23719">emberfield::fem::buildFiniteElementSpace</a></div><div class="ttdeci">SpaceBuildResult buildFiniteElementSpace(std::shared_ptr&lt; const mesh::Mesh &gt; mesh, std::span&lt; const mesh::CellRef &gt; active, std::span&lt; const ElementKey &gt; elements, SpaceLimits limits={})</div><div class="ttdoc">构建连续P1空间；不依赖Case/JSON/CUDA。</div><div class="ttdef"><b>Definition</b> Space.cu:61</div></div>
 </div><!-- fragment --> </td></tr>
   </table>
   </dd>
@@ -681,7 +681,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>正限额且空间不变。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>完整不可变几何；首个几何失败抛EvaluationError，无半成功对象。 <div class="fragment"><div class="line"><span class="keyword">auto</span> g=<a class="code hl_function" href="namespaceemberfield_1_1fem.html#a5737ac7d24dfebd2dcaa76b780d828c8">buildPreparedGeometry</a>(space,o); </div>
-<div class="ttc" id="anamespaceemberfield_1_1fem_html_a5737ac7d24dfebd2dcaa76b780d828c8"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#a5737ac7d24dfebd2dcaa76b780d828c8">emberfield::fem::buildPreparedGeometry</a></div><div class="ttdeci">std::shared_ptr&lt; const PreparedGeometry &gt; buildPreparedGeometry(std::shared_ptr&lt; const FiniteElementSpace &gt; space, const GeometryOptions &amp;options, std::size_t maxCells=10000000, std::size_t maxFacetUses=40000000)</div><div class="ttdoc">事务性准备活动域几何。</div><div class="ttdef"><b>Definition</b> Geometry.cu:262</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1fem_html_a5737ac7d24dfebd2dcaa76b780d828c8"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#a5737ac7d24dfebd2dcaa76b780d828c8">emberfield::fem::buildPreparedGeometry</a></div><div class="ttdeci">std::shared_ptr&lt; const PreparedGeometry &gt; buildPreparedGeometry(std::shared_ptr&lt; const FiniteElementSpace &gt; space, const GeometryOptions &amp;options, std::size_t maxCells=10000000, std::size_t maxFacetUses=40000000)</div><div class="ttdoc">事务性准备活动域几何。</div><div class="ttdef"><b>Definition</b> Geometry.cu:263</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -910,7 +910,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>母单元属于空间，侧号有效。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>独立拥有的侧DOF数组；非法引用抛out_of_range，分配异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> ids=<a class="code hl_function" href="namespaceemberfield_1_1fem.html#ad0f9deedef8ae0ae6dc86e9f79350b96">facetDofs</a>(space,{{0,0},2}); </div>
-<div class="ttc" id="anamespaceemberfield_1_1fem_html_ad0f9deedef8ae0ae6dc86e9f79350b96"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#ad0f9deedef8ae0ae6dc86e9f79350b96">emberfield::fem::facetDofs</a></div><div class="ttdeci">std::vector&lt; DofIndex &gt; facetDofs(const FiniteElementSpace &amp;space, mesh::FacetUse use)</div><div class="ttdoc">按母单元侧参数顺序提取全局DOF，不排序、不判断外边界。</div><div class="ttdef"><b>Definition</b> Space.cu:225</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1fem_html_ad0f9deedef8ae0ae6dc86e9f79350b96"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#ad0f9deedef8ae0ae6dc86e9f79350b96">emberfield::fem::facetDofs</a></div><div class="ttdeci">std::vector&lt; DofIndex &gt; facetDofs(const FiniteElementSpace &amp;space, mesh::FacetUse use)</div><div class="ttdoc">按母单元侧参数顺序提取全局DOF，不排序、不判断外边界。</div><div class="ttdef"><b>Definition</b> Space.cu:227</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1019,7 +1019,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>无。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>静态字符串，未知枚举返回SPACE_UNKNOWN。 <div class="fragment"><div class="line"><span class="keyword">auto</span> text=<a class="code hl_function" href="namespaceemberfield_1_1fem.html#a45d4a2739d3f621d813bcca4910e75c1">spaceIssueName</a>(issue.code_); </div>
-<div class="ttc" id="anamespaceemberfield_1_1fem_html_a45d4a2739d3f621d813bcca4910e75c1"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#a45d4a2739d3f621d813bcca4910e75c1">emberfield::fem::spaceIssueName</a></div><div class="ttdeci">const char * spaceIssueName(SpaceIssueCode code) noexcept</div><div class="ttdoc">将代码转换为稳定字符串；无动态分配。</div><div class="ttdef"><b>Definition</b> Space.cu:11</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1fem_html_a45d4a2739d3f621d813bcca4910e75c1"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#a45d4a2739d3f621d813bcca4910e75c1">emberfield::fem::spaceIssueName</a></div><div class="ttdeci">const char * spaceIssueName(SpaceIssueCode code) noexcept</div><div class="ttdoc">将代码转换为稳定字符串；无动态分配。</div><div class="ttdef"><b>Definition</b> Space.cu:12</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1060,7 +1060,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>无。</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值；非法选项抛invalid_argument。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1fem.html#ae9840d234d4ba7a43a0a6fea8923f7fa">validateGeometryOptions</a>(o,2); </div>
-<div class="ttc" id="anamespaceemberfield_1_1fem_html_ae9840d234d4ba7a43a0a6fea8923f7fa"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#ae9840d234d4ba7a43a0a6fea8923f7fa">emberfield::fem::validateGeometryOptions</a></div><div class="ttdeci">void validateGeometryOptions(const GeometryOptions &amp;options, unsigned dimension)</div><div class="ttdoc">校验数值策略。</div><div class="ttdef"><b>Definition</b> Geometry.cu:42</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1fem_html_ae9840d234d4ba7a43a0a6fea8923f7fa"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#ae9840d234d4ba7a43a0a6fea8923f7fa">emberfield::fem::validateGeometryOptions</a></div><div class="ttdeci">void validateGeometryOptions(const GeometryOptions &amp;options, unsigned dimension)</div><div class="ttdoc">校验数值策略。</div><div class="ttdef"><b>Definition</b> Geometry.cu:43</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

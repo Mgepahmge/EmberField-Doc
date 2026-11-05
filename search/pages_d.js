@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['线性代数_0',['线性代数',['../md_docs_2linear-algebra.html',1,'']]]
+  ['用户手册_0',['用户手册',['../md_docs_2user-guide.html',1,'EmberField 用户手册'],['../md_docs_2matrix-market.html',1,'Matrix Market 用户手册']]]
 ];

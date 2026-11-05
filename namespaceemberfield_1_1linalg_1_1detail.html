@@ -244,7 +244,7 @@ template&lt;Scalar T&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>地址有效且所属当前设备。</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#aa930a7634761814b49b206f8d48e8c00">blasAxpy</a>(3, 2.0, x, y); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_aa930a7634761814b49b206f8d48e8c00"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#aa930a7634761814b49b206f8d48e8c00">emberfield::linalg::detail::blasAxpy</a></div><div class="ttdeci">void blasAxpy(int count, T alpha, const T *x, T *y)</div><div class="ttdoc">累加 alpha*x 到 y。</div><div class="ttdef"><b>Definition</b> Backend.cu:141</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_aa930a7634761814b49b206f8d48e8c00"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#aa930a7634761814b49b206f8d48e8c00">emberfield::linalg::detail::blasAxpy</a></div><div class="ttdeci">void blasAxpy(int count, T alpha, const T *x, T *y)</div><div class="ttdoc">累加 alpha*x 到 y。</div><div class="ttdef"><b>Definition</b> Backend.cu:145</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -294,7 +294,7 @@ template&lt;Scalar T&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>地址有效且所属当前设备。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>点积。<div class="fragment"><div class="line"><span class="keyword">auto</span> value = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a830554faca82a4693fd22632f06c665e">blasDot</a>(3, x, y); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a830554faca82a4693fd22632f06c665e"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a830554faca82a4693fd22632f06c665e">emberfield::linalg::detail::blasDot</a></div><div class="ttdeci">T blasDot(int count, const T *x, const T *y)</div><div class="ttdoc">计算点积。</div><div class="ttdef"><b>Definition</b> Backend.cu:153</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a830554faca82a4693fd22632f06c665e"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a830554faca82a4693fd22632f06c665e">emberfield::linalg::detail::blasDot</a></div><div class="ttdeci">T blasDot(int count, const T *x, const T *y)</div><div class="ttdoc">计算点积。</div><div class="ttdef"><b>Definition</b> Backend.cu:158</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -365,7 +365,7 @@ template&lt;Scalar T&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>维度正且地址有效。</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a7cf859f06b8c8d7584b5968770e26c7b">blasGemm</a>(2, 4, 3, a, b, c); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a7cf859f06b8c8d7584b5968770e26c7b"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a7cf859f06b8c8d7584b5968770e26c7b">emberfield::linalg::detail::blasGemm</a></div><div class="ttdeci">void blasGemm(int rows, int columns, int inner, const T *a, const T *b, T *c)</div><div class="ttdoc">计算行主序矩阵乘积。</div><div class="ttdef"><b>Definition</b> Backend.cu:217</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a7cf859f06b8c8d7584b5968770e26c7b"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a7cf859f06b8c8d7584b5968770e26c7b">emberfield::linalg::detail::blasGemm</a></div><div class="ttdeci">void blasGemm(int rows, int columns, int inner, const T *a, const T *b, T *c)</div><div class="ttdoc">计算行主序矩阵乘积。</div><div class="ttdef"><b>Definition</b> Backend.cu:226</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -429,7 +429,7 @@ template&lt;Scalar T&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>维度正且地址有效。</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a0237f46d1e6c38a83bbec55901b9ca4e">blasGemv</a>(2, 3, a, x, y); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a0237f46d1e6c38a83bbec55901b9ca4e"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a0237f46d1e6c38a83bbec55901b9ca4e">emberfield::linalg::detail::blasGemv</a></div><div class="ttdeci">void blasGemv(int rows, int columns, const T *matrix, const T *x, T *y)</div><div class="ttdoc">计算行主序矩阵向量积。</div><div class="ttdef"><b>Definition</b> Backend.cu:202</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a0237f46d1e6c38a83bbec55901b9ca4e"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a0237f46d1e6c38a83bbec55901b9ca4e">emberfield::linalg::detail::blasGemv</a></div><div class="ttdeci">void blasGemv(int rows, int columns, const T *matrix, const T *x, T *y)</div><div class="ttdoc">计算行主序矩阵向量积。</div><div class="ttdef"><b>Definition</b> Backend.cu:210</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -479,7 +479,7 @@ template&lt;Scalar T&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>地址有效且所属当前设备。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>范数。<div class="fragment"><div class="line"><span class="keyword">auto</span> value = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#add2ce409e4d3f2f9d4ddd040527541d0">blasNorm</a>(3, x, <span class="keyword">false</span>); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_add2ce409e4d3f2f9d4ddd040527541d0"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#add2ce409e4d3f2f9d4ddd040527541d0">emberfield::linalg::detail::blasNorm</a></div><div class="ttdeci">T blasNorm(int count, const T *x, bool oneNorm)</div><div class="ttdoc">计算范数。</div><div class="ttdef"><b>Definition</b> Backend.cu:167</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_add2ce409e4d3f2f9d4ddd040527541d0"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#add2ce409e4d3f2f9d4ddd040527541d0">emberfield::linalg::detail::blasNorm</a></div><div class="ttdeci">T blasNorm(int count, const T *x, bool oneNorm)</div><div class="ttdoc">计算范数。</div><div class="ttdef"><b>Definition</b> Backend.cu:173</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -529,7 +529,7 @@ template&lt;Scalar T&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>count 非负，地址有效，当前设备正确。</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a7fafca01dfd11f453022eb32e3a974e3">blasScale</a>(3, 2.0, pointer); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a7fafca01dfd11f453022eb32e3a974e3"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a7fafca01dfd11f453022eb32e3a974e3">emberfield::linalg::detail::blasScale</a></div><div class="ttdeci">void blasScale(int count, T alpha, T *values)</div><div class="ttdoc">缩放设备数据。</div><div class="ttdef"><b>Definition</b> Backend.cu:129</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a7fafca01dfd11f453022eb32e3a974e3"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a7fafca01dfd11f453022eb32e3a974e3">emberfield::linalg::detail::blasScale</a></div><div class="ttdeci">void blasScale(int count, T alpha, T *values)</div><div class="ttdoc">缩放设备数据。</div><div class="ttdef"><b>Definition</b> Backend.cu:132</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -586,7 +586,7 @@ template&lt;Scalar T&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>维度正且地址有效，输入输出不重叠。</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a666aeb4a03fe49f6ac19874eac7c83b0">blasTranspose</a>(2, 3, a, b); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a666aeb4a03fe49f6ac19874eac7c83b0"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a666aeb4a03fe49f6ac19874eac7c83b0">emberfield::linalg::detail::blasTranspose</a></div><div class="ttdeci">void blasTranspose(int rows, int columns, const T *input, T *output)</div><div class="ttdoc">转置行主序矩阵。</div><div class="ttdef"><b>Definition</b> Backend.cu:185</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a666aeb4a03fe49f6ac19874eac7c83b0"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a666aeb4a03fe49f6ac19874eac7c83b0">emberfield::linalg::detail::blasTranspose</a></div><div class="ttdeci">void blasTranspose(int rows, int columns, const T *input, T *output)</div><div class="ttdoc">转置行主序矩阵。</div><div class="ttdef"><b>Definition</b> Backend.cu:192</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -663,7 +663,7 @@ template&lt;CsrIndex Out, Scalar T, CsrIndex I&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>无额外约束，不一致时抛异常。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>公共设备或 -1。 <div class="fragment"><div class="line"><span class="keyword">auto</span> device = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a0c05107cd453212f0fb8c4a023f50e78">commonDevice</a>({x.deviceId(), y.deviceId()}); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a0c05107cd453212f0fb8c4a023f50e78"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a0c05107cd453212f0fb8c4a023f50e78">emberfield::linalg::detail::commonDevice</a></div><div class="ttdeci">int commonDevice(std::initializer_list&lt; int &gt; devices)</div><div class="ttdoc">检查操作数设备是否一致。</div><div class="ttdef"><b>Definition</b> Operations.cuh:20</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a0c05107cd453212f0fb8c4a023f50e78"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a0c05107cd453212f0fb8c4a023f50e78">emberfield::linalg::detail::commonDevice</a></div><div class="ttdeci">int commonDevice(std::initializer_list&lt; int &gt; devices)</div><div class="ttdoc">检查操作数设备是否一致。</div><div class="ttdef"><b>Definition</b> Operations.cuh:21</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -701,7 +701,7 @@ template&lt;BufferElement T&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>当前设备为所属设备。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>设备缓冲区。<div class="fragment"><div class="line"><span class="keyword">auto</span> copy = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a17bdc01edca2d74bb8bcfba9e9aae98b">deviceCopy</a>(buffer); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a17bdc01edca2d74bb8bcfba9e9aae98b"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a17bdc01edca2d74bb8bcfba9e9aae98b">emberfield::linalg::detail::deviceCopy</a></div><div class="ttdeci">CudaBuffer&lt; T &gt; deviceCopy(const CudaBuffer&lt; T &gt; &amp;buffer)</div><div class="ttdoc">创建 global 深拷贝。</div><div class="ttdef"><b>Definition</b> Operations.cuh:55</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a17bdc01edca2d74bb8bcfba9e9aae98b"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a17bdc01edca2d74bb8bcfba9e9aae98b">emberfield::linalg::detail::deviceCopy</a></div><div class="ttdeci">CudaBuffer&lt; T &gt; deviceCopy(const CudaBuffer&lt; T &gt; &amp;buffer)</div><div class="ttdoc">创建 global 深拷贝。</div><div class="ttdef"><b>Definition</b> Operations.cuh:57</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -833,7 +833,7 @@ template&lt;BufferElement T&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>外部操作已同步。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>主机数组。<div class="fragment"><div class="line"><span class="keyword">auto</span> values = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a0e40f6f40fcc25d9c8404bb1e445f3b7">hostCopy</a>(buffer); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a0e40f6f40fcc25d9c8404bb1e445f3b7"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a0e40f6f40fcc25d9c8404bb1e445f3b7">emberfield::linalg::detail::hostCopy</a></div><div class="ttdeci">std::vector&lt; T &gt; hostCopy(const CudaBuffer&lt; T &gt; &amp;buffer)</div><div class="ttdoc">下载存储数据。</div><div class="ttdef"><b>Definition</b> Operations.cuh:46</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a0e40f6f40fcc25d9c8404bb1e445f3b7"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a0e40f6f40fcc25d9c8404bb1e445f3b7">emberfield::linalg::detail::hostCopy</a></div><div class="ttdeci">std::vector&lt; T &gt; hostCopy(const CudaBuffer&lt; T &gt; &amp;buffer)</div><div class="ttdoc">下载存储数据。</div><div class="ttdef"><b>Definition</b> Operations.cuh:47</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -908,7 +908,7 @@ template&lt;BufferElement T&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>无额外约束，超范围抛 length_error。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>int 尺寸。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keywordtype">int</span> size = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#aebd2ef29c69d62f5b2a812048bcd3bf5">librarySize</a>(vector.size()); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_aebd2ef29c69d62f5b2a812048bcd3bf5"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#aebd2ef29c69d62f5b2a812048bcd3bf5">emberfield::linalg::detail::librarySize</a></div><div class="ttdeci">int librarySize(std::size_t count)</div><div class="ttdoc">检查 32 位库接口的尺寸。</div><div class="ttdef"><b>Definition</b> Operations.cuh:36</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_aebd2ef29c69d62f5b2a812048bcd3bf5"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#aebd2ef29c69d62f5b2a812048bcd3bf5">emberfield::linalg::detail::librarySize</a></div><div class="ttdeci">int librarySize(std::size_t count)</div><div class="ttdoc">检查 32 位库接口的尺寸。</div><div class="ttdef"><b>Definition</b> Operations.cuh:37</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1021,7 +1021,7 @@ template&lt;Scalar T&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>形状相同，结构有序且无重复，索引为 int。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>主机结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a54f27602f7f5dc695856f79cb8fede01">sparseAdd</a>(a, b, 1.0); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a54f27602f7f5dc695856f79cb8fede01"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a54f27602f7f5dc695856f79cb8fede01">emberfield::linalg::detail::sparseAdd</a></div><div class="ttdeci">SparseHostData&lt; T &gt; sparseAdd(const CsrMatrix&lt; T, int &gt; &amp;a, const CsrMatrix&lt; T, int &gt; &amp;b, T beta)</div><div class="ttdoc">用 cuSPARSE 合并两个 CSR。</div><div class="ttdef"><b>Definition</b> Backend.cu:284</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a54f27602f7f5dc695856f79cb8fede01"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a54f27602f7f5dc695856f79cb8fede01">emberfield::linalg::detail::sparseAdd</a></div><div class="ttdeci">SparseHostData&lt; T &gt; sparseAdd(const CsrMatrix&lt; T, int &gt; &amp;a, const CsrMatrix&lt; T, int &gt; &amp;b, T beta)</div><div class="ttdoc">用 cuSPARSE 合并两个 CSR。</div><div class="ttdef"><b>Definition</b> Backend.cu:296</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1064,7 +1064,7 @@ template&lt;Scalar T&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>内维度匹配，规范化的非零 int 索引矩阵属于当前设备。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>主机结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#ab6ae385d88f68fc2e9c0a9c739348b04">sparseGemm</a>(a, b); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_ab6ae385d88f68fc2e9c0a9c739348b04"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#ab6ae385d88f68fc2e9c0a9c739348b04">emberfield::linalg::detail::sparseGemm</a></div><div class="ttdeci">SparseHostData&lt; T &gt; sparseGemm(const CsrMatrix&lt; T, int &gt; &amp;a, const CsrMatrix&lt; T, int &gt; &amp;b)</div><div class="ttdoc">用 cuSPARSE 计算稀疏乘积。</div><div class="ttdef"><b>Definition</b> Backend.cu:369</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_ab6ae385d88f68fc2e9c0a9c739348b04"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#ab6ae385d88f68fc2e9c0a9c739348b04">emberfield::linalg::detail::sparseGemm</a></div><div class="ttdeci">SparseHostData&lt; T &gt; sparseGemm(const CsrMatrix&lt; T, int &gt; &amp;a, const CsrMatrix&lt; T, int &gt; &amp;b)</div><div class="ttdoc">用 cuSPARSE 计算稀疏乘积。</div><div class="ttdef"><b>Definition</b> Backend.cu:383</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1121,7 +1121,7 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>非零矩阵及指针属于当前设备。</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#afe275a2a0d725f884189145f3d6a13e9">sparseMm</a>(matrix, 3, b, c); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_afe275a2a0d725f884189145f3d6a13e9"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#afe275a2a0d725f884189145f3d6a13e9">emberfield::linalg::detail::sparseMm</a></div><div class="ttdeci">void sparseMm(const CsrMatrix&lt; T, I &gt; &amp;matrix, std::size_t columns, const T *b, T *c)</div><div class="ttdoc">用 cuSPARSE 计算 CSR 与行主序矩阵乘积。</div><div class="ttdef"><b>Definition</b> Backend.cu:257</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_afe275a2a0d725f884189145f3d6a13e9"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#afe275a2a0d725f884189145f3d6a13e9">emberfield::linalg::detail::sparseMm</a></div><div class="ttdeci">void sparseMm(const CsrMatrix&lt; T, I &gt; &amp;matrix, std::size_t columns, const T *b, T *c)</div><div class="ttdoc">用 cuSPARSE 计算 CSR 与行主序矩阵乘积。</div><div class="ttdef"><b>Definition</b> Backend.cu:268</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1171,7 +1171,7 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>非零矩阵及指针属于当前设备。</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#ae5e8e672fa5ab7873d8f4b941ea1648a">sparseMv</a>(matrix, x, y); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_ae5e8e672fa5ab7873d8f4b941ea1648a"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#ae5e8e672fa5ab7873d8f4b941ea1648a">emberfield::linalg::detail::sparseMv</a></div><div class="ttdeci">void sparseMv(const CsrMatrix&lt; T, I &gt; &amp;matrix, const T *x, T *y)</div><div class="ttdoc">用 cuSPARSE 计算 CSR 向量积。</div><div class="ttdef"><b>Definition</b> Backend.cu:236</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_ae5e8e672fa5ab7873d8f4b941ea1648a"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#ae5e8e672fa5ab7873d8f4b941ea1648a">emberfield::linalg::detail::sparseMv</a></div><div class="ttdeci">void sparseMv(const CsrMatrix&lt; T, I &gt; &amp;matrix, const T *x, T *y)</div><div class="ttdoc">用 cuSPARSE 计算 CSR 向量积。</div><div class="ttdef"><b>Definition</b> Backend.cu:246</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1203,7 +1203,7 @@ template&lt;Scalar T&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>非零且属于当前设备。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>主机结果。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a75b0baf2758ace34e1a9f4c6b0eddab9">sparseTranspose</a>(matrix); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a75b0baf2758ace34e1a9f4c6b0eddab9"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a75b0baf2758ace34e1a9f4c6b0eddab9">emberfield::linalg::detail::sparseTranspose</a></div><div class="ttdeci">SparseHostData&lt; T &gt; sparseTranspose(const CsrMatrix&lt; T, int &gt; &amp;matrix)</div><div class="ttdoc">用 cuSPARSE 转置 CSR。</div><div class="ttdef"><b>Definition</b> Backend.cu:345</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a75b0baf2758ace34e1a9f4c6b0eddab9"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a75b0baf2758ace34e1a9f4c6b0eddab9">emberfield::linalg::detail::sparseTranspose</a></div><div class="ttdeci">SparseHostData&lt; T &gt; sparseTranspose(const CsrMatrix&lt; T, int &gt; &amp;matrix)</div><div class="ttdoc">用 cuSPARSE 转置 CSR。</div><div class="ttdef"><b>Definition</b> Backend.cu:358</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1252,7 +1252,7 @@ template&lt;Scalar T&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>地址有效且属于当前设备。</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a89a7cc7dff6ce399cb11fe6201cb53f8">zero</a>(pointer, 3); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a89a7cc7dff6ce399cb11fe6201cb53f8"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a89a7cc7dff6ce399cb11fe6201cb53f8">emberfield::linalg::detail::zero</a></div><div class="ttdeci">void zero(T *pointer, std::size_t count)</div><div class="ttdoc">将设备输出清零。</div><div class="ttdef"><b>Definition</b> Operations.cuh:76</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a89a7cc7dff6ce399cb11fe6201cb53f8"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a89a7cc7dff6ce399cb11fe6201cb53f8">emberfield::linalg::detail::zero</a></div><div class="ttdeci">void zero(T *pointer, std::size_t count)</div><div class="ttdoc">将设备输出清零。</div><div class="ttdef"><b>Definition</b> Operations.cuh:81</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

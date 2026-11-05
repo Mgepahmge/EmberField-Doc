@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['命令行与结果文件_0',['命令行与结果文件',['../md_docs_2results.html',1,'']]]
+  ['原生算例示例_0',['原生算例示例',['../md_docs_2native-case-example.html',1,'']]]
 ];

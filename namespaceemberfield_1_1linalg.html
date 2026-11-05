@@ -268,7 +268,7 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>形状和设备一致，行列及非零数适配 int，外部访问已同步。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>沿用 a 策略和索引类型的规范化 CSR。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c">emberfield::linalg::add</a>(a, b); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a803fdab1c327652e2c11265f058c7a9c"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c">emberfield::linalg::add</a></div><div class="ttdeci">Vector&lt; T &gt; add(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y, std::type_identity_t&lt; T &gt; beta=T{1})</div><div class="ttdoc">计算 x + beta*y。</div><div class="ttdef"><b>Definition</b> Operations.cuh:180</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a803fdab1c327652e2c11265f058c7a9c"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c">emberfield::linalg::add</a></div><div class="ttdeci">Vector&lt; T &gt; add(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y, std::type_identity_t&lt; T &gt; beta=T{1})</div><div class="ttdoc">计算 x + beta*y。</div><div class="ttdef"><b>Definition</b> Operations.cuh:190</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -434,7 +434,7 @@ template&lt;Scalar T&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>同 <a class="el" href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c" title="计算 x + beta*y。">add()</a>。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>沿用 y 策略的新向量，输入不改变。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a2b605b5772e9820a9c3304685096aa7f">emberfield::linalg::axpy</a>(2.0, x, y); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a2b605b5772e9820a9c3304685096aa7f"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a2b605b5772e9820a9c3304685096aa7f">emberfield::linalg::axpy</a></div><div class="ttdeci">Vector&lt; T &gt; axpy(std::type_identity_t&lt; T &gt; alpha, const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">计算 alpha*x+y。</div><div class="ttdef"><b>Definition</b> Operations.cuh:207</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a2b605b5772e9820a9c3304685096aa7f"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a2b605b5772e9820a9c3304685096aa7f">emberfield::linalg::axpy</a></div><div class="ttdeci">Vector&lt; T &gt; axpy(std::type_identity_t&lt; T &gt; alpha, const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">计算 alpha*x+y。</div><div class="ttdef"><b>Definition</b> Operations.cuh:219</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -483,7 +483,7 @@ template&lt;Scalar T&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>长度和设备一致，外部访问已同步，尺寸不超过 INT_MAX。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>内积，空向量为 0。 <div class="fragment"><div class="line"><span class="keyword">auto</span> value = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#aa793a4e4b18c098316085b249ddea594">emberfield::linalg::dot</a>(x, y); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_aa793a4e4b18c098316085b249ddea594"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#aa793a4e4b18c098316085b249ddea594">emberfield::linalg::dot</a></div><div class="ttdeci">T dot(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">计算实数内积。</div><div class="ttdef"><b>Definition</b> Operations.cuh:215</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_html_aa793a4e4b18c098316085b249ddea594"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#aa793a4e4b18c098316085b249ddea594">emberfield::linalg::dot</a></div><div class="ttdeci">T dot(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">计算实数内积。</div><div class="ttdef"><b>Definition</b> Operations.cuh:227</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -522,7 +522,7 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>规范化后非零数不超过 INT_MAX，外部访问已同步。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>矩阵范数。 <div class="fragment"><div class="line"><span class="keyword">auto</span> value = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#adc87e56926a1269579c691c2854ff8ef">emberfield::linalg::frobeniusNorm</a>(matrix); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_adc87e56926a1269579c691c2854ff8ef"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#adc87e56926a1269579c691c2854ff8ef">emberfield::linalg::frobeniusNorm</a></div><div class="ttdeci">T frobeniusNorm(const DenseMatrix&lt; T &gt; &amp;matrix)</div><div class="ttdoc">计算稠密矩阵 Frobenius 范数。</div><div class="ttdef"><b>Definition</b> Operations.cuh:371</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_html_adc87e56926a1269579c691c2854ff8ef"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#adc87e56926a1269579c691c2854ff8ef">emberfield::linalg::frobeniusNorm</a></div><div class="ttdeci">T frobeniusNorm(const DenseMatrix&lt; T &gt; &amp;matrix)</div><div class="ttdoc">计算稠密矩阵 Frobenius 范数。</div><div class="ttdef"><b>Definition</b> Operations.cuh:393</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -598,7 +598,7 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>非空方阵，对角线非零、有限且倒数有限。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>global 逆对角线向量。 <div class="fragment"><div class="line"><span class="keyword">auto</span> inverse = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a8362142dd88b0083bc755acadf32d3a7">inverseDiagonal</a>(a); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a8362142dd88b0083bc755acadf32d3a7"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a8362142dd88b0083bc755acadf32d3a7">emberfield::linalg::inverseDiagonal</a></div><div class="ttdeci">Vector&lt; T &gt; inverseDiagonal(const CsrMatrix&lt; T, I &gt; &amp;matrix)</div><div class="ttdoc">提取并校验方阵的逆对角线，合并重复项。</div><div class="ttdef"><b>Definition</b> Diagonal.cuh:14</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a8362142dd88b0083bc755acadf32d3a7"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a8362142dd88b0083bc755acadf32d3a7">emberfield::linalg::inverseDiagonal</a></div><div class="ttdeci">Vector&lt; T &gt; inverseDiagonal(const CsrMatrix&lt; T, I &gt; &amp;matrix)</div><div class="ttdoc">提取并校验方阵的逆对角线，合并重复项。</div><div class="ttdef"><b>Definition</b> Diagonal.cuh:15</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -648,7 +648,7 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>内维度和设备一致，行列、输入及输出非零数适配 int，外部访问已同步。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>沿用 a 策略和索引类型的规范化 CSR。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">emberfield::linalg::multiply</a>(a, b); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a0855687174b3d90c0d442cd0945ebc3b"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">emberfield::linalg::multiply</a></div><div class="ttdeci">T multiply(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">以向量乘法表示实数内积。</div><div class="ttdef"><b>Definition</b> Operations.cuh:231</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a0855687174b3d90c0d442cd0945ebc3b"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">emberfield::linalg::multiply</a></div><div class="ttdeci">T multiply(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">以向量乘法表示实数内积。</div><div class="ttdef"><b>Definition</b> Operations.cuh:244</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -928,7 +928,7 @@ template&lt;Scalar T&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>同 <a class="el" href="namespaceemberfield_1_1linalg.html#a0ca8e06f7aaee0d639ad6c9b83b2a52c" title="计算向量二范数。">norm2()</a>。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>一范数，空向量为 0。<div class="fragment"><div class="line"><span class="keyword">auto</span> value = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#ae69f30073314c54f6323ddd8e90e7751">emberfield::linalg::norm1</a>(vector); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_ae69f30073314c54f6323ddd8e90e7751"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#ae69f30073314c54f6323ddd8e90e7751">emberfield::linalg::norm1</a></div><div class="ttdeci">T norm1(const Vector&lt; T &gt; &amp;vector)</div><div class="ttdoc">计算向量一范数（绝对值之和）。</div><div class="ttdef"><b>Definition</b> Operations.cuh:252</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_html_ae69f30073314c54f6323ddd8e90e7751"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#ae69f30073314c54f6323ddd8e90e7751">emberfield::linalg::norm1</a></div><div class="ttdeci">T norm1(const Vector&lt; T &gt; &amp;vector)</div><div class="ttdoc">计算向量一范数（绝对值之和）。</div><div class="ttdef"><b>Definition</b> Operations.cuh:267</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -966,7 +966,7 @@ template&lt;Scalar T&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>外部访问已同步，尺寸不超过 INT_MAX。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>二范数，空向量为 0。 <div class="fragment"><div class="line"><span class="keyword">auto</span> value = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a0ca8e06f7aaee0d639ad6c9b83b2a52c">emberfield::linalg::norm2</a>(vector); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a0ca8e06f7aaee0d639ad6c9b83b2a52c"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a0ca8e06f7aaee0d639ad6c9b83b2a52c">emberfield::linalg::norm2</a></div><div class="ttdeci">T norm2(const Vector&lt; T &gt; &amp;vector)</div><div class="ttdoc">计算向量二范数。</div><div class="ttdef"><b>Definition</b> Operations.cuh:239</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a0ca8e06f7aaee0d639ad6c9b83b2a52c"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a0ca8e06f7aaee0d639ad6c9b83b2a52c">emberfield::linalg::norm2</a></div><div class="ttdeci">T norm2(const Vector&lt; T &gt; &amp;vector)</div><div class="ttdoc">计算向量二范数。</div><div class="ttdef"><b>Definition</b> Operations.cuh:253</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1016,7 +1016,7 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>非零数不超过 INT_MAX，外部访问已同步。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>沿用输入策略的新 CSR；数值缩放由 cuBLAS 完成。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">emberfield::linalg::scale</a>(matrix, 2.0); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a3f28a2f153dcb9b7cacdd9c738aaf7bc"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">emberfield::linalg::scale</a></div><div class="ttdeci">Vector&lt; T &gt; scale(const Vector&lt; T &gt; &amp;vector, std::type_identity_t&lt; T &gt; factor)</div><div class="ttdoc">计算向量缩放。</div><div class="ttdef"><b>Definition</b> Operations.cuh:164</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a3f28a2f153dcb9b7cacdd9c738aaf7bc"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">emberfield::linalg::scale</a></div><div class="ttdeci">Vector&lt; T &gt; scale(const Vector&lt; T &gt; &amp;vector, std::type_identity_t&lt; T &gt; factor)</div><div class="ttdoc">计算向量缩放。</div><div class="ttdef"><b>Definition</b> Operations.cuh:173</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1162,7 +1162,7 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>同 <a class="el" href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c" title="计算 x + beta*y。">add()</a>。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>规范化 CSR。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a6734abf0971e7841980b7d3c849a19aa">emberfield::linalg::subtract</a>(a, b); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a6734abf0971e7841980b7d3c849a19aa"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a6734abf0971e7841980b7d3c849a19aa">emberfield::linalg::subtract</a></div><div class="ttdeci">Vector&lt; T &gt; subtract(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">计算向量差。</div><div class="ttdef"><b>Definition</b> Operations.cuh:199</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a6734abf0971e7841980b7d3c849a19aa"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a6734abf0971e7841980b7d3c849a19aa">emberfield::linalg::subtract</a></div><div class="ttdeci">Vector&lt; T &gt; subtract(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">计算向量差。</div><div class="ttdef"><b>Definition</b> Operations.cuh:210</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1297,7 +1297,7 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>行列和非零数适配 int，外部访问已同步。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>沿用输入策略和索引类型的规范化转置 CSR。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a9d26035c27a846bd4b422360fdd900d9">emberfield::linalg::transpose</a>(matrix); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a9d26035c27a846bd4b422360fdd900d9"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a9d26035c27a846bd4b422360fdd900d9">emberfield::linalg::transpose</a></div><div class="ttdeci">DenseMatrix&lt; T &gt; transpose(const DenseMatrix&lt; T &gt; &amp;matrix)</div><div class="ttdoc">转置稠密矩阵。</div><div class="ttdef"><b>Definition</b> Operations.cuh:310</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a9d26035c27a846bd4b422360fdd900d9"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a9d26035c27a846bd4b422360fdd900d9">emberfield::linalg::transpose</a></div><div class="ttdeci">DenseMatrix&lt; T &gt; transpose(const DenseMatrix&lt; T &gt; &amp;matrix)</div><div class="ttdoc">转置稠密矩阵。</div><div class="ttdef"><b>Definition</b> Operations.cuh:329</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

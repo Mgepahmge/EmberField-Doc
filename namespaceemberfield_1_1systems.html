@@ -197,7 +197,7 @@ Functions</h2></td></tr>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">std::invalid_argument</td><td>约束错误；数值失败overflow_error，资源异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> <span class="keyword">final</span>=<a class="code hl_function" href="namespaceemberfield_1_1systems.html#adfd6794a51a208697d04997b95768dfe">applyDirichlet</a>(system,dofs,values); </div>
-<div class="ttc" id="anamespaceemberfield_1_1systems_html_adfd6794a51a208697d04997b95768dfe"><div class="ttname"><a href="namespaceemberfield_1_1systems.html#adfd6794a51a208697d04997b95768dfe">emberfield::systems::applyDirichlet</a></div><div class="ttdeci">LinearSystem applyDirichlet(const LinearSystem &amp;system, std::span&lt; const std::uint64_t &gt; dofs, std::span&lt; const double &gt; values)</div><div class="ttdoc">同时清行清列并修正自由右端，保留全N和CSR图。</div><div class="ttdef"><b>Definition</b> Operations.cu:272</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1systems_html_adfd6794a51a208697d04997b95768dfe"><div class="ttname"><a href="namespaceemberfield_1_1systems.html#adfd6794a51a208697d04997b95768dfe">emberfield::systems::applyDirichlet</a></div><div class="ttdeci">LinearSystem applyDirichlet(const LinearSystem &amp;system, std::span&lt; const std::uint64_t &gt; dofs, std::span&lt; const double &gt; values)</div><div class="ttdoc">同时清行清列并修正自由右端，保留全N和CSR图。</div><div class="ttdef"><b>Definition</b> Operations.cu:280</div></div>
 </div><!-- fragment --> </td></tr>
   </table>
   </dd>
@@ -262,7 +262,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>同规范模式、设备与维数，输入有限，timeStep正有限。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>新拥有系统；非法参数invalid_argument，数值范围失败overflow_error，资源异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> s=<a class="code hl_function" href="namespaceemberfield_1_1systems.html#a713fd6bfe9a32960d2360735ff0a93a1">buildBackwardEulerSystem</a>(k,m,f,previous,dt); </div>
-<div class="ttc" id="anamespaceemberfield_1_1systems_html_a713fd6bfe9a32960d2360735ff0a93a1"><div class="ttname"><a href="namespaceemberfield_1_1systems.html#a713fd6bfe9a32960d2360735ff0a93a1">emberfield::systems::buildBackwardEulerSystem</a></div><div class="ttdeci">LinearSystem buildBackwardEulerSystem(const Matrix &amp;spatial, const Matrix &amp;capacity, const Vector&lt; double &gt; &amp;load, const Vector&lt; double &gt; &amp;previous, double timeStep)</div><div class="ttdoc">构造A=S+M/dt及b=f+(M/dt)*previous。</div><div class="ttdef"><b>Definition</b> Operations.cu:234</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1systems_html_a713fd6bfe9a32960d2360735ff0a93a1"><div class="ttname"><a href="namespaceemberfield_1_1systems.html#a713fd6bfe9a32960d2360735ff0a93a1">emberfield::systems::buildBackwardEulerSystem</a></div><div class="ttdeci">LinearSystem buildBackwardEulerSystem(const Matrix &amp;spatial, const Matrix &amp;capacity, const Vector&lt; double &gt; &amp;load, const Vector&lt; double &gt; &amp;previous, double timeStep)</div><div class="ttdoc">构造A=S+M/dt及b=f+(M/dt)*previous。</div><div class="ttdef"><b>Definition</b> Operations.cu:241</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -303,7 +303,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>当前设备global，非空方阵，CSR行内排序唯一且每行有对角，输入有限。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>A=S,b=f；参数错误invalid_argument，资源异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> s=<a class="code hl_function" href="namespaceemberfield_1_1systems.html#ac33bf15e2f494e82aa53be2773c31b01">buildSteadySystem</a>(spatial,load); </div>
-<div class="ttc" id="anamespaceemberfield_1_1systems_html_ac33bf15e2f494e82aa53be2773c31b01"><div class="ttname"><a href="namespaceemberfield_1_1systems.html#ac33bf15e2f494e82aa53be2773c31b01">emberfield::systems::buildSteadySystem</a></div><div class="ttdeci">LinearSystem buildSteadySystem(const Matrix &amp;spatial, const Vector&lt; double &gt; &amp;load)</div><div class="ttdoc">独立复制稳态方程。</div><div class="ttdef"><b>Definition</b> Operations.cu:229</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1systems_html_ac33bf15e2f494e82aa53be2773c31b01"><div class="ttname"><a href="namespaceemberfield_1_1systems.html#ac33bf15e2f494e82aa53be2773c31b01">emberfield::systems::buildSteadySystem</a></div><div class="ttdeci">LinearSystem buildSteadySystem(const Matrix &amp;spatial, const Vector&lt; double &gt; &amp;load)</div><div class="ttdoc">独立复制稳态方程。</div><div class="ttdef"><b>Definition</b> Operations.cu:235</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -354,7 +354,7 @@ Functions</h2></td></tr>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">std::invalid_argument</td><td>形状、编号或温度错误；资源/CUDA异常传播。 <div class="fragment"><div class="line">previous=<a class="code hl_function" href="namespaceemberfield_1_1systems.html#a7da052980254481e15dd0126654ddacf">projectTemperatureState</a>(solution,dofs,g); </div>
-<div class="ttc" id="anamespaceemberfield_1_1systems_html_a7da052980254481e15dd0126654ddacf"><div class="ttname"><a href="namespaceemberfield_1_1systems.html#a7da052980254481e15dd0126654ddacf">emberfield::systems::projectTemperatureState</a></div><div class="ttdeci">Vector&lt; double &gt; projectTemperatureState(const Vector&lt; double &gt; &amp;state, std::span&lt; const std::uint64_t &gt; dofs, std::span&lt; const double &gt; values)</div><div class="ttdoc">将规定温度精确写入温度场副本，供迭代解转为下一时刻物理状态。</div><div class="ttdef"><b>Definition</b> Operations.cu:207</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1systems_html_a7da052980254481e15dd0126654ddacf"><div class="ttname"><a href="namespaceemberfield_1_1systems.html#a7da052980254481e15dd0126654ddacf">emberfield::systems::projectTemperatureState</a></div><div class="ttdeci">Vector&lt; double &gt; projectTemperatureState(const Vector&lt; double &gt; &amp;state, std::span&lt; const std::uint64_t &gt; dofs, std::span&lt; const double &gt; values)</div><div class="ttdoc">将规定温度精确写入温度场副本，供迭代解转为下一时刻物理状态。</div><div class="ttdef"><b>Definition</b> Operations.cu:212</div></div>
 </div><!-- fragment --> </td></tr>
   </table>
   </dd>
@@ -398,7 +398,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>当前设备global。</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回；形状、CSR或非有限值抛invalid_argument，CUDA异常传播。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1systems.html#a7c6c135e09e96ef6d60aa0d84637f3d3">validateSystemValues</a>(s,f); </div>
-<div class="ttc" id="anamespaceemberfield_1_1systems_html_a7c6c135e09e96ef6d60aa0d84637f3d3"><div class="ttname"><a href="namespaceemberfield_1_1systems.html#a7c6c135e09e96ef6d60aa0d84637f3d3">emberfield::systems::validateSystemValues</a></div><div class="ttdeci">void validateSystemValues(const Matrix &amp;spatial, const Vector&lt; double &gt; &amp;load)</div><div class="ttdoc">无复制校验空间矩阵及载荷。</div><div class="ttdef"><b>Definition</b> Operations.cu:180</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1systems_html_a7c6c135e09e96ef6d60aa0d84637f3d3"><div class="ttname"><a href="namespaceemberfield_1_1systems.html#a7c6c135e09e96ef6d60aa0d84637f3d3">emberfield::systems::validateSystemValues</a></div><div class="ttdeci">void validateSystemValues(const Matrix &amp;spatial, const Vector&lt; double &gt; &amp;load)</div><div class="ttdoc">无复制校验空间矩阵及载荷。</div><div class="ttdef"><b>Definition</b> Operations.cu:183</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -446,7 +446,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>当前设备global，非空，温度有限非负；约束值必须精确匹配。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回；非法参数invalid_argument，CUDA异常传播。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1systems.html#a20c19fb3e0e1bdb1f7ca09466c8e86a9">validateTemperatureState</a>(previous,dofs,g); </div>
-<div class="ttc" id="anamespaceemberfield_1_1systems_html_a20c19fb3e0e1bdb1f7ca09466c8e86a9"><div class="ttname"><a href="namespaceemberfield_1_1systems.html#a20c19fb3e0e1bdb1f7ca09466c8e86a9">emberfield::systems::validateTemperatureState</a></div><div class="ttdeci">void validateTemperatureState(const Vector&lt; double &gt; &amp;state, std::span&lt; const std::uint64_t &gt; dofs, std::span&lt; const double &gt; values)</div><div class="ttdoc">独立检查全温度场及常值规定温度。</div><div class="ttdef"><b>Definition</b> Operations.cu:184</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1systems_html_a20c19fb3e0e1bdb1f7ca09466c8e86a9"><div class="ttname"><a href="namespaceemberfield_1_1systems.html#a20c19fb3e0e1bdb1f7ca09466c8e86a9">emberfield::systems::validateTemperatureState</a></div><div class="ttdeci">void validateTemperatureState(const Vector&lt; double &gt; &amp;state, std::span&lt; const std::uint64_t &gt; dofs, std::span&lt; const double &gt; values)</div><div class="ttdoc">独立检查全温度场及常值规定温度。</div><div class="ttdef"><b>Definition</b> Operations.cu:188</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

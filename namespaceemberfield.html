@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>提供热传导有限元求解器的公共接口及其基础数据类型。  
+<p>跨模块的性能分析范围工具。  
 <a href="namespaceemberfield.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
@@ -180,6 +180,9 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1MappedMemory.html">MappedMemory</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用 cudaHostAllocMapped 分配设备可映射主机内存的策略。  <a href="structemberfield_1_1MappedMemory.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1NvtxProfiler.html">NvtxProfiler</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造时压入、释放或析构时弹出一个当前线程NVTX范围。  <a href="classemberfield_1_1NvtxProfiler.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1PinnedMemory.html">PinnedMemory</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用 cudaMallocHost 分配页锁定主机内存的策略。  <a href="structemberfield_1_1PinnedMemory.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -232,6 +235,25 @@ Enumerations</h2></td></tr>
  }</td></tr>
 <tr class="memdesc:a285ad61bfda9b0767f730d0cb98b75ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">CUDA 内存类别，分别表示设备、页锁定主机、映射主机及统一内存。  <a href="namespaceemberfield.html#a285ad61bfda9b0767f730d0cb98b75ce">More...</a><br /></td></tr>
 <tr class="separator:a285ad61bfda9b0767f730d0cb98b75ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a555a7833a7dcaa8e8fff97cb7777e0be" id="r_a555a7833a7dcaa8e8fff97cb7777e0be"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0be">NvtxColor</a> : std::uint32_t { <br />
+&#160;&#160;<a class="el" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0beaee38e4d5dd68c4e440825018d549cb47">Red</a> = 0xFFFF0000
+, <a class="el" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bead382816a3cbeed082c9e216e7392eed1">Green</a> = 0xFF00FF00
+, <a class="el" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bea9594eec95be70e7b1710f730fdda33d9">Blue</a> = 0xFF0000FF
+, <a class="el" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bea023c239d2f2538f140a20e72c7b73f20">Cyan</a> = 0xFF00FFFF
+, <br />
+&#160;&#160;<a class="el" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0beab91cc2c1416fcca942b61c7ac5b1a9ac">Magenta</a> = 0xFFFF00FF
+, <a class="el" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bea51e6cd92b6c45f9affdc158ecca2b8b8">Yellow</a> = 0xFFFFFF00
+, <a class="el" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bea909cea0c97058cfe2e3ea8d675cb08e1">Orange</a> = 0xFFFF8000
+, <a class="el" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0beab9ba865fec061c9706d2fd7ce49c0cc7">Purple</a> = 0xFF8000FF
+, <br />
+&#160;&#160;<a class="el" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bea15f6c548bb8353c5d3723be54cb331c0">SpringGreen</a> = 0xFF00FF80
+, <a class="el" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bea188400fdd90b5a730ff7cd842ade6873">LimeGreen</a> = 0xFF80FF00
+, <a class="el" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bea0df4dccc4aac3f6f36e00ef2a6a4bfac">Rose</a> = 0xFFFF0080
+, <a class="el" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0beace0e27a9031d2062e7c3c99c9e691432">SkyBlue</a> = 0xFF0080FF
+<br />
+ }</td></tr>
+<tr class="memdesc:a555a7833a7dcaa8e8fff97cb7777e0be"><td class="mdescLeft">&#160;</td><td class="mdescRight">标准ARGB颜色，alpha通道固定为不透明。  <a href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0be">More...</a><br /></td></tr>
+<tr class="separator:a555a7833a7dcaa8e8fff97cb7777e0be"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac66a9b7dc83932fe4b590a574bc91c52" id="r_ac66a9b7dc83932fe4b590a574bc91c52"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52">SolveStatus</a> { <a class="el" href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec">Converged</a>
 , <a class="el" href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52a89d18cc81de326d8fc836491777795e0">MaxIterations</a>
 , <a class="el" href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52a15f2edbc1c359d13a40f962a24c058f8">Breakdown</a>
@@ -307,10 +329,11 @@ requires requires(const Object&amp; left, const Object&amp; right) { { <a class=
 <tr class="separator:adc9ef7486d09c3170e31031ba22c1407"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>提供热传导有限元求解器的公共接口及其基础数据类型。 </p>
+<div class="textblock"><p>跨模块的性能分析范围工具。 </p>
 <p>实现 GPU 两阶段匹配、图收缩、单点吸收、直接 Galerkin 归并、传输与粗层 LU。</p>
 <p>定义不依赖矩阵、平滑器和 GPU 执行方式的 V/W/F 循环调度。</p>
 <p>提供 YHAMG-GPU 原生聚合算法的独立 GPU 运算及聚合传输接口。</p>
+<p>提供热传导有限元求解器的公共接口及其基础数据类型。</p>
 <p>数值算法参考用户的非公开 YHAMG-GPU，保留匹配哈希与 GPU 阶段顺序。 </p>
 </div><h2 class="groupheader">Typedef Documentation</h2>
 <a id="a952a9e9dd883d2b7a065250aa614ee91" name="a952a9e9dd883d2b7a065250aa614ee91"></a>
@@ -385,6 +408,44 @@ requires requires(const Object&amp; left, const Object&amp; right) { { <a class=
 <tr><td class="fieldname"><a id="a285ad61bfda9b0767f730d0cb98b75cea3c5e891bff07947cbae2fda89162df9f" name="a285ad61bfda9b0767f730d0cb98b75cea3c5e891bff07947cbae2fda89162df9f"></a>Pinned&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a285ad61bfda9b0767f730d0cb98b75cea7f672a44d15d9c358a8e9d106d20ac22" name="a285ad61bfda9b0767f730d0cb98b75cea7f672a44d15d9c358a8e9d106d20ac22"></a>Mapped&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a285ad61bfda9b0767f730d0cb98b75cea80c202b1c3fd395a7bfe4d846c914bc3" name="a285ad61bfda9b0767f730d0cb98b75cea80c202b1c3fd395a7bfe4d846c914bc3"></a>Managed&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a id="a555a7833a7dcaa8e8fff97cb7777e0be" name="a555a7833a7dcaa8e8fff97cb7777e0be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a555a7833a7dcaa8e8fff97cb7777e0be">&#9670;&#160;</a></span>NvtxColor</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0be">emberfield::NvtxColor</a> : std::uint32_t</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>标准ARGB颜色，alpha通道固定为不透明。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0beaee38e4d5dd68c4e440825018d549cb47" name="a555a7833a7dcaa8e8fff97cb7777e0beaee38e4d5dd68c4e440825018d549cb47"></a>Red&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bead382816a3cbeed082c9e216e7392eed1" name="a555a7833a7dcaa8e8fff97cb7777e0bead382816a3cbeed082c9e216e7392eed1"></a>Green&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea9594eec95be70e7b1710f730fdda33d9" name="a555a7833a7dcaa8e8fff97cb7777e0bea9594eec95be70e7b1710f730fdda33d9"></a>Blue&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea023c239d2f2538f140a20e72c7b73f20" name="a555a7833a7dcaa8e8fff97cb7777e0bea023c239d2f2538f140a20e72c7b73f20"></a>Cyan&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0beab91cc2c1416fcca942b61c7ac5b1a9ac" name="a555a7833a7dcaa8e8fff97cb7777e0beab91cc2c1416fcca942b61c7ac5b1a9ac"></a>Magenta&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea51e6cd92b6c45f9affdc158ecca2b8b8" name="a555a7833a7dcaa8e8fff97cb7777e0bea51e6cd92b6c45f9affdc158ecca2b8b8"></a>Yellow&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea909cea0c97058cfe2e3ea8d675cb08e1" name="a555a7833a7dcaa8e8fff97cb7777e0bea909cea0c97058cfe2e3ea8d675cb08e1"></a>Orange&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0beab9ba865fec061c9706d2fd7ce49c0cc7" name="a555a7833a7dcaa8e8fff97cb7777e0beab9ba865fec061c9706d2fd7ce49c0cc7"></a>Purple&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea15f6c548bb8353c5d3723be54cb331c0" name="a555a7833a7dcaa8e8fff97cb7777e0bea15f6c548bb8353c5d3723be54cb331c0"></a>SpringGreen&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea188400fdd90b5a730ff7cd842ade6873" name="a555a7833a7dcaa8e8fff97cb7777e0bea188400fdd90b5a730ff7cd842ade6873"></a>LimeGreen&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea0df4dccc4aac3f6f36e00ef2a6a4bfac" name="a555a7833a7dcaa8e8fff97cb7777e0bea0df4dccc4aac3f6f36e00ef2a6a4bfac"></a>Rose&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0beace0e27a9031d2062e7c3c99c9e691432" name="a555a7833a7dcaa8e8fff97cb7777e0beace0e27a9031d2062e7c3c99c9e691432"></a>SkyBlue&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>

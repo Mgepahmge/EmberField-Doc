@@ -278,7 +278,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>同一批来源、设备和形状。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>新设备向量，不改输入；非有限和抛EvaluationError。 <div class="fragment"><div class="line"><span class="keyword">auto</span> sum=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a234ebfb3273889ddbc6e7a2d6d242bc7">addLocalVectorBatches</a>(batch,a,b); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a234ebfb3273889ddbc6e7a2d6d242bc7"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a234ebfb3273889ddbc6e7a2d6d242bc7">emberfield::thermal::addLocalVectorBatches</a></div><div class="ttdeci">GpuLocalVectorBatch addLocalVectorBatches(const GpuElementBatch &amp;batch, const GpuLocalVectorBatch &amp;left, const GpuLocalVectorBatch &amp;right)</div><div class="ttdoc">在GPU上对同源局部向量逐项相加。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:394</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a234ebfb3273889ddbc6e7a2d6d242bc7"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a234ebfb3273889ddbc6e7a2d6d242bc7">emberfield::thermal::addLocalVectorBatches</a></div><div class="ttdeci">GpuLocalVectorBatch addLocalVectorBatches(const GpuElementBatch &amp;batch, const GpuLocalVectorBatch &amp;left, const GpuLocalVectorBatch &amp;right)</div><div class="ttdoc">在GPU上对同源局部向量逐项相加。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:410</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -319,7 +319,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>同序有限。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>同序三分量热流，非有限抛overflow_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> q=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a8420c8c8ce2c25c809dd91377dac7a54">applyFourierLaw</a>(g,k); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a8420c8c8ce2c25c809dd91377dac7a54"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a8420c8c8ce2c25c809dd91377dac7a54">emberfield::thermal::applyFourierLaw</a></div><div class="ttdeci">std::vector&lt; std::array&lt; double, 3 &gt; &gt; applyFourierLaw(std::span&lt; const std::array&lt; double, 3 &gt; &gt; gradients, std::span&lt; const double &gt; conductivity)</div><div class="ttdoc">GPU计算q=-k gradT。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:183</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a8420c8c8ce2c25c809dd91377dac7a54"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a8420c8c8ce2c25c809dd91377dac7a54">emberfield::thermal::applyFourierLaw</a></div><div class="ttdeci">std::vector&lt; std::array&lt; double, 3 &gt; &gt; applyFourierLaw(std::span&lt; const std::array&lt; double, 3 &gt; &gt; gradients, std::span&lt; const double &gt; conductivity)</div><div class="ttdoc">GPU计算q=-k gradT。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:185</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -363,7 +363,7 @@ Functions</h2></td></tr>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">std::invalid_argument</td><td>非法形状；CudaError设备失败；overflow_error非有限结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> v=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#aa4c37375b87d9fd9d33497c71ed7d2e3">evaluateP1Gradient</a>(cells,t); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_aa4c37375b87d9fd9d33497c71ed7d2e3"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#aa4c37375b87d9fd9d33497c71ed7d2e3">emberfield::thermal::evaluateP1Gradient</a></div><div class="ttdeci">std::vector&lt; P1CellValue &gt; evaluateP1Gradient(std::span&lt; const P1CellSample &gt; cells, const Vector&lt; double &gt; &amp;temperature)</div><div class="ttdoc">同时计算批内P1梯度和积分。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:147</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_aa4c37375b87d9fd9d33497c71ed7d2e3"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#aa4c37375b87d9fd9d33497c71ed7d2e3">emberfield::thermal::evaluateP1Gradient</a></div><div class="ttdeci">std::vector&lt; P1CellValue &gt; evaluateP1Gradient(std::span&lt; const P1CellSample &gt; cells, const Vector&lt; double &gt; &amp;temperature)</div><div class="ttdoc">同时计算批内P1梯度和积分。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:148</div></div>
 </div><!-- fragment --> </td></tr>
   </table>
   </dd>
@@ -407,7 +407,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>样本合法、当前设备一致。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>逐侧向外功率；非法invalid_argument。 <div class="fragment"><div class="line"><span class="keyword">auto</span> p=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#afc4942f36cd789eaf7f92304c8538e75">integrateBoundaryPowerBatch</a>(s,t); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_afc4942f36cd789eaf7f92304c8538e75"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#afc4942f36cd789eaf7f92304c8538e75">emberfield::thermal::integrateBoundaryPowerBatch</a></div><div class="ttdeci">std::vector&lt; double &gt; integrateBoundaryPowerBatch(std::span&lt; const BoundaryPowerSample &gt; samples, const Vector&lt; double &gt; &amp;temperature)</div><div class="ttdoc">GPU侧面功率积分的线性求值。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:216</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_afc4942f36cd789eaf7f92304c8538e75"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#afc4942f36cd789eaf7f92304c8538e75">emberfield::thermal::integrateBoundaryPowerBatch</a></div><div class="ttdeci">std::vector&lt; double &gt; integrateBoundaryPowerBatch(std::span&lt; const BoundaryPowerSample &gt; samples, const Vector&lt; double &gt; &amp;temperature)</div><div class="ttdoc">GPU侧面功率积分的线性求值。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:219</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -504,7 +504,7 @@ Functions</h2></td></tr>
 <dl class="section pre"><dt>Precondition</dt><dd>系数来源按同表点顺序，数量为size*pointCount，当前设备必须为批次设备。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>全部有限的设备局部结果；错误参数invalid_argument、数值失败EvaluationError、CUDA失败CudaError。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>同步错误检查只回读每实体状态，不回读全部矩阵；无逐单元kernel启动。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#afb6675a800fa8b243c3d3c9d57bc5703">integrateCapacityBatch</a>(batch,samples,scales); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_afb6675a800fa8b243c3d3c9d57bc5703"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#afb6675a800fa8b243c3d3c9d57bc5703">emberfield::thermal::integrateCapacityBatch</a></div><div class="ttdeci">GpuLocalMatrixBatch integrateCapacityBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; volumetricCapacity, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分一致容量。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:364</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_afb6675a800fa8b243c3d3c9d57bc5703"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#afb6675a800fa8b243c3d3c9d57bc5703">emberfield::thermal::integrateCapacityBatch</a></div><div class="ttdeci">GpuLocalMatrixBatch integrateCapacityBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; volumetricCapacity, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分一致容量。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:376</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -601,7 +601,7 @@ Functions</h2></td></tr>
 <dl class="section pre"><dt>Precondition</dt><dd>系数来源按同表点顺序，数量为size*pointCount，当前设备必须为批次设备。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>全部有限的设备局部结果；错误参数invalid_argument、数值失败EvaluationError、CUDA失败CudaError。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>同步错误检查只回读每实体状态，不回读全部矩阵；无逐单元kernel启动。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#aebbdff2a403505cbaebe14e3d4ece068">integrateConductivityBatch</a>(batch,samples,scales); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_aebbdff2a403505cbaebe14e3d4ece068"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#aebbdff2a403505cbaebe14e3d4ece068">emberfield::thermal::integrateConductivityBatch</a></div><div class="ttdeci">GpuLocalMatrixBatch integrateConductivityBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; conductivity, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分导热。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:357</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_aebbdff2a403505cbaebe14e3d4ece068"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#aebbdff2a403505cbaebe14e3d4ece068">emberfield::thermal::integrateConductivityBatch</a></div><div class="ttdeci">GpuLocalMatrixBatch integrateConductivityBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; conductivity, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分导热。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:368</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -712,7 +712,7 @@ Functions</h2></td></tr>
 <dl class="section pre"><dt>Precondition</dt><dd>系数来源按同表点顺序，数量为size*pointCount，当前设备必须为批次设备。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>全部有限的设备局部结果；错误参数invalid_argument、数值失败EvaluationError、CUDA失败CudaError。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>同步错误检查只回读每实体状态，不回读全部矩阵；无逐单元kernel启动。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a6809153bab0dcbc1af3faa00847d40af">integrateConvectionBatch</a>(batch,samples,ambient,scales); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a6809153bab0dcbc1af3faa00847d40af"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a6809153bab0dcbc1af3faa00847d40af">emberfield::thermal::integrateConvectionBatch</a></div><div class="ttdeci">GpuConvectionBatch integrateConvectionBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; coefficient, std::span&lt; const double &gt; ambientTemperature, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分对流矩阵和载荷。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:385</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a6809153bab0dcbc1af3faa00847d40af"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a6809153bab0dcbc1af3faa00847d40af">emberfield::thermal::integrateConvectionBatch</a></div><div class="ttdeci">GpuConvectionBatch integrateConvectionBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; coefficient, std::span&lt; const double &gt; ambientTemperature, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分对流矩阵和载荷。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:400</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -809,7 +809,7 @@ Functions</h2></td></tr>
 <dl class="section pre"><dt>Precondition</dt><dd>系数来源按同表点顺序，数量为size*pointCount，当前设备必须为批次设备。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>全部有限的设备局部结果；错误参数invalid_argument、数值失败EvaluationError、CUDA失败CudaError。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>同步错误检查只回读每实体状态，不回读全部矩阵；无逐单元kernel启动。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#af70a6cfa2af2ca44c3390d7972f91b16">integrateOutwardFluxBatch</a>(batch,samples,scales); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_af70a6cfa2af2ca44c3390d7972f91b16"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#af70a6cfa2af2ca44c3390d7972f91b16">emberfield::thermal::integrateOutwardFluxBatch</a></div><div class="ttdeci">GpuLocalVectorBatch integrateOutwardFluxBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; outwardFlux, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分向外通量负载荷。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:378</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_af70a6cfa2af2ca44c3390d7972f91b16"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#af70a6cfa2af2ca44c3390d7972f91b16">emberfield::thermal::integrateOutwardFluxBatch</a></div><div class="ttdeci">GpuLocalVectorBatch integrateOutwardFluxBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; outwardFlux, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分向外通量负载荷。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:392</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -906,7 +906,7 @@ Functions</h2></td></tr>
 <dl class="section pre"><dt>Precondition</dt><dd>系数来源按同表点顺序，数量为size*pointCount，当前设备必须为批次设备。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>全部有限的设备局部结果；错误参数invalid_argument、数值失败EvaluationError、CUDA失败CudaError。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>同步错误检查只回读每实体状态，不回读全部矩阵；无逐单元kernel启动。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a3ce60568645913fe89ac0d7f68da2576">integrateVolumeSourceBatch</a>(batch,samples,scales); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a3ce60568645913fe89ac0d7f68da2576"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a3ce60568645913fe89ac0d7f68da2576">emberfield::thermal::integrateVolumeSourceBatch</a></div><div class="ttdeci">GpuLocalVectorBatch integrateVolumeSourceBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; source, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分体源。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:371</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a3ce60568645913fe89ac0d7f68da2576"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a3ce60568645913fe89ac0d7f68da2576">emberfield::thermal::integrateVolumeSourceBatch</a></div><div class="ttdeci">GpuLocalVectorBatch integrateVolumeSourceBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; source, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分体源。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:384</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -950,7 +950,7 @@ Functions</h2></td></tr>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">std::invalid_argument</td><td>非法索引/权重；数值/CUDA异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> v=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a7c14341bcf0de21e864feeb7bbda6f0b">interpolateTemperature</a>(s,t); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a7c14341bcf0de21e864feeb7bbda6f0b"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a7c14341bcf0de21e864feeb7bbda6f0b">emberfield::thermal::interpolateTemperature</a></div><div class="ttdeci">std::vector&lt; double &gt; interpolateTemperature(std::span&lt; const TemperatureSample &gt; samples, const Vector&lt; double &gt; &amp;temperature)</div><div class="ttdoc">GPU gather及加权插值，只回读传感器标量。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:292</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a7c14341bcf0de21e864feeb7bbda6f0b"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a7c14341bcf0de21e864feeb7bbda6f0b">emberfield::thermal::interpolateTemperature</a></div><div class="ttdeci">std::vector&lt; double &gt; interpolateTemperature(std::span&lt; const TemperatureSample &gt; samples, const Vector&lt; double &gt; &amp;temperature)</div><div class="ttdoc">GPU gather及加权插值，只回读传感器标量。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:298</div></div>
 </div><!-- fragment --> </td></tr>
   </table>
   </dd>
@@ -994,7 +994,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>非空等长有限数组。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>五个标量；非法invalid_argument，非有限overflow_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> s=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a5be9a99fcf2999601d9cac7173c59061">reduceRegion</a>(v,volume); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a5be9a99fcf2999601d9cac7173c59061"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a5be9a99fcf2999601d9cac7173c59061">emberfield::thermal::reduceRegion</a></div><div class="ttdeci">RegionStatistics reduceRegion(std::span&lt; const P1CellValue &gt; values, std::span&lt; const double &gt; volumes)</div><div class="ttdoc">GPU归约一批区域单元。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:267</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a5be9a99fcf2999601d9cac7173c59061"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a5be9a99fcf2999601d9cac7173c59061">emberfield::thermal::reduceRegion</a></div><div class="ttdeci">RegionStatistics reduceRegion(std::span&lt; const P1CellValue &gt; values, std::span&lt; const double &gt; volumes)</div><div class="ttdoc">GPU归约一批区域单元。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:272</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1035,7 +1035,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>当前设备一致、索引有效。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>有限总和；数值失败overflow_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> total=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a6695a35715eb24e51f05230905d0dcad">sumValues</a>(v); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a6695a35715eb24e51f05230905d0dcad"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a6695a35715eb24e51f05230905d0dcad">emberfield::thermal::sumValues</a></div><div class="ttdeci">double sumValues(const Vector&lt; double &gt; &amp;values, std::span&lt; const std::uint64_t &gt; selected={})</div><div class="ttdoc">GPU求和和选择DOF归约。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:245</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a6695a35715eb24e51f05230905d0dcad"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a6695a35715eb24e51f05230905d0dcad">emberfield::thermal::sumValues</a></div><div class="ttdeci">double sumValues(const Vector&lt; double &gt; &amp;values, std::span&lt; const std::uint64_t &gt; selected={})</div><div class="ttdoc">GPU求和和选择DOF归约。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:249</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1076,7 +1076,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>输入非空，空间不变。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>拥有设备几何的批；非法形状invalid_argument，超额length_error，CUDA失败CudaError。 <div class="fragment"><div class="line"><span class="keyword">auto</span> b=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#ae7762b36ced108612562626e4d136a0e">uploadCellBatch</a>(tables); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_ae7762b36ced108612562626e4d136a0e"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#ae7762b36ced108612562626e4d136a0e">emberfield::thermal::uploadCellBatch</a></div><div class="ttdeci">GpuElementBatch uploadCellBatch(std::span&lt; const fem::CellIntegrationData &gt; tables, GpuBatchLimits limits={})</div><div class="ttdoc">上传同形状体积分表。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:341</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_ae7762b36ced108612562626e4d136a0e"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#ae7762b36ced108612562626e4d136a0e">emberfield::thermal::uploadCellBatch</a></div><div class="ttdeci">GpuElementBatch uploadCellBatch(std::span&lt; const fem::CellIntegrationData &gt; tables, GpuBatchLimits limits={})</div><div class="ttdoc">上传同形状体积分表。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:348</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1117,7 +1117,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>非空。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>设备迹批，失败同体批。 <div class="fragment"><div class="line"><span class="keyword">auto</span> b=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#ac132d97f07bef784d96a25a69380c35f">uploadFacetBatch</a>(tables); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_ac132d97f07bef784d96a25a69380c35f"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#ac132d97f07bef784d96a25a69380c35f">emberfield::thermal::uploadFacetBatch</a></div><div class="ttdeci">GpuElementBatch uploadFacetBatch(std::span&lt; const fem::FacetIntegrationData &gt; tables, GpuBatchLimits limits={})</div><div class="ttdoc">上传同形状侧积分表。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:344</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_ac132d97f07bef784d96a25a69380c35f"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#ac132d97f07bef784d96a25a69380c35f">emberfield::thermal::uploadFacetBatch</a></div><div class="ttdeci">GpuElementBatch uploadFacetBatch(std::span&lt; const fem::FacetIntegrationData &gt; tables, GpuBatchLimits limits={})</div><div class="ttdoc">上传同形状侧积分表。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:351</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

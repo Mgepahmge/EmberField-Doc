@@ -12,6 +12,7 @@ var searchData=
   ['preparation_2ecuh_9',['Preparation.cuh',['../Preparation_8cuh.html',1,'']]],
   ['preparationoptions_2ecuh_10',['PreparationOptions.cuh',['../PreparationOptions_8cuh.html',1,'']]],
   ['prepare_2dinspect_2ecu_11',['prepare-inspect.cu',['../prepare-inspect_8cu.html',1,'']]],
-  ['pvd_2ecu_12',['Pvd.cu',['../Pvd_8cu.html',1,'']]],
-  ['pvd_2ecuh_13',['Pvd.cuh',['../Pvd_8cuh.html',1,'']]]
+  ['profiling_2emd_12',['profiling.md',['../profiling_8md.html',1,'']]],
+  ['pvd_2ecu_13',['Pvd.cu',['../Pvd_8cu.html',1,'']]],
+  ['pvd_2ecuh_14',['Pvd.cuh',['../Pvd_8cuh.html',1,'']]]
 ];

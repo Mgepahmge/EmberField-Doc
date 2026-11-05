@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['zero_0',['Zero',['../namespaceemberfield_1_1problem.html#a30b13feb89339e83cb5a0a56d10e78adad7ed4ee1df437474d005188535f74875',1,'emberfield::problem']]]
+  ['yellow_0',['Yellow',['../namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bea51e6cd92b6c45f9affdc158ecca2b8b8',1,'emberfield']]]
 ];

@@ -7,7 +7,7 @@ var searchData=
   ['reduceregion_4',['reduceRegion',['../namespaceemberfield_1_1thermal.html#a5be9a99fcf2999601d9cac7173c59061',1,'emberfield::thermal']]],
   ['referenceelement_5',['referenceElement',['../namespaceemberfield_1_1fem.html#a25425f39aa0bd48072f337eca8474a4a',1,'emberfield::fem']]],
   ['regionstatisticname_6',['regionStatisticName',['../namespaceemberfield_1_1problem.html#abe77382022b058cc64c7dbb5ad96e925',1,'emberfield::problem']]],
-  ['release_7',['release',['../structemberfield_1_1linalg_1_1IterationContext_1_1Impl.html#a119fb37f52acdecb36016367c7fb997c',1,'emberfield::linalg::IterationContext::Impl::release()'],['../classemberfield_1_1assembly_1_1AssemblyAccumulator.html#aa22050c349cb48651e9c4338eca09315',1,'emberfield::assembly::AssemblyAccumulator::release()']]],
+  ['release_7',['release',['../classemberfield_1_1NvtxProfiler.html#aa72ee070a5b0e1a143a4d608c9ce90e2',1,'emberfield::NvtxProfiler::release()'],['../structemberfield_1_1linalg_1_1IterationContext_1_1Impl.html#a119fb37f52acdecb36016367c7fb997c',1,'emberfield::linalg::IterationContext::Impl::release()'],['../classemberfield_1_1assembly_1_1AssemblyAccumulator.html#aa22050c349cb48651e9c4338eca09315',1,'emberfield::assembly::AssemblyAccumulator::release()']]],
   ['remaining_8',['remaining',['../structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#a220cb3f19f5a00fa0ddff9cdda7a0b11',1,'emberfield::io::ResultArchive::Impl']]],
   ['require_9',['require',['../namespaceemberfield_1_1device.html#a66898c47b1f7fba4e5286c238c79e0be',1,'emberfield::device']]],
   ['residual_10',['residual',['../classemberfield_1_1linalg_1_1IterationContext.html#a48a1839ff482ace3e3170e21e03a4190',1,'emberfield::linalg::IterationContext']]],

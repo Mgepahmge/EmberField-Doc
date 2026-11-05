@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['几何、局部热运算与条件准备_0',['几何、局部热运算与条件准备',['../md_docs_2thermal-preparation.html',1,'']]]
+  ['全局稀疏组装与最终线性系统_0',['全局稀疏组装与最终线性系统',['../md_docs_2assembly-system.html',1,'']]]
 ];

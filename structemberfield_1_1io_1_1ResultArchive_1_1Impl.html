@@ -255,7 +255,7 @@ Public Attributes</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>尚未提交摘要。</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值，失败不更新前缀。 <div class="fragment"><div class="line"><a class="code hl_function" href="structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#abfcfb63f3c494f6253042478d52cd69f">append</a>(steps,row,1); </div>
-<div class="ttc" id="astructemberfield_1_1io_1_1ResultArchive_1_1Impl_html_abfcfb63f3c494f6253042478d52cd69f"><div class="ttname"><a href="structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#abfcfb63f3c494f6253042478d52cd69f">emberfield::io::ResultArchive::Impl::append</a></div><div class="ttdeci">void append(Table &amp;table, const std::string &amp;rows, std::uint64_t count)</div><div class="ttdoc">完整记录追加并flush。</div><div class="ttdef"><b>Definition</b> Archive.cu:308</div></div>
+<div class="ttc" id="astructemberfield_1_1io_1_1ResultArchive_1_1Impl_html_abfcfb63f3c494f6253042478d52cd69f"><div class="ttname"><a href="structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#abfcfb63f3c494f6253042478d52cd69f">emberfield::io::ResultArchive::Impl::append</a></div><div class="ttdeci">void append(Table &amp;table, const std::string &amp;rows, std::uint64_t count)</div><div class="ttdoc">完整记录追加并flush。</div><div class="ttdef"><b>Definition</b> Archive.cu:311</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -286,7 +286,7 @@ Public Attributes</h2></td></tr>
 <p>同步表格清单后最后提交摘要，无参数。 </p>
 <dl class="section pre"><dt>Precondition</dt><dd>前面文件已完成。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值，失败保留旧摘要。<div class="fragment"><div class="line"><a class="code hl_function" href="structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#abed0a9ffdb8eab9b0c3266d5595a0ae7">commit</a>(); </div>
-<div class="ttc" id="astructemberfield_1_1io_1_1ResultArchive_1_1Impl_html_abed0a9ffdb8eab9b0c3266d5595a0ae7"><div class="ttname"><a href="structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#abed0a9ffdb8eab9b0c3266d5595a0ae7">emberfield::io::ResultArchive::Impl::commit</a></div><div class="ttdeci">void commit()</div><div class="ttdoc">同步表格清单后最后提交摘要，无参数。</div><div class="ttdef"><b>Definition</b> Archive.cu:293</div></div>
+<div class="ttc" id="astructemberfield_1_1io_1_1ResultArchive_1_1Impl_html_abed0a9ffdb8eab9b0c3266d5595a0ae7"><div class="ttname"><a href="structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#abed0a9ffdb8eab9b0c3266d5595a0ae7">emberfield::io::ResultArchive::Impl::commit</a></div><div class="ttdeci">void commit()</div><div class="ttdoc">同步表格清单后最后提交摘要，无参数。</div><div class="ttdef"><b>Definition</b> Archive.cu:295</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -344,7 +344,7 @@ requires std::invocable&lt;<a class="el" href="namespaceemberfield.html#ac7bd480
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>独占目录。</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值；任何失败保留文件供诊断。 <div class="fragment"><div class="line"><a class="code hl_function" href="structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#a74102f6a32f425b6753823629143ed1d">file</a>(<span class="stringliteral">&quot;x.tmp&quot;</span>,[](<span class="keyword">auto</span>&amp; s){s&lt;&lt;<span class="stringliteral">&quot;x&quot;</span>;}); </div>
-<div class="ttc" id="astructemberfield_1_1io_1_1ResultArchive_1_1Impl_html_a74102f6a32f425b6753823629143ed1d"><div class="ttname"><a href="structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#a74102f6a32f425b6753823629143ed1d">emberfield::io::ResultArchive::Impl::file</a></div><div class="ttdeci">void file(const std::string &amp;path, F &amp;&amp;writer)</div><div class="ttdoc">有界完整文件写出，不修改正式文件。</div><div class="ttdef"><b>Definition</b> Archive.cu:265</div></div>
+<div class="ttc" id="astructemberfield_1_1io_1_1ResultArchive_1_1Impl_html_a74102f6a32f425b6753823629143ed1d"><div class="ttname"><a href="structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#a74102f6a32f425b6753823629143ed1d">emberfield::io::ResultArchive::Impl::file</a></div><div class="ttdeci">void file(const std::string &amp;path, F &amp;&amp;writer)</div><div class="ttdoc">有界完整文件写出，不修改正式文件。</div><div class="ttdef"><b>Definition</b> Archive.cu:266</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -407,7 +407,7 @@ requires std::invocable&lt;<a class="el" href="namespaceemberfield.html#ac7bd480
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>无。</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值，错误传播。<div class="fragment"><div class="line"><a class="code hl_function" href="structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#a9cc07a71bca227d1958aff9ca0ced309">log</a>(<span class="stringliteral">&quot;INFO&quot;</span>,<span class="stringliteral">&quot;RUN&quot;</span>,<span class="stringliteral">&quot;开始&quot;</span>,{}); </div>
-<div class="ttc" id="astructemberfield_1_1io_1_1ResultArchive_1_1Impl_html_a9cc07a71bca227d1958aff9ca0ced309"><div class="ttname"><a href="structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#a9cc07a71bca227d1958aff9ca0ced309">emberfield::io::ResultArchive::Impl::log</a></div><div class="ttdeci">void log(const std::string &amp;level, const std::string &amp;code, const std::string &amp;message, std::optional&lt; std::uint64_t &gt; step)</div><div class="ttdoc">日志追加。</div><div class="ttdef"><b>Definition</b> Archive.cu:323</div></div>
+<div class="ttc" id="astructemberfield_1_1io_1_1ResultArchive_1_1Impl_html_a9cc07a71bca227d1958aff9ca0ced309"><div class="ttname"><a href="structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#a9cc07a71bca227d1958aff9ca0ced309">emberfield::io::ResultArchive::Impl::log</a></div><div class="ttdeci">void log(const std::string &amp;level, const std::string &amp;code, const std::string &amp;message, std::optional&lt; std::uint64_t &gt; step)</div><div class="ttdoc">日志追加。</div><div class="ttdef"><b>Definition</b> Archive.cu:327</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -439,7 +439,7 @@ requires std::invocable&lt;<a class="el" href="namespaceemberfield.html#ac7bd480
 <dl class="section pre"><dt>Precondition</dt><dd>当前计数可信。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>剩余；溢出length_error。<div class="fragment"><div class="line"> <span class="keyword">auto</span></div>
 <div class="line">n=<a class="code hl_function" href="structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#a220cb3f19f5a00fa0ddff9cdda7a0b11">remaining</a>(); </div>
-<div class="ttc" id="astructemberfield_1_1io_1_1ResultArchive_1_1Impl_html_a220cb3f19f5a00fa0ddff9cdda7a0b11"><div class="ttname"><a href="structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#a220cb3f19f5a00fa0ddff9cdda7a0b11">emberfield::io::ResultArchive::Impl::remaining</a></div><div class="ttdeci">std::uint64_t remaining() const</div><div class="ttdoc">查询剩余逻辑字节，无参数。</div><div class="ttdef"><b>Definition</b> Archive.cu:250</div></div>
+<div class="ttc" id="astructemberfield_1_1io_1_1ResultArchive_1_1Impl_html_a220cb3f19f5a00fa0ddff9cdda7a0b11"><div class="ttname"><a href="structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#a220cb3f19f5a00fa0ddff9cdda7a0b11">emberfield::io::ResultArchive::Impl::remaining</a></div><div class="ttdeci">std::uint64_t remaining() const</div><div class="ttdoc">查询剩余逻辑字节，无参数。</div><div class="ttdef"><b>Definition</b> Archive.cu:251</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -488,7 +488,7 @@ requires std::invocable&lt;<a class="el" href="namespaceemberfield.html#ac7bd480
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>独占目录。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值，IO异常传播。<div class="fragment"><div class="line"><a class="code hl_function" href="structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#a7ea0b86beece6728f342f0d1f0a86616">text</a>(<span class="stringliteral">&quot;run-summary.json&quot;</span>,j); </div>
-<div class="ttc" id="astructemberfield_1_1io_1_1ResultArchive_1_1Impl_html_a7ea0b86beece6728f342f0d1f0a86616"><div class="ttname"><a href="structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#a7ea0b86beece6728f342f0d1f0a86616">emberfield::io::ResultArchive::Impl::text</a></div><div class="ttdeci">void text(const std::string &amp;path, const std::string &amp;text)</div><div class="ttdoc">安全替换文本文件。</div><div class="ttdef"><b>Definition</b> Archive.cu:284</div></div>
+<div class="ttc" id="astructemberfield_1_1io_1_1ResultArchive_1_1Impl_html_a7ea0b86beece6728f342f0d1f0a86616"><div class="ttname"><a href="structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#a7ea0b86beece6728f342f0d1f0a86616">emberfield::io::ResultArchive::Impl::text</a></div><div class="ttdeci">void text(const std::string &amp;path, const std::string &amp;text)</div><div class="ttdoc">安全替换文本文件。</div><div class="ttdef"><b>Definition</b> Archive.cu:286</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

@@ -305,7 +305,7 @@ Functions</h2></td></tr>
 <p>查询当前实际可执行文件目录，无参数。 </p>
 <dl class="section pre"><dt>Precondition</dt><dd>操作系统提供进程路径。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>绝对目录；无法查询时runtime_error。<div class="fragment"><div class="line"><span class="keyword">auto</span> root=<a class="code hl_function" href="namespaceemberfield_1_1io.html#a9110880d2359af2614b3e7279739ac98">executableDirectory</a>(); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_a9110880d2359af2614b3e7279739ac98"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a9110880d2359af2614b3e7279739ac98">emberfield::io::executableDirectory</a></div><div class="ttdeci">std::filesystem::path executableDirectory()</div><div class="ttdoc">查询当前实际可执行文件目录，无参数。</div><div class="ttdef"><b>Definition</b> CommandLine.cu:12</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a9110880d2359af2614b3e7279739ac98"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a9110880d2359af2614b3e7279739ac98">emberfield::io::executableDirectory</a></div><div class="ttdeci">std::filesystem::path executableDirectory()</div><div class="ttdoc">查询当前实际可执行文件目录，无参数。</div><div class="ttdef"><b>Definition</b> CommandLine.cu:13</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -353,7 +353,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>限额为正。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>定义或包含IO_ERROR的诊断；不加载网格、不创建输出目录。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1io.html#a4e49c785a81abbdc5d08094210261421">loadCase</a>(<span class="stringliteral">&quot;cases/plate.json&quot;</span>); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_a4e49c785a81abbdc5d08094210261421"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a4e49c785a81abbdc5d08094210261421">emberfield::io::loadCase</a></div><div class="ttdeci">CaseReadResult loadCase(const std::filesystem::path &amp;path, problem::CaseLimits limits={}, const problem::OutputLimitOverrides &amp;outputLimits={})</div><div class="ttdoc">以配置文件所在目录为基准加载，不依赖运行目录解析内部路径。</div><div class="ttdef"><b>Definition</b> Case.cu:1079</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a4e49c785a81abbdc5d08094210261421"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a4e49c785a81abbdc5d08094210261421">emberfield::io::loadCase</a></div><div class="ttdeci">CaseReadResult loadCase(const std::filesystem::path &amp;path, problem::CaseLimits limits={}, const problem::OutputLimitOverrides &amp;outputLimits={})</div><div class="ttdoc">以配置文件所在目录为基准加载，不依赖运行目录解析内部路径。</div><div class="ttdef"><b>Definition</b> Case.cu:1084</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -394,7 +394,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>可读取。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>独立文档；打开失败抛runtime_error。<div class="fragment"><div class="line"><span class="keyword">auto</span> d=<a class="code hl_function" href="namespaceemberfield_1_1io.html#ac8765008e232ea51aca188a262980522">loadMsh</a>(<span class="stringliteral">&quot;mesh.msh&quot;</span>); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_ac8765008e232ea51aca188a262980522"><div class="ttname"><a href="namespaceemberfield_1_1io.html#ac8765008e232ea51aca188a262980522">emberfield::io::loadMsh</a></div><div class="ttdeci">MshDocument loadMsh(const std::filesystem::path &amp;path, MshLimits limits={})</div><div class="ttdoc">从二进制方式打开的文件加载网格。</div><div class="ttdef"><b>Definition</b> Msh.cu:1397</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_ac8765008e232ea51aca188a262980522"><div class="ttname"><a href="namespaceemberfield_1_1io.html#ac8765008e232ea51aca188a262980522">emberfield::io::loadMsh</a></div><div class="ttdeci">MshDocument loadMsh(const std::filesystem::path &amp;path, MshLimits limits={})</div><div class="ttdoc">从二进制方式打开的文件加载网格。</div><div class="ttdef"><b>Definition</b> Msh.cu:1409</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -431,7 +431,7 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 <dl class="section note"><dt>Note</dt><dd>文件自身按固定16MiB、1000000值、128层和1MiB字符串解析，不能自行扩大解析预算。 标准分配异常向上传递。整数不经过double转换，最大支持INT64_MAX且须适合目标类型。 <div class="fragment"><div class="line"><span class="keyword">auto</span> limits=<a class="code hl_function" href="namespaceemberfield_1_1io.html#a363bd61ef5c39e8e9ca66d0df2c5a3f6">loadResourceLimits</a>(<span class="stringliteral">&quot;limits.json&quot;</span>); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_a363bd61ef5c39e8e9ca66d0df2c5a3f6"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a363bd61ef5c39e8e9ca66d0df2c5a3f6">emberfield::io::loadResourceLimits</a></div><div class="ttdeci">problem::ResourceLimits loadResourceLimits(const std::filesystem::path &amp;path)</div><div class="ttdoc">事务读取资源文件，省略的预算保留模块默认值。</div><div class="ttdef"><b>Definition</b> Case.cu:1144</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a363bd61ef5c39e8e9ca66d0df2c5a3f6"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a363bd61ef5c39e8e9ca66d0df2c5a3f6">emberfield::io::loadResourceLimits</a></div><div class="ttdeci">problem::ResourceLimits loadResourceLimits(const std::filesystem::path &amp;path)</div><div class="ttdoc">事务读取资源文件，省略的预算保留模块默认值。</div><div class="ttdef"><b>Definition</b> Case.cu:1151</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -461,7 +461,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>为具有固定节点连接的已登记类型。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>描述符；未知或未定义二进制布局的类型抛runtime_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> type=<a class="code hl_function" href="namespaceemberfield_1_1io.html#a1c343445203159fdc4ec398db4cd2a13">mshElementType</a>(9); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_a1c343445203159fdc4ec398db4cd2a13"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a1c343445203159fdc4ec398db4cd2a13">emberfield::io::mshElementType</a></div><div class="ttdeci">mesh::ElementType mshElementType(int code)</div><div class="ttdoc">将Gmsh类型编号映射为中立参考单元描述。</div><div class="ttdef"><b>Definition</b> Msh.cu:742</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a1c343445203159fdc4ec398db4cd2a13"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a1c343445203159fdc4ec398db4cd2a13">emberfield::io::mshElementType</a></div><div class="ttdeci">mesh::ElementType mshElementType(int code)</div><div class="ttdoc">将Gmsh类型编号映射为中立参考单元描述。</div><div class="ttdef"><b>Definition</b> Msh.cu:751</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -509,7 +509,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>root非空。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>绝对规范化root/name；非法名称invalid_argument。 <div class="fragment"><div class="line"><span class="keyword">auto</span> p=<a class="code hl_function" href="namespaceemberfield_1_1io.html#a1700061a32302d91685da51724a3d467">outputDirectory</a>(<span class="stringliteral">&quot;case.json&quot;</span>,root,{}); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_a1700061a32302d91685da51724a3d467"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a1700061a32302d91685da51724a3d467">emberfield::io::outputDirectory</a></div><div class="ttdeci">std::filesystem::path outputDirectory(const std::filesystem::path &amp;input, const std::filesystem::path &amp;root, const std::optional&lt; std::string &gt; &amp;name={})</div><div class="ttdoc">构造单一安全输出目录。</div><div class="ttdef"><b>Definition</b> CommandLine.cu:39</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a1700061a32302d91685da51724a3d467"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a1700061a32302d91685da51724a3d467">emberfield::io::outputDirectory</a></div><div class="ttdeci">std::filesystem::path outputDirectory(const std::filesystem::path &amp;input, const std::filesystem::path &amp;root, const std::optional&lt; std::string &gt; &amp;name={})</div><div class="ttdoc">构造单一安全输出目录。</div><div class="ttdef"><b>Definition</b> CommandLine.cu:41</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -574,7 +574,7 @@ Functions</h2></td></tr>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">std::invalid_argument</td><td>非法调用前提；标准分配异常向上传递。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1io.html#a1c45e56e44c65a7ca99d664038e5e8df">readCase</a>(stream,std::filesystem::current_path(),<span class="stringliteral">&quot;case.json&quot;</span>); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_a1c45e56e44c65a7ca99d664038e5e8df"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a1c45e56e44c65a7ca99d664038e5e8df">emberfield::io::readCase</a></div><div class="ttdeci">CaseReadResult readCase(std::istream &amp;input, const std::filesystem::path &amp;baseDirectory, std::string source={}, problem::CaseLimits limits={}, const problem::OutputLimitOverrides &amp;outputLimits={})</div><div class="ttdoc">从流读取严格UTF-8 JSON，使用随项目分发的picojson。</div><div class="ttdef"><b>Definition</b> Case.cu:983</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a1c45e56e44c65a7ca99d664038e5e8df"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a1c45e56e44c65a7ca99d664038e5e8df">emberfield::io::readCase</a></div><div class="ttdeci">CaseReadResult readCase(std::istream &amp;input, const std::filesystem::path &amp;baseDirectory, std::string source={}, problem::CaseLimits limits={}, const problem::OutputLimitOverrides &amp;outputLimits={})</div><div class="ttdoc">从流读取严格UTF-8 JSON，使用随项目分发的picojson。</div><div class="ttdef"><b>Definition</b> Case.cu:987</div></div>
 </div><!-- fragment --> </td></tr>
   </table>
   </dd>
@@ -614,7 +614,7 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 <p>拒绝 array、complex、pattern 等未支持格式，避免误解释输入。 使用逐行结构解析，忽略空行及注释；对称输入要求只提供同一侧三角。 空间为 O(rows+nnz)，允许重复项但不合并；不依赖 CUDA，便于独立单元测试。 </p><div class="fragment"><div class="line">std::ifstream file(path); <span class="keyword">auto</span> host = <a class="code hl_function" href="namespaceemberfield_1_1io.html#ab279832778d2c7e038717d2d13d018ac">readMatrixMarket</a>(file); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_ab279832778d2c7e038717d2d13d018ac"><div class="ttname"><a href="namespaceemberfield_1_1io.html#ab279832778d2c7e038717d2d13d018ac">emberfield::io::readMatrixMarket</a></div><div class="ttdeci">HostCsr readMatrixMarket(std::istream &amp;input)</div><div class="ttdoc">解析 Matrix Market coordinate real/integer general/symmetric。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cu:35</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_ab279832778d2c7e038717d2d13d018ac"><div class="ttname"><a href="namespaceemberfield_1_1io.html#ab279832778d2c7e038717d2d13d018ac">emberfield::io::readMatrixMarket</a></div><div class="ttdeci">HostCsr readMatrixMarket(std::istream &amp;input)</div><div class="ttdoc">解析 Matrix Market coordinate real/integer general/symmetric。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cu:36</div></div>
 </div><!-- fragment --> <p>保存单条坐标，转换期间独占。 </p><div class="fragment"><div class="line">Entry entry{0, 1, 2.0}; </div>
 </div><!-- fragment --><p>&lt; 零基行。</p>
 <p>&lt; 零基列。</p>
@@ -662,7 +662,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>输入满足支持的格式；二进制流不得经过文本换行转换。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>独立拥有的网格文档；非法或不支持输入抛runtime_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> document=<a class="code hl_function" href="namespaceemberfield_1_1io.html#ab814ca6a05d6c9501214dfda1a19d465">readMsh</a>(input); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_ab814ca6a05d6c9501214dfda1a19d465"><div class="ttname"><a href="namespaceemberfield_1_1io.html#ab814ca6a05d6c9501214dfda1a19d465">emberfield::io::readMsh</a></div><div class="ttdeci">MshDocument readMsh(std::istream &amp;input, MshLimits limits={})</div><div class="ttdoc">解析MSH4.1 ASCII/二进制或MSH2.2 ASCII/二进制。</div><div class="ttdef"><b>Definition</b> Msh.cu:603</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_ab814ca6a05d6c9501214dfda1a19d465"><div class="ttname"><a href="namespaceemberfield_1_1io.html#ab814ca6a05d6c9501214dfda1a19d465">emberfield::io::readMsh</a></div><div class="ttdeci">MshDocument readMsh(std::istream &amp;input, MshLimits limits={})</div><div class="ttdoc">解析MSH4.1 ASCII/二进制或MSH2.2 ASCII/二进制。</div><div class="ttdef"><b>Definition</b> Msh.cu:611</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -706,7 +706,7 @@ Functions</h2></td></tr>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">std::runtime_error</td><td>语法、协议、流读取或固定解析预算错误；分配异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> limits=<a class="code hl_function" href="namespaceemberfield_1_1io.html#aea33c4d48a16d7bf6153f6184acff4ed">readResourceLimits</a>(stream,<span class="stringliteral">&quot;limits.json&quot;</span>); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_aea33c4d48a16d7bf6153f6184acff4ed"><div class="ttname"><a href="namespaceemberfield_1_1io.html#aea33c4d48a16d7bf6153f6184acff4ed">emberfield::io::readResourceLimits</a></div><div class="ttdeci">problem::ResourceLimits readResourceLimits(std::istream &amp;input, std::string source={})</div><div class="ttdoc">从流事务读取与文件接口相同的严格资源协议。</div><div class="ttdef"><b>Definition</b> Case.cu:1102</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_aea33c4d48a16d7bf6153f6184acff4ed"><div class="ttname"><a href="namespaceemberfield_1_1io.html#aea33c4d48a16d7bf6153f6184acff4ed">emberfield::io::readResourceLimits</a></div><div class="ttdeci">problem::ResourceLimits readResourceLimits(std::istream &amp;input, std::string source={})</div><div class="ttdoc">从流事务读取与文件接口相同的严格资源协议。</div><div class="ttdef"><b>Definition</b> Case.cu:1108</div></div>
 </div><!-- fragment --> </td></tr>
   </table>
   </dd>
@@ -764,7 +764,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>可写；覆盖现有文件。</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值，失败抛runtime_error；磁盘写失败可能留下部分文件。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1io.html#a45d7c112507a7ab2bfc533d8cac72c14">saveMsh</a>(<span class="stringliteral">&quot;copy.msh&quot;</span>,document); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_a45d7c112507a7ab2bfc533d8cac72c14"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a45d7c112507a7ab2bfc533d8cac72c14">emberfield::io::saveMsh</a></div><div class="ttdeci">void saveMsh(const std::filesystem::path &amp;path, const MshDocument &amp;document, MshEncoding encoding=MshEncoding::Ascii, MshVersion version=MshVersion::V41)</div><div class="ttdoc">保存文件，格式验证完成后才打开目标文件。</div><div class="ttdef"><b>Definition</b> Msh.cu:1404</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a45d7c112507a7ab2bfc533d8cac72c14"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a45d7c112507a7ab2bfc533d8cac72c14">emberfield::io::saveMsh</a></div><div class="ttdeci">void saveMsh(const std::filesystem::path &amp;path, const MshDocument &amp;document, MshEncoding encoding=MshEncoding::Ascii, MshVersion version=MshVersion::V41)</div><div class="ttdoc">保存文件，格式验证完成后才打开目标文件。</div><div class="ttdef"><b>Definition</b> Msh.cu:1417</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -794,7 +794,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>定义有效。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>UTF-8 JSON文本，不访问来源文件。资源异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> json=<a class="code hl_function" href="namespaceemberfield_1_1io.html#a53419ca066efa0fca3b1c84d165b9d15">serializeCase</a>(c); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_a53419ca066efa0fca3b1c84d165b9d15"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a53419ca066efa0fca3b1c84d165b9d15">emberfield::io::serializeCase</a></div><div class="ttdeci">std::string serializeCase(const problem::CaseDefinition &amp;definition)</div><div class="ttdoc">将完整有效配置序列化为JSON。</div><div class="ttdef"><b>Definition</b> Write.cu:65</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a53419ca066efa0fca3b1c84d165b9d15"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a53419ca066efa0fca3b1c84d165b9d15">emberfield::io::serializeCase</a></div><div class="ttdeci">std::string serializeCase(const problem::CaseDefinition &amp;definition)</div><div class="ttdoc">将完整有效配置序列化为JSON。</div><div class="ttdef"><b>Definition</b> Write.cu:66</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -856,7 +856,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>间隔非零。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>是否保存VTU。<div class="fragment"><div class="line"><span class="keyword">auto</span> save=<a class="code hl_function" href="namespaceemberfield_1_1io.html#a7664accc0e915dc79e9e362d994e9302">shouldSave</a>(o,<span class="keyword">true</span>,1,<span class="keyword">false</span>,<span class="keyword">false</span>); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_a7664accc0e915dc79e9e362d994e9302"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a7664accc0e915dc79e9e362d994e9302">emberfield::io::shouldSave</a></div><div class="ttdeci">bool shouldSave(const problem::OutputOptions &amp;options, bool transient, std::uint64_t step, bool final, bool initial)</div><div class="ttdoc">无状态输出调度。</div><div class="ttdef"><b>Definition</b> Archive.cu:803</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a7664accc0e915dc79e9e362d994e9302"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a7664accc0e915dc79e9e362d994e9302">emberfield::io::shouldSave</a></div><div class="ttdeci">bool shouldSave(const problem::OutputOptions &amp;options, bool transient, std::uint64_t step, bool final, bool initial)</div><div class="ttdoc">无状态输出调度。</div><div class="ttdef"><b>Definition</b> Archive.cu:812</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -912,7 +912,7 @@ Functions</h2></td></tr>
 <dl class="section pre"><dt>Precondition</dt><dd>输出有效，网格可由目标版本无损表示；遗留标签不得包含不能表示的信息。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值；格式约束或流错误抛runtime_error；流写入错误可能已部分输出。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1io.html#afa82a753521635c6a7a38534434cbafa">writeMsh</a>(output,document,<a class="code hl_enumvalue" href="namespaceemberfield_1_1io.html#a842ee5c4459ebdeb6367d50e5fd00ba2a6ce976e8f061b2b5cfe4d0c50c3405dd">MshEncoding::Binary</a>); </div>
 <div class="ttc" id="anamespaceemberfield_1_1io_html_a842ee5c4459ebdeb6367d50e5fd00ba2a6ce976e8f061b2b5cfe4d0c50c3405dd"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a842ee5c4459ebdeb6367d50e5fd00ba2a6ce976e8f061b2b5cfe4d0c50c3405dd">emberfield::io::MshEncoding::Binary</a></div><div class="ttdeci">@ Binary</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_afa82a753521635c6a7a38534434cbafa"><div class="ttname"><a href="namespaceemberfield_1_1io.html#afa82a753521635c6a7a38534434cbafa">emberfield::io::writeMsh</a></div><div class="ttdeci">void writeMsh(std::ostream &amp;output, const MshDocument &amp;document, MshEncoding encoding=MshEncoding::Ascii, MshVersion version=MshVersion::V41)</div><div class="ttdoc">将文档写为所选MSH版本，写入前验证可表示性，不静默降级。</div><div class="ttdef"><b>Definition</b> Msh.cu:1063</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_afa82a753521635c6a7a38534434cbafa"><div class="ttname"><a href="namespaceemberfield_1_1io.html#afa82a753521635c6a7a38534434cbafa">emberfield::io::writeMsh</a></div><div class="ttdeci">void writeMsh(std::ostream &amp;output, const MshDocument &amp;document, MshEncoding encoding=MshEncoding::Ascii, MshVersion version=MshVersion::V41)</div><div class="ttdoc">将文档写为所选MSH版本，写入前验证可表示性，不静默降级。</div><div class="ttdef"><b>Definition</b> Msh.cu:1074</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -956,7 +956,7 @@ Functions</h2></td></tr>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">std::invalid_argument</td><td>非法记录；ios_base::failure写失败。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1io.html#a63731de5484ca4ba618da537fd74f9e3">io::writePvd</a>(stream,entries); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_a63731de5484ca4ba618da537fd74f9e3"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a63731de5484ca4ba618da537fd74f9e3">emberfield::io::writePvd</a></div><div class="ttdeci">void writePvd(std::ostream &amp;stream, std::span&lt; const PvdEntry &gt; entries)</div><div class="ttdoc">编码完整PVD文档。</div><div class="ttdef"><b>Definition</b> Pvd.cu:11</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a63731de5484ca4ba618da537fd74f9e3"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a63731de5484ca4ba618da537fd74f9e3">emberfield::io::writePvd</a></div><div class="ttdeci">void writePvd(std::ostream &amp;stream, std::span&lt; const PvdEntry &gt; entries)</div><div class="ttdoc">编码完整PVD文档。</div><div class="ttdef"><b>Definition</b> Pvd.cu:12</div></div>
 </div><!-- fragment --> </td></tr>
   </table>
   </dd>
@@ -1011,7 +1011,7 @@ Functions</h2></td></tr>
   <table class="exception">
     <tr><td class="paramname">std::invalid_argument</td><td>结构错误；domain_error不支持布局；length_error溢出；ios_base::failure写失败。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1io.html#a4d046b6900e5fb91ada8babfca4f8cfd">io::writeVtu</a>(stream,frame,<a class="code hl_enumvalue" href="namespaceemberfield_1_1io.html#a1e6ad37e7a20ba65d330875434560ca2aab3047a8049af7ebf0a93f6d4433e078">io::VtuEncoding::AppendedRaw</a>); </div>
 <div class="ttc" id="anamespaceemberfield_1_1io_html_a1e6ad37e7a20ba65d330875434560ca2aab3047a8049af7ebf0a93f6d4433e078"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a1e6ad37e7a20ba65d330875434560ca2aab3047a8049af7ebf0a93f6d4433e078">emberfield::io::VtuEncoding::AppendedRaw</a></div><div class="ttdeci">@ AppendedRaw</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_a4d046b6900e5fb91ada8babfca4f8cfd"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a4d046b6900e5fb91ada8babfca4f8cfd">emberfield::io::writeVtu</a></div><div class="ttdeci">void writeVtu(std::ostream &amp;stream, const field::FieldSnapshot &amp;snapshot, VtuEncoding encoding=VtuEncoding::AppendedRaw)</div><div class="ttdoc">写出完整VTU到借用流。</div><div class="ttdef"><b>Definition</b> Vtu.cu:237</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a4d046b6900e5fb91ada8babfca4f8cfd"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a4d046b6900e5fb91ada8babfca4f8cfd">emberfield::io::writeVtu</a></div><div class="ttdeci">void writeVtu(std::ostream &amp;stream, const field::FieldSnapshot &amp;snapshot, VtuEncoding encoding=VtuEncoding::AppendedRaw)</div><div class="ttdoc">写出完整VTU到借用流。</div><div class="ttdef"><b>Definition</b> Vtu.cu:240</div></div>
 </div><!-- fragment --> </td></tr>
   </table>
   </dd>
