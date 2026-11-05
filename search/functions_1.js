@@ -24,6 +24,7 @@ var searchData=
   ['buildsteadysystem_21',['buildSteadySystem',['../namespaceemberfield_1_1systems.html#ac33bf15e2f494e82aa53be2773c31b01',1,'emberfield::systems']]],
   ['buildtemperaturespace_22',['buildTemperatureSpace',['../namespaceemberfield_1_1problem.html#aab6c8632cc8eed9cc52d40ba87794962',1,'emberfield::problem']]],
   ['buildthermalassemblyplan_23',['buildThermalAssemblyPlan',['../namespaceemberfield_1_1problem.html#a2b937b1b0ed998a6f5e6415a71c6b6fa',1,'emberfield::problem']]],
-  ['buildthermalsteadysystem_24',['buildThermalSteadySystem',['../namespaceemberfield_1_1problem.html#a585653b167df9a8962decbfca41b90eb',1,'emberfield::problem']]],
-  ['buildthermalstepsystem_25',['buildThermalStepSystem',['../namespaceemberfield_1_1problem.html#a0ae7b092ea015f09d117b070dfc39883',1,'emberfield::problem']]]
+  ['buildthermalevolutionplan_24',['buildThermalEvolutionPlan',['../namespaceemberfield_1_1problem.html#aa805622e10e5a2b4c8292a0e06e1c8ac',1,'emberfield::problem']]],
+  ['buildthermalsteadysystem_25',['buildThermalSteadySystem',['../namespaceemberfield_1_1problem.html#a585653b167df9a8962decbfca41b90eb',1,'emberfield::problem']]],
+  ['buildthermalstepsystem_26',['buildthermalstepsystem',['../namespaceemberfield_1_1problem.html#a0ae7b092ea015f09d117b070dfc39883',1,'emberfield::problem::buildThermalStepSystem(const AssembledThermalModel &amp;model, const Vector&lt; double &gt; &amp;previous, double actualTimeStep)'],['../namespaceemberfield_1_1problem.html#aa02bea2a43cf832ef1f20de7211a6659',1,'emberfield::problem::buildThermalStepSystem(const ThermalNumericState &amp;numeric, const Vector&lt; double &gt; &amp;previous, const EvaluatedThermalState &amp;previousState, const TimeStep &amp;step)']]]
 ];

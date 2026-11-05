@@ -11,7 +11,7 @@ var searchData=
   ['finished_5f_8',['finished_',['../structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#a5094ec1f08fcaa7503bf14ed6e1bbcfe',1,'emberfield::io::ResultArchive::Impl']]],
   ['first_5f_9',['first_',['../Postprocess_8cu.html#af65f327ca8bc0d4f0b0f90df69a6d2b3',1,'Postprocess.cu']]],
   ['flags_5f_10',['flags_',['../Amg_8cu.html#a8efce5837f4a6f49c19ce40fdc7b73c5',1,'Amg.cu']]],
-  ['flux_5f_11',['flux_',['../structemberfield_1_1thermal_1_1P1CellValue.html#a8f2ef555f3b46295a920e22b3d50a3d5',1,'emberfield::thermal::P1CellValue::flux_'],['../structemberfield_1_1problem_1_1FluxBoundary.html#a63aa3e18262b7642c5e89d2077657146',1,'emberfield::problem::FluxBoundary::flux_']]],
+  ['flux_5f_11',['flux_',['../structemberfield_1_1problem_1_1ThermalEvolutionContext_1_1Impl.html#aa442fa08cc10e2b4a3a1a0633eed1356',1,'emberfield::problem::ThermalEvolutionContext::Impl::flux_'],['../structemberfield_1_1thermal_1_1P1CellValue.html#a8f2ef555f3b46295a920e22b3d50a3d5',1,'emberfield::thermal::P1CellValue::flux_'],['../structemberfield_1_1problem_1_1FluxBoundary.html#a63aa3e18262b7642c5e89d2077657146',1,'emberfield::problem::FluxBoundary::flux_']]],
   ['format_5f_12',['format_',['../structemberfield_1_1problem_1_1MeshSource.html#a98d2917557aea171dead9c5c3c63a7db',1,'emberfield::problem::MeshSource']]],
   ['frame_5f_13',['frame_',['../structemberfield_1_1fem_1_1GeometryOptions.html#a51ed1a2f934ce4d8c540220b9280616e',1,'emberfield::fem::GeometryOptions']]],
   ['frames_5f_14',['frames_',['../structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#aa0c25d0404e65d4528be09ed4f0301bc',1,'emberfield::io::ResultArchive::Impl']]]

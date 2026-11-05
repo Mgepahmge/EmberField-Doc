@@ -109,14 +109,14 @@ Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:af88b9220bc53680af8b38984975468ce" id="r_af88b9220bc53680af8b38984975468ce"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1ThermalCellTerms.html">ThermalCellTerms</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalCellTerms.html#af88b9220bc53680af8b38984975468ce">evaluateCellTerms</a> (const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &amp;, std::size_t)</td></tr>
-<tr class="memdesc:af88b9220bc53680af8b38984975468ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算一行体局部项。  <br /></td></tr>
-<tr class="separator:af88b9220bc53680af8b38984975468ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a65b0abff53213260fca6a8ec43653632" id="r_a65b0abff53213260fca6a8ec43653632"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1ThermalCellTerms.html">ThermalCellTerms</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalCellTerms.html#a65b0abff53213260fca6a8ec43653632">evaluateCellTerms</a> (const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &amp;, std::size_t, const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *)</td></tr>
+<tr class="memdesc:a65b0abff53213260fca6a8ec43653632"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算一行体局部项。  <br /></td></tr>
+<tr class="separator:a65b0abff53213260fca6a8ec43653632"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>同一个体单元的物理贡献组合，不包含自然侧项。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> t=<a class="code hl_friend" href="classemberfield_1_1problem_1_1ThermalCellTerms.html#af88b9220bc53680af8b38984975468ce">evaluateCellTerms</a>(p,0); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1ThermalCellTerms_html_af88b9220bc53680af8b38984975468ce"><div class="ttname"><a href="classemberfield_1_1problem_1_1ThermalCellTerms.html#af88b9220bc53680af8b38984975468ce">emberfield::problem::ThermalCellTerms::evaluateCellTerms</a></div><div class="ttdeci">friend ThermalCellTerms evaluateCellTerms(const PreparedThermalCase &amp;, std::size_t)</div><div class="ttdoc">计算一行体局部项。</div><div class="ttdef"><b>Definition</b> Preparation.cu:69</div></div>
+<div class="fragment"><div class="line"><span class="keyword">auto</span> t=<a class="code hl_friend" href="classemberfield_1_1problem_1_1ThermalCellTerms.html#a65b0abff53213260fca6a8ec43653632">evaluateCellTerms</a>(p,0); </div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1ThermalCellTerms_html_a65b0abff53213260fca6a8ec43653632"><div class="ttname"><a href="classemberfield_1_1problem_1_1ThermalCellTerms.html#a65b0abff53213260fca6a8ec43653632">emberfield::problem::ThermalCellTerms::evaluateCellTerms</a></div><div class="ttdeci">friend ThermalCellTerms evaluateCellTerms(const PreparedThermalCase &amp;, std::size_t, const EvaluatedThermalState *)</div><div class="ttdoc">计算一行体局部项。</div><div class="ttdef"><b>Definition</b> Preparation.cu:70</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a3b8edae0c768d50b3a2e80f340af08bf" name="a3b8edae0c768d50b3a2e80f340af08bf"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3b8edae0c768d50b3a2e80f340af08bf">&#9670;&#160;</a></span>capacity()</h2>
@@ -235,8 +235,8 @@ Friends</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="af88b9220bc53680af8b38984975468ce" name="af88b9220bc53680af8b38984975468ce"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af88b9220bc53680af8b38984975468ce">&#9670;&#160;</a></span>evaluateCellTerms</h2>
+<a id="a65b0abff53213260fca6a8ec43653632" name="a65b0abff53213260fca6a8ec43653632"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a65b0abff53213260fca6a8ec43653632">&#9670;&#160;</a></span>evaluateCellTerms</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254,7 +254,13 @@ Friends</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">std::size_t&#160;</td>
-          <td class="paramname"><em>cellRow</em>&#160;</td>
+          <td class="paramname"><em>cellRow</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *&#160;</td>
+          <td class="paramname"><em>state</em> = <code>nullptr</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -274,11 +280,12 @@ Friends</h2></td></tr>
   <table class="params">
     <tr><td class="paramname">prepared</td><td>联合对象。</td></tr>
     <tr><td class="paramname">cellRow</td><td>活动行。 </td></tr>
+    <tr><td class="paramname">state</td><td>同源时刻快照；空值只接受常量体源。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>来源不变。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>K、瞬态M及合计体源；数值失败EvaluationError，越界out_of_range。 <div class="fragment"><div class="line"><span class="keyword">auto</span> t=<a class="code hl_friend" href="classemberfield_1_1problem_1_1ThermalCellTerms.html#af88b9220bc53680af8b38984975468ce">evaluateCellTerms</a>(prepared,0); </div>
+<dl class="section return"><dt>Returns</dt><dd>K、瞬态M及合计体源；数值失败EvaluationError，越界out_of_range。 <div class="fragment"><div class="line"><span class="keyword">auto</span> t=<a class="code hl_friend" href="classemberfield_1_1problem_1_1ThermalCellTerms.html#a65b0abff53213260fca6a8ec43653632">evaluateCellTerms</a>(prepared,0); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

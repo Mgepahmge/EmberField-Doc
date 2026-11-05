@@ -91,6 +91,7 @@ $(function() {
 <p>批量适配物性和条件，所有局部积分及源向量叠加在GPU执行。  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;<a class="el" href="GpuPreparation_8cuh_source.html">Simulation/Case/GpuPreparation.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="Temporal_8cuh_source.html">Simulation/Case/Temporal.cuh</a>&gt;</code><br />
 <code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;cmath&gt;</code><br />
 <code>#include &quot;<a class="el" href="ThermalSampling_8cuh_source.html">ThermalSampling.cuh</a>&quot;</code><br />
@@ -106,12 +107,12 @@ Namespaces</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:aaa5442ab4afb6b29c415b885a6ca2b1a" id="r_aaa5442ab4afb6b29c415b885a6ca2b1a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html">GpuThermalCellTerms</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#aaa5442ab4afb6b29c415b885a6ca2b1a">emberfield::problem::evaluateCellBatch</a> (const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &amp;prepared, std::span&lt; const std::size_t &gt; cellRows, <a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">thermal::GpuBatchLimits</a> limits={})</td></tr>
-<tr class="memdesc:aaa5442ab4afb6b29c415b885a6ca2b1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">按输入活动行顺序批量计算体贡献。  <br /></td></tr>
-<tr class="separator:aaa5442ab4afb6b29c415b885a6ca2b1a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3ee7d25ac37d8dd623226944c10cbd20" id="r_a3ee7d25ac37d8dd623226944c10cbd20"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html">GpuThermalBoundaryTerms</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a3ee7d25ac37d8dd623226944c10cbd20">emberfield::problem::evaluateBoundaryBatch</a> (const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &amp;prepared, std::span&lt; const std::size_t &gt; naturalTermIndices, <a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">thermal::GpuBatchLimits</a> limits={})</td></tr>
-<tr class="memdesc:a3ee7d25ac37d8dd623226944c10cbd20"><td class="mdescLeft">&#160;</td><td class="mdescRight">同类型自然项批积分。  <br /></td></tr>
-<tr class="separator:a3ee7d25ac37d8dd623226944c10cbd20"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ff3c8db86deb704938a0ff47ba2423c" id="r_a0ff3c8db86deb704938a0ff47ba2423c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html">GpuThermalCellTerms</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a0ff3c8db86deb704938a0ff47ba2423c">emberfield::problem::evaluateCellBatch</a> (const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &amp;prepared, std::span&lt; const std::size_t &gt; cellRows, <a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">thermal::GpuBatchLimits</a> limits={}, const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *state=nullptr)</td></tr>
+<tr class="memdesc:a0ff3c8db86deb704938a0ff47ba2423c"><td class="mdescLeft">&#160;</td><td class="mdescRight">按输入活动行顺序批量计算体贡献。  <br /></td></tr>
+<tr class="separator:a0ff3c8db86deb704938a0ff47ba2423c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7dbb5aadaeac63e2c7bde490bc1de859" id="r_a7dbb5aadaeac63e2c7bde490bc1de859"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html">GpuThermalBoundaryTerms</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a7dbb5aadaeac63e2c7bde490bc1de859">emberfield::problem::evaluateBoundaryBatch</a> (const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &amp;prepared, std::span&lt; const std::size_t &gt; naturalTermIndices, <a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">thermal::GpuBatchLimits</a> limits={}, const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *state=nullptr)</td></tr>
+<tr class="memdesc:a7dbb5aadaeac63e2c7bde490bc1de859"><td class="mdescLeft">&#160;</td><td class="mdescRight">同类型自然项批积分。  <br /></td></tr>
+<tr class="separator:a7dbb5aadaeac63e2c7bde490bc1de859"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>批量适配物性和条件，所有局部积分及源向量叠加在GPU执行。 </p>

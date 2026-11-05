@@ -120,6 +120,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a6f62445d768a67507bf452706d7321d7" id="r_a6f62445d768a67507bf452706d7321d7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1io_1_1ResultArchive.html#a6f62445d768a67507bf452706d7321d7">timing</a> (const std::string &amp;stage, double seconds)</td></tr>
 <tr class="memdesc:a6f62445d768a67507bf452706d7321d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">记录已完成阶段耗时。  <br /></td></tr>
 <tr class="separator:a6f62445d768a67507bf452706d7321d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4a7a9b7820b81ac38bead06f7cfd5d7c" id="r_a4a7a9b7820b81ac38bead06f7cfd5d7c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1io_1_1ResultArchive.html#a4a7a9b7820b81ac38bead06f7cfd5d7c">timeEvaluation</a> (std::size_t eventCount, std::size_t plannedStepCount)</td></tr>
+<tr class="memdesc:a4a7a9b7820b81ac38bead06f7cfd5d7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">记录预检时间调度的计数。  <br /></td></tr>
+<tr class="separator:a4a7a9b7820b81ac38bead06f7cfd5d7c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4f4674bd7ddf0c8c3ae794fc151c23dd" id="r_a4f4674bd7ddf0c8c3ae794fc151c23dd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1io_1_1ResultArchive.html#a4f4674bd7ddf0c8c3ae794fc151c23dd">addDiagnostic</a> (const <a class="el" href="structemberfield_1_1problem_1_1Diagnostic.html">problem::Diagnostic</a> &amp;diagnostic, const std::string &amp;stage)</td></tr>
 <tr class="memdesc:a4f4674bd7ddf0c8c3ae794fc151c23dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">追加已有输入/准备诊断，保留警告计数。  <br /></td></tr>
 <tr class="separator:a4f4674bd7ddf0c8c3ae794fc151c23dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -460,6 +463,46 @@ Public Member Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>fields与record同状态，不可在finish后调用。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值；文件异常传播，旧摘要前缀仍为权威。 <div class="fragment"><div class="line">a.publishStep(record,&amp;fields,<span class="keyword">true</span>); </div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="a4a7a9b7820b81ac38bead06f7cfd5d7c" name="a4a7a9b7820b81ac38bead06f7cfd5d7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a7a9b7820b81ac38bead06f7cfd5d7c">&#9670;&#160;</a></span>timeEvaluation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void emberfield::io::ResultArchive::timeEvaluation </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>eventCount</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>plannedStepCount</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>记录预检时间调度的计数。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">eventCount</td><td>去重内部节点数，不含起止。 </td></tr>
+    <tr><td class="paramname">plannedStepCount</td><td>预计实际步数。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>瞬态会话未结束，计数来自同源游标。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>无返回值；非法会话logic_error，IO异常传播。 <div class="fragment"><div class="line">a.timeEvaluation(3,100); </div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

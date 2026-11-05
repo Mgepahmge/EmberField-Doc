@@ -91,6 +91,9 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:a0a7a91d8c316773c18b44e68d8291021" id="r_a0a7a91d8c316773c18b44e68d8291021"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; double &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl.html#a0a7a91d8c316773c18b44e68d8291021">constraints</a> (const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *state) const</td></tr>
+<tr class="memdesc:a0a7a91d8c316773c18b44e68d8291021"><td class="mdescLeft">&#160;</td><td class="mdescRight">校验快照并借用对应约束。  <br /></td></tr>
+<tr class="separator:a0a7a91d8c316773c18b44e68d8291021"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaa3e500932de337e7cc63fdfb31c3c13" id="r_aaa3e500932de337e7cc63fdfb31c3c13"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl.html#aaa3e500932de337e7cc63fdfb31c3c13">tree</a> (std::size_t first, std::size_t end)</td></tr>
 <tr class="memdesc:aaa3e500932de337e7cc63fdfb31c3c13"><td class="mdescLeft">&#160;</td><td class="mdescRight">建立平衡AABB树。  <br /></td></tr>
 <tr class="separator:aaa3e500932de337e7cc63fdfb31c3c13"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -112,6 +115,12 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:afb0fea73d118d2e69c283aa79280f364" id="r_afb0fea73d118d2e69c283aa79280f364"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html">thermal::BoundaryPowerSample</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl.html#afb0fea73d118d2e69c283aa79280f364">boundary_</a></td></tr>
 <tr class="memdesc:afb0fea73d118d2e69c283aa79280f364"><td class="mdescLeft">&#160;</td><td class="mdescRight">已积分自然功率项。  <br /></td></tr>
 <tr class="separator:afb0fea73d118d2e69c283aa79280f364"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a51214b123b1c53dade3fd7e16ada19e9" id="r_a51214b123b1c53dade3fd7e16ada19e9"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html">thermal::BoundaryPowerSample</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl.html#a51214b123b1c53dade3fd7e16ada19e9">boundaryUnits_</a></td></tr>
+<tr class="memdesc:a51214b123b1c53dade3fd7e16ada19e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">单位h迹积分，通量使用面积。  <br /></td></tr>
+<tr class="separator:a51214b123b1c53dade3fd7e16ada19e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab1e449c331217d45bcdad4be54b38bdb" id="r_ab1e449c331217d45bcdad4be54b38bdb"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl.html#ab1e449c331217d45bcdad4be54b38bdb">boundaryAreas_</a></td></tr>
+<tr class="memdesc:ab1e449c331217d45bcdad4be54b38bdb"><td class="mdescLeft">&#160;</td><td class="mdescRight">自然侧面积乘二维厚度。  <br /></td></tr>
+<tr class="separator:ab1e449c331217d45bcdad4be54b38bdb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aee864e4082cb3c52661e0885b0260ad3" id="r_aee864e4082cb3c52661e0885b0260ad3"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl.html#aee864e4082cb3c52661e0885b0260ad3">boundaryDefinitions_</a></td></tr>
 <tr class="memdesc:aee864e4082cb3c52661e0885b0260ad3"><td class="mdescLeft">&#160;</td><td class="mdescRight">功率项定义行。  <br /></td></tr>
 <tr class="separator:aee864e4082cb3c52661e0885b0260ad3"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -127,8 +136,48 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a8f67673492637e8ce954d27f4ac04027" id="r_a8f67673492637e8ce954d27f4ac04027"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl.html#a8f67673492637e8ce954d27f4ac04027">sourcePower_</a> {}</td></tr>
 <tr class="memdesc:a8f67673492637e8ce954d27f4ac04027"><td class="mdescLeft">&#160;</td><td class="mdescRight">体源积分总功率。  <br /></td></tr>
 <tr class="separator:a8f67673492637e8ce954d27f4ac04027"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af4eb72e94284c1a3f8e37f8556c14688" id="r_af4eb72e94284c1a3f8e37f8556c14688"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl.html#af4eb72e94284c1a3f8e37f8556c14688">requiresTime_</a> {}</td></tr>
+<tr class="memdesc:af4eb72e94284c1a3f8e37f8556c14688"><td class="mdescLeft">&#160;</td><td class="mdescRight">物理定义含时间表，禁止省略快照。  <br /></td></tr>
+<tr class="separator:af4eb72e94284c1a3f8e37f8556c14688"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="a0a7a91d8c316773c18b44e68d8291021" name="a0a7a91d8c316773c18b44e68d8291021"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a7a91d8c316773c18b44e68d8291021">&#9670;&#160;</a></span>constraints()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::vector&lt; double &gt; &amp; emberfield::problem::ThermalPostprocessPlan::Impl::constraints </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *&#160;</td>
+          <td class="paramname"><em>state</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>校验快照并借用对应约束。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">state</td><td>当前参数或空。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>同源。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>g数组。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; g=s.constraints(state); </div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
 <a id="a2978d73b0d27406a5640ad916e076cb3" name="a2978d73b0d27406a5640ad916e076cb3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2978d73b0d27406a5640ad916e076cb3">&#9670;&#160;</a></span>locate()</h2>
 
@@ -194,7 +243,7 @@ Public Attributes</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>已建树。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="structemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl.html#a2978d73b0d27406a5640ad916e076cb3">locate</a>(0,p,tol,row,w); </div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl_html_a2978d73b0d27406a5640ad916e076cb3"><div class="ttname"><a href="structemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl.html#a2978d73b0d27406a5640ad916e076cb3">emberfield::problem::ThermalPostprocessPlan::Impl::locate</a></div><div class="ttdeci">void locate(std::size_t index, const Point &amp;p, double tolerance, std::size_t &amp;row, std::array&lt; double, 4 &gt; &amp;weights) const</div><div class="ttdoc">查询容差内单元，按最小行选择，防止材料界面歧义。</div><div class="ttdef"><b>Definition</b> Postprocess.cu:197</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl_html_a2978d73b0d27406a5640ad916e076cb3"><div class="ttname"><a href="structemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl.html#a2978d73b0d27406a5640ad916e076cb3">emberfield::problem::ThermalPostprocessPlan::Impl::locate</a></div><div class="ttdeci">void locate(std::size_t index, const Point &amp;p, double tolerance, std::size_t &amp;row, std::array&lt; double, 4 &gt; &amp;weights) const</div><div class="ttdoc">查询容差内单元，按最小行选择，防止材料界面歧义。</div><div class="ttdef"><b>Definition</b> Postprocess.cu:215</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -244,7 +293,7 @@ Public Attributes</h2></td></tr>
 <dl class="section pre"><dt>Precondition</dt><dd>非空段。</dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>树节点。<div class="fragment"><div class="line"> <span class="keyword">auto</span></div>
 <div class="line">root=<a class="code hl_function" href="structemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl.html#aaa3e500932de337e7cc63fdfb31c3c13">tree</a>(0,n); </div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl_html_aaa3e500932de337e7cc63fdfb31c3c13"><div class="ttname"><a href="structemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl.html#aaa3e500932de337e7cc63fdfb31c3c13">emberfield::problem::ThermalPostprocessPlan::Impl::tree</a></div><div class="ttdeci">std::size_t tree(std::size_t first, std::size_t end)</div><div class="ttdoc">建立平衡AABB树。</div><div class="ttdef"><b>Definition</b> Postprocess.cu:150</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl_html_aaa3e500932de337e7cc63fdfb31c3c13"><div class="ttname"><a href="structemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl.html#aaa3e500932de337e7cc63fdfb31c3c13">emberfield::problem::ThermalPostprocessPlan::Impl::tree</a></div><div class="ttdeci">std::size_t tree(std::size_t first, std::size_t end)</div><div class="ttdoc">建立平衡AABB树。</div><div class="ttdef"><b>Definition</b> Postprocess.cu:168</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -266,6 +315,22 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="ab1e449c331217d45bcdad4be54b38bdb" name="ab1e449c331217d45bcdad4be54b38bdb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1e449c331217d45bcdad4be54b38bdb">&#9670;&#160;</a></span>boundaryAreas_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;double&gt; emberfield::problem::ThermalPostprocessPlan::Impl::boundaryAreas_</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>自然侧面积乘二维厚度。 </p>
+
+</div>
+</div>
 <a id="aee864e4082cb3c52661e0885b0260ad3" name="aee864e4082cb3c52661e0885b0260ad3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aee864e4082cb3c52661e0885b0260ad3">&#9670;&#160;</a></span>boundaryDefinitions_</h2>
 
@@ -279,6 +344,22 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>功率项定义行。 </p>
+
+</div>
+</div>
+<a id="a51214b123b1c53dade3fd7e16ada19e9" name="a51214b123b1c53dade3fd7e16ada19e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a51214b123b1c53dade3fd7e16ada19e9">&#9670;&#160;</a></span>boundaryUnits_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html">thermal::BoundaryPowerSample</a>&gt; emberfield::problem::ThermalPostprocessPlan::Impl::boundaryUnits_</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>单位h迹积分，通量使用面积。 </p>
 
 </div>
 </div>
@@ -375,6 +456,22 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>同源准备。 </p>
+
+</div>
+</div>
+<a id="af4eb72e94284c1a3f8e37f8556c14688" name="af4eb72e94284c1a3f8e37f8556c14688"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af4eb72e94284c1a3f8e37f8556c14688">&#9670;&#160;</a></span>requiresTime_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool emberfield::problem::ThermalPostprocessPlan::Impl::requiresTime_ {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>物理定义含时间表，禁止省略快照。 </p>
 
 </div>
 </div>

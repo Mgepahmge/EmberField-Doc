@@ -6,5 +6,6 @@ var searchData=
   ['builddirichletconstraints_3',['buildDirichletConstraints',['../classemberfield_1_1problem_1_1DirichletConstraints.html#aa504a426079fdb778e30d8bbb9d931db',1,'emberfield::problem::DirichletConstraints']]],
   ['buildfacetgeometry_4',['buildFacetGeometry',['../classemberfield_1_1fem_1_1FacetGeometry.html#a2886bc2e5852af313f73ac4e63422f5e',1,'emberfield::fem::FacetGeometry']]],
   ['buildfiniteelementspace_5',['buildFiniteElementSpace',['../classemberfield_1_1fem_1_1FiniteElementSpace.html#acf3637fb6c2cd156386e014f8f7ac35e',1,'emberfield::fem::FiniteElementSpace']]],
-  ['buildpreparedgeometry_6',['buildPreparedGeometry',['../classemberfield_1_1fem_1_1PreparedGeometry.html#ab0539c6df7a0e03f75558b927a6244a1',1,'emberfield::fem::PreparedGeometry']]]
+  ['buildpreparedgeometry_6',['buildPreparedGeometry',['../classemberfield_1_1fem_1_1PreparedGeometry.html#ab0539c6df7a0e03f75558b927a6244a1',1,'emberfield::fem::PreparedGeometry']]],
+  ['buildthermalevolutionplan_7',['buildThermalEvolutionPlan',['../classemberfield_1_1problem_1_1ThermalEvolutionPlan.html#a60355c9de1ca36b8c343bafb22531391',1,'emberfield::problem::ThermalEvolutionPlan']]]
 ];

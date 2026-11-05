@@ -7,9 +7,9 @@ var indexSectionsWithContent =
   4: "abcdefghijklmnopqrstuvwxz~",
   5: "abcdefghijklmnopqrstuvwxy",
   6: "bcdgimstv",
-  7: "abcdegilmnoprsv",
+  7: "abcdegilmnoprstv",
   8: "abcdefghilmnopqrstuvwz",
-  9: "bdepqr",
+  9: "bdepqrt",
   10: "ep",
   11: "em全几原命基外文有求用算线网运",
   12: "e"

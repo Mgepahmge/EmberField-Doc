@@ -80,17 +80,18 @@ $(function() {
   <div class="headertitle"><div class="title">原生算例示例</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="autotoc_md62"></a> 项目提供一组可直接运行的 EmberField 原生算例：<code>example/cases/steady.json</code>（稳态）、 <code>transient.json</code>（瞬态）和共享网格<code>plate.msh</code>。 此算例用于演示文件结构及字段之间的关系，不代表特定材料的实验结果。</p>
-<h1><a class="anchor" id="autotoc_md63"></a>
+<div class="textblock"><p><a class="anchor" id="autotoc_md64"></a> 项目提供一组可直接运行的 EmberField 原生算例：<code>example/cases/steady.json</code>（稳态）、 <code>transient.json</code>（常量条件瞬态）、<code>time-varying.json</code>（时变源与边界瞬态）和共享网格<code>plate.msh</code>。 此算例用于演示文件结构及字段之间的关系，不代表特定材料的实验结果。</p>
+<h1><a class="anchor" id="autotoc_md65"></a>
 运行</h1>
 <p>在项目根目录构建后运行：</p>
 <div class="fragment"><div class="line">build-output/emberfield example/cases/steady.json --output-root results --output plate-steady</div>
 <div class="line">build-output/emberfield example/cases/transient.json --output-root results --output plate-transient</div>
+<div class="line">build-output/emberfield example/cases/time-varying.json --output-root results --output plate-time-varying</div>
 </div><!-- fragment --><p>Windows可执行文件位于<code>build-output/</code>对应的配置目录中。算例配置与网格的相对路径 相对于JSON文件所在目录解析。程序会在<code>results/plate-steady</code>和 <code>results/plate-transient</code>中生成VTU结果及运行摘要；请为每次运行选择新的输出目录。</p>
 <p>只运行首步快速检查时，可以复制一份JSON，将<code>time.maxSteps</code>改为所需上限； 稳态示例无需修改时间字段。也可以只读查看网格分组和配置：</p>
 <div class="fragment"><div class="line">build-output/example/case-inspect example/cases/steady.json</div>
 </div><!-- fragment --><p>可执行文件的具体生成路径可能随CMake生成器不同而变化。</p>
-<h1><a class="anchor" id="autotoc_md64"></a>
+<h1><a class="anchor" id="autotoc_md66"></a>
 文件之间的关系</h1>
 <p><code>plate.msh</code>使用MSH 2.2 ASCII，包含4个节点、2个三角形体单元及4条边界线。 坐标以毫米数值写入；两个JSON用<code>coordinateScale: 0.001</code>转换为米。 节点/单元的持久标签不要求连续。物理组为：二维tag 11=<code>body</code>；一维tag 21=<code>bottom</code>、 22=<code>right</code>、23=<code>top</code>、24=<code>left</code>。组的dimension必须与其所选实体维数一致。</p>
 <p>两份JSON均展示：网格文件、分析类型与区域、材料、材料区域分配、体积热源、 规定温度/对流/外向热流边界、未指定边界默认绝热、P1离散及温度VTU输出。 稳态只需导热率；瞬态还需要密度和比热、覆盖活动域的初始温度以及时间范围、步长、 积分方法和最大步数。输出配置可以指定目录，也可以由CLI的<code>--output-root</code>和<code>--output</code> 统一覆盖结果位置。</p>

@@ -11,8 +11,9 @@ var searchData=
   ['affine_5f_8',['affine_',['../structemberfield_1_1mesh_1_1PeriodicLink.html#ab46d1d950117a3c5600c31c58d58ee8f',1,'emberfield::mesh::PeriodicLink']]],
   ['aggregate_5f_9',['aggregate_',['../Amg_8cu.html#a62240a4950bf6fdf435c3874e675207d',1,'Amg.cu']]],
   ['aggregatesizes_5f_10',['aggregateSizes_',['../structemberfield_1_1AmgLevelStatistics.html#a3768cebf5cb984ab3acf161b0d65302b',1,'emberfield::AmgLevelStatistics']]],
-  ['ambienttemperature_5f_11',['ambientTemperature_',['../structemberfield_1_1problem_1_1ConvectionBoundary.html#a86e0058c3d917cfc46e22a6d97bb5f42',1,'emberfield::problem::ConvectionBoundary']]],
-  ['analysis_5f_12',['analysis_',['../structemberfield_1_1problem_1_1CaseDefinition.html#a32742b90d59f41827e32462743831426',1,'emberfield::problem::CaseDefinition']]],
-  ['array_5f_13',['array_',['../Vtu_8cu.html#a523a7b5e0bd5a15cb6576a442bb782f9',1,'Vtu.cu']]],
-  ['assembly_5f_14',['assembly_',['../structemberfield_1_1problem_1_1ResourceLimits.html#ad6916e4dedf62c66fa0b7587123eeead',1,'emberfield::problem::ResourceLimits']]]
+  ['ambient_5f_11',['ambient_',['../structemberfield_1_1problem_1_1ThermalEvolutionContext_1_1Impl.html#a8e20c7d4eead03630213e7ed5aba1015',1,'emberfield::problem::ThermalEvolutionContext::Impl']]],
+  ['ambienttemperature_5f_12',['ambientTemperature_',['../structemberfield_1_1problem_1_1ConvectionBoundary.html#a86e0058c3d917cfc46e22a6d97bb5f42',1,'emberfield::problem::ConvectionBoundary']]],
+  ['analysis_5f_13',['analysis_',['../structemberfield_1_1problem_1_1CaseDefinition.html#a32742b90d59f41827e32462743831426',1,'emberfield::problem::CaseDefinition']]],
+  ['array_5f_14',['array_',['../Vtu_8cu.html#a523a7b5e0bd5a15cb6576a442bb782f9',1,'Vtu.cu']]],
+  ['assembly_5f_15',['assembly_',['../structemberfield_1_1problem_1_1ResourceLimits.html#ad6916e4dedf62c66fa0b7587123eeead',1,'emberfield::problem::ResourceLimits']]]
 ];

@@ -14,7 +14,7 @@ var searchData=
   ['globaldofs_11',['globalDofs',['../classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a960e7412f49d12b0559ae3ff41135726',1,'emberfield::problem::NaturalBoundaryTerm']]],
   ['globalmemory_12',['GlobalMemory',['../structemberfield_1_1GlobalMemory.html',1,'emberfield']]],
   ['goals_13',['Goals',['../md_README_8en.html#autotoc_md11',1,'']]],
-  ['gpu批处理_14',['GPU批处理',['../md_docs_2thermal-preparation.html#autotoc_md87',1,'']]],
+  ['gpu批处理_14',['GPU批处理',['../md_docs_2thermal-preparation.html#autotoc_md89',1,'']]],
   ['gpubatchaccess_15',['GpuBatchAccess',['../classemberfield_1_1thermal_1_1detail_1_1GpuBatchAccess.html',1,'emberfield::thermal::detail']]],
   ['gpubatchidentity_16',['GpuBatchIdentity',['../structemberfield_1_1thermal_1_1detail_1_1GpuBatchIdentity.html',1,'emberfield::thermal::detail']]],
   ['gpubatchkind_17',['GpuBatchKind',['../namespaceemberfield_1_1thermal.html#a86d45c59c3657c3d2a99466d573634dd',1,'emberfield::thermal']]],

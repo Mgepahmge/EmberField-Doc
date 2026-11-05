@@ -10,6 +10,7 @@ var searchData=
   ['_7esmoother_7',['~Smoother',['../classemberfield_1_1Smoother.html#ac4e11babe7b5a26b89729e4ad4da171b',1,'emberfield::Smoother']]],
   ['_7esolver_8',['~Solver',['../classemberfield_1_1Solver.html#a94866568daa95e8911e78c75e3bbfc07',1,'emberfield::Solver']]],
   ['_7estreamformat_9',['~StreamFormat',['../classemberfield_1_1io_1_1detail_1_1StreamFormat.html#a649259b361dfdc07f6c9e824fc08b1d0',1,'emberfield::io::detail::StreamFormat']]],
-  ['_7ethermalpostprocessplan_10',['~ThermalPostprocessPlan',['../classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#a248c9c47cfcda96b1bd5f4b11ce64e75',1,'emberfield::problem::ThermalPostprocessPlan']]],
-  ['_7evector_11',['~Vector',['../classemberfield_1_1Vector.html#acd4df487f7b72084ac1ee31fea4df58a',1,'emberfield::Vector']]]
+  ['_7ethermalevolutioncontext_10',['~ThermalEvolutionContext',['../classemberfield_1_1problem_1_1ThermalEvolutionContext.html#a2eb7806d61ca4a586a8f76e4b44002fb',1,'emberfield::problem::ThermalEvolutionContext']]],
+  ['_7ethermalpostprocessplan_11',['~ThermalPostprocessPlan',['../classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#a248c9c47cfcda96b1bd5f4b11ce64e75',1,'emberfield::problem::ThermalPostprocessPlan']]],
+  ['_7evector_12',['~Vector',['../classemberfield_1_1Vector.html#acd4df487f7b72084ac1ee31fea4df58a',1,'emberfield::Vector']]]
 ];
