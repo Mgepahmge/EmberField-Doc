@@ -89,56 +89,56 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>一个活动单纯形的已验证仿射映射，负方向不改变局部节点序。  
+<p>保存单个活动单纯形的仿射映射和质量检查结果。  
  <a href="classemberfield_1_1fem_1_1AffineCellGeometry.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a00182f93d6d2c3fffe4aef707580c78e" id="r_a00182f93d6d2c3fffe4aef707580c78e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1mesh_1_1CellRef.html">mesh::CellRef</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html#a00182f93d6d2c3fffe4aef707580c78e">cell</a> () const noexcept</td></tr>
-<tr class="memdesc:a00182f93d6d2c3fffe4aef707580c78e"><td class="mdescLeft">&#160;</td><td class="mdescRight">母单元身份；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a00182f93d6d2c3fffe4aef707580c78e"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询母单元身份。  <br /></td></tr>
 <tr class="separator:a00182f93d6d2c3fffe4aef707580c78e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:affb189825eb330227013184f677b8b41" id="r_affb189825eb330227013184f677b8b41"><td class="memItemLeft" align="right" valign="top">unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html#affb189825eb330227013184f677b8b41">dimension</a> () const noexcept</td></tr>
-<tr class="memdesc:affb189825eb330227013184f677b8b41"><td class="mdescLeft">&#160;</td><td class="mdescRight">维数；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:affb189825eb330227013184f677b8b41"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询母单元的拓扑维数。  <br /></td></tr>
 <tr class="separator:affb189825eb330227013184f677b8b41"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac776f8303c84f506534d0799ec693e18" id="r_ac776f8303c84f506534d0799ec693e18"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; std::array&lt; double, 3 &gt; &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html#ac776f8303c84f506534d0799ec693e18">vertices</a> () const noexcept</td></tr>
-<tr class="memdesc:ac776f8303c84f506534d0799ec693e18"><td class="mdescLeft">&#160;</td><td class="mdescRight">米制有序顶点；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:ac776f8303c84f506534d0799ec693e18"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询母单元顶点。  <br /></td></tr>
 <tr class="separator:ac776f8303c84f506534d0799ec693e18"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac4b104743e304cfb0e4e847309fc5af0" id="r_ac4b104743e304cfb0e4e847309fc5af0"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; double &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html#ac4b104743e304cfb0e4e847309fc5af0">jacobian</a> () const noexcept</td></tr>
-<tr class="memdesc:ac4b104743e304cfb0e4e847309fc5af0"><td class="mdescLeft">&#160;</td><td class="mdescRight">行主序J；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:ac4b104743e304cfb0e4e847309fc5af0"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询从参考坐标到物理坐标的线性部分。  <br /></td></tr>
 <tr class="separator:ac4b104743e304cfb0e4e847309fc5af0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adc8be3388e7db110a32682cbb008ae89" id="r_adc8be3388e7db110a32682cbb008ae89"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; double &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html#adc8be3388e7db110a32682cbb008ae89">inverseJacobian</a> () const noexcept</td></tr>
-<tr class="memdesc:adc8be3388e7db110a32682cbb008ae89"><td class="mdescLeft">&#160;</td><td class="mdescRight">行主序J逆；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:adc8be3388e7db110a32682cbb008ae89"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询物理映射的逆矩阵。  <br /></td></tr>
 <tr class="separator:adc8be3388e7db110a32682cbb008ae89"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa5fc956df8fb6e515413e43bdaf9c816" id="r_aa5fc956df8fb6e515413e43bdaf9c816"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html#aa5fc956df8fb6e515413e43bdaf9c816">edgeScale</a> () const noexcept</td></tr>
-<tr class="memdesc:aa5fc956df8fb6e515413e43bdaf9c816"><td class="mdescLeft">&#160;</td><td class="mdescRight">最大边长；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:aa5fc956df8fb6e515413e43bdaf9c816"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询归一化所用的边长尺度。  <br /></td></tr>
 <tr class="separator:aa5fc956df8fb6e515413e43bdaf9c816"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab3233fbcb8eef0baac6133a165b8f445" id="r_ab3233fbcb8eef0baac6133a165b8f445"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html#ab3233fbcb8eef0baac6133a165b8f445">normalizedDeterminant</a> () const noexcept</td></tr>
-<tr class="memdesc:ab3233fbcb8eef0baac6133a165b8f445"><td class="mdescLeft">&#160;</td><td class="mdescRight">归一化有向行列式；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:ab3233fbcb8eef0baac6133a165b8f445"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询归一化 Jacobian 的有向行列式。  <br /></td></tr>
 <tr class="separator:ab3233fbcb8eef0baac6133a165b8f445"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac98e0991baf2d62396324705e9be7ad7" id="r_ac98e0991baf2d62396324705e9be7ad7"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html#ac98e0991baf2d62396324705e9be7ad7">absoluteDeterminant</a> () const noexcept</td></tr>
-<tr class="memdesc:ac98e0991baf2d62396324705e9be7ad7"><td class="mdescLeft">&#160;</td><td class="mdescRight">物理行列式绝对值；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:ac98e0991baf2d62396324705e9be7ad7"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询物理 Jacobian 的行列式绝对值。  <br /></td></tr>
 <tr class="separator:ac98e0991baf2d62396324705e9be7ad7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aba3ad20f262fbc9747147fca5a291aed" id="r_aba3ad20f262fbc9747147fca5a291aed"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html#aba3ad20f262fbc9747147fca5a291aed">measure</a> () const noexcept</td></tr>
-<tr class="memdesc:aba3ad20f262fbc9747147fca5a291aed"><td class="mdescLeft">&#160;</td><td class="mdescRight">面积或体积；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:aba3ad20f262fbc9747147fca5a291aed"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询单元物理测度。  <br /></td></tr>
 <tr class="separator:aba3ad20f262fbc9747147fca5a291aed"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6c68547b2ebdfd521cba7e0660f6e655" id="r_a6c68547b2ebdfd521cba7e0660f6e655"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html#a6c68547b2ebdfd521cba7e0660f6e655">orientation</a> () const noexcept</td></tr>
-<tr class="memdesc:a6c68547b2ebdfd521cba7e0660f6e655"><td class="mdescLeft">&#160;</td><td class="mdescRight">映射符号；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a6c68547b2ebdfd521cba7e0660f6e655"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询原局部编号对应的方向。  <br /></td></tr>
 <tr class="separator:a6c68547b2ebdfd521cba7e0660f6e655"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a00e05ae9d4961b1492bc31134979eaf8" id="r_a00e05ae9d4961b1492bc31134979eaf8"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html#a00e05ae9d4961b1492bc31134979eaf8">conditionEstimate</a> () const noexcept</td></tr>
-<tr class="memdesc:a00e05ae9d4961b1492bc31134979eaf8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Frobenius条件数；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a00e05ae9d4961b1492bc31134979eaf8"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询仿射映射的 Frobenius 条件数。  <br /></td></tr>
 <tr class="separator:a00e05ae9d4961b1492bc31134979eaf8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:a9a45e16b37902e55702e582b51590af7" id="r_a9a45e16b37902e55702e582b51590af7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html">AffineCellGeometry</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html#a9a45e16b37902e55702e582b51590af7">buildCellGeometry</a> (const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">FiniteElementSpace</a> &amp;, std::size_t, const <a class="el" href="structemberfield_1_1fem_1_1GeometryOptions.html">GeometryOptions</a> &amp;)</td></tr>
-<tr class="memdesc:a9a45e16b37902e55702e582b51590af7"><td class="mdescLeft">&#160;</td><td class="mdescRight">构建单元映射。  <br /></td></tr>
-<tr class="separator:a9a45e16b37902e55702e582b51590af7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adf301b11e6d947afcd790986e8d8e143" id="r_adf301b11e6d947afcd790986e8d8e143"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html">AffineCellGeometry</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html#adf301b11e6d947afcd790986e8d8e143">buildCellGeometry</a> (const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">FiniteElementSpace</a> &amp;space, std::size_t cellRow, const <a class="el" href="structemberfield_1_1fem_1_1GeometryOptions.html">GeometryOptions</a> &amp;options)</td></tr>
+<tr class="memdesc:adf301b11e6d947afcd790986e8d8e143"><td class="mdescLeft">&#160;</td><td class="mdescRight">为一个活动三角形或四面体建立米制仿射变换。  <br /></td></tr>
+<tr class="separator:adf301b11e6d947afcd790986e8d8e143"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>一个活动单纯形的已验证仿射映射，负方向不改变局部节点序。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> g=<a class="code hl_friend" href="classemberfield_1_1fem_1_1AffineCellGeometry.html#a9a45e16b37902e55702e582b51590af7">buildCellGeometry</a>(space,0,o); <span class="keyword">auto</span> v=g.measure(); </div>
-<div class="ttc" id="aclassemberfield_1_1fem_1_1AffineCellGeometry_html_a9a45e16b37902e55702e582b51590af7"><div class="ttname"><a href="classemberfield_1_1fem_1_1AffineCellGeometry.html#a9a45e16b37902e55702e582b51590af7">emberfield::fem::AffineCellGeometry::buildCellGeometry</a></div><div class="ttdeci">friend AffineCellGeometry buildCellGeometry(const FiniteElementSpace &amp;, std::size_t, const GeometryOptions &amp;)</div><div class="ttdoc">构建单元映射。</div><div class="ttdef"><b>Definition</b> Geometry.cu:53</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>保存单个活动单纯形的仿射映射和质量检查结果。 </p>
+<p>顶点沿母元局部连接顺序排列。对参考坐标 ξ，物理点由首顶点加 Jξ 得到。jacobian() 和 <a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html#adc8be3388e7db110a32682cbb008ae89" title="查询物理映射的逆矩阵。">inverseJacobian()</a> 分别以行主序保存维数平方个条目。梯度变换需要逆矩阵的转置，积分权重使用行列式绝对值。orientation() 保存局部点序对应的符号。</p>
+<p>对象按值持有各数组。若将对象交给侧工厂，调用方须提供构建此值时使用的空间和几何策略。 </p>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="ac98e0991baf2d62396324705e9be7ad7" name="ac98e0991baf2d62396324705e9be7ad7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac98e0991baf2d62396324705e9be7ad7">&#9670;&#160;</a></span>absoluteDeterminant()</h2>
 
@@ -162,10 +162,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>物理行列式绝对值；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"> <span class="keyword">auto</span></div>
-<div class="line">value=obj.absoluteDeterminant(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询物理 Jacobian 的行列式绝对值。 </p>
+<dl class="section return"><dt>Returns</dt><dd>正值，二维单位 m²，三维单位 m³。 </dd></dl>
 
 </div>
 </div>
@@ -192,9 +190,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>母单元身份；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.cell(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询母单元身份。 </p>
+<dl class="section return"><dt>Returns</dt><dd>原网格的块索引和块内行。 </dd></dl>
 
 </div>
 </div>
@@ -221,10 +218,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Frobenius条件数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"> <span class="keyword">auto</span></div>
-<div class="line">value=obj.conditionEstimate(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询仿射映射的 Frobenius 条件数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>无量纲的条件数估计。 </dd></dl>
 
 </div>
 </div>
@@ -251,9 +246,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>维数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.dimension(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询母单元的拓扑维数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>三角形为 2，四面体为 3。 </dd></dl>
 
 </div>
 </div>
@@ -280,9 +274,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>最大边长；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.edgeScale(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询归一化所用的边长尺度。 </p>
+<dl class="section return"><dt>Returns</dt><dd>最大顶点间距，单位 m。 </dd></dl>
 
 </div>
 </div>
@@ -309,9 +302,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>行主序J逆；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.inverseJacobian();</div>
-</div><!-- fragment --> </dd></dl>
+<p>查询物理映射的逆矩阵。 </p>
+<dl class="section return"><dt>Returns</dt><dd>行主序 D × D 逆矩阵的引用，单位为每米。 </dd></dl>
 
 </div>
 </div>
@@ -338,9 +330,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>行主序J；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.jacobian(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询从参考坐标到物理坐标的线性部分。 </p>
+<dl class="section return"><dt>Returns</dt><dd>行主序 D × D 矩阵的引用，各列为从首顶点出发的边向量。 </dd></dl>
 
 </div>
 </div>
@@ -367,9 +358,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>面积或体积；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.measure(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询单元物理测度。 </p>
+<dl class="section return"><dt>Returns</dt><dd>三角形面积或四面体体积。 </dd></dl>
 
 </div>
 </div>
@@ -396,10 +386,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>归一化有向行列式；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"> <span class="keyword">auto</span></div>
-<div class="line">value=obj.normalizedDeterminant(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询归一化 Jacobian 的有向行列式。 </p>
+<dl class="section return"><dt>Returns</dt><dd>有符号的无量纲值。 </dd></dl>
 
 </div>
 </div>
@@ -426,9 +414,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>映射符号；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.orientation(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询原局部编号对应的方向。 </p>
+<dl class="section return"><dt>Returns</dt><dd>正方向为 +1，负方向为 −1。 </dd></dl>
 
 </div>
 </div>
@@ -455,15 +442,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>米制有序顶点；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.vertices(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询母单元顶点。 </p>
+<dl class="section return"><dt>Returns</dt><dd>按局部连接序排列的米制三分量坐标引用。 </dd></dl>
 
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="a9a45e16b37902e55702e582b51590af7" name="a9a45e16b37902e55702e582b51590af7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9a45e16b37902e55702e582b51590af7">&#9670;&#160;</a></span>buildCellGeometry</h2>
+<a id="adf301b11e6d947afcd790986e8d8e143" name="adf301b11e6d947afcd790986e8d8e143"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adf301b11e6d947afcd790986e8d8e143">&#9670;&#160;</a></span>buildCellGeometry</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -502,21 +488,26 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>构建单元映射。 </p>
+<p>为一个活动三角形或四面体建立米制仿射变换。 </p>
+<p>沿空间行读取单元与连接。坐标乘 coordinateScale_ 转换为米。二维先检查缩放后的离面坐标，再将 z 分量置零。以第一个顶点为原点，其他顶点与原点的差给出 Jacobian 的各列。局部顶点编号在整个过程中保持不变。</p>
+<dl class="section user"><dt>尺度、方向与测度</dt><dd>Core 以最长边归一化 Jacobian，对归一化矩阵做部分主元分解。检查有向行列式的绝对值和 Frobenius 条件数，再恢复米制逆矩阵与行列式绝对值。负方向仍可形成有效映射。面积为行列式绝对值的一半，体积为其六分之一。</dd></dl>
+<dl class="section user"><dt>数值质量与异常定位</dt><dd></dd></dl>
+<p>设最长边为 L，归一化矩阵为 A = J/L。奇异主元或 abs(det(A)) 不大于 detTolerance_ 时报告退化。逆变换先按归一化矩阵求得，再除以 L。条件数使用 A 与 A 的逆矩阵的 Frobenius 范数乘积，描述映射的形状质量。物理行列式则以 abs(det(A)) 乘 L 的 D 次方恢复，其中 D 为维数。即使归一化检查通过，逆变换或物理测度仍可能超出浮点表示范围。</p>
+<p><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">EvaluationError</a> 携带原网格 CellRef。活动行可用 space.cells()[cellRow] 对照该身份，进一步通过元素块和块内位置找到持久网格标签。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">space</td><td>空间。</td></tr>
-    <tr><td class="paramname">cellRow</td><td>活动行。</td></tr>
-    <tr><td class="paramname">options</td><td>几何策略。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">space</td><td>已构建的连续一阶空间。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">cellRow</td><td>从零开始的活动行。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">options</td><td>与空间维数相容的几何策略。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>空间不可经别名修改。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>拥有米制几何的值。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有顶点、变换、测度和质量指标的几何值。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>策略错误；out_of_range行错误；EvaluationError数值/几何失败。 <div class="fragment"><div class="line"><span class="keyword">auto</span> g=<a class="code hl_friend" href="classemberfield_1_1fem_1_1AffineCellGeometry.html#a9a45e16b37902e55702e582b51590af7">buildCellGeometry</a>(space,0,o); </div>
-</div><!-- fragment --> </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>选项或元型不适用。 </td></tr>
+    <tr><td class="paramname">std::out_of_range</td><td>活动行越界。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">EvaluationError</a></td><td>坐标越界、退化、条件数超限或几何量不可表示。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -524,7 +515,7 @@ Friends</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/FEM/Element/<a class="el" href="Geometry_8cuh_source.html">Geometry.cuh</a></li>
+<li>include/Backend/FEM/Element/<a class="el" href="Backend_2FEM_2Element_2Geometry_8cuh_source.html">Geometry.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

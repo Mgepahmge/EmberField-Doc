@@ -88,24 +88,26 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>每层规模和聚合统计。  
+<p>记录已准备层矩阵的规模及其向下一层粗化的聚合分布。  
  <a href="structemberfield_1_1AmgLevelStatistics.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a918786934217e8650a70f17700d001b0" id="r_a918786934217e8650a70f17700d001b0"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1AmgLevelStatistics.html#a918786934217e8650a70f17700d001b0">rows_</a> {}</td></tr>
+<tr class="memdesc:a918786934217e8650a70f17700d001b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">本层矩阵行数。  <br /></td></tr>
 <tr class="separator:a918786934217e8650a70f17700d001b0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7bdfb092c12ab3140fe2c3592471cca4" id="r_a7bdfb092c12ab3140fe2c3592471cca4"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1AmgLevelStatistics.html#a7bdfb092c12ab3140fe2c3592471cca4">nonzeros_</a> {}</td></tr>
-<tr class="memdesc:a7bdfb092c12ab3140fe2c3592471cca4"><td class="mdescLeft">&#160;</td><td class="mdescRight">本层维度与非零数。  <br /></td></tr>
+<tr class="memdesc:a7bdfb092c12ab3140fe2c3592471cca4"><td class="mdescLeft">&#160;</td><td class="mdescRight">本层矩阵的结构非零元数。  <br /></td></tr>
 <tr class="separator:a7bdfb092c12ab3140fe2c3592471cca4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3768cebf5cb984ab3acf161b0d65302b" id="r_a3768cebf5cb984ab3acf161b0d65302b"><td class="memItemLeft" align="right" valign="top">std::array&lt; int, 4 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1AmgLevelStatistics.html#a3768cebf5cb984ab3acf161b0d65302b">aggregateSizes_</a> {}</td></tr>
 <tr class="memdesc:a3768cebf5cb984ab3acf161b0d65302b"><td class="mdescLeft">&#160;</td><td class="mdescRight">一到四成员聚合数。  <br /></td></tr>
 <tr class="separator:a3768cebf5cb984ab3acf161b0d65302b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>每层规模和聚合统计。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> n=amg.levelStatistics()[0].rows_; </div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>记录已准备层矩阵的规模及其向下一层粗化的聚合分布。 </p>
+<p>统计按层号从细到粗排列。aggregateSizes_[k-1] 表示含 k 个细点的聚合个数。 终止层的直方图各项为零，即使形成过未能缩小规模的候选聚合。 nonzeros_ 统计 CSR 存储条目，包含仍保留在模式中的显式零。</p>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="classemberfield_1_1Amg.html#aca0aca75398675903850e62be97ab614" title="取得从细到粗排列的层统计。">emberfield::Amg::levelStatistics</a> </dd></dl>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a3768cebf5cb984ab3acf161b0d65302b" name="a3768cebf5cb984ab3acf161b0d65302b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3768cebf5cb984ab3acf161b0d65302b">&#9670;&#160;</a></span>aggregateSizes_</h2>
 
@@ -134,7 +136,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>本层维度与非零数。 </p>
+<p>本层矩阵的结构非零元数。 </p>
 
 </div>
 </div>
@@ -150,10 +152,12 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>本层矩阵行数。 </p>
+
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Solver/Preconditioner/<a class="el" href="Amg_8cuh_source.html">Amg.cuh</a></li>
+<li>include/Backend/Solver/Preconditioner/<a class="el" href="Amg_8cuh_source.html">Amg.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

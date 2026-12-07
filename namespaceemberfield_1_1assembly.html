@@ -82,6 +82,7 @@ $(function() {
 </div><!-- top -->
 <div class="header">
   <div class="summary">
+<a href="#namespaces">Namespaces</a> &#124;
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#typedef-members">Typedefs</a> &#124;
 <a href="#func-members">Functions</a>  </div>
@@ -92,19 +93,25 @@ $(function() {
 <p>提供局部贡献到全局规范稀疏结构的独立组装。  
 <a href="namespaceemberfield_1_1assembly.html#details">More...</a></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:namespaceemberfield_1_1assembly_1_1detail" id="r_namespaceemberfield_1_1assembly_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1assembly_1_1detail.html">detail</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1assembly_1_1detail"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存装配计划的内部实现和只读访问辅助接口。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1assembly_1_1AssemblyAccumulator.html">AssemblyAccumulator</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">基于共享符号计划持有可复用设备累加状态。  <a href="classemberfield_1_1assembly_1_1AssemblyAccumulator.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有一次有限元数值组装的设备 CSR、载荷及散入执行资源。  <a href="classemberfield_1_1assembly_1_1AssemblyAccumulator.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1assembly_1_1AssemblyLimits.html">AssemblyLimits</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">控制符号展开规模的计数预算。  <a href="structemberfield_1_1assembly_1_1AssemblyLimits.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">为符号组装设置结构规模上限。  <a href="structemberfield_1_1assembly_1_1AssemblyLimits.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html">AssemblyPlan</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">组合持有规范CSR图、局部条目槽映射及编号共现连通分量。  <a href="classemberfield_1_1assembly_1_1AssemblyPlan.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存主机侧符号结构、原始模板、条目映射和连通分量。  <a href="classemberfield_1_1assembly_1_1AssemblyPlan.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1assembly_1_1AssemblyValues.html">AssemblyValues</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">接管完整组装结果的组合值。  <a href="structemberfield_1_1assembly_1_1AssemblyValues.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有从累加器移出的设备矩阵与载荷。  <a href="structemberfield_1_1assembly_1_1AssemblyValues.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="typedef-members" name="typedef-members"></a>
@@ -122,7 +129,7 @@ Typedefs</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a35ce203408d9eb222274fa0419769339" id="r_a35ce203408d9eb222274fa0419769339"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html">AssemblyPlan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1assembly.html#a35ce203408d9eb222274fa0419769339">buildAssemblyPlan</a> (std::size_t dofCount, std::span&lt; const <a class="el" href="namespaceemberfield_1_1assembly.html#afa41aa1270d850231f55f8e0e303eb24">DofList</a> &gt; stencils, <a class="el" href="structemberfield_1_1assembly_1_1AssemblyLimits.html">AssemblyLimits</a> limits={})</td></tr>
-<tr class="memdesc:a35ce203408d9eb222274fa0419769339"><td class="mdescLeft">&#160;</td><td class="mdescRight">构建全对角、行内排序唯一的CSR模式和局部位置映射。  <br /></td></tr>
+<tr class="memdesc:a35ce203408d9eb222274fa0419769339"><td class="mdescLeft">&#160;</td><td class="mdescRight">从有序自由度模板构建全局 CSR 图和数值散入索引。  <br /></td></tr>
 <tr class="separator:a35ce203408d9eb222274fa0419769339"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
@@ -209,24 +216,24 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>构建全对角、行内排序唯一的CSR模式和局部位置映射。 </p>
+<p>从有序自由度模板构建全局 CSR 图和数值散入索引。 </p>
+<p>先检查全局维度、模板数、条目展开规模及编号范围，再验证各模板内部的自由度唯一性。模板本身及模板内自由度保留输入次序。每个长度为 m 的模板贡献 m² 个候选坐标，另为每行预留对角坐标，包含没有任何局部贡献的自由度。</p>
+<dl class="section user"><dt>坐标归并与预算</dt><dd>Core 将候选按行、列排序去重，检查规范坐标数量后，填充行偏移、列索引和逐条目的 CSR 槽映射。maxLocalEntries_ 限制去重前的局部矩阵展开，maxNonzeros_ 限制去重后的全局结构。两个模板可共同指向一个 CSR 槽。模板列表为空时仍可构建纯对角符号图。</dd></dl>
+<dl class="section user"><dt>发布与后续使用</dt><dd>算法按模板中的共现关系连接自由度，为符号图提供独立的分量标签。所有表构建完成后发布只读计划。数值组装可复用相同计划，但须按原模板与局部条目次序提供数值。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">dofCount</td><td>全局维度。</td></tr>
-    <tr><td class="paramname">stencils</td><td>每个局部模板的有序编号。 </td></tr>
-    <tr><td class="paramname">limits</td><td>正预算。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dofCount</td><td>全局自由度总数，须为正。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">stencils</td><td>按数值组装顺序排列的模板，单个模板至少含一个自由度。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">limits</td><td>全局自由度、模板、局部矩阵条目和全局非零槽的上限。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>模板内编号唯一且小于dofCount。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>共享只读计划；不调用CUDA。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有结构、模板、映射与分量标签的共享只读计划。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>零维度、重复编号或非法预算。 </td></tr>
-    <tr><td class="paramname">std::out_of_range</td><td>编号越界。</td></tr>
-    <tr><td class="paramname">std::length_error</td><td>计数/索引超限。 <div class="fragment"><div class="line"><span class="keyword">auto</span> p=<a class="code hl_function" href="namespaceemberfield_1_1assembly.html#a35ce203408d9eb222274fa0419769339">buildAssemblyPlan</a>(3,stencils); </div>
-<div class="ttc" id="anamespaceemberfield_1_1assembly_html_a35ce203408d9eb222274fa0419769339"><div class="ttname"><a href="namespaceemberfield_1_1assembly.html#a35ce203408d9eb222274fa0419769339">emberfield::assembly::buildAssemblyPlan</a></div><div class="ttdeci">std::shared_ptr&lt; const AssemblyPlan &gt; buildAssemblyPlan(std::size_t dofCount, std::span&lt; const DofList &gt; stencils, AssemblyLimits limits={})</div><div class="ttdoc">构建全对角、行内排序唯一的CSR模式和局部位置映射。</div><div class="ttdef"><b>Definition</b> Plan.cu:13</div></div>
-</div><!-- fragment --> </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>零维度、零预算、空模板或模板内自由度重复。 </td></tr>
+    <tr><td class="paramname">std::out_of_range</td><td>模板中的自由度超出全局范围。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>预算不足或坐标长度、编号超出可表示范围。 </td></tr>
   </table>
   </dd>
 </dl>

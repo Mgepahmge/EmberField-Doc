@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>EmberField: include/FEM/Assembly/Plan.cuh File Reference</title>
+<title>EmberField: include/Backend/FEM/Assembly/Plan.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -77,22 +77,22 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_7eb4ac807cc754d18b1586ab73c0097d.html">FEM</a></li><li class="navelem"><a class="el" href="dir_7ea085253d8a34e656e74ae10153b896.html">Assembly</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_f4013d3eae64c9c1fb1596877551a6ac.html">Backend</a></li><li class="navelem"><a class="el" href="dir_d2ccbae20a807b0787e7f243eca55a35.html">FEM</a></li><li class="navelem"><a class="el" href="dir_35d3fff48909e689492d111db8bde7ee.html">Assembly</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#namespaces">Namespaces</a> &#124;
-<a href="#typedef-members">Typedefs</a> &#124;
 <a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">Plan.cuh File Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>定义独立于网格和物理配置的规范CSR符号计划及有序局部编号模板。  
+<p>提供有限元符号组装计划及其构建入口。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;cstdint&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Core_2DataStructure_2FEM_2Assembly_8cuh_source.html">Core/DataStructure/FEM/Assembly.cuh</a>&gt;</code><br />
+<code>#include &lt;cstdint&gt;</code><br />
 <code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;span&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
@@ -101,39 +101,29 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1assembly_1_1AssemblyLimits.html">emberfield::assembly::AssemblyLimits</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">控制符号展开规模的计数预算。  <a href="structemberfield_1_1assembly_1_1AssemblyLimits.html#details">More...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html">emberfield::assembly::AssemblyPlan</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">组合持有规范CSR图、局部条目槽映射及编号共现连通分量。  <a href="classemberfield_1_1assembly_1_1AssemblyPlan.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存主机侧符号结构、原始模板、条目映射和连通分量。  <a href="classemberfield_1_1assembly_1_1AssemblyPlan.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
-<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">跨模块的性能分析范围工具。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1assembly" id="r_namespaceemberfield_1_1assembly"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1assembly.html">emberfield::assembly</a></td></tr>
 <tr class="memdesc:namespaceemberfield_1_1assembly"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供局部贡献到全局规范稀疏结构的独立组装。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="typedef-members" name="typedef-members"></a>
-Typedefs</h2></td></tr>
-<tr class="memitem:ad1e72741d205e0a3005595ec76616a84" id="r_ad1e72741d205e0a3005595ec76616a84"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1assembly.html#ad1e72741d205e0a3005595ec76616a84">emberfield::assembly::Index</a> = std::int64_t</td></tr>
-<tr class="memdesc:ad1e72741d205e0a3005595ec76616a84"><td class="mdescLeft">&#160;</td><td class="mdescRight">CSR行偏移和列索引。  <br /></td></tr>
-<tr class="separator:ad1e72741d205e0a3005595ec76616a84"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afa41aa1270d850231f55f8e0e303eb24" id="r_afa41aa1270d850231f55f8e0e303eb24"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1assembly.html#afa41aa1270d850231f55f8e0e303eb24">emberfield::assembly::DofList</a> = std::vector&lt; std::uint64_t &gt;</td></tr>
-<tr class="memdesc:afa41aa1270d850231f55f8e0e303eb24"><td class="mdescLeft">&#160;</td><td class="mdescRight">一个局部模板的有序全局编号。  <br /></td></tr>
-<tr class="separator:afa41aa1270d850231f55f8e0e303eb24"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a35ce203408d9eb222274fa0419769339" id="r_a35ce203408d9eb222274fa0419769339"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html">AssemblyPlan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1assembly.html#a35ce203408d9eb222274fa0419769339">emberfield::assembly::buildAssemblyPlan</a> (std::size_t dofCount, std::span&lt; const <a class="el" href="namespaceemberfield_1_1assembly.html#afa41aa1270d850231f55f8e0e303eb24">DofList</a> &gt; stencils, <a class="el" href="structemberfield_1_1assembly_1_1AssemblyLimits.html">AssemblyLimits</a> limits={})</td></tr>
-<tr class="memdesc:a35ce203408d9eb222274fa0419769339"><td class="mdescLeft">&#160;</td><td class="mdescRight">构建全对角、行内排序唯一的CSR模式和局部位置映射。  <br /></td></tr>
+<tr class="memdesc:a35ce203408d9eb222274fa0419769339"><td class="mdescLeft">&#160;</td><td class="mdescRight">从有序自由度模板构建全局 CSR 图和数值散入索引。  <br /></td></tr>
 <tr class="separator:a35ce203408d9eb222274fa0419769339"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>定义独立于网格和物理配置的规范CSR符号计划及有序局部编号模板。 </p>
+<div class="textblock"><p>提供有限元符号组装计划及其构建入口。 </p>
+<dl class="section author"><dt>Author</dt><dd>Mgepahmge (<a href="https://github.com/Mgepahmge">https://github.com/Mgepahmge</a>) </dd></dl>
+<p>Backend 持有符号图、模板和散入槽位。构建入口按预算准备临时数组，再调用 Core 生成规范 CSR 并标记自由度的拓扑连通分量。数值组装沿计划中的同一套编号消费局部矩阵和载荷。 </p>
 </div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

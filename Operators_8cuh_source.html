@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>EmberField: include/Numerics/LinearAlgebra/Operators.cuh Source File</title>
+<title>EmberField: include/Backend/Solver/LinearAlgebra/Operators.cuh Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -82,7 +82,7 @@ $(document).ready(function() { init_codefold(0); });
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_5c118b1f42a9f01680dfef34ea727e34.html">Numerics</a></li><li class="navelem"><a class="el" href="dir_b78755327e8fde105f2377f9aa4bc3d7.html">LinearAlgebra</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_f4013d3eae64c9c1fb1596877551a6ac.html">Backend</a></li><li class="navelem"><a class="el" href="dir_7b8ad9b28073e0d7699cc8a5f331122b.html">Solver</a></li><li class="navelem"><a class="el" href="dir_77bcc704b8f99b4aabd7eed8b6bb7068.html">LinearAlgebra</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -90,126 +90,126 @@ $(document).ready(function() { init_codefold(0); });
 </div><!--header-->
 <div class="contents">
 <a href="Operators_8cuh.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#pragma once</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;<a class="code" href="Numerics_2LinearAlgebra_2Operations_8cuh.html">Numerics/LinearAlgebra/Operations.cuh</a>&gt;</span></div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceemberfield.html">emberfield</a> {</div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>    <span class="keyword">template</span> &lt;<span class="keyword">class</span> T&gt;</div>
-<div class="foldopen" id="foldopen00010" data-start="{" data-end="}">
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="conceptemberfield_1_1LinearObject.html">   10</a></span>    <span class="keyword">concept </span><a class="code hl_concept" href="conceptemberfield_1_1LinearObject.html">LinearObject</a> = <span class="keyword">requires</span>(<span class="keyword">const</span> T&amp; value) {</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>        <span class="keyword">typename</span> T::ValueType;</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>        <span class="keyword">requires</span> <a class="code hl_concept" href="conceptemberfield_1_1linalg_1_1Scalar.html">linalg::Scalar&lt;typename T::ValueType&gt;</a>;</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>        { <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">linalg::scale</a>(value, <span class="keyword">typename</span> T::ValueType{1}) } -&gt; std::same_as&lt;T&gt;;</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    };</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;<a class="code" href="Solver_2LinearAlgebra_2Operations_8cuh.html">Backend/Solver/LinearAlgebra/Operations.cuh</a>&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceemberfield.html">emberfield</a> {</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keyword">template</span> &lt;<span class="keyword">class</span> T&gt;</div>
+<div class="foldopen" id="foldopen00017" data-start="{" data-end="}">
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="conceptemberfield_1_1LinearObject.html">   17</a></span>    <span class="keyword">concept </span><a class="code hl_concept" href="conceptemberfield_1_1LinearObject.html">LinearObject</a> = <span class="keyword">requires</span>(<span class="keyword">const</span> T&amp; value) {</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>        <span class="keyword">typename</span> T::ValueType;</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>        <span class="keyword">requires</span> <a class="code hl_concept" href="conceptemberfield_1_1linalg_1_1Scalar.html">linalg::Scalar&lt;typename T::ValueType&gt;</a>;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>        { <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">linalg::scale</a>(value, <span class="keyword">typename</span> T::ValueType{1}) } -&gt; std::same_as&lt;T&gt;;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    };</div>
 </div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
-<div class="foldopen" id="foldopen00021" data-start="{" data-end="}">
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a8409ce9d98f57b1bc54dac24bf53f0cb">   21</a></span>    Object <a class="code hl_function" href="namespaceemberfield.html#a8409ce9d98f57b1bc54dac24bf53f0cb">operator+</a>(<span class="keyword">const</span> Object&amp; left, <span class="keyword">const</span> Object&amp; right) {</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c">linalg::add</a>(left, right);</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    }</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
+<div class="foldopen" id="foldopen00039" data-start="{" data-end="}">
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a8409ce9d98f57b1bc54dac24bf53f0cb">   39</a></span>    Object <a class="code hl_function" href="namespaceemberfield.html#a8409ce9d98f57b1bc54dac24bf53f0cb">operator+</a>(<span class="keyword">const</span> Object&amp; left, <span class="keyword">const</span> Object&amp; right) {</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c">linalg::add</a>(left, right);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    }</div>
 </div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
-<div class="foldopen" id="foldopen00028" data-start="{" data-end="}">
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a36f9f33b287963b82eae57d0e833594f">   28</a></span>    Object <a class="code hl_function" href="namespaceemberfield.html#a36f9f33b287963b82eae57d0e833594f">operator-</a>(<span class="keyword">const</span> Object&amp; left, <span class="keyword">const</span> Object&amp; right) {</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a6734abf0971e7841980b7d3c849a19aa">linalg::subtract</a>(left, right);</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    }</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
+<div class="foldopen" id="foldopen00054" data-start="{" data-end="}">
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a36f9f33b287963b82eae57d0e833594f">   54</a></span>    Object <a class="code hl_function" href="namespaceemberfield.html#a36f9f33b287963b82eae57d0e833594f">operator-</a>(<span class="keyword">const</span> Object&amp; left, <span class="keyword">const</span> Object&amp; right) {</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a6734abf0971e7841980b7d3c849a19aa">linalg::subtract</a>(left, right);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    }</div>
 </div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
-<div class="foldopen" id="foldopen00035" data-start="{" data-end="}">
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a8a5542c97fef366bb83a22f786c2a86f">   35</a></span>    Object <a class="code hl_function" href="namespaceemberfield.html#a8409ce9d98f57b1bc54dac24bf53f0cb">operator+</a>(<span class="keyword">const</span> Object&amp; value) {</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>        <span class="keywordflow">return</span> value;</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    }</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
+<div class="foldopen" id="foldopen00068" data-start="{" data-end="}">
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a8a5542c97fef366bb83a22f786c2a86f">   68</a></span>    Object <a class="code hl_function" href="namespaceemberfield.html#a8409ce9d98f57b1bc54dac24bf53f0cb">operator+</a>(<span class="keyword">const</span> Object&amp; value) {</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>        <span class="keywordflow">return</span> value;</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    }</div>
 </div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
-<div class="foldopen" id="foldopen00042" data-start="{" data-end="}">
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#afd3b93b89f57274233dbf0d049ca5751">   42</a></span>    Object <a class="code hl_function" href="namespaceemberfield.html#a36f9f33b287963b82eae57d0e833594f">operator-</a>(<span class="keyword">const</span> Object&amp; value) {</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">linalg::scale</a>(value, <span class="keyword">typename</span> Object::ValueType{-1});</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    }</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
+<div class="foldopen" id="foldopen00082" data-start="{" data-end="}">
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#afd3b93b89f57274233dbf0d049ca5751">   82</a></span>    Object <a class="code hl_function" href="namespaceemberfield.html#a36f9f33b287963b82eae57d0e833594f">operator-</a>(<span class="keyword">const</span> Object&amp; value) {</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">linalg::scale</a>(value, <span class="keyword">typename</span> Object::ValueType{-1});</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    }</div>
 </div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
-<div class="foldopen" id="foldopen00049" data-start="{" data-end="}">
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#ab2f3d8d673d854051ffea95e70449e40">   49</a></span>    Object <a class="code hl_function" href="namespaceemberfield.html#ab2f3d8d673d854051ffea95e70449e40">operator*</a>(<span class="keyword">const</span> Object&amp; value, <span class="keyword">typename</span> Object::ValueType factor) {</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">linalg::scale</a>(value, factor);</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    }</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
+<div class="foldopen" id="foldopen00097" data-start="{" data-end="}">
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#ab2f3d8d673d854051ffea95e70449e40">   97</a></span>    Object <a class="code hl_function" href="namespaceemberfield.html#ab2f3d8d673d854051ffea95e70449e40">operator*</a>(<span class="keyword">const</span> Object&amp; value, <span class="keyword">typename</span> Object::ValueType factor) {</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">linalg::scale</a>(value, factor);</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    }</div>
 </div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
-<div class="foldopen" id="foldopen00056" data-start="{" data-end="}">
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a3baaeba6609302600a7a2f83a01394a9">   56</a></span>    Object <a class="code hl_function" href="namespaceemberfield.html#ab2f3d8d673d854051ffea95e70449e40">operator*</a>(<span class="keyword">typename</span> Object::ValueType factor, <span class="keyword">const</span> Object&amp; value) {</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">linalg::scale</a>(value, factor);</div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    }</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
+<div class="foldopen" id="foldopen00112" data-start="{" data-end="}">
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a3baaeba6609302600a7a2f83a01394a9">  112</a></span>    Object <a class="code hl_function" href="namespaceemberfield.html#ab2f3d8d673d854051ffea95e70449e40">operator*</a>(<span class="keyword">typename</span> Object::ValueType factor, <span class="keyword">const</span> Object&amp; value) {</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">linalg::scale</a>(value, factor);</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    }</div>
 </div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
-<div class="foldopen" id="foldopen00064" data-start="{" data-end="}">
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a8a2234f45789364d084657bc61d4f0f6">   64</a></span>    Object <a class="code hl_function" href="namespaceemberfield.html#a8a2234f45789364d084657bc61d4f0f6">operator/</a>(<span class="keyword">const</span> Object&amp; value, <span class="keyword">typename</span> Object::ValueType divisor) {</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>        <span class="keywordflow">if</span> (divisor == <span class="keyword">typename</span> Object::ValueType{}) {</div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>            <span class="keywordflow">throw</span> std::domain_error(<span class="stringliteral">&quot;Division by zero&quot;</span>);</div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>        }</div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">linalg::scale</a>(value, <span class="keyword">typename</span> Object::ValueType{1} / divisor);</div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    }</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
+<div class="foldopen" id="foldopen00127" data-start="{" data-end="}">
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a8a2234f45789364d084657bc61d4f0f6">  127</a></span>    Object <a class="code hl_function" href="namespaceemberfield.html#a8a2234f45789364d084657bc61d4f0f6">operator/</a>(<span class="keyword">const</span> Object&amp; value, <span class="keyword">typename</span> Object::ValueType divisor) {</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>        <span class="keywordflow">if</span> (divisor == <span class="keyword">typename</span> Object::ValueType{}) {</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>            <span class="keywordflow">throw</span> std::domain_error(<span class="stringliteral">&quot;Division by zero&quot;</span>);</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>        }</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">linalg::scale</a>(value, <span class="keyword">typename</span> Object::ValueType{1} / divisor);</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>    }</div>
 </div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    <span class="keyword">template</span> &lt;LinearObject Left, LinearObject Right&gt;</div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>        <span class="keyword">requires</span> <span class="keyword">requires</span>(<span class="keyword">const</span> Left&amp; left, <span class="keyword">const</span> Right&amp; right) { <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">linalg::multiply</a>(left, right); }</div>
-<div class="foldopen" id="foldopen00077" data-start="{" data-end="}">
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a84aa70a5bd264599cf1eb0584d806a30">   77</a></span>    <span class="keyword">auto</span> <a class="code hl_function" href="namespaceemberfield.html#ab2f3d8d673d854051ffea95e70449e40">operator*</a>(<span class="keyword">const</span> Left&amp; left, <span class="keyword">const</span> Right&amp; right) {</div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">linalg::multiply</a>(left, right);</div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    }</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    <span class="keyword">template</span> &lt;LinearObject Left, LinearObject Right&gt;</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>        <span class="keyword">requires</span> <span class="keyword">requires</span>(<span class="keyword">const</span> Left&amp; left, <span class="keyword">const</span> Right&amp; right) { <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">linalg::multiply</a>(left, right); }</div>
+<div class="foldopen" id="foldopen00147" data-start="{" data-end="}">
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a84aa70a5bd264599cf1eb0584d806a30">  147</a></span>    <span class="keyword">auto</span> <a class="code hl_function" href="namespaceemberfield.html#ab2f3d8d673d854051ffea95e70449e40">operator*</a>(<span class="keyword">const</span> Left&amp; left, <span class="keyword">const</span> Right&amp; right) {</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">linalg::multiply</a>(left, right);</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>    }</div>
 </div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
-<div class="foldopen" id="foldopen00085" data-start="{" data-end="}">
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a071833af5cda64827971da5b3d2be669">   85</a></span>    Object&amp; <a class="code hl_function" href="namespaceemberfield.html#a071833af5cda64827971da5b3d2be669">operator+=</a>(Object&amp; left, <span class="keyword">const</span> Object&amp; right) {</div>
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>        left = left + right;</div>
-<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>        <span class="keywordflow">return</span> left;</div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    }</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
+<div class="foldopen" id="foldopen00164" data-start="{" data-end="}">
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a071833af5cda64827971da5b3d2be669">  164</a></span>    Object&amp; <a class="code hl_function" href="namespaceemberfield.html#a071833af5cda64827971da5b3d2be669">operator+=</a>(Object&amp; left, <span class="keyword">const</span> Object&amp; right) {</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>        left = left + right;</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>        <span class="keywordflow">return</span> left;</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>    }</div>
 </div>
-<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
-<div class="foldopen" id="foldopen00093" data-start="{" data-end="}">
-<div class="line"><a id="l00093" name="l00093"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a720a4433df8a70c523fd76526c2899f2">   93</a></span>    Object&amp; <a class="code hl_function" href="namespaceemberfield.html#a720a4433df8a70c523fd76526c2899f2">operator-=</a>(Object&amp; left, <span class="keyword">const</span> Object&amp; right) {</div>
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>        left = left - right;</div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>        <span class="keywordflow">return</span> left;</div>
-<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    }</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
+<div class="foldopen" id="foldopen00182" data-start="{" data-end="}">
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a720a4433df8a70c523fd76526c2899f2">  182</a></span>    Object&amp; <a class="code hl_function" href="namespaceemberfield.html#a720a4433df8a70c523fd76526c2899f2">operator-=</a>(Object&amp; left, <span class="keyword">const</span> Object&amp; right) {</div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>        left = left - right;</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>        <span class="keywordflow">return</span> left;</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>    }</div>
 </div>
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
-<div class="foldopen" id="foldopen00101" data-start="{" data-end="}">
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#abaaf446cbf75b334042092ba6e2817cc">  101</a></span>    Object&amp; <a class="code hl_function" href="namespaceemberfield.html#abaaf446cbf75b334042092ba6e2817cc">operator*=</a>(Object&amp; value, <span class="keyword">typename</span> Object::ValueType factor) {</div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>        value = value * factor;</div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>        <span class="keywordflow">return</span> value;</div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    }</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
+<div class="foldopen" id="foldopen00199" data-start="{" data-end="}">
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#abaaf446cbf75b334042092ba6e2817cc">  199</a></span>    Object&amp; <a class="code hl_function" href="namespaceemberfield.html#abaaf446cbf75b334042092ba6e2817cc">operator*=</a>(Object&amp; value, <span class="keyword">typename</span> Object::ValueType factor) {</div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>        value = value * factor;</div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>        <span class="keywordflow">return</span> value;</div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>    }</div>
 </div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
-<div class="foldopen" id="foldopen00109" data-start="{" data-end="}">
-<div class="line"><a id="l00109" name="l00109"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a72a4248e524b721d6c9eb7090a3b876c">  109</a></span>    Object&amp; <a class="code hl_function" href="namespaceemberfield.html#a72a4248e524b721d6c9eb7090a3b876c">operator/=</a>(Object&amp; value, <span class="keyword">typename</span> Object::ValueType divisor) {</div>
-<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>        value = value / divisor;</div>
-<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>        <span class="keywordflow">return</span> value;</div>
-<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    }</div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
+<div class="foldopen" id="foldopen00217" data-start="{" data-end="}">
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a72a4248e524b721d6c9eb7090a3b876c">  217</a></span>    Object&amp; <a class="code hl_function" href="namespaceemberfield.html#a72a4248e524b721d6c9eb7090a3b876c">operator/=</a>(Object&amp; value, <span class="keyword">typename</span> Object::ValueType divisor) {</div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>        value = value / divisor;</div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>        <span class="keywordflow">return</span> value;</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>    }</div>
 </div>
-<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
-<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>        <span class="keyword">requires</span> <span class="keyword">requires</span>(<span class="keyword">const</span> Object&amp; left, <span class="keyword">const</span> Object&amp; right) {</div>
-<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>            { <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">linalg::multiply</a>(left, right) } -&gt; std::same_as&lt;Object&gt;;</div>
-<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>        }</div>
-<div class="foldopen" id="foldopen00121" data-start="{" data-end="}">
-<div class="line"><a id="l00121" name="l00121"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a0e8b628e512beb2d056fa026c1cd8ca4">  121</a></span>    Object&amp; <a class="code hl_function" href="namespaceemberfield.html#abaaf446cbf75b334042092ba6e2817cc">operator*=</a>(Object&amp; left, <span class="keyword">const</span> Object&amp; right) {</div>
-<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>        left = left * right;</div>
-<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>        <span class="keywordflow">return</span> left;</div>
-<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    }</div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>    <span class="keyword">template</span> &lt;LinearObject Object&gt;</div>
+<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>        <span class="keyword">requires</span> <span class="keyword">requires</span>(<span class="keyword">const</span> Object&amp; left, <span class="keyword">const</span> Object&amp; right) {</div>
+<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span>            { <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">linalg::multiply</a>(left, right) } -&gt; std::same_as&lt;Object&gt;;</div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>        }</div>
+<div class="foldopen" id="foldopen00238" data-start="{" data-end="}">
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno"><a class="line" href="namespaceemberfield.html#a0e8b628e512beb2d056fa026c1cd8ca4">  238</a></span>    Object&amp; <a class="code hl_function" href="namespaceemberfield.html#abaaf446cbf75b334042092ba6e2817cc">operator*=</a>(Object&amp; left, <span class="keyword">const</span> Object&amp; right) {</div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>        left = left * right;</div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>        <span class="keywordflow">return</span> left;</div>
+<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span>    }</div>
 </div>
-<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>} <span class="comment">// namespace emberfield</span></div>
-<div class="ttc" id="aNumerics_2LinearAlgebra_2Operations_8cuh_html"><div class="ttname"><a href="Numerics_2LinearAlgebra_2Operations_8cuh.html">Operations.cuh</a></div><div class="ttdoc">封装实数向量、行主序稠密矩阵与 CSR 矩阵的同步线性代数运算。</div></div>
-<div class="ttc" id="aconceptemberfield_1_1LinearObject_html"><div class="ttname"><a href="conceptemberfield_1_1LinearObject.html">emberfield::LinearObject</a></div><div class="ttdoc">限定为具有受支持浮点类型和线性代数缩放接口的数据结构。</div><div class="ttdef"><b>Definition</b> Operators.cuh:10</div></div>
-<div class="ttc" id="aconceptemberfield_1_1linalg_1_1Scalar_html"><div class="ttname"><a href="conceptemberfield_1_1linalg_1_1Scalar.html">emberfield::linalg::Scalar</a></div><div class="ttdoc">线性代数后端支持的实数精度。</div><div class="ttdef"><b>Definition</b> Backend.cuh:11</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a0855687174b3d90c0d442cd0945ebc3b"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">emberfield::linalg::multiply</a></div><div class="ttdeci">T multiply(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">以向量乘法表示实数内积。</div><div class="ttdef"><b>Definition</b> Operations.cuh:244</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a3f28a2f153dcb9b7cacdd9c738aaf7bc"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">emberfield::linalg::scale</a></div><div class="ttdeci">Vector&lt; T &gt; scale(const Vector&lt; T &gt; &amp;vector, std::type_identity_t&lt; T &gt; factor)</div><div class="ttdoc">计算向量缩放。</div><div class="ttdef"><b>Definition</b> Operations.cuh:173</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a6734abf0971e7841980b7d3c849a19aa"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a6734abf0971e7841980b7d3c849a19aa">emberfield::linalg::subtract</a></div><div class="ttdeci">Vector&lt; T &gt; subtract(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">计算向量差。</div><div class="ttdef"><b>Definition</b> Operations.cuh:210</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a803fdab1c327652e2c11265f058c7a9c"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c">emberfield::linalg::add</a></div><div class="ttdeci">Vector&lt; T &gt; add(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y, std::type_identity_t&lt; T &gt; beta=T{1})</div><div class="ttdoc">计算 x + beta*y。</div><div class="ttdef"><b>Definition</b> Operations.cuh:190</div></div>
-<div class="ttc" id="anamespaceemberfield_html"><div class="ttname"><a href="namespaceemberfield.html">emberfield</a></div><div class="ttdoc">跨模块的性能分析范围工具。</div><div class="ttdef"><b>Definition</b> Grid.cuh:9</div></div>
-<div class="ttc" id="anamespaceemberfield_html_a071833af5cda64827971da5b3d2be669"><div class="ttname"><a href="namespaceemberfield.html#a071833af5cda64827971da5b3d2be669">emberfield::operator+=</a></div><div class="ttdeci">Object &amp; operator+=(Object &amp;left, const Object &amp;right)</div><div class="ttdoc">相加后覆盖左对象。</div><div class="ttdef"><b>Definition</b> Operators.cuh:85</div></div>
-<div class="ttc" id="anamespaceemberfield_html_a36f9f33b287963b82eae57d0e833594f"><div class="ttname"><a href="namespaceemberfield.html#a36f9f33b287963b82eae57d0e833594f">emberfield::operator-</a></div><div class="ttdeci">Object operator-(const Object &amp;left, const Object &amp;right)</div><div class="ttdoc">计算同类型对象之差。</div><div class="ttdef"><b>Definition</b> Operators.cuh:28</div></div>
-<div class="ttc" id="anamespaceemberfield_html_a720a4433df8a70c523fd76526c2899f2"><div class="ttname"><a href="namespaceemberfield.html#a720a4433df8a70c523fd76526c2899f2">emberfield::operator-=</a></div><div class="ttdeci">Object &amp; operator-=(Object &amp;left, const Object &amp;right)</div><div class="ttdoc">相减后覆盖左对象。</div><div class="ttdef"><b>Definition</b> Operators.cuh:93</div></div>
-<div class="ttc" id="anamespaceemberfield_html_a72a4248e524b721d6c9eb7090a3b876c"><div class="ttname"><a href="namespaceemberfield.html#a72a4248e524b721d6c9eb7090a3b876c">emberfield::operator/=</a></div><div class="ttdeci">Object &amp; operator/=(Object &amp;value, typename Object::ValueType divisor)</div><div class="ttdoc">除以标量并覆盖对象。</div><div class="ttdef"><b>Definition</b> Operators.cuh:109</div></div>
-<div class="ttc" id="anamespaceemberfield_html_a8409ce9d98f57b1bc54dac24bf53f0cb"><div class="ttname"><a href="namespaceemberfield.html#a8409ce9d98f57b1bc54dac24bf53f0cb">emberfield::operator+</a></div><div class="ttdeci">Object operator+(const Object &amp;left, const Object &amp;right)</div><div class="ttdoc">计算同类型对象之和。</div><div class="ttdef"><b>Definition</b> Operators.cuh:21</div></div>
-<div class="ttc" id="anamespaceemberfield_html_a8a2234f45789364d084657bc61d4f0f6"><div class="ttname"><a href="namespaceemberfield.html#a8a2234f45789364d084657bc61d4f0f6">emberfield::operator/</a></div><div class="ttdeci">Object operator/(const Object &amp;value, typename Object::ValueType divisor)</div><div class="ttdoc">除以标量。</div><div class="ttdef"><b>Definition</b> Operators.cuh:64</div></div>
-<div class="ttc" id="anamespaceemberfield_html_ab2f3d8d673d854051ffea95e70449e40"><div class="ttname"><a href="namespaceemberfield.html#ab2f3d8d673d854051ffea95e70449e40">emberfield::operator*</a></div><div class="ttdeci">Object operator*(const Object &amp;value, typename Object::ValueType factor)</div><div class="ttdoc">右乘标量。</div><div class="ttdef"><b>Definition</b> Operators.cuh:49</div></div>
-<div class="ttc" id="anamespaceemberfield_html_abaaf446cbf75b334042092ba6e2817cc"><div class="ttname"><a href="namespaceemberfield.html#abaaf446cbf75b334042092ba6e2817cc">emberfield::operator*=</a></div><div class="ttdeci">Object &amp; operator*=(Object &amp;value, typename Object::ValueType factor)</div><div class="ttdoc">缩放并覆盖对象。</div><div class="ttdef"><b>Definition</b> Operators.cuh:101</div></div>
+<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>} <span class="comment">// namespace emberfield</span></div>
+<div class="ttc" id="aSolver_2LinearAlgebra_2Operations_8cuh_html"><div class="ttname"><a href="Solver_2LinearAlgebra_2Operations_8cuh.html">Operations.cuh</a></div><div class="ttdoc">提供按值返回的向量、稠密矩阵及 CSR 运算。</div></div>
+<div class="ttc" id="aconceptemberfield_1_1LinearObject_html"><div class="ttname"><a href="conceptemberfield_1_1LinearObject.html">emberfield::LinearObject</a></div><div class="ttdoc">约束参与表达式重载的线性代数对象。</div><div class="ttdef"><b>Definition</b> Operators.cuh:17</div></div>
+<div class="ttc" id="aconceptemberfield_1_1linalg_1_1Scalar_html"><div class="ttname"><a href="conceptemberfield_1_1linalg_1_1Scalar.html">emberfield::linalg::Scalar</a></div><div class="ttdoc">限定矩阵、向量和求解器模板的计算精度。</div><div class="ttdef"><b>Definition</b> Scalar.cuh:20</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a0855687174b3d90c0d442cd0945ebc3b"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">emberfield::linalg::multiply</a></div><div class="ttdeci">T multiply(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">计算实数向量内积。</div><div class="ttdef"><b>Definition</b> Operations.cuh:245</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a3f28a2f153dcb9b7cacdd9c738aaf7bc"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">emberfield::linalg::scale</a></div><div class="ttdeci">Vector&lt; T &gt; scale(const Vector&lt; T &gt; &amp;vector, std::type_identity_t&lt; T &gt; factor)</div><div class="ttdoc">按给定系数缩放向量。</div><div class="ttdef"><b>Definition</b> Operations.cuh:119</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a6734abf0971e7841980b7d3c849a19aa"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a6734abf0971e7841980b7d3c849a19aa">emberfield::linalg::subtract</a></div><div class="ttdeci">Vector&lt; T &gt; subtract(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">计算两个同形状向量的差。</div><div class="ttdef"><b>Definition</b> Operations.cuh:179</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a803fdab1c327652e2c11265f058c7a9c"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c">emberfield::linalg::add</a></div><div class="ttdeci">Vector&lt; T &gt; add(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y, std::type_identity_t&lt; T &gt; beta=T{1})</div><div class="ttdoc">计算 x + beta*y。</div><div class="ttdef"><b>Definition</b> Operations.cuh:148</div></div>
+<div class="ttc" id="anamespaceemberfield_html"><div class="ttname"><a href="namespaceemberfield.html">emberfield</a></div><div class="ttdoc">提供热传导有限元求解器的公共接口及其基础数据类型。</div></div>
+<div class="ttc" id="anamespaceemberfield_html_a071833af5cda64827971da5b3d2be669"><div class="ttname"><a href="namespaceemberfield.html#a071833af5cda64827971da5b3d2be669">emberfield::operator+=</a></div><div class="ttdeci">Object &amp; operator+=(Object &amp;left, const Object &amp;right)</div><div class="ttdoc">用两对象之和替换左对象。</div><div class="ttdef"><b>Definition</b> Operators.cuh:164</div></div>
+<div class="ttc" id="anamespaceemberfield_html_a36f9f33b287963b82eae57d0e833594f"><div class="ttname"><a href="namespaceemberfield.html#a36f9f33b287963b82eae57d0e833594f">emberfield::operator-</a></div><div class="ttdeci">Object operator-(const Object &amp;left, const Object &amp;right)</div><div class="ttdoc">计算同类型对象之差。</div><div class="ttdef"><b>Definition</b> Operators.cuh:54</div></div>
+<div class="ttc" id="anamespaceemberfield_html_a720a4433df8a70c523fd76526c2899f2"><div class="ttname"><a href="namespaceemberfield.html#a720a4433df8a70c523fd76526c2899f2">emberfield::operator-=</a></div><div class="ttdeci">Object &amp; operator-=(Object &amp;left, const Object &amp;right)</div><div class="ttdoc">用两对象之差替换左对象。</div><div class="ttdef"><b>Definition</b> Operators.cuh:182</div></div>
+<div class="ttc" id="anamespaceemberfield_html_a72a4248e524b721d6c9eb7090a3b876c"><div class="ttname"><a href="namespaceemberfield.html#a72a4248e524b721d6c9eb7090a3b876c">emberfield::operator/=</a></div><div class="ttdeci">Object &amp; operator/=(Object &amp;value, typename Object::ValueType divisor)</div><div class="ttdoc">用标量除法结果替换对象。</div><div class="ttdef"><b>Definition</b> Operators.cuh:217</div></div>
+<div class="ttc" id="anamespaceemberfield_html_a8409ce9d98f57b1bc54dac24bf53f0cb"><div class="ttname"><a href="namespaceemberfield.html#a8409ce9d98f57b1bc54dac24bf53f0cb">emberfield::operator+</a></div><div class="ttdeci">Object operator+(const Object &amp;left, const Object &amp;right)</div><div class="ttdoc">计算同类型对象之和。</div><div class="ttdef"><b>Definition</b> Operators.cuh:39</div></div>
+<div class="ttc" id="anamespaceemberfield_html_a8a2234f45789364d084657bc61d4f0f6"><div class="ttname"><a href="namespaceemberfield.html#a8a2234f45789364d084657bc61d4f0f6">emberfield::operator/</a></div><div class="ttdeci">Object operator/(const Object &amp;value, typename Object::ValueType divisor)</div><div class="ttdoc">除以标量。</div><div class="ttdef"><b>Definition</b> Operators.cuh:127</div></div>
+<div class="ttc" id="anamespaceemberfield_html_ab2f3d8d673d854051ffea95e70449e40"><div class="ttname"><a href="namespaceemberfield.html#ab2f3d8d673d854051ffea95e70449e40">emberfield::operator*</a></div><div class="ttdeci">Object operator*(const Object &amp;value, typename Object::ValueType factor)</div><div class="ttdoc">右乘标量。</div><div class="ttdef"><b>Definition</b> Operators.cuh:97</div></div>
+<div class="ttc" id="anamespaceemberfield_html_abaaf446cbf75b334042092ba6e2817cc"><div class="ttname"><a href="namespaceemberfield.html#abaaf446cbf75b334042092ba6e2817cc">emberfield::operator*=</a></div><div class="ttdeci">Object &amp; operator*=(Object &amp;value, typename Object::ValueType factor)</div><div class="ttdoc">用缩放结果替换对象。</div><div class="ttdef"><b>Definition</b> Operators.cuh:199</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

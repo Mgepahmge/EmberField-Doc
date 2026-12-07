@@ -89,7 +89,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>构造时压入、释放或析构时弹出一个当前线程NVTX范围。  
+<p>以对象生命周期管理当前线程的一次 NVTX 栈范围。  
  <a href="classemberfield_1_1NvtxProfiler.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
@@ -104,7 +104,7 @@ Public Types</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:acab3491ae1e5ea78424ba1a4653536e4" id="r_acab3491ae1e5ea78424ba1a4653536e4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1NvtxProfiler.html#acab3491ae1e5ea78424ba1a4653536e4">NvtxProfiler</a> (const char *name, <a class="el" href="classemberfield_1_1NvtxProfiler.html#afc24ae23c033a59feb64414ec36a5789">ColorMode</a> colorMode=<a class="el" href="classemberfield_1_1NvtxProfiler.html#afc24ae23c033a59feb64414ec36a5789a6adf97f83acf6453d4a6a4b1070f3754">ColorMode::None</a>, std::uint32_t fixedColor=0xFFFFFFFF, bool countCalls=false)</td></tr>
-<tr class="memdesc:acab3491ae1e5ea78424ba1a4653536e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">压入一个命名范围。  <br /></td></tr>
+<tr class="memdesc:acab3491ae1e5ea78424ba1a4653536e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">为当前线程压入一个命名范围。  <br /></td></tr>
 <tr class="separator:acab3491ae1e5ea78424ba1a4653536e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8ac866e8902da63bce1cab1d3be68c54" id="r_a8ac866e8902da63bce1cab1d3be68c54"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1NvtxProfiler.html#a8ac866e8902da63bce1cab1d3be68c54">NvtxProfiler</a> (const <a class="el" href="classemberfield_1_1NvtxProfiler.html">NvtxProfiler</a> &amp;)=delete</td></tr>
 <tr class="memdesc:a8ac866e8902da63bce1cab1d3be68c54"><td class="mdescLeft">&#160;</td><td class="mdescRight">栈范围不可复制。  <br /></td></tr>
@@ -119,22 +119,36 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a9dd70f921978ffad246b64c353b3dbb5"><td class="mdescLeft">&#160;</td><td class="mdescRight">禁止移动赋值。  <br /></td></tr>
 <tr class="separator:a9dd70f921978ffad246b64c353b3dbb5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9005953d0e4a83d9c97388a44a0b8b1b" id="r_a9005953d0e4a83d9c97388a44a0b8b1b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1NvtxProfiler.html#a9005953d0e4a83d9c97388a44a0b8b1b">~NvtxProfiler</a> () noexcept</td></tr>
-<tr class="memdesc:a9005953d0e4a83d9c97388a44a0b8b1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">析构释放活动范围。无参数无返回值。  <br /></td></tr>
+<tr class="memdesc:a9005953d0e4a83d9c97388a44a0b8b1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">析构时结束仍活动的范围。  <br /></td></tr>
 <tr class="separator:a9005953d0e4a83d9c97388a44a0b8b1b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa72ee070a5b0e1a143a4d608c9ce90e2" id="r_aa72ee070a5b0e1a143a4d608c9ce90e2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1NvtxProfiler.html#aa72ee070a5b0e1a143a4d608c9ce90e2">release</a> () noexcept</td></tr>
-<tr class="memdesc:aa72ee070a5b0e1a143a4d608c9ce90e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">提前结束当前范围，重复调用无操作。  <br /></td></tr>
+<tr class="memdesc:aa72ee070a5b0e1a143a4d608c9ce90e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">提前弹出本对象对应的范围。  <br /></td></tr>
 <tr class="separator:aa72ee070a5b0e1a143a4d608c9ce90e2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af400525020d1bdd56eef8c9f747fa561" id="r_af400525020d1bdd56eef8c9f747fa561"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1NvtxProfiler.html#af400525020d1bdd56eef8c9f747fa561">isActive</a> () const noexcept</td></tr>
-<tr class="memdesc:af400525020d1bdd56eef8c9f747fa561"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询本对象是否仍拥有一次待弹出的压栈。无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:af400525020d1bdd56eef8c9f747fa561"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询本对象记录的活动状态。  <br /></td></tr>
 <tr class="separator:af400525020d1bdd56eef8c9f747fa561"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>构造时压入、释放或析构时弹出一个当前线程NVTX范围。 </p>
-<p>范围必须在同一线程按后进先出顺序结束，故禁止复制和移动。 默认名称直接交给NVTX，不进行计数、字符串格式化或随机数初始化；countCalls=true 时才按线程和名称计数，编号从第二次调用添加，消息最多保留255字节。 不调用CUDA同步，范围表示主机提交区间，不等于GPU完成耗时。 </p><div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1NvtxProfiler.html">emberfield::NvtxProfiler</a> range(<span class="stringliteral">&quot;assembly&quot;</span>);</div>
-<div class="line"><span class="comment">// 执行待分析操作。</span></div>
-<div class="line">range.release();</div>
-<div class="ttc" id="aclassemberfield_1_1NvtxProfiler_html"><div class="ttname"><a href="classemberfield_1_1NvtxProfiler.html">emberfield::NvtxProfiler</a></div><div class="ttdoc">构造时压入、释放或析构时弹出一个当前线程NVTX范围。</div><div class="ttdef"><b>Definition</b> NVTXProfiler.cuh:52</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Enumeration Documentation</h2>
+<div class="textblock"><p>以对象生命周期管理当前线程的一次 NVTX 栈范围。 </p>
+<p>构造准备名称和颜色后压入范围。正常退出作用域和异常展开通过析构弹栈， 也可调用 <a class="el" href="classemberfield_1_1NvtxProfiler.html#aa72ee070a5b0e1a143a4d608c9ce90e2" title="提前弹出本对象对应的范围。">release()</a> 提前结束。活动范围须在构造线程上按后进先出的顺序释放， 期间应避免从其他代码路径弹出同一范围。因此对象禁止复制和移动。</p>
+<p>默认直接提交名称，无需查询计数表或初始化随机源。启用编号时，每个线程按原始名称分别计数， 从第二次开始拼接反映调用次数的后缀，计数在 std::uint64_t 的最大值饱和。拼接后的标签最多保留 255 字节。 随机颜色模式按线程初始化随机数发生器，从预设调色板选择颜色。</p>
+<dl class="section user"><dt>观测范围</dt><dd>该对象标记主机线程上的操作区间。异步 GPU 工作的执行时间通过分析工具的设备时间线查看， 范围构造和释放均无 CUDA 同步。</dd></dl>
+<dl class="section user"><dt>使用示例</dt><dd>以下示例使用启用 NVTX 时提供的类型，并演示嵌套与提前释放。 <div class="fragment"><div class="line"><span class="keyword">using </span><a class="code hl_enumeration" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0be">emberfield::NvtxColor</a>;</div>
+<div class="line"><span class="keyword">using </span><a class="code hl_class" href="classemberfield_1_1NvtxProfiler.html">emberfield::NvtxProfiler</a>;</div>
+<div class="line"> </div>
+<div class="line"><a class="code hl_class" href="classemberfield_1_1NvtxProfiler.html">NvtxProfiler</a> step(<span class="stringliteral">&quot;thermal-step&quot;</span>);</div>
+<div class="line">{</div>
+<div class="line">    <a class="code hl_class" href="classemberfield_1_1NvtxProfiler.html">NvtxProfiler</a> assembly(<span class="stringliteral">&quot;assembly&quot;</span>, <a class="code hl_enumvalue" href="classemberfield_1_1NvtxProfiler.html#afc24ae23c033a59feb64414ec36a5789a4457d440870ad6d42bab9082d9bf9b61">NvtxProfiler::ColorMode::Fixed</a>,</div>
+<div class="line">                          <span class="keyword">static_cast&lt;</span>std::uint32_t<span class="keyword">&gt;</span>(<a class="code hl_enumvalue" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bead382816a3cbeed082c9e216e7392eed1">NvtxColor::Green</a>));</div>
+<div class="line">    <span class="comment">// 在此提交组装操作。离开内层后，先弹出 assembly。</span></div>
+<div class="line">}</div>
+<div class="line">step.release();</div>
+<div class="ttc" id="aclassemberfield_1_1NvtxProfiler_html"><div class="ttname"><a href="classemberfield_1_1NvtxProfiler.html">emberfield::NvtxProfiler</a></div><div class="ttdoc">以对象生命周期管理当前线程的一次 NVTX 栈范围。</div><div class="ttdef"><b>Definition</b> NVTXProfiler.cuh:77</div></div>
+<div class="ttc" id="aclassemberfield_1_1NvtxProfiler_html_afc24ae23c033a59feb64414ec36a5789a4457d440870ad6d42bab9082d9bf9b61"><div class="ttname"><a href="classemberfield_1_1NvtxProfiler.html#afc24ae23c033a59feb64414ec36a5789a4457d440870ad6d42bab9082d9bf9b61">emberfield::NvtxProfiler::ColorMode::Fixed</a></div><div class="ttdeci">@ Fixed</div><div class="ttdoc">使用固定颜色。</div></div>
+<div class="ttc" id="anamespaceemberfield_html_a555a7833a7dcaa8e8fff97cb7777e0be"><div class="ttname"><a href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0be">emberfield::NvtxColor</a></div><div class="ttdeci">NvtxColor</div><div class="ttdoc">标准ARGB颜色，alpha通道固定为不透明。</div><div class="ttdef"><b>Definition</b> NVTXProfiler.cuh:31</div></div>
+<div class="ttc" id="anamespaceemberfield_html_a555a7833a7dcaa8e8fff97cb7777e0bead382816a3cbeed082c9e216e7392eed1"><div class="ttname"><a href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bead382816a3cbeed082c9e216e7392eed1">emberfield::NvtxColor::Green</a></div><div class="ttdeci">@ Green</div><div class="ttdoc">绿色。</div></div>
+</div><!-- fragment --> </dd></dl>
+</div><h2 class="groupheader">Member Enumeration Documentation</h2>
 <a id="afc24ae23c033a59feb64414ec36a5789" name="afc24ae23c033a59feb64414ec36a5789"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afc24ae23c033a59feb64414ec36a5789">&#9670;&#160;</a></span>ColorMode</h2>
 
@@ -157,9 +171,12 @@ Public Member Functions</h2></td></tr>
 
 <p>无显式颜色、固定颜色或随机调色板。 </p>
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="afc24ae23c033a59feb64414ec36a5789a6adf97f83acf6453d4a6a4b1070f3754" name="afc24ae23c033a59feb64414ec36a5789a6adf97f83acf6453d4a6a4b1070f3754"></a>None&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="afc24ae23c033a59feb64414ec36a5789a4457d440870ad6d42bab9082d9bf9b61" name="afc24ae23c033a59feb64414ec36a5789a4457d440870ad6d42bab9082d9bf9b61"></a>Fixed&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="afc24ae23c033a59feb64414ec36a5789a64663f4646781c9c0110838b905daa23" name="afc24ae23c033a59feb64414ec36a5789a64663f4646781c9c0110838b905daa23"></a>Random&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="afc24ae23c033a59feb64414ec36a5789a6adf97f83acf6453d4a6a4b1070f3754" name="afc24ae23c033a59feb64414ec36a5789a6adf97f83acf6453d4a6a4b1070f3754"></a>None&#160;</td><td class="fielddoc"><p>使用默认颜色。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="afc24ae23c033a59feb64414ec36a5789a4457d440870ad6d42bab9082d9bf9b61" name="afc24ae23c033a59feb64414ec36a5789a4457d440870ad6d42bab9082d9bf9b61"></a>Fixed&#160;</td><td class="fielddoc"><p>使用固定颜色。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="afc24ae23c033a59feb64414ec36a5789a64663f4646781c9c0110838b905daa23" name="afc24ae23c033a59feb64414ec36a5789a64663f4646781c9c0110838b905daa23"></a>Random&#160;</td><td class="fielddoc"><p>选择生成的颜色。 </p>
+</td></tr>
 </table>
 
 </div>
@@ -211,20 +228,25 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>压入一个命名范围。 </p>
+<p>为当前线程压入一个命名范围。 </p>
+<p>按配置更新线程局部名称计数，准备标签与颜色属性，最后将范围提交给 NVTX。 任何发生于属性准备阶段的异常都会在压栈前传播。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">name</td><td>非空且以零结尾的标签；字符串只需在构造调用期间有效。 </td></tr>
-    <tr><td class="paramname">colorMode</td><td>颜色策略，默认不指定颜色。 </td></tr>
-    <tr><td class="paramname">fixedColor</td><td>固定ARGB颜色，仅Fixed时使用。 </td></tr>
-    <tr><td class="paramname">countCalls</td><td>是否启用按线程、按名称的调用编号，默认false。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">name</td><td>指向以 NUL 结尾的有效标签字符串，存储须在本次调用期间有效。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">colorMode</td><td>颜色策略，默认使用 NVTX 的默认颜色。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">fixedColor</td><td>ARGB 整数，仅在 Fixed 模式使用。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">countCalls</td><td>是否按线程与名称添加调用编号，默认为 false。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>当前线程按栈顺序管理所有活动范围，name有效，colorMode为合法枚举。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。启用编号或随机颜色可能抛出分配或随机源异常；此时尚未压入范围。 <div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1NvtxProfiler.html">NvtxProfiler</a> range(<span class="stringliteral">&quot;solve&quot;</span>, <a class="code hl_enumvalue" href="classemberfield_1_1NvtxProfiler.html#afc24ae23c033a59feb64414ec36a5789a4457d440870ad6d42bab9082d9bf9b61">NvtxProfiler::ColorMode::Fixed</a>, 0xFF00FF00); </div>
-<div class="ttc" id="aclassemberfield_1_1NvtxProfiler_html_afc24ae23c033a59feb64414ec36a5789a4457d440870ad6d42bab9082d9bf9b61"><div class="ttname"><a href="classemberfield_1_1NvtxProfiler.html#afc24ae23c033a59feb64414ec36a5789a4457d440870ad6d42bab9082d9bf9b61">emberfield::NvtxProfiler::ColorMode::Fixed</a></div><div class="ttdeci">@ Fixed</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>colorMode 为合法枚举值。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::bad_alloc</td><td>启用编号时，计数表或名称分配失败。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>随机颜色首次初始化时，系统随机源失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -307,9 +329,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>析构释放活动范围。无参数无返回值。 </p>
-<dl class="section pre"><dt>Precondition</dt><dd>同构造线程，当前对象为最新活动范围。<div class="fragment"><div class="line">{ <a class="code hl_class" href="classemberfield_1_1NvtxProfiler.html">NvtxProfiler</a> range(<span class="stringliteral">&quot;step&quot;</span>); } </div>
-</div><!-- fragment --> </dd></dl>
+<p>析构时结束仍活动的范围。 </p>
+<dl class="section pre"><dt>Precondition</dt><dd>若范围活动，须在构造线程且位于范围栈顶。 </dd></dl>
 
 </div>
 </div>
@@ -337,9 +358,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询本对象是否仍拥有一次待弹出的压栈。无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>活动状态；不表示外部分析工具是否已附加。<div class="fragment"><div class="line"><span class="keyword">auto</span> active=range.isActive(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询本对象记录的活动状态。 </p>
+<dl class="section return"><dt>Returns</dt><dd>对象仍有待弹出的范围时为 true。 </dd></dl>
 
 </div>
 </div>
@@ -422,14 +442,13 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>提前结束当前范围，重复调用无操作。 </p>
-<dl class="section pre"><dt>Precondition</dt><dd>同构造线程，活动时必须为最新压入范围。无参数无返回值，不抛异常。 <div class="fragment"><div class="line">range.release(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>提前弹出本对象对应的范围。 </p>
+<p>首次弹出后清除活动标记，后续释放直接返回。 </p><dl class="section pre"><dt>Precondition</dt><dd>若范围活动，须在构造线程且位于范围栈顶。 </dd></dl>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/<a class="el" href="NVTXProfiler_8cuh_source.html">NVTXProfiler.cuh</a></li>
+<li>include/Core/DataStructure/Instrumentation/<a class="el" href="NVTXProfiler_8cuh_source.html">NVTXProfiler.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

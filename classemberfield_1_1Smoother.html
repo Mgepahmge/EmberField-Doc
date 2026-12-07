@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>迭代平滑器接口，apply 从传入初值更新近似解。  
+<p>从调用方提供的近似解出发更新线性系统的解向量。  
  <a href="classemberfield_1_1Smoother.html#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for emberfield::Smoother&lt; T, I &gt;:</div>
@@ -96,26 +96,59 @@ Inheritance diagram for emberfield::Smoother&lt; T, I &gt;:</div>
  <div class="center">
   <img src="classemberfield_1_1Smoother.png" usemap="#emberfield::Smoother_3C_20T_2C_20I_20_3E_map" alt=""/>
   <map id="emberfield::Smoother_3C_20T_2C_20I_20_3E_map" name="emberfield::Smoother_3C_20T_2C_20I_20_3E_map">
-<area href="classemberfield_1_1Jacobi.html" title="复用逆对角线和向量缓存执行加权 Jacobi；实例不可并发调用。" alt="emberfield::Jacobi&lt; T, I &gt;" shape="rect" coords="0,56,173,80"/>
+<area href="classemberfield_1_1BlockRelaxationSmoother.html" title="从已有近似解执行固定轮数的分块残差校正。" alt="emberfield::BlockRelaxationSmoother&lt; T, I &gt;" shape="rect" coords="0,56,262,80"/>
+<area href="classemberfield_1_1IdentitySmoother.html" title="验证调用契约后保留传入的近似解。" alt="emberfield::IdentitySmoother&lt; T, I &gt;" shape="rect" coords="272,56,534,80"/>
+<area href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。" alt="emberfield::Jacobi&lt; T, I &gt;" shape="rect" coords="544,56,806,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ac4e11babe7b5a26b89729e4ad4da171b" id="r_ac4e11babe7b5a26b89729e4ad4da171b"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Smoother.html#ac4e11babe7b5a26b89729e4ad4da171b">~Smoother</a> ()=default</td></tr>
-<tr class="memdesc:ac4e11babe7b5a26b89729e4ad4da171b"><td class="mdescLeft">&#160;</td><td class="mdescRight">多态释放资源，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:ac4e11babe7b5a26b89729e4ad4da171b"><td class="mdescLeft">&#160;</td><td class="mdescRight">通过基类释放具体平滑器及其状态。  <br /></td></tr>
 <tr class="separator:ac4e11babe7b5a26b89729e4ad4da171b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aad367f0c35dfcd42298899331ebdd242" id="r_aad367f0c35dfcd42298899331ebdd242"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Smoother.html#aad367f0c35dfcd42298899331ebdd242">setup</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix)=0</td></tr>
-<tr class="memdesc:aad367f0c35dfcd42298899331ebdd242"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存矩阵并建立缓存。  <br /></td></tr>
+<tr class="memdesc:aad367f0c35dfcd42298899331ebdd242"><td class="mdescLeft">&#160;</td><td class="mdescRight">为给定矩阵准备平滑状态。  <br /></td></tr>
 <tr class="separator:aad367f0c35dfcd42298899331ebdd242"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa223a2368897e03ab853b57026bae5e8" id="r_aa223a2368897e03ab853b57026bae5e8"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Smoother.html#aa223a2368897e03ab853b57026bae5e8">apply</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x)=0</td></tr>
-<tr class="memdesc:aa223a2368897e03ab853b57026bae5e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">对初值执行平滑。  <br /></td></tr>
+<tr class="memdesc:aa223a2368897e03ab853b57026bae5e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">以当前近似解为初值执行所选平滑动作。  <br /></td></tr>
 <tr class="separator:aa223a2368897e03ab853b57026bae5e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;linalg::Scalar T, CsrIndex I = int&gt;<br />
-class emberfield::Smoother&lt; T, I &gt;</div><p>迭代平滑器接口，apply 从传入初值更新近似解。 </p>
-<p>继承仅表达算法角色；矩阵、工作区等资源由具体实现组合持有。 setup 建立与矩阵关联的状态，apply 修改近似解但不改变右端项。 平滑器不判断全局收敛，也不拥有外层 AMG；扫描参数由具体实现配置。 </p><dl class="section note"><dt>Note</dt><dd>实现必须说明初值、别名、设备、同步及 setup 失败后的状态约定。 <div class="fragment"><div class="line">std::unique_ptr&lt;Smoother&lt;double&gt;&gt; smoother = std::make_unique&lt;Jacobi&lt;double&gt;&gt;(); </div>
+class emberfield::Smoother&lt; T, I &gt;</div><p>从调用方提供的近似解出发更新线性系统的解向量。 </p>
+<p><a class="el" href="classemberfield_1_1Smoother.html#aad367f0c35dfcd42298899331ebdd242" title="为给定矩阵准备平滑状态。">setup()</a> 绑定矩阵并准备后续计算需要的状态。apply() 借用右端并原地更新 x。 首次调用前由调用方初始化 x。连续调用可沿用上一次结果。多重网格和单层预条件流程 可以分别准备前、后阶段并独立控制调用次数，组件自身的扫描或迭代预算由其构造配置提供。</p>
+<dl class="section user"><dt>实现选择</dt><dd><a class="el" href="classemberfield_1_1IdentitySmoother.html" title="验证调用契约后保留传入的近似解。">IdentitySmoother</a> 验证尺寸与设备并保留近似解。Jacobi 执行固定次数的带权扫描。 <a class="el" href="classemberfield_1_1BlockRelaxationSmoother.html" title="从已有近似解执行固定轮数的分块残差校正。">BlockRelaxationSmoother</a> 每轮通过完整残差驱动局部块校正。CgSmoother 和 BiCgStabSmoother 执行有限预算的 Krylov 迭代，可在真实残差达标时提前退出。选择阶段时应同时考虑矩阵性质、 平滑器的内部更新规则及整个外层求解的数学要求。</dd></dl>
+<dl class="section user"><dt>所有权与失败边界</dt><dd>实例由独立调用方或所属预条件子持有。独立调用方负责 setup，预条件子负责准备工厂生成的组件。 向量由调用方持有，同一实例上的访问应串行安排。具体实现规定借用期限、别名支持及失败后的状态。</dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>系数及向量的实数精度，支持 float 和 double。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 有符号索引类型。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section user"><dt>使用示例</dt><dd>调用方持有同设备矩阵、右端以及已初始化的 x，两种实现沿用同一准备和更新流程。 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Smoother_2Identity_8cuh.html">Backend/Solver/Smoother/Identity.cuh</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Backend_2Solver_2Smoother_2Jacobi_8cuh.html">Backend/Solver/Smoother/Jacobi.cuh</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;memory&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype">void</span> smoothStage(<span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix&lt;double&gt;</a>&amp; matrix,</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1Vector.html">emberfield::Vector&lt;double&gt;</a>&amp; rhs, <a class="code hl_class" href="classemberfield_1_1Vector.html">emberfield::Vector&lt;double&gt;</a>&amp; x, <span class="keywordtype">bool</span> enableJacobi) {</div>
+<div class="line">    std::unique_ptr&lt;emberfield::Smoother&lt;double&gt;&gt; stage;</div>
+<div class="line">    <span class="keywordflow">if</span> (enableJacobi) {</div>
+<div class="line">        <span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1JacobiSmrOptions.html">emberfield::JacobiSmrOptions&lt;double&gt;</a> options{2, 0.75};</div>
+<div class="line">        stage = std::make_unique&lt;emberfield::Jacobi&lt;double&gt;&gt;(options);</div>
+<div class="line">    }</div>
+<div class="line">    <span class="keywordflow">else</span> {</div>
+<div class="line">        stage = std::make_unique&lt;emberfield::IdentitySmoother&lt;double&gt;&gt;();</div>
+<div class="line">    }</div>
+<div class="line">    stage-&gt;setup(matrix);</div>
+<div class="line">    stage-&gt;apply(rhs, x);</div>
+<div class="line">}</div>
+<div class="ttc" id="aBackend_2Solver_2Smoother_2Jacobi_8cuh_html"><div class="ttname"><a href="Backend_2Solver_2Smoother_2Jacobi_8cuh.html">Jacobi.cuh</a></div><div class="ttdoc">提供固定扫描次数的带权 Jacobi 平滑器。</div></div>
+<div class="ttc" id="aSmoother_2Identity_8cuh_html"><div class="ttname"><a href="Smoother_2Identity_8cuh.html">Identity.cuh</a></div><div class="ttdoc">提供保留当前近似解的恒等平滑器。</div></div>
+<div class="ttc" id="aclassemberfield_1_1CsrMatrix_html"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix</a></div><div class="ttdoc">拥有零基压缩稀疏行布局的形状、结构与数值。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:64</div></div>
+<div class="ttc" id="aclassemberfield_1_1Vector_html"><div class="ttname"><a href="classemberfield_1_1Vector.html">emberfield::Vector</a></div><div class="ttdoc">拥有线性代数向量或工作向量所使用的连续一维存储。</div><div class="ttdef"><b>Definition</b> Vector.cuh:47</div></div>
+<div class="ttc" id="astructemberfield_1_1JacobiSmrOptions_html"><div class="ttname"><a href="structemberfield_1_1JacobiSmrOptions.html">emberfield::JacobiSmrOptions</a></div><div class="ttdoc">控制单次 Jacobi 平滑调用内部的扫描次数和权重。</div><div class="ttdef"><b>Definition</b> Options.cuh:23</div></div>
 </div><!-- fragment --> </dd></dl>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ac4e11babe7b5a26b89729e4ad4da171b" name="ac4e11babe7b5a26b89729e4ad4da171b"></a>
@@ -143,9 +176,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>多态释放资源，无参数、无额外约束。 </p>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">smoother.reset(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>通过基类释放具体平滑器及其状态。 </p>
 
 </div>
 </div>
@@ -186,19 +217,18 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>对初值执行平滑。 </p>
+<p>以当前近似解为初值执行所选平滑动作。 </p>
+<p>可把粗层校正后或前一阶段的近似解传入 x，再把结果交到下一阶段。 扫描次数、提前终止条件及失败行为由具体实现规定。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">rhs</td><td>右端项。</td></tr>
-    <tr><td class="paramname">x</td><td>输入输出近似解。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rhs</td><td>与准备矩阵对应的右端。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">x</td><td>调用前已初始化的近似解，成功后保存更新结果。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>setup 成功，尺寸设备匹配。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line">smoother.apply(rhs, x); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>已成功 setup。向量尺寸和设备匹配，外部冲突访问已完成，对同一实例串行调用。 </dd></dl>
 
-<p>Implemented in <a class="el" href="classemberfield_1_1Jacobi.html#a12d5e14bfb6462aa2df6a6090883e301">emberfield::Jacobi&lt; T, I &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classemberfield_1_1iteration_1_1KrylovSmoothing.html#a1ba49a1ea89369ac3b6ca2f2cd952006">emberfield::iteration::KrylovSmoothing&lt; T, I, Options, ConjugateGradient &gt;</a>, <a class="el" href="classemberfield_1_1BlockRelaxationSmoother.html#a4086851a24b1edf9e892d78e88c24754">emberfield::BlockRelaxationSmoother&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1IdentitySmoother.html#a6e356e180a70c7559ca78df0e040eb03">emberfield::IdentitySmoother&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Jacobi.html#a12d5e14bfb6462aa2df6a6090883e301">emberfield::Jacobi&lt; T, I &gt;</a>, and <a class="el" href="classemberfield_1_1Jacobi.html#a12d5e14bfb6462aa2df6a6090883e301">emberfield::Jacobi&lt; T, I &gt;</a>.</p>
 
 </div>
 </div>
@@ -228,23 +258,23 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>保存矩阵并建立缓存。 </p>
+<p>为给定矩阵准备平滑状态。 </p>
+<p>实现按所需动作生成矩阵快照、计划、因子或向量工作区。 同一矩阵的新右端可复用已准备状态。矩阵变化后重新准备。 预条件子在其 setup 中准备工厂提供的平滑器。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">matrix</td><td>系数矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>非空 CSR 方阵，数值约束见具体实现。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>非空有限值方阵。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line">smoother.setup(matrix); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>矩阵外部写入已完成，同一实例正处于空闲状态。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>具体实现规定失败时旧状态是否可复用。 </dd></dl>
 
-<p>Implemented in <a class="el" href="classemberfield_1_1Jacobi.html#accb380b0786f3e43b1765f0756dd1266">emberfield::Jacobi&lt; T, I &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classemberfield_1_1iteration_1_1KrylovSmoothing.html#a582f778513cd985f0ea77f05eab73d00">emberfield::iteration::KrylovSmoothing&lt; T, I, Options, ConjugateGradient &gt;</a>, <a class="el" href="classemberfield_1_1BlockRelaxationSmoother.html#a8144ab6241e8c51e998b33787421dda0">emberfield::BlockRelaxationSmoother&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1IdentitySmoother.html#ae96e3fb77c6a9c20a174521e10b0199e">emberfield::IdentitySmoother&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Jacobi.html#accb380b0786f3e43b1765f0756dd1266">emberfield::Jacobi&lt; T, I &gt;</a>, and <a class="el" href="classemberfield_1_1Jacobi.html#accb380b0786f3e43b1765f0756dd1266">emberfield::Jacobi&lt; T, I &gt;</a>.</p>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Solver/Smoother/<a class="el" href="Smoother_8cuh_source.html">Smoother.cuh</a></li>
+<li>include/Backend/Solver/Smoother/<a class="el" href="Smoother_8cuh_source.html">Smoother.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

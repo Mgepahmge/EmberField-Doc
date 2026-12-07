@@ -99,7 +99,7 @@ $(function() {
 <div class="line">├── example/          # 示例程序与算例</div>
 <div class="line">├── third-party/      # 第三方依赖及许可证</div>
 <div class="line">├── scripts/          # 项目脚本</div>
-<div class="line">├── docs/             # 设计文档、用户手册及 Doxygen 配置</div>
+<div class="line">├── docs/             # 用户手册、文件格式说明及 Doxygen 配置</div>
 <div class="line">├── cmake/            # CMake 包配置模板</div>
 <div class="line">├── CMakeLists.txt</div>
 <div class="line">├── README.md</div>
@@ -144,7 +144,7 @@ $(function() {
 </div><!-- fragment --><p>测试与示例默认启用，可分别通过 <code>-DBUILD_TESTING=OFF</code> 和 <code>-DEMBERFIELD_BUILD_EXAMPLES=OFF</code> 关闭。首次自动获取 GoogleTest 需要 Git 和 GitHub 网络访问；离线构建时指定已有源码：</p>
 <div class="fragment"><div class="line">cmake -S . -B build \</div>
 <div class="line">  -DFETCHCONTENT_SOURCE_DIR_GOOGLETEST=/path/to/googletest</div>
-</div><!-- fragment --><p><code>emberfield &lt;算例.json&gt; [--output-root 路径] [--output 目录名]</code> 加载算例、求解并生成结果文件夹。<code>output-root</code> 默认是可执行文件所在目录，<code>output</code> 默认是算例配置文件名去掉扩展名；两者组合为最终输出目录，覆盖配置中的 <code>output.directory</code>。完整配置、资源策略及公共 API 见<a class="el" href="md_docs_2user-guide.html">用户手册</a>。</p>
+</div><!-- fragment --><p><code>emberfield &lt;算例.json&gt; [--output-root 路径] [--output 目录名]</code> 加载算例、求解并生成结果文件夹。<code>output-root</code> 默认是可执行文件所在目录，<code>output</code> 默认是算例配置文件名去掉扩展名；两者组合为最终输出目录，覆盖配置中的 <code>output.directory</code>。完整配置、资源策略及公共 API 见<a class="el" href="md_docs_2user__guide.html">用户手册</a>。</p>
 <h1><a class="anchor" id="autotoc_md5"></a>
 安装</h1>
 <div class="fragment"><div class="line">cmake --install build --prefix &quot;$PWD/install&quot;</div>
@@ -154,7 +154,7 @@ $(function() {
 </div><!-- fragment --><p>配置使用方时传入 <code>-DCMAKE_PREFIX_PATH=/path/to/EmberField/install</code>。</p>
 <h1><a class="anchor" id="autotoc_md6"></a>
 文档</h1>
-<p>在线阅读：<a href="https://mgepahmge.github.io/EmberField-Doc/">EmberField 文档</a>。源码中的文档入口见 <a class="el" href="md_docs_2index.html">文档目录</a>。</p>
+<p>在线阅读：<a href="https://mgepahmge.github.io/EmberField-Doc/">EmberField 文档</a>。源码中的文档入口见 <a class="el" href="md_docs_2user__guide.html">用户手册</a>。</p>
 <p>安装 Doxygen 后，在项目根目录执行：</p>
 <div class="fragment"><div class="line">bash scripts/build-docs.sh</div>
 </div><!-- fragment --><p>生成的 HTML 入口为 <code>build/docs/html/index.html</code>。如果配置 CMake 时已找到 Doxygen，也可执行：</p>

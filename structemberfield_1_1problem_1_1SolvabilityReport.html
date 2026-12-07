@@ -89,13 +89,13 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>分量诊断集合。  
+<p>按符号组装的连通分量保存锚定和载荷相容性信息。  
  <a href="structemberfield_1_1problem_1_1SolvabilityReport.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ab6df05fd62a8bcdac1492d2aef94e52d" id="r_ab6df05fd62a8bcdac1492d2aef94e52d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1SolvabilityReport.html#ab6df05fd62a8bcdac1492d2aef94e52d">canBuildSystem</a> () const noexcept</td></tr>
-<tr class="memdesc:ab6df05fd62a8bcdac1492d2aef94e52d"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询全部分量是否锚定，无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:ab6df05fd62a8bcdac1492d2aef94e52d"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断是否有至少一个分量且全部分量已锚定。  <br /></td></tr>
 <tr class="separator:ab6df05fd62a8bcdac1492d2aef94e52d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -105,10 +105,10 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a1e1fdea7bae7f0ce81598e8a3605ef54"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>分量诊断集合。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1problem.html#a6bfc93ed85cd4eb1eec7365b015568de">checkThermalSolvability</a>(model); </div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_html_a6bfc93ed85cd4eb1eec7365b015568de"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a6bfc93ed85cd4eb1eec7365b015568de">emberfield::problem::checkThermalSolvability</a></div><div class="ttdeci">SolvabilityReport checkThermalSolvability(const AssembledThermalModel &amp;model, double relativeTolerance=128 *std::numeric_limits&lt; double &gt;::epsilon(), double absoluteTolerance=0)</div><div class="ttdoc">检查各分量热锚定及纯Neumann平衡。</div><div class="ttdef"><b>Definition</b> System.cu:15</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>按符号组装的连通分量保存锚定和载荷相容性信息。 </p>
+<p>稳态分量可由规定温度或正对流锚定。瞬态还有容量贡献。纯 Neumann 分量即使载荷按容差相容，仍缺少唯一温度基准，工厂要求各分量均已锚定。</p>
+<p>锚定条件和载荷相容性各有独立字段。检查报告可用于定位纯 Neumann 分量及其净载荷，在构造系统之前区分温度不唯一和载荷不相容。 </p>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="ab6df05fd62a8bcdac1492d2aef94e52d" name="ab6df05fd62a8bcdac1492d2aef94e52d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab6df05fd62a8bcdac1492d2aef94e52d">&#9670;&#160;</a></span>canBuildSystem()</h2>
 
@@ -132,9 +132,8 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询全部分量是否锚定，无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>非空且每分量被锚定。<div class="fragment"><div class="line"><span class="keywordflow">if</span>(r.canBuildSystem()) run(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>判断是否有至少一个分量且全部分量已锚定。 </p>
+<dl class="section return"><dt>Returns</dt><dd>满足分量锚定条件时为 true。 </dd></dl>
 
 </div>
 </div>
@@ -155,9 +154,8 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<hr/>The documentation for this struct was generated from the following files:<ul>
-<li>include/Simulation/Case/<a class="el" href="System_8cuh_source.html">System.cuh</a></li>
-<li>src/Simulation/Case/<a class="el" href="System_8cu.html">System.cu</a></li>
+<hr/>The documentation for this struct was generated from the following file:<ul>
+<li>include/Backend/Case/<a class="el" href="Backend_2Case_2System_8cuh_source.html">System.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

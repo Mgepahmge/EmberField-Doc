@@ -88,69 +88,60 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>组合各模块原生预算，供正式运行入口统一传递。  
+<p>汇总从读入算例到发布结果所需的各阶段限额。  
  <a href="structemberfield_1_1problem_1_1ResourceLimits.html#details">More...</a></p>
+<div class="dynheader">
+Inheritance diagram for emberfield::problem::ResourceLimits:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="structemberfield_1_1problem_1_1ResourceLimits.png" usemap="#emberfield::problem::ResourceLimits_map" alt=""/>
+  <map id="emberfield::problem::ResourceLimits_map" name="emberfield::problem::ResourceLimits_map">
+<area href="structemberfield_1_1problem_1_1CaseComputeLimits.html" title="分别配置绑定、温度空间、联合准备和组装。" alt="emberfield::problem::CaseComputeLimits" shape="rect" coords="0,0,237,24"/>
+  </map>
+</div></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a0cf32c7021c8b43d751073aaef1c8f56" id="r_a0cf32c7021c8b43d751073aaef1c8f56"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">CaseLimits</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ResourceLimits.html#a0cf32c7021c8b43d751073aaef1c8f56">case_</a></td></tr>
-<tr class="memdesc:a0cf32c7021c8b43d751073aaef1c8f56"><td class="mdescLeft">&#160;</td><td class="mdescRight">算例读取与绑定预算。  <br /></td></tr>
-<tr class="separator:a0cf32c7021c8b43d751073aaef1c8f56"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a33ceb5b7ba341afdd1e5fad4cf1bb3a1" id="r_a33ceb5b7ba341afdd1e5fad4cf1bb3a1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1io_1_1MshLimits.html">io::MshLimits</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ResourceLimits.html#a33ceb5b7ba341afdd1e5fad4cf1bb3a1">mesh_</a></td></tr>
 <tr class="memdesc:a33ceb5b7ba341afdd1e5fad4cf1bb3a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">MSH输入预算。  <br /></td></tr>
 <tr class="separator:a33ceb5b7ba341afdd1e5fad4cf1bb3a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5158281a40fb9fb27f96577941d46796" id="r_a5158281a40fb9fb27f96577941d46796"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1fem_1_1SpaceLimits.html">fem::SpaceLimits</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ResourceLimits.html#a5158281a40fb9fb27f96577941d46796">space_</a></td></tr>
-<tr class="memdesc:a5158281a40fb9fb27f96577941d46796"><td class="mdescLeft">&#160;</td><td class="mdescRight">有限元空间规模预算。  <br /></td></tr>
-<tr class="separator:a5158281a40fb9fb27f96577941d46796"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa57a4a1821f005dfc20f83b8d0ec41e1" id="r_aa57a4a1821f005dfc20f83b8d0ec41e1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1PreparationOptions.html">PreparationOptions</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ResourceLimits.html#aa57a4a1821f005dfc20f83b8d0ec41e1">preparation_</a></td></tr>
-<tr class="memdesc:aa57a4a1821f005dfc20f83b8d0ec41e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">几何及条件准备预算，保留原生数值默认值。  <br /></td></tr>
-<tr class="separator:aa57a4a1821f005dfc20f83b8d0ec41e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad6916e4dedf62c66fa0b7587123eeead" id="r_ad6916e4dedf62c66fa0b7587123eeead"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1ThermalAssemblyOptions.html">ThermalAssemblyOptions</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ResourceLimits.html#ad6916e4dedf62c66fa0b7587123eeead">assembly_</a></td></tr>
-<tr class="memdesc:ad6916e4dedf62c66fa0b7587123eeead"><td class="mdescLeft">&#160;</td><td class="mdescRight">符号组装与GPU积分批预算，保留原生批大小。  <br /></td></tr>
-<tr class="separator:ad6916e4dedf62c66fa0b7587123eeead"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae8fae0f6b4bb79a7ac180d05ab08a7ae" id="r_ae8fae0f6b4bb79a7ac180d05ab08a7ae"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1OutputLimitOverrides.html">OutputLimitOverrides</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ResourceLimits.html#ae8fae0f6b4bb79a7ac180d05ab08a7ae">output_</a></td></tr>
 <tr class="memdesc:ae8fae0f6b4bb79a7ac180d05ab08a7ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">验证算例之前应用的输出预算覆盖。  <br /></td></tr>
 <tr class="separator:ae8fae0f6b4bb79a7ac180d05ab08a7ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_attribs_structemberfield_1_1problem_1_1CaseComputeLimits"><td colspan="2" onclick="javascript:toggleInherit('pub_attribs_structemberfield_1_1problem_1_1CaseComputeLimits')"><img src="closed.png" alt="-"/>&#160;Public Attributes inherited from <a class="el" href="structemberfield_1_1problem_1_1CaseComputeLimits.html">emberfield::problem::CaseComputeLimits</a></td></tr>
+<tr class="memitem:a8bfa2820b5730c45b1bd0f8d4796fcf3 inherit pub_attribs_structemberfield_1_1problem_1_1CaseComputeLimits" id="r_a8bfa2820b5730c45b1bd0f8d4796fcf3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">CaseLimits</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1CaseComputeLimits.html#a8bfa2820b5730c45b1bd0f8d4796fcf3">case_</a></td></tr>
+<tr class="memdesc:a8bfa2820b5730c45b1bd0f8d4796fcf3 inherit pub_attribs_structemberfield_1_1problem_1_1CaseComputeLimits"><td class="mdescLeft">&#160;</td><td class="mdescRight">定义校验和区域绑定预算。  <br /></td></tr>
+<tr class="separator:a8bfa2820b5730c45b1bd0f8d4796fcf3 inherit pub_attribs_structemberfield_1_1problem_1_1CaseComputeLimits"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10ba64c6ad42871b25b799a985eeac78 inherit pub_attribs_structemberfield_1_1problem_1_1CaseComputeLimits" id="r_a10ba64c6ad42871b25b799a985eeac78"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1fem_1_1SpaceLimits.html">fem::SpaceLimits</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1CaseComputeLimits.html#a10ba64c6ad42871b25b799a985eeac78">space_</a></td></tr>
+<tr class="memdesc:a10ba64c6ad42871b25b799a985eeac78 inherit pub_attribs_structemberfield_1_1problem_1_1CaseComputeLimits"><td class="mdescLeft">&#160;</td><td class="mdescRight">有限元空间预算。  <br /></td></tr>
+<tr class="separator:a10ba64c6ad42871b25b799a985eeac78 inherit pub_attribs_structemberfield_1_1problem_1_1CaseComputeLimits"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2e7d189e0d732061151740ece27eda1e inherit pub_attribs_structemberfield_1_1problem_1_1CaseComputeLimits" id="r_a2e7d189e0d732061151740ece27eda1e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1PreparationOptions.html">PreparationOptions</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1CaseComputeLimits.html#a2e7d189e0d732061151740ece27eda1e">preparation_</a></td></tr>
+<tr class="memdesc:a2e7d189e0d732061151740ece27eda1e inherit pub_attribs_structemberfield_1_1problem_1_1CaseComputeLimits"><td class="mdescLeft">&#160;</td><td class="mdescRight">几何和物理准备预算。  <br /></td></tr>
+<tr class="separator:a2e7d189e0d732061151740ece27eda1e inherit pub_attribs_structemberfield_1_1problem_1_1CaseComputeLimits"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3fea4963efa379f34ee03bed27637c2b inherit pub_attribs_structemberfield_1_1problem_1_1CaseComputeLimits" id="r_a3fea4963efa379f34ee03bed27637c2b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1ThermalAssemblyOptions.html">ThermalAssemblyOptions</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1CaseComputeLimits.html#a3fea4963efa379f34ee03bed27637c2b">assembly_</a></td></tr>
+<tr class="memdesc:a3fea4963efa379f34ee03bed27637c2b inherit pub_attribs_structemberfield_1_1problem_1_1CaseComputeLimits"><td class="mdescLeft">&#160;</td><td class="mdescRight">符号和设备积分预算。  <br /></td></tr>
+<tr class="separator:a3fea4963efa379f34ee03bed27637c2b inherit pub_attribs_structemberfield_1_1problem_1_1CaseComputeLimits"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>组合各模块原生预算，供正式运行入口统一传递。 </p>
-<p>默认构造保持各模块默认值。数值容差和批大小不属于本文件协议。 各预算独立约束对应阶段，不能保证整个进程的主机内存、显存或磁盘占用。 </p><div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1ResourceLimits.html">ResourceLimits</a> limits; limits.<a class="code hl_variable" href="structemberfield_1_1problem_1_1ResourceLimits.html#a0cf32c7021c8b43d751073aaef1c8f56">case_</a>.<a class="code hl_variable" href="structemberfield_1_1problem_1_1CaseLimits.html#a0a177af647d5b7ad312b94ca0a1150e1">maxValues_</a>=5000000; </div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1CaseLimits_html_a0a177af647d5b7ad312b94ca0a1150e1"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseLimits.html#a0a177af647d5b7ad312b94ca0a1150e1">emberfield::problem::CaseLimits::maxValues_</a></div><div class="ttdeci">std::size_t maxValues_</div><div class="ttdoc">最大JSON值或程序化定义记录数。</div><div class="ttdef"><b>Definition</b> Diagnostics.cuh:33</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1ResourceLimits_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ResourceLimits.html">emberfield::problem::ResourceLimits</a></div><div class="ttdoc">组合各模块原生预算，供正式运行入口统一传递。</div><div class="ttdef"><b>Definition</b> ResourceLimits.cuh:39</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1ResourceLimits_html_a0cf32c7021c8b43d751073aaef1c8f56"><div class="ttname"><a href="structemberfield_1_1problem_1_1ResourceLimits.html#a0cf32c7021c8b43d751073aaef1c8f56">emberfield::problem::ResourceLimits::case_</a></div><div class="ttdeci">CaseLimits case_</div><div class="ttdoc">算例读取与绑定预算。</div><div class="ttdef"><b>Definition</b> ResourceLimits.cuh:40</div></div>
+<div class="textblock"><p>汇总从读入算例到发布结果所需的各阶段限额。 </p>
+<p>继承的 case_、space_、preparation_ 和 assembly_ 分别提供算例读入与绑定、编号、几何及条件准备和组装所需的配置。mesh_ 控制 MSH 读入，output_ 在算例校验前覆盖对应输出预算。默认构造沿用模块默认值，并让输出覆盖全部缺省。每项限额按所属阶段的计量单位独立应用。</p>
+<dl class="section user"><dt>使用示例</dt><dd></dd></dl>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Run_8cuh.html">Frontend/Run.cuh</a>&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype">int</span> runWithFrameBudget(<span class="keyword">const</span> std::filesystem::path&amp; input, <span class="keyword">const</span> std::filesystem::path&amp; output) {</div>
+<div class="line">    <a class="code hl_struct" href="structemberfield_1_1problem_1_1ResourceLimits.html">emberfield::problem::ResourceLimits</a> limits;</div>
+<div class="line">    limits.<a class="code hl_variable" href="structemberfield_1_1problem_1_1ResourceLimits.html#a33ceb5b7ba341afdd1e5fad4cf1bb3a1">mesh_</a>.<a class="code hl_variable" href="structemberfield_1_1io_1_1MshLimits.html#a8987a9a4435d346b01784771243205c4">maxRecords_</a> = 5000000;</div>
+<div class="line">    limits.<a class="code hl_variable" href="structemberfield_1_1problem_1_1ResourceLimits.html#ae8fae0f6b4bb79a7ac180d05ab08a7ae">output_</a>.<a class="code hl_variable" href="structemberfield_1_1problem_1_1OutputLimitOverrides.html#a609bd74f08adcf57715cfaf487255d69">maxFrames_</a> = 128;</div>
+<div class="line">    <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1problem.html#a349725de5d741c086cd1d53ca598c56f">emberfield::problem::runCase</a>(input, output, <span class="keyword">nullptr</span>, limits);</div>
+<div class="line">}</div>
+<div class="ttc" id="aRun_8cuh_html"><div class="ttname"><a href="Run_8cuh.html">Run.cuh</a></div><div class="ttdoc">提供 CLI 与 TUI 共用的热算例运行入口。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a349725de5d741c086cd1d53ca598c56f"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a349725de5d741c086cd1d53ca598c56f">emberfield::problem::runCase</a></div><div class="ttdeci">int runCase(const std::filesystem::path &amp;input, const std::filesystem::path &amp;output, const volatile std::sig_atomic_t *interrupted=nullptr, const ResourceLimits &amp;limits={})</div><div class="ttdoc">运行热算例并将进度和诊断交给默认终端呈现器。</div></div>
+<div class="ttc" id="astructemberfield_1_1io_1_1MshLimits_html_a8987a9a4435d346b01784771243205c4"><div class="ttname"><a href="structemberfield_1_1io_1_1MshLimits.html#a8987a9a4435d346b01784771243205c4">emberfield::io::MshLimits::maxRecords_</a></div><div class="ttdeci">std::size_t maxRecords_</div><div class="ttdoc">单数组最大记录数。</div><div class="ttdef"><b>Definition</b> Msh.cuh:45</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1OutputLimitOverrides_html_a609bd74f08adcf57715cfaf487255d69"><div class="ttname"><a href="structemberfield_1_1problem_1_1OutputLimitOverrides.html#a609bd74f08adcf57715cfaf487255d69">emberfield::problem::OutputLimitOverrides::maxFrames_</a></div><div class="ttdeci">std::optional&lt; std::size_t &gt; maxFrames_</div><div class="ttdoc">保存帧数上限。</div><div class="ttdef"><b>Definition</b> ResourceLimits.cuh:33</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1ResourceLimits_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ResourceLimits.html">emberfield::problem::ResourceLimits</a></div><div class="ttdoc">汇总从读入算例到发布结果所需的各阶段限额。</div><div class="ttdef"><b>Definition</b> ResourceLimits.cuh:76</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1ResourceLimits_html_a33ceb5b7ba341afdd1e5fad4cf1bb3a1"><div class="ttname"><a href="structemberfield_1_1problem_1_1ResourceLimits.html#a33ceb5b7ba341afdd1e5fad4cf1bb3a1">emberfield::problem::ResourceLimits::mesh_</a></div><div class="ttdeci">io::MshLimits mesh_</div><div class="ttdoc">MSH输入预算。</div><div class="ttdef"><b>Definition</b> ResourceLimits.cuh:77</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1ResourceLimits_html_ae8fae0f6b4bb79a7ac180d05ab08a7ae"><div class="ttname"><a href="structemberfield_1_1problem_1_1ResourceLimits.html#ae8fae0f6b4bb79a7ac180d05ab08a7ae">emberfield::problem::ResourceLimits::output_</a></div><div class="ttdeci">OutputLimitOverrides output_</div><div class="ttdoc">验证算例之前应用的输出预算覆盖。</div><div class="ttdef"><b>Definition</b> ResourceLimits.cuh:78</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
-<a id="ad6916e4dedf62c66fa0b7587123eeead" name="ad6916e4dedf62c66fa0b7587123eeead"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad6916e4dedf62c66fa0b7587123eeead">&#9670;&#160;</a></span>assembly_</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="structemberfield_1_1problem_1_1ThermalAssemblyOptions.html">ThermalAssemblyOptions</a> emberfield::problem::ResourceLimits::assembly_</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>符号组装与GPU积分批预算，保留原生批大小。 </p>
-
-</div>
-</div>
-<a id="a0cf32c7021c8b43d751073aaef1c8f56" name="a0cf32c7021c8b43d751073aaef1c8f56"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0cf32c7021c8b43d751073aaef1c8f56">&#9670;&#160;</a></span>case_</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">CaseLimits</a> emberfield::problem::ResourceLimits::case_</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>算例读取与绑定预算。 </p>
-
-</div>
-</div>
 <a id="a33ceb5b7ba341afdd1e5fad4cf1bb3a1" name="a33ceb5b7ba341afdd1e5fad4cf1bb3a1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a33ceb5b7ba341afdd1e5fad4cf1bb3a1">&#9670;&#160;</a></span>mesh_</h2>
 
@@ -183,40 +174,8 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="aa57a4a1821f005dfc20f83b8d0ec41e1" name="aa57a4a1821f005dfc20f83b8d0ec41e1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa57a4a1821f005dfc20f83b8d0ec41e1">&#9670;&#160;</a></span>preparation_</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="structemberfield_1_1problem_1_1PreparationOptions.html">PreparationOptions</a> emberfield::problem::ResourceLimits::preparation_</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>几何及条件准备预算，保留原生数值默认值。 </p>
-
-</div>
-</div>
-<a id="a5158281a40fb9fb27f96577941d46796" name="a5158281a40fb9fb27f96577941d46796"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5158281a40fb9fb27f96577941d46796">&#9670;&#160;</a></span>space_</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="structemberfield_1_1fem_1_1SpaceLimits.html">fem::SpaceLimits</a> emberfield::problem::ResourceLimits::space_</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>有限元空间规模预算。 </p>
-
-</div>
-</div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Simulation_2Case_2ResourceLimits_8cuh_source.html">ResourceLimits.cuh</a></li>
+<li>include/Frontend/<a class="el" href="ResourceLimits_8cuh_source.html">ResourceLimits.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

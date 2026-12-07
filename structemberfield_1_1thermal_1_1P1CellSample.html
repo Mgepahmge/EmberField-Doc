@@ -88,38 +88,38 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>一次主机准备的P1单元数据。  
+<p>提供重建一个线性三角形或四面体温度场所需的几何、编号及物性。  
  <a href="structemberfield_1_1thermal_1_1P1CellSample.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:afa07b807514fb045baaa7c9f2fb7c079" id="r_afa07b807514fb045baaa7c9f2fb7c079"><td class="memItemLeft" align="right" valign="top">std::uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1P1CellSample.html#afa07b807514fb045baaa7c9f2fb7c079">dofs_</a> [4]</td></tr>
-<tr class="memdesc:afa07b807514fb045baaa7c9f2fb7c079"><td class="mdescLeft">&#160;</td><td class="mdescRight">有效局部DOF，长度dimension+1。  <br /></td></tr>
+<tr class="memdesc:afa07b807514fb045baaa7c9f2fb7c079"><td class="mdescLeft">&#160;</td><td class="mdescRight">全局温度自由度索引，前 dimension_ + 1 项有效。  <br /></td></tr>
 <tr class="separator:afa07b807514fb045baaa7c9f2fb7c079"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a34e48b12a18c1613329f95df329e35d4" id="r_a34e48b12a18c1613329f95df329e35d4"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1P1CellSample.html#a34e48b12a18c1613329f95df329e35d4">gradients_</a> [12]</td></tr>
-<tr class="memdesc:a34e48b12a18c1613329f95df329e35d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">a*3+k，二维z为0。  <br /></td></tr>
+<tr class="memdesc:a34e48b12a18c1613329f95df329e35d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">基函数 a 的坐标分量 k 位于 a * 3 + k，单位 1/m。  <br /></td></tr>
 <tr class="separator:a34e48b12a18c1613329f95df329e35d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a13ef7a88a55be4796655c895e5a3bdd2" id="r_a13ef7a88a55be4796655c895e5a3bdd2"><td class="memItemLeft" align="right" valign="top">unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1P1CellSample.html#a13ef7a88a55be4796655c895e5a3bdd2">dimension_</a></td></tr>
-<tr class="memdesc:a13ef7a88a55be4796655c895e5a3bdd2"><td class="mdescLeft">&#160;</td><td class="mdescRight">二或三。  <br /></td></tr>
+<tr class="memdesc:a13ef7a88a55be4796655c895e5a3bdd2"><td class="mdescLeft">&#160;</td><td class="mdescRight">二维三角形为 2，三维四面体为 3。  <br /></td></tr>
 <tr class="separator:a13ef7a88a55be4796655c895e5a3bdd2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a731802b7464598987137475ca5a6e753" id="r_a731802b7464598987137475ca5a6e753"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1P1CellSample.html#a731802b7464598987137475ca5a6e753">volume_</a></td></tr>
-<tr class="memdesc:a731802b7464598987137475ca5a6e753"><td class="mdescLeft">&#160;</td><td class="mdescRight">含二维厚度的体积。  <br /></td></tr>
+<tr class="memdesc:a731802b7464598987137475ca5a6e753"><td class="mdescLeft">&#160;</td><td class="mdescRight">正的物理体积，单位 m³。  <br /></td></tr>
 <tr class="separator:a731802b7464598987137475ca5a6e753"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae7ed51c0f12f7106c390f11974abe22a" id="r_ae7ed51c0f12f7106c390f11974abe22a"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1P1CellSample.html#ae7ed51c0f12f7106c390f11974abe22a">conductivity_</a></td></tr>
-<tr class="memdesc:ae7ed51c0f12f7106c390f11974abe22a"><td class="mdescLeft">&#160;</td><td class="mdescRight">导热率。  <br /></td></tr>
+<tr class="memdesc:ae7ed51c0f12f7106c390f11974abe22a"><td class="mdescLeft">&#160;</td><td class="mdescRight">各向同性热导率，单位 W/(m·K)。  <br /></td></tr>
 <tr class="separator:ae7ed51c0f12f7106c390f11974abe22a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a41a42e0fb1e53bb23502cc2a0d0a397b" id="r_a41a42e0fb1e53bb23502cc2a0d0a397b"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1P1CellSample.html#a41a42e0fb1e53bb23502cc2a0d0a397b">capacity_</a></td></tr>
-<tr class="memdesc:a41a42e0fb1e53bb23502cc2a0d0a397b"><td class="mdescLeft">&#160;</td><td class="mdescRight">体热容，稳态0。  <br /></td></tr>
+<tr class="memdesc:a41a42e0fb1e53bb23502cc2a0d0a397b"><td class="mdescLeft">&#160;</td><td class="mdescRight">体热容，单位 J/(m³·K)，稳态取零。  <br /></td></tr>
 <tr class="separator:a41a42e0fb1e53bb23502cc2a0d0a397b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7d9709f8fb650fdc5f12b9e67c283eab" id="r_a7d9709f8fb650fdc5f12b9e67c283eab"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1P1CellSample.html#a7d9709f8fb650fdc5f12b9e67c283eab">source_</a></td></tr>
-<tr class="memdesc:a7d9709f8fb650fdc5f12b9e67c283eab"><td class="mdescLeft">&#160;</td><td class="mdescRight">合计体热源。  <br /></td></tr>
+<tr class="memdesc:a7d9709f8fb650fdc5f12b9e67c283eab"><td class="mdescLeft">&#160;</td><td class="mdescRight">本单元累计体热源密度，单位 W/m³。  <br /></td></tr>
 <tr class="separator:a7d9709f8fb650fdc5f12b9e67c283eab"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>一次主机准备的P1单元数据。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1thermal_1_1P1CellSample.html">P1CellSample</a> c; </div>
-<div class="ttc" id="astructemberfield_1_1thermal_1_1P1CellSample_html"><div class="ttname"><a href="structemberfield_1_1thermal_1_1P1CellSample.html">emberfield::thermal::P1CellSample</a></div><div class="ttdoc">一次主机准备的P1单元数据。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cuh:12</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>提供重建一个线性三角形或四面体温度场所需的几何、编号及物性。 </p>
+<p>设 d 为单元维数，前 d + 1 个索引给出温度向量中的自由度位置。 每个基函数对应三个连续梯度分量，按 x、y、z 排列。二维样本的 z 分量置零。 准备样本时应初始化整条记录，随后按同一局部基函数次序写入索引和梯度。</p>
+<dl class="section user"><dt>测度与输出</dt><dd>二维面积乘厚度后存为体积，三维直接使用单元体积。体积用于温度积分、储热量与热源功率， 梯度及 Fourier 热流密度仍以局部物理坐标为基准。稳态准备路径将容量置零。 体热源字段保存单元采用的合计源密度，功率计算将其乘以体积。 </dd></dl>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a41a42e0fb1e53bb23502cc2a0d0a397b" name="a41a42e0fb1e53bb23502cc2a0d0a397b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a41a42e0fb1e53bb23502cc2a0d0a397b">&#9670;&#160;</a></span>capacity_</h2>
 
@@ -132,7 +132,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>体热容，稳态0。 </p>
+<p>体热容，单位 J/(m³·K)，稳态取零。 </p>
 
 </div>
 </div>
@@ -148,7 +148,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>导热率。 </p>
+<p>各向同性热导率，单位 W/(m·K)。 </p>
 
 </div>
 </div>
@@ -164,7 +164,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>二或三。 </p>
+<p>二维三角形为 2，三维四面体为 3。 </p>
 
 </div>
 </div>
@@ -180,7 +180,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>有效局部DOF，长度dimension+1。 </p>
+<p>全局温度自由度索引，前 dimension_ + 1 项有效。 </p>
 
 </div>
 </div>
@@ -196,7 +196,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>a*3+k，二维z为0。 </p>
+<p>基函数 a 的坐标分量 k 位于 a * 3 + k，单位 1/m。 </p>
 
 </div>
 </div>
@@ -212,7 +212,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>合计体热源。 </p>
+<p>本单元累计体热源密度，单位 W/m³。 </p>
 
 </div>
 </div>
@@ -228,12 +228,12 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>含二维厚度的体积。 </p>
+<p>正的物理体积，单位 m³。 </p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Thermal/<a class="el" href="PostprocessOperations_8cuh_source.html">PostprocessOperations.cuh</a></li>
+<li>include/Core/DataStructure/Thermal/<a class="el" href="Samples_8cuh_source.html">Samples.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

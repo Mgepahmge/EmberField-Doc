@@ -90,70 +90,70 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>提供独立于文件格式、离散算子及CUDA存储的网格模型。  
+<p>定义宿主网格、来源标识与离散拓扑表示。  
 <a href="namespaceemberfield_1_1mesh.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1CellBoundary.html">CellBoundary</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">显式单元边界关联，可表达多面体面、非流形及不同维度单元关联。  <a href="structemberfield_1_1mesh_1_1CellBoundary.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">按持久单元标签记录显式的余维一边界和相对方向。允许只记录部分边界。  <a href="structemberfield_1_1mesh_1_1CellBoundary.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1CellRef.html">CellRef</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">当前网格中的单元位置，与持久tag和未来DOF编号分离。  <a href="structemberfield_1_1mesh_1_1CellRef.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">以块索引和块内行号定位同一网格中的单元。按这两个字段依次比较。  <a href="structemberfield_1_1mesh_1_1CellRef.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1ElementBlock.html">ElementBlock</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">同类单元的CSR式连接表，支持混合维度、任意阶和变长单元。  <a href="structemberfield_1_1mesh_1_1ElementBlock.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存共享布局和分类的一组单元及其压缩连接表。  <a href="structemberfield_1_1mesh_1_1ElementBlock.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1ElementPartition.html">ElementPartition</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">单元级分区成员关系；区别于分区实体分类和具有唯一拥有者的幽灵记录。  <a href="structemberfield_1_1mesh_1_1ElementPartition.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">记录当前网格某单元的普通分区与幽灵分区。两个列表共享一套分区唯一性约束。  <a href="structemberfield_1_1mesh_1_1ElementPartition.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1ElementType.html">ElementType</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">中立的单元布局描述，文件类型编号由IO适配器映射。  <a href="structemberfield_1_1mesh_1_1ElementType.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">描述单元拓扑、阶次以及连接行的局部节点约定。  <a href="structemberfield_1_1mesh_1_1ElementType.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1Entity.html">Entity</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">独立分类实体，可表达边界关联、物理分组及分区父实体。  <a href="structemberfield_1_1mesh_1_1Entity.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存分类实体的几何范围、物理归属、低维关联及可选分区信息。  <a href="structemberfield_1_1mesh_1_1Entity.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1EntityKey.html">EntityKey</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">标识各维分类实体；同一标签在不同维度中可以重复。  <a href="structemberfield_1_1mesh_1_1EntityKey.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">以维度和标签共同标识分类实体。同一标签可在不同维度中使用。  <a href="structemberfield_1_1mesh_1_1EntityKey.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1Facet.html">Facet</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">按节点身份规范化的单元侧。  <a href="structemberfield_1_1mesh_1_1Facet.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有一条规范拓扑侧的节点键及所有已归并使用。  <a href="structemberfield_1_1mesh_1_1Facet.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1FacetTopology.html">FacetTopology</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">余维一拓扑的构建结果；未知布局不自动降阶。  <a href="structemberfield_1_1mesh_1_1FacetTopology.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存活动单元集合的余维一拓扑及其覆盖范围。  <a href="structemberfield_1_1mesh_1_1FacetTopology.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1FacetUse.html">FacetUse</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">单元侧的拥有者及局部序号。  <a href="structemberfield_1_1mesh_1_1FacetUse.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">记录一个活动单元对拓扑侧的使用，以及该侧在参考布局内的序号。  <a href="structemberfield_1_1mesh_1_1FacetUse.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1GhostElement.html">GhostElement</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">描述分布式网格的幽灵单元归属。  <a href="structemberfield_1_1mesh_1_1GhostElement.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存幽灵单元的持久标签、拥有分区及副本分区。  <a href="structemberfield_1_1mesh_1_1GhostElement.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1mesh_1_1Mesh.html">Mesh</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有经过验证的网格及标签索引；与文件IO完全分离。  <a href="classemberfield_1_1mesh_1_1Mesh.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">接管宿主网格并提供经结构校验的节点标签和单元连接查询。  <a href="classemberfield_1_1mesh_1_1Mesh.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1MeshData.html">MeshData</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">可编辑的构建值对象；不包含文件版本、编码或求解配置。  <a href="structemberfield_1_1mesh_1_1MeshData.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">汇集构造网格所需的可编辑宿主数据。  <a href="structemberfield_1_1mesh_1_1MeshData.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1Node.html">Node</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">网格节点，位置与分类参数坐标分离。  <a href="structemberfield_1_1mesh_1_1Node.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存持久节点标签、三维位置及可选分类参数坐标。  <a href="structemberfield_1_1mesh_1_1Node.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1OrientedEntity.html">OrientedEntity</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">表示有向实体关联；允许仅载入局部网格时关联外部实体。  <a href="structemberfield_1_1mesh_1_1OrientedEntity.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">记录实体关联及相对方向。引用可指向局部网格之外的实体。  <a href="structemberfield_1_1mesh_1_1OrientedEntity.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1Parametrization.html">Parametrization</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">离散实体的参数化采样，不是CAD模型或算例配置。  <a href="structemberfield_1_1mesh_1_1Parametrization.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存离散曲线或曲面的参数化样本。  <a href="structemberfield_1_1mesh_1_1Parametrization.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1PeriodicLink.html">PeriodicLink</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">周期拓扑关系，保存映射方向、仿射变换及对应节点。  <a href="structemberfield_1_1mesh_1_1PeriodicLink.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">记录同维主从实体间的周期关系及局部节点对应。  <a href="structemberfield_1_1mesh_1_1PeriodicLink.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1PhysicalGroup.html">PhysicalGroup</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">物理组的可选名字；分组不包含材料或边界数值。  <a href="structemberfield_1_1mesh_1_1PhysicalGroup.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">为指定维度和标签的物理组提供可选名称。同维同名组可拥有不同标签。  <a href="structemberfield_1_1mesh_1_1PhysicalGroup.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
 <tr class="memitem:ab03c81f9567c6502225ad8c84ec5232d" id="r_ab03c81f9567c6502225ad8c84ec5232d"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1mesh.html#ab03c81f9567c6502225ad8c84ec5232d">Tag</a> = std::uint64_t</td></tr>
-<tr class="memdesc:ab03c81f9567c6502225ad8c84ec5232d"><td class="mdescLeft">&#160;</td><td class="mdescRight">持久标签；不是连续数组索引。  <br /></td></tr>
+<tr class="memdesc:ab03c81f9567c6502225ad8c84ec5232d"><td class="mdescLeft">&#160;</td><td class="mdescRight">来自网格来源的持久标签。  <br /></td></tr>
 <tr class="separator:ab03c81f9567c6502225ad8c84ec5232d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2756e80362636963939bd21799e85aef" id="r_a2756e80362636963939bd21799e85aef"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1mesh.html#a2756e80362636963939bd21799e85aef">Index</a> = std::size_t</td></tr>
 <tr class="memdesc:a2756e80362636963939bd21799e85aef"><td class="mdescLeft">&#160;</td><td class="mdescRight">当前网格内的连续宿主索引。  <br /></td></tr>
@@ -178,17 +178,17 @@ Enumerations</h2></td></tr>
 , <a class="el" href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a90589c47f06eb971d548591f23c285af">Custom</a>
 <br />
  }</td></tr>
-<tr class="memdesc:a991e9d640ee67963598a921162985ce5"><td class="mdescLeft">&#160;</td><td class="mdescRight">表示参考单元的拓扑族，不限制为热传导首期支持的单元。  <a href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5">More...</a><br /></td></tr>
+<tr class="memdesc:a991e9d640ee67963598a921162985ce5"><td class="mdescLeft">&#160;</td><td class="mdescRight">标识参考单元的拓扑族。  <a href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5">More...</a><br /></td></tr>
 <tr class="separator:a991e9d640ee67963598a921162985ce5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a501f4f203bfeb367948e59b3584e282a" id="r_a501f4f203bfeb367948e59b3584e282a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1mesh_1_1FacetTopology.html">FacetTopology</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1mesh.html#a501f4f203bfeb367948e59b3584e282a">buildFacetTopology</a> (const <a class="el" href="classemberfield_1_1mesh_1_1Mesh.html">Mesh</a> &amp;mesh, std::span&lt; const <a class="el" href="structemberfield_1_1mesh_1_1CellRef.html">CellRef</a> &gt; active, std::size_t maxFacets=10000000)</td></tr>
-<tr class="memdesc:a501f4f203bfeb367948e59b3584e282a"><td class="mdescLeft">&#160;</td><td class="mdescRight">为完整一阶常见单元建立活动域侧关联。  <br /></td></tr>
+<tr class="memdesc:a501f4f203bfeb367948e59b3584e282a"><td class="mdescLeft">&#160;</td><td class="mdescRight">按网格节点身份归并活动单元各侧并保存相邻使用关系。  <br /></td></tr>
 <tr class="separator:a501f4f203bfeb367948e59b3584e282a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>提供独立于文件格式、离散算子及CUDA存储的网格模型。 </p>
+<div class="textblock"><p>定义宿主网格、来源标识与离散拓扑表示。 </p>
 </div><h2 class="groupheader">Typedef Documentation</h2>
 <a id="a2756e80362636963939bd21799e85aef" name="a2756e80362636963939bd21799e85aef"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2756e80362636963939bd21799e85aef">&#9670;&#160;</a></span>Index</h2>
@@ -218,7 +218,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>持久标签；不是连续数组索引。 </p>
+<p>来自网格来源的持久标签。 </p>
 
 </div>
 </div>
@@ -243,20 +243,33 @@ Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>表示参考单元的拓扑族，不限制为热传导首期支持的单元。 </p>
+<p>标识参考单元的拓扑族。 </p>
+<p>结合维度、阶次与布局键识别具体节点排列。各计算模块声明其支持的布局。 </p>
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a2a3cd5946cfd317eb99c3d32e35e2d4c" name="a991e9d640ee67963598a921162985ce5a2a3cd5946cfd317eb99c3d32e35e2d4c"></a>Point&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a4b77e2a9d8e9cfc299f504b32d6e3d2b" name="a991e9d640ee67963598a921162985ce5a4b77e2a9d8e9cfc299f504b32d6e3d2b"></a>Segment&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b" name="a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b"></a>Triangle&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5ab1aa854f21a681be6412a6df6340ab00" name="a991e9d640ee67963598a921162985ce5ab1aa854f21a681be6412a6df6340ab00"></a>Quadrilateral&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5ae029cf63d8d01a489974f9289b50dc80" name="a991e9d640ee67963598a921162985ce5ae029cf63d8d01a489974f9289b50dc80"></a>Tetrahedron&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a9f9ee7eff41b83c79fb8cce4168c5af6" name="a991e9d640ee67963598a921162985ce5a9f9ee7eff41b83c79fb8cce4168c5af6"></a>Hexahedron&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a6e0d8d1239cb1f2a2d1c495c6b2fbf61" name="a991e9d640ee67963598a921162985ce5a6e0d8d1239cb1f2a2d1c495c6b2fbf61"></a>Prism&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a5e5b0d93bab61584149905b5e5dc71a0" name="a991e9d640ee67963598a921162985ce5a5e5b0d93bab61584149905b5e5dc71a0"></a>Pyramid&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a4c0a11247d92f73fb84baa51e37a3263" name="a991e9d640ee67963598a921162985ce5a4c0a11247d92f73fb84baa51e37a3263"></a>Polygon&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a3d217ee3a015efcd968eff5f36a5f671" name="a991e9d640ee67963598a921162985ce5a3d217ee3a015efcd968eff5f36a5f671"></a>Polyhedron&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a475c47388d69fd224889373a9c83a42a" name="a991e9d640ee67963598a921162985ce5a475c47388d69fd224889373a9c83a42a"></a>Trihedron&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a90589c47f06eb971d548591f23c285af" name="a991e9d640ee67963598a921162985ce5a90589c47f06eb971d548591f23c285af"></a>Custom&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a2a3cd5946cfd317eb99c3d32e35e2d4c" name="a991e9d640ee67963598a921162985ce5a2a3cd5946cfd317eb99c3d32e35e2d4c"></a>Point&#160;</td><td class="fielddoc"><p>点。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a4b77e2a9d8e9cfc299f504b32d6e3d2b" name="a991e9d640ee67963598a921162985ce5a4b77e2a9d8e9cfc299f504b32d6e3d2b"></a>Segment&#160;</td><td class="fielddoc"><p>线段。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b" name="a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b"></a>Triangle&#160;</td><td class="fielddoc"><p>三角形。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5ab1aa854f21a681be6412a6df6340ab00" name="a991e9d640ee67963598a921162985ce5ab1aa854f21a681be6412a6df6340ab00"></a>Quadrilateral&#160;</td><td class="fielddoc"><p>四边形。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5ae029cf63d8d01a489974f9289b50dc80" name="a991e9d640ee67963598a921162985ce5ae029cf63d8d01a489974f9289b50dc80"></a>Tetrahedron&#160;</td><td class="fielddoc"><p>四面体。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a9f9ee7eff41b83c79fb8cce4168c5af6" name="a991e9d640ee67963598a921162985ce5a9f9ee7eff41b83c79fb8cce4168c5af6"></a>Hexahedron&#160;</td><td class="fielddoc"><p>六面体。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a6e0d8d1239cb1f2a2d1c495c6b2fbf61" name="a991e9d640ee67963598a921162985ce5a6e0d8d1239cb1f2a2d1c495c6b2fbf61"></a>Prism&#160;</td><td class="fielddoc"><p>棱柱。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a5e5b0d93bab61584149905b5e5dc71a0" name="a991e9d640ee67963598a921162985ce5a5e5b0d93bab61584149905b5e5dc71a0"></a>Pyramid&#160;</td><td class="fielddoc"><p>棱锥。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a4c0a11247d92f73fb84baa51e37a3263" name="a991e9d640ee67963598a921162985ce5a4c0a11247d92f73fb84baa51e37a3263"></a>Polygon&#160;</td><td class="fielddoc"><p>多边形。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a3d217ee3a015efcd968eff5f36a5f671" name="a991e9d640ee67963598a921162985ce5a3d217ee3a015efcd968eff5f36a5f671"></a>Polyhedron&#160;</td><td class="fielddoc"><p>多面体。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a475c47388d69fd224889373a9c83a42a" name="a991e9d640ee67963598a921162985ce5a475c47388d69fd224889373a9c83a42a"></a>Trihedron&#160;</td><td class="fielddoc"><p>三棱面体。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a991e9d640ee67963598a921162985ce5a90589c47f06eb971d548591f23c285af" name="a991e9d640ee67963598a921162985ce5a90589c47f06eb971d548591f23c285af"></a>Custom&#160;</td><td class="fielddoc"><p>自定义单元。 </p>
+</td></tr>
 </table>
 
 </div>
@@ -294,27 +307,49 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>为完整一阶常见单元建立活动域侧关联。 </p>
+<p>按网格节点身份归并活动单元各侧并保存相邻使用关系。 </p>
+<p>先验证正预算和活动引用并统计局部侧访问量。Triangle3、Quad4、Tet4、Hex8、Prism6 和 Pyramid5 须为完整一阶布局才参与枚举。超出预算时在分配侧记录之前抛出异常。不支持的布局单独登记到 unsupported_，顺序与活动输入一致。</p>
+<dl class="section user"><dt>规范键和局部顺序</dt><dd>通过单元连接关系把每个局部侧的节点转成全局连续节点索引，并将这些索引排序生成侧键。位置相同但身份不同的节点保留各自拓扑。相同侧键归并到一项，各项按键排序。每个侧的 uses_ 按原枚举顺序保存母单元引用和零基局部侧号，侧键序与母单元局部迹序可以不同。后续计算迹自由度或定向法向量时使用母单元和局部侧号。</dd></dl>
+<dl class="section user"><dt>活动边界和结果有效期</dt><dd>仅有一个使用记录的侧是所选活动域的外侧，两条记录表示共享侧，超过两条时由上层决定如何处理非流形情况。若 unsupported_ 非空，邻接仅覆盖受支持单元，应先判断所需活动域是否完整。空活动范围返回空拓扑。结果拥有数组，CellRef 与节点索引按原网格解释。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">mesh</td><td>借用不可变网格。</td></tr>
-    <tr><td class="paramname">active</td><td>唯一有效单元引用。 </td></tr>
-    <tr><td class="paramname">maxFacets</td><td>最大局部侧访问数，防止中间表无限增长。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">mesh</td><td>借用的网格，提供元素布局和连接关系。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">active</td><td>每个待处理单元的零基块索引与块内行，单元引用须唯一。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">maxFacets</td><td>受支持单元的局部侧访问总上限。共享侧按母侧使用次数计量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>maxFacets为正；active不含重复；无几何质量前提。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>独立结果；支持Triangle3、Quad4、Tet4、Hex8、Prism6和Pyramid5。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>独立拥有的拓扑与未支持单元列表。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>重复单元或零限额；out_of_range引用越界；length_error超过限额。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>预算为零或活动单元引用重复。 </td></tr>
+    <tr><td class="paramname">std::out_of_range</td><td>活动单元引用越界。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>访问总数超过预算。</td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section note"><dt>Note</dt><dd>不检查Jacobian，不从坐标合并节点，不提供外法向。 <div class="fragment"><div class="line"><span class="keyword">auto</span> t=<a class="code hl_function" href="namespaceemberfield_1_1mesh.html#a501f4f203bfeb367948e59b3584e282a">buildFacetTopology</a>(mesh,active); </div>
-<div class="ttc" id="anamespaceemberfield_1_1mesh_html_a501f4f203bfeb367948e59b3584e282a"><div class="ttname"><a href="namespaceemberfield_1_1mesh.html#a501f4f203bfeb367948e59b3584e282a">emberfield::mesh::buildFacetTopology</a></div><div class="ttdeci">FacetTopology buildFacetTopology(const Mesh &amp;mesh, std::span&lt; const CellRef &gt; active, std::size_t maxFacets=10000000)</div><div class="ttdoc">为完整一阶常见单元建立活动域侧关联。</div><div class="ttdef"><b>Definition</b> FacetTopology.cu:40</div></div>
-</div><!-- fragment --> </dd></dl>
-
+<dl class="section user"><dt>使用示例</dt><dd></dd></dl>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;stdexcept&gt;</span></div>
+<div class="line"> </div>
+<div class="line">std::vector&lt;emberfield::mesh::FacetUse&gt; exteriorUses(</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1mesh_1_1Mesh.html">emberfield::mesh::Mesh</a>&amp; mesh,</div>
+<div class="line">    std::span&lt;const emberfield::mesh::CellRef&gt; active) {</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> topology = <a class="code hl_function" href="namespaceemberfield_1_1mesh.html#a501f4f203bfeb367948e59b3584e282a">emberfield::mesh::buildFacetTopology</a>(mesh, active);</div>
+<div class="line">    <span class="keywordflow">if</span> (!topology.unsupported_.empty()) {</div>
+<div class="line">        <span class="keywordflow">throw</span> std::invalid_argument(<span class="stringliteral">&quot;活动拓扑包含未支持的单元布局&quot;</span>);</div>
+<div class="line">    }</div>
+<div class="line"> </div>
+<div class="line">    std::vector&lt;emberfield::mesh::FacetUse&gt; exterior;</div>
+<div class="line">    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; facet : topology.facets_) {</div>
+<div class="line">        <span class="keywordflow">if</span> (facet.uses_.size() == 1) {</div>
+<div class="line">            exterior.push_back(facet.uses_.front());</div>
+<div class="line">        }</div>
+<div class="line">    }</div>
+<div class="line">    <span class="keywordflow">return</span> exterior;</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassemberfield_1_1mesh_1_1Mesh_html"><div class="ttname"><a href="classemberfield_1_1mesh_1_1Mesh.html">emberfield::mesh::Mesh</a></div><div class="ttdoc">接管宿主网格并提供经结构校验的节点标签和单元连接查询。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:276</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1mesh_html_a501f4f203bfeb367948e59b3584e282a"><div class="ttname"><a href="namespaceemberfield_1_1mesh.html#a501f4f203bfeb367948e59b3584e282a">emberfield::mesh::buildFacetTopology</a></div><div class="ttdeci">FacetTopology buildFacetTopology(const Mesh &amp;mesh, std::span&lt; const CellRef &gt; active, std::size_t maxFacets=10000000)</div><div class="ttdoc">按网格节点身份归并活动单元各侧并保存相邻使用关系。</div></div>
+</div><!-- fragment --> 
 </div>
 </div>
 </div><!-- contents -->

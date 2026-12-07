@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['字段_0',['字段',['../md_docs_2resource-limits.html#autotoc_md75',1,'']]]
+  ['算例配置_0',['算例配置',['../md_docs_2case.html',1,'']]],
+  ['算法参考_1',['算法参考',['../index.html#autotoc_md8',1,'']]]
 ];

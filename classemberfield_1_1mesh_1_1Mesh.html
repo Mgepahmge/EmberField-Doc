@@ -88,42 +88,76 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>拥有经过验证的网格及标签索引；与文件IO完全分离。  
+<p>接管宿主网格并提供经结构校验的节点标签和单元连接查询。  
  <a href="classemberfield_1_1mesh_1_1Mesh.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ab82a7d44e531a423d02eca9999723c60" id="r_ab82a7d44e531a423d02eca9999723c60"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1mesh_1_1Mesh.html#ab82a7d44e531a423d02eca9999723c60">Mesh</a> (<a class="el" href="structemberfield_1_1mesh_1_1MeshData.html">MeshData</a> <a class="el" href="classemberfield_1_1mesh_1_1Mesh.html#a6eb941def72145235e5c9cfecdd9e639">data</a>={})</td></tr>
-<tr class="memdesc:ab82a7d44e531a423d02eca9999723c60"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造并验证完整网格。  <br /></td></tr>
+<tr class="memdesc:ab82a7d44e531a423d02eca9999723c60"><td class="mdescLeft">&#160;</td><td class="mdescRight">接管并验证网格构建数据，同时建立标签查询表。  <br /></td></tr>
 <tr class="separator:ab82a7d44e531a423d02eca9999723c60"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a467d4c1dd0258421a2d49ca7e8d76727" id="r_a467d4c1dd0258421a2d49ca7e8d76727"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1mesh_1_1Mesh.html#a467d4c1dd0258421a2d49ca7e8d76727">Mesh</a> (const <a class="el" href="classemberfield_1_1mesh_1_1Mesh.html">Mesh</a> &amp;other)=default</td></tr>
-<tr class="memdesc:a467d4c1dd0258421a2d49ca7e8d76727"><td class="mdescLeft">&#160;</td><td class="mdescRight">深复制网格和查询索引。  <br /></td></tr>
+<tr class="memdesc:a467d4c1dd0258421a2d49ca7e8d76727"><td class="mdescLeft">&#160;</td><td class="mdescRight">深复制网格数据及节点查询表。  <br /></td></tr>
 <tr class="separator:a467d4c1dd0258421a2d49ca7e8d76727"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4984cd261d44065e4ad9476b12425f1b" id="r_a4984cd261d44065e4ad9476b12425f1b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1mesh_1_1Mesh.html#a4984cd261d44065e4ad9476b12425f1b">Mesh</a> (<a class="el" href="classemberfield_1_1mesh_1_1Mesh.html">Mesh</a> &amp;&amp;other) noexcept</td></tr>
-<tr class="memdesc:a4984cd261d44065e4ad9476b12425f1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">转移所有权，来源恢复为空网格。  <br /></td></tr>
+<tr class="memdesc:a4984cd261d44065e4ad9476b12425f1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">接管网格数据及查询表，将源对象置为空网格。  <br /></td></tr>
 <tr class="separator:a4984cd261d44065e4ad9476b12425f1b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aadf3efa8a1e14c3eacb663111875cc9c" id="r_aadf3efa8a1e14c3eacb663111875cc9c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1mesh_1_1Mesh.html">Mesh</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1mesh_1_1Mesh.html#aadf3efa8a1e14c3eacb663111875cc9c">operator=</a> (const <a class="el" href="classemberfield_1_1mesh_1_1Mesh.html">Mesh</a> &amp;other)</td></tr>
-<tr class="memdesc:aadf3efa8a1e14c3eacb663111875cc9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">以复制交换提供强异常保证。  <br /></td></tr>
+<tr class="memdesc:aadf3efa8a1e14c3eacb663111875cc9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">以完整副本替换当前网格及索引。  <br /></td></tr>
 <tr class="separator:aadf3efa8a1e14c3eacb663111875cc9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aecced3a70d1a1477433faf08a9783c41" id="r_aecced3a70d1a1477433faf08a9783c41"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1mesh_1_1Mesh.html">Mesh</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1mesh_1_1Mesh.html#aecced3a70d1a1477433faf08a9783c41">operator=</a> (<a class="el" href="classemberfield_1_1mesh_1_1Mesh.html">Mesh</a> &amp;&amp;other) noexcept</td></tr>
-<tr class="memdesc:aecced3a70d1a1477433faf08a9783c41"><td class="mdescLeft">&#160;</td><td class="mdescRight">替换网格所有权，来源恢复为空；支持自移动。  <br /></td></tr>
+<tr class="memdesc:aecced3a70d1a1477433faf08a9783c41"><td class="mdescLeft">&#160;</td><td class="mdescRight">转移网格数据和索引。支持自移动，自移动保留当前值。  <br /></td></tr>
 <tr class="separator:aecced3a70d1a1477433faf08a9783c41"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6eb941def72145235e5c9cfecdd9e639" id="r_a6eb941def72145235e5c9cfecdd9e639"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structemberfield_1_1mesh_1_1MeshData.html">MeshData</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1mesh_1_1Mesh.html#a6eb941def72145235e5c9cfecdd9e639">data</a> () const noexcept</td></tr>
-<tr class="memdesc:a6eb941def72145235e5c9cfecdd9e639"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取不可变网格，无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a6eb941def72145235e5c9cfecdd9e639"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用网格拥有的构建数据。  <br /></td></tr>
 <tr class="separator:a6eb941def72145235e5c9cfecdd9e639"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7acb817ceaa2cb9e29362537b2f733b6" id="r_a7acb817ceaa2cb9e29362537b2f733b6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1mesh.html#a2756e80362636963939bd21799e85aef">Index</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1mesh_1_1Mesh.html#a7acb817ceaa2cb9e29362537b2f733b6">nodeIndex</a> (<a class="el" href="namespaceemberfield_1_1mesh.html#ab03c81f9567c6502225ad8c84ec5232d">Tag</a> tag) const</td></tr>
-<tr class="memdesc:a7acb817ceaa2cb9e29362537b2f733b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">将持久标签解析为连续索引。  <br /></td></tr>
+<tr class="memdesc:a7acb817ceaa2cb9e29362537b2f733b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">将持久节点标签解析为网格节点位置。  <br /></td></tr>
 <tr class="separator:a7acb817ceaa2cb9e29362537b2f733b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afe203b56431063515fbb2195275eae29" id="r_afe203b56431063515fbb2195275eae29"><td class="memItemLeft" align="right" valign="top">std::span&lt; const <a class="el" href="namespaceemberfield_1_1mesh.html#a2756e80362636963939bd21799e85aef">Index</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1mesh_1_1Mesh.html#afe203b56431063515fbb2195275eae29">connectivity</a> (<a class="el" href="namespaceemberfield_1_1mesh.html#a2756e80362636963939bd21799e85aef">Index</a> block, <a class="el" href="namespaceemberfield_1_1mesh.html#a2756e80362636963939bd21799e85aef">Index</a> element) const</td></tr>
-<tr class="memdesc:afe203b56431063515fbb2195275eae29"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取单元的连接视图。  <br /></td></tr>
+<tr class="memdesc:afe203b56431063515fbb2195275eae29"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用指定单元的连接行。  <br /></td></tr>
 <tr class="separator:afe203b56431063515fbb2195275eae29"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>拥有经过验证的网格及标签索引；与文件IO完全分离。 </p>
-<p>通过构建值对象整体创建，读取接口只读以保护连接表与标签索引。 修改时复制data()、编辑后重建；不缓存不可靠的隐式相邻关系。 允许悬挂节点、非流形网格、不连通区域、混合维度及不同高阶布局。 本类不验证Jacobian正性、不建立自由度、不进行材料或边界数值解释。 </p><div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1mesh_1_1Mesh.html">Mesh</a> m(std::move(<a class="code hl_function" href="classemberfield_1_1mesh_1_1Mesh.html#a6eb941def72145235e5c9cfecdd9e639">data</a>)); <span class="keyword">auto</span> i=m.nodeIndex(42); </div>
-<div class="ttc" id="aclassemberfield_1_1mesh_1_1Mesh_html"><div class="ttname"><a href="classemberfield_1_1mesh_1_1Mesh.html">emberfield::mesh::Mesh</a></div><div class="ttdoc">拥有经过验证的网格及标签索引；与文件IO完全分离。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:168</div></div>
-<div class="ttc" id="aclassemberfield_1_1mesh_1_1Mesh_html_a6eb941def72145235e5c9cfecdd9e639"><div class="ttname"><a href="classemberfield_1_1mesh_1_1Mesh.html#a6eb941def72145235e5c9cfecdd9e639">emberfield::mesh::Mesh::data</a></div><div class="ttdeci">const MeshData &amp; data() const noexcept</div><div class="ttdoc">读取不可变网格，无参数无额外前提。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:189</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<div class="textblock"><p>接管宿主网格并提供经结构校验的节点标签和单元连接查询。 </p>
+<p>构造将节点的正持久标签映射到输入节点数组的位置。同一标签可以出现在不同身份空间， 例如节点与单元。单元位置由块索引与块内行号描述，连接中每项直接引用节点数组。 只读访问保护数据和映射的一致性，派生拓扑可借用这一稳定的编号体系。</p>
+<dl class="section user"><dt>验证边界</dt><dd>允许空网格和混合维度，也可保存计算模块尚未支持的布局。构造检查结构、索引、标签以及关键元数据关系。 几何退化、Jacobian、离散自由度和算例域适用性由后续计算和绑定流程检查。</dd></dl>
+<dl class="section user"><dt>生命周期</dt><dd>数据和标签表由对象共同持有。复制构造产生独立的数据和索引，普通移动后来源为空。 调用方在借用网格数据或连接视图期间须保证对应存储有效。编辑时复制 <a class="el" href="classemberfield_1_1mesh_1_1Mesh.html#a6eb941def72145235e5c9cfecdd9e639" title="借用网格拥有的构建数据。">data()</a>， 调整连接及元数据后重新构造网格，并按需要重建依赖旧网格编号的派生数据。</dd></dl>
+<dl class="section user"><dt>使用示例</dt><dd><div class="fragment"><div class="line"><span class="keyword">using namespace </span><a class="code hl_namespace" href="namespaceemberfield_1_1mesh.html">emberfield::mesh</a>;</div>
+<div class="line"> </div>
+<div class="line"><a class="code hl_struct" href="structemberfield_1_1mesh_1_1MeshData.html">MeshData</a> <a class="code hl_function" href="classemberfield_1_1mesh_1_1Mesh.html#a6eb941def72145235e5c9cfecdd9e639">data</a>;</div>
+<div class="line"><a class="code hl_function" href="classemberfield_1_1mesh_1_1Mesh.html#a6eb941def72145235e5c9cfecdd9e639">data</a>.<a class="code hl_variable" href="structemberfield_1_1mesh_1_1MeshData.html#ad1d516c4c409e363dd55d9478b01daa1">nodes_</a> = {</div>
+<div class="line">    {42, {0.0, 0.0, 0.0}},</div>
+<div class="line">    {80, {1.0, 0.0, 0.0}},</div>
+<div class="line">    {17, {0.0, 1.0, 0.0}}</div>
+<div class="line">};</div>
+<div class="line"> </div>
+<div class="line"><a class="code hl_struct" href="structemberfield_1_1mesh_1_1ElementBlock.html">ElementBlock</a> surface;</div>
+<div class="line">surface.<a class="code hl_variable" href="structemberfield_1_1mesh_1_1ElementBlock.html#a9b827a03b35b8d967ae145cf240ddbe4">type_</a> = {<a class="code hl_enumvalue" href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b">CellFamily::Triangle</a>, 2, 3, 1, <span class="stringliteral">&quot;complete&quot;</span>};</div>
+<div class="line">surface.<a class="code hl_variable" href="structemberfield_1_1mesh_1_1ElementBlock.html#a92df1f8e8baf4c48a99b9bed11a7397f">tags_</a> = {100};</div>
+<div class="line">surface.<a class="code hl_variable" href="structemberfield_1_1mesh_1_1ElementBlock.html#a604984ccb9e77799f1ff9844de867de6">offsets_</a> = {0, 3};</div>
+<div class="line">surface.<a class="code hl_variable" href="structemberfield_1_1mesh_1_1ElementBlock.html#a34047a838fb49c188463253a41a7966b">nodes_</a> = {0, 1, 2};</div>
+<div class="line"><a class="code hl_function" href="classemberfield_1_1mesh_1_1Mesh.html#a6eb941def72145235e5c9cfecdd9e639">data</a>.<a class="code hl_variable" href="structemberfield_1_1mesh_1_1MeshData.html#aef9550762c2a820f800c9e5445c46b24">elements_</a>.push_back(std::move(surface));</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1mesh_1_1Mesh.html">Mesh</a> mesh(std::move(<a class="code hl_function" href="classemberfield_1_1mesh_1_1Mesh.html#a6eb941def72145235e5c9cfecdd9e639">data</a>));</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> taggedNode = mesh.nodeIndex(42);</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>&amp; taggedPosition = mesh.data().nodes_[taggedNode].position_;</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> localNodes = mesh.connectivity(0, 0);</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>&amp; firstPosition = mesh.data().nodes_[localNodes.front()].position_;</div>
+<div class="ttc" id="aclassemberfield_1_1mesh_1_1Mesh_html"><div class="ttname"><a href="classemberfield_1_1mesh_1_1Mesh.html">emberfield::mesh::Mesh</a></div><div class="ttdoc">接管宿主网格并提供经结构校验的节点标签和单元连接查询。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:276</div></div>
+<div class="ttc" id="aclassemberfield_1_1mesh_1_1Mesh_html_a6eb941def72145235e5c9cfecdd9e639"><div class="ttname"><a href="classemberfield_1_1mesh_1_1Mesh.html#a6eb941def72145235e5c9cfecdd9e639">emberfield::mesh::Mesh::data</a></div><div class="ttdeci">const MeshData &amp; data() const noexcept</div><div class="ttdoc">借用网格拥有的构建数据。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:319</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1mesh_html"><div class="ttname"><a href="namespaceemberfield_1_1mesh.html">emberfield::mesh</a></div><div class="ttdoc">定义宿主网格、来源标识与离散拓扑表示。</div><div class="ttdef"><b>Definition</b> FacetTopology.cuh:12</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1mesh_html_a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b"><div class="ttname"><a href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b">emberfield::mesh::CellFamily::Triangle</a></div><div class="ttdeci">@ Triangle</div><div class="ttdoc">三角形。</div></div>
+<div class="ttc" id="astructemberfield_1_1mesh_1_1ElementBlock_html"><div class="ttname"><a href="structemberfield_1_1mesh_1_1ElementBlock.html">emberfield::mesh::ElementBlock</a></div><div class="ttdoc">保存共享布局和分类的一组单元及其压缩连接表。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:134</div></div>
+<div class="ttc" id="astructemberfield_1_1mesh_1_1ElementBlock_html_a34047a838fb49c188463253a41a7966b"><div class="ttname"><a href="structemberfield_1_1mesh_1_1ElementBlock.html#a34047a838fb49c188463253a41a7966b">emberfield::mesh::ElementBlock::nodes_</a></div><div class="ttdeci">std::vector&lt; Index &gt; nodes_</div><div class="ttdoc">与各行局部节点顺序一致的零基节点索引。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:139</div></div>
+<div class="ttc" id="astructemberfield_1_1mesh_1_1ElementBlock_html_a604984ccb9e77799f1ff9844de867de6"><div class="ttname"><a href="structemberfield_1_1mesh_1_1ElementBlock.html#a604984ccb9e77799f1ff9844de867de6">emberfield::mesh::ElementBlock::offsets_</a></div><div class="ttdeci">std::vector&lt; Index &gt; offsets_</div><div class="ttdoc">长度为单元数+1。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:138</div></div>
+<div class="ttc" id="astructemberfield_1_1mesh_1_1ElementBlock_html_a92df1f8e8baf4c48a99b9bed11a7397f"><div class="ttname"><a href="structemberfield_1_1mesh_1_1ElementBlock.html#a92df1f8e8baf4c48a99b9bed11a7397f">emberfield::mesh::ElementBlock::tags_</a></div><div class="ttdeci">std::vector&lt; Tag &gt; tags_</div><div class="ttdoc">单元持久标签。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:137</div></div>
+<div class="ttc" id="astructemberfield_1_1mesh_1_1ElementBlock_html_a9b827a03b35b8d967ae145cf240ddbe4"><div class="ttname"><a href="structemberfield_1_1mesh_1_1ElementBlock.html#a9b827a03b35b8d967ae145cf240ddbe4">emberfield::mesh::ElementBlock::type_</a></div><div class="ttdeci">ElementType type_</div><div class="ttdoc">参考拓扑和局部节点顺序约定。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:136</div></div>
+<div class="ttc" id="astructemberfield_1_1mesh_1_1MeshData_html"><div class="ttname"><a href="structemberfield_1_1mesh_1_1MeshData.html">emberfield::mesh::MeshData</a></div><div class="ttdoc">汇集构造网格所需的可编辑宿主数据。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:219</div></div>
+<div class="ttc" id="astructemberfield_1_1mesh_1_1MeshData_html_ad1d516c4c409e363dd55d9478b01daa1"><div class="ttname"><a href="structemberfield_1_1mesh_1_1MeshData.html#ad1d516c4c409e363dd55d9478b01daa1">emberfield::mesh::MeshData::nodes_</a></div><div class="ttdeci">std::vector&lt; Node &gt; nodes_</div><div class="ttdoc">节点顺序定义连续索引。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:220</div></div>
+<div class="ttc" id="astructemberfield_1_1mesh_1_1MeshData_html_aef9550762c2a820f800c9e5445c46b24"><div class="ttname"><a href="structemberfield_1_1mesh_1_1MeshData.html#aef9550762c2a820f800c9e5445c46b24">emberfield::mesh::MeshData::elements_</a></div><div class="ttdeci">std::vector&lt; ElementBlock &gt; elements_</div><div class="ttdoc">混合单元块。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:221</div></div>
+</div><!-- fragment --> </dd></dl>
+</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ab82a7d44e531a423d02eca9999723c60" name="ab82a7d44e531a423d02eca9999723c60"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab82a7d44e531a423d02eca9999723c60">&#9670;&#160;</a></span>Mesh() <span class="overload">[1/3]</span></h2>
 
@@ -148,16 +182,21 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>构造并验证完整网格。 </p>
+<p>接管并验证网格构建数据，同时建立标签查询表。 </p>
+<p>按节点顺序建立标签到索引的映射并验证节点位置和分类参数。 遍历单元块检查描述符、行边界、节点索引和全局单元标签，随后以标签及维度检查显式单元边界。 校验还覆盖分类实体、物理组、周期映射、分区和参数化样本。 分类及实体关联检查允许保留局部网格之外的实体键。显式单元边界和单元级分区成员必须引用当前网格中的单元。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">data</td><td>所有权将被接管的构建数据。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">data</td><td>按值传入的构建数据。缺省构造空网格。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>标签唯一、连接合法、数值有限。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值；失败抛invalid_argument或标准分配异常。 <div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1mesh_1_1Mesh.html">Mesh</a> m(std::move(<a class="code hl_function" href="classemberfield_1_1mesh_1_1Mesh.html#a6eb941def72145235e5c9cfecdd9e639">data</a>)); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>网格结构、数值或附属记录违反约束。 </td></tr>
+    <tr><td class="paramname">std::bad_alloc</td><td>构建映射或校验所需的存储分配失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -185,16 +224,19 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>深复制网格和查询索引。 </p>
+<p>深复制网格数据及节点查询表。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>来源。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>源网格。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值；分配失败抛标准异常。<div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1mesh_1_1Mesh.html">Mesh</a> copy(original); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::bad_alloc</td><td>分配副本存储失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -222,16 +264,13 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>转移所有权，来源恢复为空网格。 </p>
+<p>接管网格数据及查询表，将源对象置为空网格。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>来源。</td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">other</td><td>所有权转移来源。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值，不抛异常。<div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1mesh_1_1Mesh.html">Mesh</a> target(std::move(source)); </div>
-</div><!-- fragment --> </dd></dl>
 
 </div>
 </div>
@@ -262,17 +301,22 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>获取单元的连接视图。 </p>
+<p>借用指定单元的连接行。 </p>
+<p>通过块索引与块内行号读取相邻偏移，并在扁平连接数组中取得对应子视图。 各项按布局的局部节点顺序排列。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">block</td><td>块索引。</td></tr>
-    <tr><td class="paramname">element</td><td>块内单元索引。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">block</td><td>零基元素块索引。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">element</td><td>零基块内单元索引。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>两索引有效。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>节点连续索引的只读span；越界抛out_of_range。<div class="fragment"><div class="line"><span class="keyword">auto</span> c=m.connectivity(0,0); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>节点连续索引的只读视图。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::out_of_range</td><td>元素块或单元索引越界。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -299,9 +343,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>读取不可变网格，无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>生命周期受网格限制的常量引用。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; d=m.data(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用网格拥有的构建数据。 </p>
+<dl class="section return"><dt>Returns</dt><dd>当前存储的只读引用。 </dd></dl>
 
 </div>
 </div>
@@ -321,16 +364,20 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>将持久标签解析为连续索引。 </p>
+<p>将持久节点标签解析为网格节点位置。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">tag</td><td>正节点标签。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">tag</td><td>待查询的持久节点标签。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>标签存在。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>连续索引，不存在抛out_of_range。 <div class="fragment"><div class="line"><span class="keyword">auto</span> i=m.nodeIndex(42); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>节点在 <a class="el" href="structemberfield_1_1mesh_1_1MeshData.html#ad1d516c4c409e363dd55d9478b01daa1" title="节点顺序定义连续索引。">MeshData::nodes_</a> 中的零基索引。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::out_of_range</td><td>网格中没有该标签。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -350,16 +397,20 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>以复制交换提供强异常保证。 </p>
+<p>以完整副本替换当前网格及索引。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>来源。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>源网格。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>当前对象；失败保留原值。<div class="fragment"><div class="line">target=source; </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>当前网格。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::bad_alloc</td><td>分配副本存储失败，当前对象保持原值。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -387,22 +438,19 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>替换网格所有权，来源恢复为空；支持自移动。 </p>
+<p>转移网格数据和索引。支持自移动，自移动保留当前值。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>来源。</td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">other</td><td>转移来源。来源与当前对象不同时，转移后为空网格。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>当前对象，不抛异常。<div class="fragment"><div class="line">target=std::move(source); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>当前网格。 </dd></dl>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following files:<ul>
-<li>include/DataStructure/Mesh/<a class="el" href="Mesh_8cuh_source.html">Mesh.cuh</a></li>
-<li>src/DataStructure/Mesh/<a class="el" href="Mesh_8cu.html">Mesh.cu</a></li>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>include/Core/DataStructure/Mesh/<a class="el" href="Mesh_8cuh_source.html">Mesh.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

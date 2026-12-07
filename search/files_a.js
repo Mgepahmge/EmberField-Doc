@@ -1,15 +1,13 @@
 var searchData=
 [
-  ['main_2ecu_0',['main.cu',['../main_8cu.html',1,'']]],
-  ['matrix_2dmarket_2emd_1',['matrix-market.md',['../matrix-market_8md.html',1,'']]],
-  ['matrixmarket_2ecu_2',['MatrixMarket.cu',['../MatrixMarket_8cu.html',1,'']]],
-  ['matrixmarket_2ecuh_3',['MatrixMarket.cuh',['../MatrixMarket_8cuh.html',1,'']]],
-  ['memory_2ecu_4',['Memory.cu',['../Memory_8cu.html',1,'']]],
-  ['memory_2ecuh_5',['Memory.cuh',['../Memory_8cuh.html',1,'']]],
-  ['mesh_2droundtrip_2ecu_6',['mesh-roundtrip.cu',['../mesh-roundtrip_8cu.html',1,'']]],
-  ['mesh_2ecu_7',['Mesh.cu',['../Mesh_8cu.html',1,'']]],
-  ['mesh_2ecuh_8',['Mesh.cuh',['../Mesh_8cuh.html',1,'']]],
-  ['mesh_2emd_9',['mesh.md',['../mesh_8md.html',1,'']]],
-  ['msh_2ecu_10',['Msh.cu',['../Msh_8cu.html',1,'']]],
-  ['msh_2ecuh_11',['Msh.cuh',['../Msh_8cuh.html',1,'']]]
+  ['libraryoperations_2ecuh_0',['LibraryOperations.cuh',['../LibraryOperations_8cuh.html',1,'']]],
+  ['libraryphases_2ecuh_1',['LibraryPhases.cuh',['../LibraryPhases_8cuh.html',1,'']]],
+  ['libraryresources_2ecuh_2',['LibraryResources.cuh',['../LibraryResources_8cuh.html',1,'']]],
+  ['limits_2emd_3',['limits.md',['../limits_8md.html',1,'']]],
+  ['linearalgebra_2ecuh_4',['LinearAlgebra.cuh',['../LinearAlgebra_8cuh.html',1,'']]],
+  ['localblock_2ecuh_5',['localblock.cuh',['../Algorithms_2Solver_2LocalBlock_8cuh.html',1,'(Global Namespace)'],['../Kernel_2Sparse_2LocalBlock_8cuh.html',1,'(Global Namespace)'],['../Operators_2Sparse_2LocalBlock_8cuh.html',1,'(Global Namespace)']]],
+  ['localblockexecution_2ecuh_6',['LocalBlockExecution.cuh',['../LocalBlockExecution_8cuh.html',1,'']]],
+  ['localrelaxation_2ecuh_7',['LocalRelaxation.cuh',['../LocalRelaxation_8cuh.html',1,'']]],
+  ['localrelaxationmethod_2ecuh_8',['LocalRelaxationMethod.cuh',['../LocalRelaxationMethod_8cuh.html',1,'']]],
+  ['localresultaccess_2ecuh_9',['LocalResultAccess.cuh',['../LocalResultAccess_8cuh.html',1,'']]]
 ];

@@ -88,13 +88,19 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>跨模块的性能分析范围工具。  
+<p>提供热传导有限元求解器的公共接口及其基础数据类型。  
 <a href="namespaceemberfield.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
+<tr class="memitem:namespaceemberfield_1_1algorithms" id="r_namespaceemberfield_1_1algorithms"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms.html">algorithms</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1algorithms"><td class="mdescLeft">&#160;</td><td class="mdescRight">定义按计算步骤组织、借用执行资源的算法。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1assembly" id="r_namespaceemberfield_1_1assembly"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1assembly.html">assembly</a></td></tr>
 <tr class="memdesc:namespaceemberfield_1_1assembly"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供局部贡献到全局规范稀疏结构的独立组装。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:namespaceemberfield_1_1cli" id="r_namespaceemberfield_1_1cli"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1cli.html">cli</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1cli"><td class="mdescLeft">&#160;</td><td class="mdescRight">EmberField终端观察与进度接口，不持有数值资源。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1detail" id="r_namespaceemberfield_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1detail.html">detail</a></td></tr>
 <tr class="memdesc:namespaceemberfield_1_1detail"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供数据结构内部使用的存储与尺寸检查设施。 <br /></td></tr>
@@ -102,104 +108,165 @@ Namespaces</h2></td></tr>
 <tr class="memitem:namespaceemberfield_1_1device" id="r_namespaceemberfield_1_1device"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1device.html">device</a></td></tr>
 <tr class="memdesc:namespaceemberfield_1_1device"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供内部CUDA错误和设备契约辅助。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:namespaceemberfield_1_1execution" id="r_namespaceemberfield_1_1execution"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1execution.html">execution</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1execution"><td class="mdescLeft">&#160;</td><td class="mdescRight">管理数学库资源及其执行视图。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1fem" id="r_namespaceemberfield_1_1fem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1fem.html">fem</a></td></tr>
-<tr class="memdesc:namespaceemberfield_1_1fem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供参考有限元、形函数和不施加物理约束的自由度空间。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1fem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供参考有限元、求积规则和数值诊断类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1field" id="r_namespaceemberfield_1_1field"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1field.html">field</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1field"><td class="mdescLeft">&#160;</td><td class="mdescRight">表示结果发布所需的静态网格、数值数组与采样快照。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1io" id="r_namespaceemberfield_1_1io"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html">io</a></td></tr>
 <tr class="memdesc:namespaceemberfield_1_1io"><td class="mdescLeft">&#160;</td><td class="mdescRight">资源文件适配层，不向计算模块暴露JSON类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1iteration" id="r_namespaceemberfield_1_1iteration"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1iteration.html">iteration</a></td></tr>
-<tr class="memdesc:namespaceemberfield_1_1iteration"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供求解组件共享的矩阵和向量前置条件检查。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1iteration"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查迭代求解所需的矩阵、尺寸和设备前置条件。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:namespaceemberfield_1_1kernels" id="r_namespaceemberfield_1_1kernels"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels.html">kernels</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1kernels"><td class="mdescLeft">&#160;</td><td class="mdescRight">实现由 Operator 启动的 CUDA 设备计算。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1linalg" id="r_namespaceemberfield_1_1linalg"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html">linalg</a></td></tr>
-<tr class="memdesc:namespaceemberfield_1_1linalg"><td class="mdescLeft">&#160;</td><td class="mdescRight">封装由 cuBLAS 与 cuSPARSE 执行的基础线性代数运算。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1linalg"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供线性代数具名运算及可复用执行上下文。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1mesh" id="r_namespaceemberfield_1_1mesh"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1mesh.html">mesh</a></td></tr>
-<tr class="memdesc:namespaceemberfield_1_1mesh"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供独立于文件格式、离散算子及CUDA存储的网格模型。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1mesh"><td class="mdescLeft">&#160;</td><td class="mdescRight">定义宿主网格、来源标识与离散拓扑表示。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespaceemberfield_1_1multigrid" id="r_namespaceemberfield_1_1multigrid"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1multigrid.html">multigrid</a></td></tr>
+<tr class="memitem:namespaceemberfield_1_1operators" id="r_namespaceemberfield_1_1operators"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators.html">operators</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:namespaceemberfield_1_1preconditioner" id="r_namespaceemberfield_1_1preconditioner"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1preconditioner.html">preconditioner</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1problem" id="r_namespaceemberfield_1_1problem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html">problem</a></td></tr>
 <tr class="memdesc:namespaceemberfield_1_1problem"><td class="mdescLeft">&#160;</td><td class="mdescRight">物理算例的组装适配，不承担通用稀疏运算。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1systems" id="r_namespaceemberfield_1_1systems"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1systems.html">systems</a></td></tr>
-<tr class="memdesc:namespaceemberfield_1_1systems"><td class="mdescLeft">&#160;</td><td class="mdescRight">与网格、材料和求解器解耦的设备线性系统运算。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1systems"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热系统构造、温度状态校验和约束消元。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1thermal" id="r_namespaceemberfield_1_1thermal"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html">thermal</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1thermal"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供局部热积分、GPU 批计算及热场后处理接口。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html">Amg</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">组合独立 GPU 运算的非平滑聚合 AMG 预条件子。  <a href="classemberfield_1_1Amg.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">构建并复用 GPU 聚合层次，为外层迭代提供多重网格校正。  <a href="classemberfield_1_1Amg.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1AmgLevelStatistics.html">AmgLevelStatistics</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">每层规模和聚合统计。  <a href="structemberfield_1_1AmgLevelStatistics.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">记录已准备层矩阵的规模及其向下一层粗化的聚合分布。  <a href="structemberfield_1_1AmgLevelStatistics.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1AmgOptions.html">AmgOptions</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置 YHAMG-GPU 原生聚合层次和循环。  <a href="structemberfield_1_1AmgOptions.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1AmgPreOptions.html">AmgPreOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存 AMG 的粗化策略、循环类型和细层平滑开关。  <a href="structemberfield_1_1AmgPreOptions.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1BiCgStab.html">BiCgStab</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">实现右预条件 BiCGStab，默认组合 AMG，可注入任意 Preconditioner。  <a href="classemberfield_1_1BiCgStab.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">用独占预条件组件及复用的设备资源执行BiCGStab。  <a href="classemberfield_1_1BiCgStab.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BiCgStabOptions.html">BiCgStabOptions</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置求解容差、迭代上限及真实残差刷新周期。  <a href="structemberfield_1_1BiCgStabOptions.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BiCgStabSmrOptions.html">BiCgStabSmrOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置每次 BiCGStab 平滑的预算及真实残差规则。  <a href="structemberfield_1_1BiCgStabSmrOptions.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Cg.html">Cg</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">组合固定预条件动作的 CG 求解器，默认使用恒等预条件子。  <a href="classemberfield_1_1Cg.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BiCgStabSolverOptions.html">BiCgStabSolverOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置右预条件 BiCGStab 的预算、停止阈值与递推刷新。  <a href="structemberfield_1_1BiCgStabSolverOptions.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1CgOptions.html">CgOptions</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置 CG 容差、迭代上限和真实残差刷新周期。  <a href="structemberfield_1_1CgOptions.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1BlockRelaxation.html">BlockRelaxation</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">用独立局部块的松弛或三角求解构造块 <a class="el" href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。">Jacobi</a> 型校正。  <a href="classemberfield_1_1BlockRelaxation.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BlockRelaxationPreOptions.html">BlockRelaxationPreOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置分块、块内求解动作和候选资源预算。  <a href="structemberfield_1_1BlockRelaxationPreOptions.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1BlockRelaxationSmoother.html">BlockRelaxationSmoother</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">从已有近似解执行固定轮数的分块残差校正。  <a href="classemberfield_1_1BlockRelaxationSmoother.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BlockRelaxationSmrOptions.html">BlockRelaxationSmrOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置块内求解、外层残差校正次数和阻尼。  <a href="structemberfield_1_1BlockRelaxationSmrOptions.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1CgSmrOptions.html">CgSmrOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置每次 CG 平滑的预算及真实残差规则。  <a href="structemberfield_1_1CgSmrOptions.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用独立缓冲区保存行偏移、列索引与非零元素的 CSR 矩阵。  <a href="classemberfield_1_1CsrMatrix.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有零基压缩稀疏行布局的形状、结构与数值。  <a href="classemberfield_1_1CsrMatrix.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。  <a href="classemberfield_1_1CudaBuffer.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">在一个 CUDA 设备上下文中管理连续平凡元素的独占存储。  <a href="classemberfield_1_1CudaBuffer.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaError.html">CudaError</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存 CUDA 运行时失败信息的异常。  <a href="classemberfield_1_1CudaError.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保留一次 CUDA 运行时失败的错误码与操作上下文。  <a href="classemberfield_1_1CudaError.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1DenseMatrix.html">DenseMatrix</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">按行主序存储稠密矩阵，并保持维度与缓冲区大小一致。  <a href="classemberfield_1_1DenseMatrix.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有固定行列尺寸的行主序稠密矩阵。  <a href="classemberfield_1_1DenseMatrix.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1DiagonalPreconditioner.html">DiagonalPreconditioner</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">以规范矩阵的正对角倒数构造固定的逐项预条件缩放。  <a href="classemberfield_1_1DiagonalPreconditioner.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1GlobalMemory.html">GlobalMemory</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用 cudaMalloc 分配设备全局内存的策略。  <a href="structemberfield_1_1GlobalMemory.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用 cudaMalloc 分配设备全局存储。主机通过传输入口读写。  <a href="structemberfield_1_1GlobalMemory.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Identity.html">Identity</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">恒等预条件子，以同一接口支持无预条件求解。  <a href="classemberfield_1_1Identity.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">经统一预条件接口返回与输入相同的校正向量。  <a href="classemberfield_1_1Identity.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1IdentitySmoother.html">IdentitySmoother</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">验证调用契约后保留传入的近似解。  <a href="classemberfield_1_1IdentitySmoother.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1IterationInfo.html">IterationInfo</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">表示一次观察回调携带的标量快照。  <a href="structemberfield_1_1IterationInfo.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1IterationObserver.html">IterationObserver</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">接收同一求解调用中的同步残差事件。  <a href="classemberfield_1_1IterationObserver.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1IterationSubscription.html">IterationSubscription</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">在指定作用域内替换求解器的观察者。  <a href="classemberfield_1_1IterationSubscription.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Jacobi.html">Jacobi</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">复用逆对角线和向量缓存执行加权 Jacobi；实例不可并发调用。  <a href="classemberfield_1_1Jacobi.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">用固定次数的带权 <a class="el" href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。">Jacobi</a> 扫描更新已有近似解。  <a href="classemberfield_1_1Jacobi.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1JacobiPreconditioner.html">JacobiPreconditioner</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">复用同一个带权 <a class="el" href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。">Jacobi</a> 平滑器生成固定扫描次数的校正。  <a href="classemberfield_1_1JacobiPreconditioner.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1JacobiPreOptions.html">JacobiPreOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置 <a class="el" href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。">Jacobi</a> 预条件子的主体校正。  <a href="structemberfield_1_1JacobiPreOptions.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1JacobiSmrOptions.html">JacobiSmrOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">控制单次 <a class="el" href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。">Jacobi</a> 平滑调用内部的扫描次数和权重。  <a href="structemberfield_1_1JacobiSmrOptions.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1ManagedMemory.html">ManagedMemory</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用 cudaMallocManaged 分配统一内存的策略。  <a href="structemberfield_1_1ManagedMemory.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用 cudaMallocManaged 分配统一内存，两端共享地址。访问时遵循 CUDA 同步约束。  <a href="structemberfield_1_1ManagedMemory.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1MappedMemory.html">MappedMemory</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用 cudaHostAllocMapped 分配设备可映射主机内存的策略。  <a href="structemberfield_1_1MappedMemory.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用 cudaHostAlloc 建立可映射的页锁定主机存储，要求分配设备支持主机内存映射。  <a href="structemberfield_1_1MappedMemory.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1NvtxProfiler.html">NvtxProfiler</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造时压入、释放或析构时弹出一个当前线程NVTX范围。  <a href="classemberfield_1_1NvtxProfiler.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">以对象生命周期管理当前线程的一次 NVTX 栈范围。  <a href="classemberfield_1_1NvtxProfiler.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Pcg.html">Pcg</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">用独占预条件组件及复用的设备资源执行PCG。  <a href="classemberfield_1_1Pcg.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1PcgSolverOptions.html">PcgSolverOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置预条件共轭梯度的迭代预算、停止阈值与残差刷新。  <a href="structemberfield_1_1PcgSolverOptions.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1PinnedMemory.html">PinnedMemory</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用 cudaMallocHost 分配页锁定主机内存的策略。  <a href="structemberfield_1_1PinnedMemory.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用 cudaMallocHost 分配页锁定的主机暂存区。包装层仅提供主机访问。  <a href="structemberfield_1_1PinnedMemory.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Preconditioner.html">Preconditioner</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">预条件接口，apply 覆盖输出，不依赖其原值。  <a href="classemberfield_1_1Preconditioner.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">定义从输入残差或右端到预条件校正向量的多态接口。  <a href="classemberfield_1_1Preconditioner.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1PreconditionerSmootherFactories.html">PreconditionerSmootherFactories</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">独立指定单层预条件子的前、后平滑器及调用次数。  <a href="structemberfield_1_1PreconditionerSmootherFactories.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Richardson.html">Richardson</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">用独占预条件组件及复用的设备资源执行预条件 Richardson。  <a href="classemberfield_1_1Richardson.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1RichardsonSolverOptions.html">RichardsonSolverOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置预条件 <a class="el" href="classemberfield_1_1Richardson.html" title="用独占预条件组件及复用的设备资源执行预条件 Richardson。">Richardson</a> 的校正预算、停止阈值和外层松弛。  <a href="structemberfield_1_1RichardsonSolverOptions.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Smoother.html">Smoother</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">迭代平滑器接口，apply 从传入初值更新近似解。  <a href="classemberfield_1_1Smoother.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">从调用方提供的近似解出发更新线性系统的解向量。  <a href="classemberfield_1_1Smoother.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Solver.html">Solver</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">迭代求解接口，使用传入初值并返回明确的终止报告。  <a href="classemberfield_1_1Solver.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">通过统一接口准备一个稀疏系统并求解多组右端。  <a href="classemberfield_1_1Solver.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1SolveResult.html">SolveResult</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存真实残差和终止原因。  <a href="structemberfield_1_1SolveResult.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">汇总一次迭代求解结束时的状态、轮数及残差。  <a href="structemberfield_1_1SolveResult.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Vector.html">Vector</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">以连续存储表示一维向量，通过组合管理 CUDA Buffer。  <a href="classemberfield_1_1Vector.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有线性代数向量或工作向量所使用的连续一维存储。  <a href="classemberfield_1_1Vector.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1Version.html">Version</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存语义化版本号的主版本、次版本和修订版本。  <a href="structemberfield_1_1Version.html#details">More...</a><br /></td></tr>
@@ -207,6 +274,9 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="concepts" name="concepts"></a>
 Concepts</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">concept &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="conceptemberfield_1_1LinearObject.html">LinearObject</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">约束参与表达式重载的线性代数对象。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">concept &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="conceptemberfield_1_1CsrIndex.html">CsrIndex</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">限定 CSR 索引为 32 位或 64 位有符号整数。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -216,25 +286,30 @@ Concepts</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">concept &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="conceptemberfield_1_1MemoryPolicy.html">MemoryPolicy</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">限定为项目支持的 CUDA 分配策略。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">concept &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="conceptemberfield_1_1LinearObject.html">LinearObject</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">限定为具有受支持浮点类型和线性代数缩放接口的数据结构。 <br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
+<tr class="memitem:a8d55d88cc31138539da32493eaf1e2d3" id="r_a8d55d88cc31138539da32493eaf1e2d3"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T, CsrIndex I = int&gt; </td></tr>
+<tr class="memitem:a8d55d88cc31138539da32493eaf1e2d3"><td class="memTemplItemLeft" align="right" valign="top">using&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a8d55d88cc31138539da32493eaf1e2d3">BiCgStabSmoother</a> = <a class="el" href="classemberfield_1_1iteration_1_1KrylovSmoothing.html">iteration::KrylovSmoothing</a>&lt; T, I, <a class="el" href="structemberfield_1_1BiCgStabSmrOptions.html">BiCgStabSmrOptions</a>&lt; T &gt;, false &gt;</td></tr>
+<tr class="memdesc:a8d55d88cc31138539da32493eaf1e2d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">用有限预算的 BiCGStab 更新当前近似解。  <br /></td></tr>
+<tr class="separator:a8d55d88cc31138539da32493eaf1e2d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5e81c25926181f706ce86db1fbe09d0d" id="r_a5e81c25926181f706ce86db1fbe09d0d"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T, CsrIndex I = int&gt; </td></tr>
+<tr class="memitem:a5e81c25926181f706ce86db1fbe09d0d"><td class="memTemplItemLeft" align="right" valign="top">using&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a5e81c25926181f706ce86db1fbe09d0d">CgSmoother</a> = <a class="el" href="classemberfield_1_1iteration_1_1KrylovSmoothing.html">iteration::KrylovSmoothing</a>&lt; T, I, <a class="el" href="structemberfield_1_1CgSmrOptions.html">CgSmrOptions</a>&lt; T &gt;, true &gt;</td></tr>
+<tr class="memdesc:a5e81c25926181f706ce86db1fbe09d0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">用有限预算的 CG 更新当前近似解。  <br /></td></tr>
+<tr class="separator:a5e81c25926181f706ce86db1fbe09d0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a952a9e9dd883d2b7a065250aa614ee91" id="r_a952a9e9dd883d2b7a065250aa614ee91"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a952a9e9dd883d2b7a065250aa614ee91">MemoryStrategy</a> = std::variant&lt; <a class="el" href="structemberfield_1_1GlobalMemory.html">GlobalMemory</a>, <a class="el" href="structemberfield_1_1PinnedMemory.html">PinnedMemory</a>, <a class="el" href="structemberfield_1_1MappedMemory.html">MappedMemory</a>, <a class="el" href="structemberfield_1_1ManagedMemory.html">ManagedMemory</a> &gt;</td></tr>
 <tr class="memdesc:a952a9e9dd883d2b7a065250aa614ee91"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存运行时可切换的内存策略，通过静态重载分派实际分配操作。  <br /></td></tr>
 <tr class="separator:a952a9e9dd883d2b7a065250aa614ee91"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
-<tr class="memitem:a285ad61bfda9b0767f730d0cb98b75ce" id="r_a285ad61bfda9b0767f730d0cb98b75ce"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a285ad61bfda9b0767f730d0cb98b75ce">MemoryType</a> { <a class="el" href="namespaceemberfield.html#a285ad61bfda9b0767f730d0cb98b75cea4cc6684df7b4a92b1dec6fce3264fac8">Global</a>
-, <a class="el" href="namespaceemberfield.html#a285ad61bfda9b0767f730d0cb98b75cea3c5e891bff07947cbae2fda89162df9f">Pinned</a>
-, <a class="el" href="namespaceemberfield.html#a285ad61bfda9b0767f730d0cb98b75cea7f672a44d15d9c358a8e9d106d20ac22">Mapped</a>
-, <a class="el" href="namespaceemberfield.html#a285ad61bfda9b0767f730d0cb98b75cea80c202b1c3fd395a7bfe4d846c914bc3">Managed</a>
+<tr class="memitem:a01722e347f3e5b9d101daf2414c92b49" id="r_a01722e347f3e5b9d101daf2414c92b49"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a01722e347f3e5b9d101daf2414c92b49">LocalRelaxation</a> { <a class="el" href="namespaceemberfield.html#a01722e347f3e5b9d101daf2414c92b49a9cb178550db7867c843d946b3bec689a">ForwardSor</a>
+, <a class="el" href="namespaceemberfield.html#a01722e347f3e5b9d101daf2414c92b49a37f423a4083a8bbf0d3f4ece72d862a0">BackwardSor</a>
+, <a class="el" href="namespaceemberfield.html#a01722e347f3e5b9d101daf2414c92b49a07e96aa4428e9ea3d0ce9314f13e248e">Ssor</a>
+, <a class="el" href="namespaceemberfield.html#a01722e347f3e5b9d101daf2414c92b49ac84ce85b6bfbfa4ad1983fe305494ab0">Cholesky</a>
  }</td></tr>
-<tr class="memdesc:a285ad61bfda9b0767f730d0cb98b75ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">CUDA 内存类别，分别表示设备、页锁定主机、映射主机及统一内存。  <a href="namespaceemberfield.html#a285ad61bfda9b0767f730d0cb98b75ce">More...</a><br /></td></tr>
-<tr class="separator:a285ad61bfda9b0767f730d0cb98b75ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memdesc:a01722e347f3e5b9d101daf2414c92b49"><td class="mdescLeft">&#160;</td><td class="mdescRight">选择连续行块上的局部校正方法。  <a href="namespaceemberfield.html#a01722e347f3e5b9d101daf2414c92b49">More...</a><br /></td></tr>
+<tr class="separator:a01722e347f3e5b9d101daf2414c92b49"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a555a7833a7dcaa8e8fff97cb7777e0be" id="r_a555a7833a7dcaa8e8fff97cb7777e0be"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0be">NvtxColor</a> : std::uint32_t { <br />
 &#160;&#160;<a class="el" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0beaee38e4d5dd68c4e440825018d549cb47">Red</a> = 0xFFFF0000
 , <a class="el" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bead382816a3cbeed082c9e216e7392eed1">Green</a> = 0xFF00FF00
@@ -254,19 +329,37 @@ Enumerations</h2></td></tr>
  }</td></tr>
 <tr class="memdesc:a555a7833a7dcaa8e8fff97cb7777e0be"><td class="mdescLeft">&#160;</td><td class="mdescRight">标准ARGB颜色，alpha通道固定为不透明。  <a href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0be">More...</a><br /></td></tr>
 <tr class="separator:a555a7833a7dcaa8e8fff97cb7777e0be"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac7bd480fd7b9c2c03e05dc144fc8059c" id="r_ac7bd480fd7b9c2c03e05dc144fc8059c"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059c">AmgCycle</a> { <a class="el" href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca5206560a306a2e085a437fd258eb57ce">V</a>
+, <a class="el" href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca61e9c06ea9a85a5088a499df6458d276">W</a>
+, <a class="el" href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca800618943025315f869e4e1f09471012">F</a>
+ }</td></tr>
+<tr class="memdesc:ac7bd480fd7b9c2c03e05dc144fc8059c"><td class="mdescLeft">&#160;</td><td class="mdescRight">选择 AMG 的 V、W 或 F 循环。  <a href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059c">More...</a><br /></td></tr>
+<tr class="separator:ac7bd480fd7b9c2c03e05dc144fc8059c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0354962952ffa8418a51c38b7fd29488" id="r_a0354962952ffa8418a51c38b7fd29488"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a0354962952ffa8418a51c38b7fd29488">IterationKind</a> { <a class="el" href="namespaceemberfield.html#a0354962952ffa8418a51c38b7fd29488a4f2a91e15af2631ff9424564b8a45fb2">Initial</a>
+, <a class="el" href="namespaceemberfield.html#a0354962952ffa8418a51c38b7fd29488a86c1e32c05338b57578313d8a6fa892d">Iteration</a>
+, <a class="el" href="namespaceemberfield.html#a0354962952ffa8418a51c38b7fd29488abeae421a14a34f831c113f61323d1ab3">Final</a>
+ }</td></tr>
+<tr class="memdesc:a0354962952ffa8418a51c38b7fd29488"><td class="mdescLeft">&#160;</td><td class="mdescRight">标识报告在一次求解中的位置。  <a href="namespaceemberfield.html#a0354962952ffa8418a51c38b7fd29488">More...</a><br /></td></tr>
+<tr class="separator:a0354962952ffa8418a51c38b7fd29488"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a935915ac9b5025524803d01003f9050c" id="r_a935915ac9b5025524803d01003f9050c"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a935915ac9b5025524803d01003f9050c">ResidualKind</a> { <a class="el" href="namespaceemberfield.html#a935915ac9b5025524803d01003f9050ca556c3dd912453ae5cb3095cd5054e6f4">Recursive</a>
+, <a class="el" href="namespaceemberfield.html#a935915ac9b5025524803d01003f9050caf827cf462f62848df37c5e1e94a4da74">True</a>
+ }</td></tr>
+<tr class="memdesc:a935915ac9b5025524803d01003f9050c"><td class="mdescLeft">&#160;</td><td class="mdescRight">区分递推残差和直接重算的真实残差。  <a href="namespaceemberfield.html#a935915ac9b5025524803d01003f9050c">More...</a><br /></td></tr>
+<tr class="separator:a935915ac9b5025524803d01003f9050c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac66a9b7dc83932fe4b590a574bc91c52" id="r_ac66a9b7dc83932fe4b590a574bc91c52"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52">SolveStatus</a> { <a class="el" href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec">Converged</a>
 , <a class="el" href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52a89d18cc81de326d8fc836491777795e0">MaxIterations</a>
 , <a class="el" href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52a15f2edbc1c359d13a40f962a24c058f8">Breakdown</a>
 , <a class="el" href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52a7b72182d64e36bc04139f756661b3984">NonFinite</a>
  }</td></tr>
-<tr class="memdesc:ac66a9b7dc83932fe4b590a574bc91c52"><td class="mdescLeft">&#160;</td><td class="mdescRight">标记求解终止原因。  <a href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52">More...</a><br /></td></tr>
+<tr class="memdesc:ac66a9b7dc83932fe4b590a574bc91c52"><td class="mdescLeft">&#160;</td><td class="mdescRight">描述求解在数值路径上的终止原因。  <a href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52">More...</a><br /></td></tr>
 <tr class="separator:ac66a9b7dc83932fe4b590a574bc91c52"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac7bd480fd7b9c2c03e05dc144fc8059c" id="r_ac7bd480fd7b9c2c03e05dc144fc8059c"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059c">AmgCycle</a> { <a class="el" href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca5206560a306a2e085a437fd258eb57ce">V</a>
-, <a class="el" href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca61e9c06ea9a85a5088a499df6458d276">W</a>
-, <a class="el" href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca800618943025315f869e4e1f09471012">F</a>
+<tr class="memitem:a285ad61bfda9b0767f730d0cb98b75ce" id="r_a285ad61bfda9b0767f730d0cb98b75ce"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a285ad61bfda9b0767f730d0cb98b75ce">MemoryType</a> { <a class="el" href="namespaceemberfield.html#a285ad61bfda9b0767f730d0cb98b75cea4cc6684df7b4a92b1dec6fce3264fac8">Global</a>
+, <a class="el" href="namespaceemberfield.html#a285ad61bfda9b0767f730d0cb98b75cea3c5e891bff07947cbae2fda89162df9f">Pinned</a>
+, <a class="el" href="namespaceemberfield.html#a285ad61bfda9b0767f730d0cb98b75cea7f672a44d15d9c358a8e9d106d20ac22">Mapped</a>
+, <a class="el" href="namespaceemberfield.html#a285ad61bfda9b0767f730d0cb98b75cea80c202b1c3fd395a7bfe4d846c914bc3">Managed</a>
  }</td></tr>
-<tr class="memdesc:ac7bd480fd7b9c2c03e05dc144fc8059c"><td class="mdescLeft">&#160;</td><td class="mdescRight">AMG 循环：V 单次误差校正、W 双次粗校正、F 嵌套初值后 V 校正。  <a href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059c">More...</a><br /></td></tr>
-<tr class="separator:ac7bd480fd7b9c2c03e05dc144fc8059c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memdesc:a285ad61bfda9b0767f730d0cb98b75ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">标识分配策略对应的地址访问方式。  <a href="namespaceemberfield.html#a285ad61bfda9b0767f730d0cb98b75ce">More...</a><br /></td></tr>
+<tr class="separator:a285ad61bfda9b0767f730d0cb98b75ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -305,37 +398,122 @@ requires requires(const Left&amp; left, const Right&amp; right) { <a class="el" 
 <tr class="separator:a84aa70a5bd264599cf1eb0584d806a30"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a071833af5cda64827971da5b3d2be669" id="r_a071833af5cda64827971da5b3d2be669"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
 <tr class="memitem:a071833af5cda64827971da5b3d2be669"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a071833af5cda64827971da5b3d2be669">operator+=</a> (Object &amp;left, const Object &amp;right)</td></tr>
-<tr class="memdesc:a071833af5cda64827971da5b3d2be669"><td class="mdescLeft">&#160;</td><td class="mdescRight">相加后覆盖左对象。  <br /></td></tr>
+<tr class="memdesc:a071833af5cda64827971da5b3d2be669"><td class="mdescLeft">&#160;</td><td class="mdescRight">用两对象之和替换左对象。  <br /></td></tr>
 <tr class="separator:a071833af5cda64827971da5b3d2be669"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a720a4433df8a70c523fd76526c2899f2" id="r_a720a4433df8a70c523fd76526c2899f2"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
 <tr class="memitem:a720a4433df8a70c523fd76526c2899f2"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a720a4433df8a70c523fd76526c2899f2">operator-=</a> (Object &amp;left, const Object &amp;right)</td></tr>
-<tr class="memdesc:a720a4433df8a70c523fd76526c2899f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">相减后覆盖左对象。  <br /></td></tr>
+<tr class="memdesc:a720a4433df8a70c523fd76526c2899f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">用两对象之差替换左对象。  <br /></td></tr>
 <tr class="separator:a720a4433df8a70c523fd76526c2899f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abaaf446cbf75b334042092ba6e2817cc" id="r_abaaf446cbf75b334042092ba6e2817cc"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
 <tr class="memitem:abaaf446cbf75b334042092ba6e2817cc"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#abaaf446cbf75b334042092ba6e2817cc">operator*=</a> (Object &amp;value, typename Object::ValueType factor)</td></tr>
-<tr class="memdesc:abaaf446cbf75b334042092ba6e2817cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">缩放并覆盖对象。  <br /></td></tr>
+<tr class="memdesc:abaaf446cbf75b334042092ba6e2817cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">用缩放结果替换对象。  <br /></td></tr>
 <tr class="separator:abaaf446cbf75b334042092ba6e2817cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a72a4248e524b721d6c9eb7090a3b876c" id="r_a72a4248e524b721d6c9eb7090a3b876c"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; </td></tr>
 <tr class="memitem:a72a4248e524b721d6c9eb7090a3b876c"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a72a4248e524b721d6c9eb7090a3b876c">operator/=</a> (Object &amp;value, typename Object::ValueType divisor)</td></tr>
-<tr class="memdesc:a72a4248e524b721d6c9eb7090a3b876c"><td class="mdescLeft">&#160;</td><td class="mdescRight">除以标量并覆盖对象。  <br /></td></tr>
+<tr class="memdesc:a72a4248e524b721d6c9eb7090a3b876c"><td class="mdescLeft">&#160;</td><td class="mdescRight">用标量除法结果替换对象。  <br /></td></tr>
 <tr class="separator:a72a4248e524b721d6c9eb7090a3b876c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0e8b628e512beb2d056fa026c1cd8ca4" id="r_a0e8b628e512beb2d056fa026c1cd8ca4"><td class="memTemplParams" colspan="2">template&lt;LinearObject Object&gt; <br />
 requires requires(const Object&amp; left, const Object&amp; right) { { <a class="el" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">linalg::multiply</a>(left, right) } -&gt; std::same_as&lt;Object&gt;; }</td></tr>
 <tr class="memitem:a0e8b628e512beb2d056fa026c1cd8ca4"><td class="memTemplItemLeft" align="right" valign="top">Object &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a0e8b628e512beb2d056fa026c1cd8ca4">operator*=</a> (Object &amp;left, const Object &amp;right)</td></tr>
-<tr class="memdesc:a0e8b628e512beb2d056fa026c1cd8ca4"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩阵乘法后覆盖左矩阵。  <br /></td></tr>
+<tr class="memdesc:a0e8b628e512beb2d056fa026c1cd8ca4"><td class="mdescLeft">&#160;</td><td class="mdescRight">用代数乘积替换左矩阵。  <br /></td></tr>
 <tr class="separator:a0e8b628e512beb2d056fa026c1cd8ca4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adc9ef7486d09c3170e31031ba22c1407" id="r_adc9ef7486d09c3170e31031ba22c1407"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1Version.html">Version</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#adc9ef7486d09c3170e31031ba22c1407">version</a> () noexcept</td></tr>
 <tr class="memdesc:adc9ef7486d09c3170e31031ba22c1407"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询当前链接的 EmberField 库版本。  <br /></td></tr>
 <tr class="separator:adc9ef7486d09c3170e31031ba22c1407"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b3c59db6d30a9988e6f62addb9ec5fd" id="r_a1b3c59db6d30a9988e6f62addb9ec5fd"><td class="memTemplParams" colspan="2">template&lt;BufferElement T, CsrIndex I&gt; </td></tr>
+<tr class="memitem:a1b3c59db6d30a9988e6f62addb9ec5fd"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html#a1b3c59db6d30a9988e6f62addb9ec5fd">makeDeviceCsr</a> (std::size_t rows, std::size_t columns, <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; I &gt; &amp;&amp;offsets, <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; I &gt; &amp;&amp;indices, <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;&amp;values)</td></tr>
+<tr class="memdesc:a1b3c59db6d30a9988e6f62addb9ec5fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">校验并接管设备生成的 CSR 缓冲区。  <br /></td></tr>
+<tr class="separator:a1b3c59db6d30a9988e6f62addb9ec5fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>跨模块的性能分析范围工具。 </p>
-<p>实现 GPU 两阶段匹配、图收缩、单点吸收、直接 Galerkin 归并、传输与粗层 LU。</p>
-<p>定义不依赖矩阵、平滑器和 GPU 执行方式的 V/W/F 循环调度。</p>
-<p>提供 YHAMG-GPU 原生聚合算法的独立 GPU 运算及聚合传输接口。</p>
-<p>提供热传导有限元求解器的公共接口及其基础数据类型。</p>
-<p>数值算法参考用户的非公开 YHAMG-GPU，保留匹配哈希与 GPU 阶段顺序。 </p>
+<div class="textblock"><p>提供热传导有限元求解器的公共接口及其基础数据类型。 </p>
+<p>跨模块的性能分析范围工具。 </p>
 </div><h2 class="groupheader">Typedef Documentation</h2>
+<a id="a8d55d88cc31138539da32493eaf1e2d3" name="a8d55d88cc31138539da32493eaf1e2d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d55d88cc31138539da32493eaf1e2d3">&#9670;&#160;</a></span>BiCgStabSmoother</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="namespaceemberfield.html#a8d55d88cc31138539da32493eaf1e2d3">emberfield::BiCgStabSmoother</a> = typedef <a class="el" href="classemberfield_1_1iteration_1_1KrylovSmoothing.html">iteration::KrylovSmoothing</a>&lt;T, I, <a class="el" href="structemberfield_1_1BiCgStabSmrOptions.html">BiCgStabSmrOptions</a>&lt;T&gt;, false&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>用有限预算的 BiCGStab 更新当前近似解。 </p>
+<p>可用于非对称方阵。递推依赖影子残差、步长与稳定化系数，遇到退化的分母或稳定化系数会报告中断。 平滑路径使用恒等预条件动作，以真实残差二范数和绝对容差判定提前结束。 真实残差刷新后若继续迭代，则从刷新后的残差重启递推。</p>
+<dl class="section user"><dt>准备与复用</dt><dd>setup() 在矩阵设备构造独立的规范 CSR 快照、乘法计划及算法所需向量。 成功后可释放原矩阵。同一矩阵的后续调用复用资源，系数或结构变化后须重新准备。 候选准备失败时保留最近成功状态，实例应串行使用。</dd></dl>
+<dl class="section user"><dt>初值、退出和异常</dt><dd>apply() 先复制 rhs 和已有 x 到独立缓存，允许两者引用同一向量。 Core 返回收敛或预算耗尽时写回当前近似解。递推中断或非有限状态转为 std::runtime_error， 异常发生在写回前，内部缓存可能已经更新。尚未准备时抛 std::logic_error，尺寸或设备不匹配时抛 std::invalid_argument。 构造时要求非负预算、有限非负容差及正的刷新周期，违反约束抛 std::invalid_argument。</dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>系数及向量的实数精度，支持 float 和 double。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 索引类型。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section user"><dt>使用示例</dt><dd>调用方已提供有效矩阵、同设备的右端及初始化过的近似解。 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Backend_2Solver_2Smoother_2BiCgStab_8cuh.html">Backend/Solver/Smoother/BiCgStab.cuh</a>&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype">void</span> smoothWithBiCgStab(<span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix&lt;double&gt;</a>&amp; matrix,</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1Vector.html">emberfield::Vector&lt;double&gt;</a>&amp; rhs, <a class="code hl_class" href="classemberfield_1_1Vector.html">emberfield::Vector&lt;double&gt;</a>&amp; x) {</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1BiCgStabSmrOptions.html">emberfield::BiCgStabSmrOptions&lt;double&gt;</a> options{3, 1e-10, 20};</div>
+<div class="line">    <a class="code hl_class" href="classemberfield_1_1iteration_1_1KrylovSmoothing.html">emberfield::BiCgStabSmoother&lt;double&gt;</a> smoother(options);</div>
+<div class="line">    smoother.setup(matrix);</div>
+<div class="line">    smoother.apply(rhs, x);</div>
+<div class="line">    <span class="comment">// 后续阶段可从更新后的 x 继续。</span></div>
+<div class="line">}</div>
+<div class="ttc" id="aBackend_2Solver_2Smoother_2BiCgStab_8cuh_html"><div class="ttname"><a href="Backend_2Solver_2Smoother_2BiCgStab_8cuh.html">BiCgStab.cuh</a></div><div class="ttdoc">提供有限预算的 BiCGStab 平滑器及其配置。</div></div>
+<div class="ttc" id="aclassemberfield_1_1CsrMatrix_html"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix</a></div><div class="ttdoc">拥有零基压缩稀疏行布局的形状、结构与数值。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:64</div></div>
+<div class="ttc" id="aclassemberfield_1_1Vector_html"><div class="ttname"><a href="classemberfield_1_1Vector.html">emberfield::Vector</a></div><div class="ttdoc">拥有线性代数向量或工作向量所使用的连续一维存储。</div><div class="ttdef"><b>Definition</b> Vector.cuh:47</div></div>
+<div class="ttc" id="aclassemberfield_1_1iteration_1_1KrylovSmoothing_html"><div class="ttname"><a href="classemberfield_1_1iteration_1_1KrylovSmoothing.html">emberfield::iteration::KrylovSmoothing</a></div><div class="ttdoc">从给定近似解执行有界 CG 或 BiCGStab 更新。</div><div class="ttdef"><b>Definition</b> KrylovSmoothing.cuh:53</div></div>
+<div class="ttc" id="astructemberfield_1_1BiCgStabSmrOptions_html"><div class="ttname"><a href="structemberfield_1_1BiCgStabSmrOptions.html">emberfield::BiCgStabSmrOptions</a></div><div class="ttdoc">配置每次 BiCGStab 平滑的预算及真实残差规则。</div><div class="ttdef"><b>Definition</b> Options.cuh:76</div></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="a5e81c25926181f706ce86db1fbe09d0d" name="a5e81c25926181f706ce86db1fbe09d0d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e81c25926181f706ce86db1fbe09d0d">&#9670;&#160;</a></span>CgSmoother</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="namespaceemberfield.html#a5e81c25926181f706ce86db1fbe09d0d">emberfield::CgSmoother</a> = typedef <a class="el" href="classemberfield_1_1iteration_1_1KrylovSmoothing.html">iteration::KrylovSmoothing</a>&lt;T, I, <a class="el" href="structemberfield_1_1CgSmrOptions.html">CgSmrOptions</a>&lt;T&gt;, true&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>用有限预算的 CG 更新当前近似解。 </p>
+<p>适用于调用方已知为对称正定的矩阵。Core 检查当前残差内积和搜索方向曲率，递推条件失效会报告中断。 平滑路径使用恒等预条件动作，以真实残差二范数和绝对容差判定提前结束。 真实残差刷新后若继续迭代，则从刷新后的残差重启递推。</p>
+<dl class="section user"><dt>准备与复用</dt><dd>setup() 在矩阵设备构造独立的规范 CSR 快照、乘法计划及算法所需向量。 成功后可释放原矩阵。同一矩阵的后续调用复用资源，系数或结构变化后须重新准备。 候选准备失败时保留最近成功状态，实例应串行使用。</dd></dl>
+<dl class="section user"><dt>初值、退出和异常</dt><dd>apply() 先复制 rhs 和已有 x 到独立缓存，允许两者引用同一向量。 Core 返回收敛或预算耗尽时写回当前近似解。递推中断或非有限状态转为 std::runtime_error， 异常发生在写回前，内部缓存可能已经更新。尚未准备时抛 std::logic_error，尺寸或设备不匹配时抛 std::invalid_argument。 构造时要求非负预算、有限非负容差及正的刷新周期，违反约束抛 std::invalid_argument。</dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>系数及向量的实数精度，支持 float 和 double。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 索引类型。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section user"><dt>使用示例</dt><dd>调用方已提供有效矩阵、同设备的右端及初始化过的近似解。 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Backend_2Solver_2Smoother_2Cg_8cuh.html">Backend/Solver/Smoother/Cg.cuh</a>&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype">void</span> smoothWithCg(<span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix&lt;double&gt;</a>&amp; matrix,</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1Vector.html">emberfield::Vector&lt;double&gt;</a>&amp; rhs, <a class="code hl_class" href="classemberfield_1_1Vector.html">emberfield::Vector&lt;double&gt;</a>&amp; x) {</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1CgSmrOptions.html">emberfield::CgSmrOptions&lt;double&gt;</a> options{3, 1e-10, 20};</div>
+<div class="line">    <a class="code hl_class" href="classemberfield_1_1iteration_1_1KrylovSmoothing.html">emberfield::CgSmoother&lt;double&gt;</a> smoother(options);</div>
+<div class="line">    smoother.setup(matrix);</div>
+<div class="line">    smoother.apply(rhs, x);</div>
+<div class="line">    <span class="comment">// 后续阶段可从更新后的 x 继续。</span></div>
+<div class="line">}</div>
+<div class="ttc" id="aBackend_2Solver_2Smoother_2Cg_8cuh_html"><div class="ttname"><a href="Backend_2Solver_2Smoother_2Cg_8cuh.html">Cg.cuh</a></div><div class="ttdoc">提供有限预算的 CG 平滑器及其配置。</div></div>
+<div class="ttc" id="astructemberfield_1_1CgSmrOptions_html"><div class="ttname"><a href="structemberfield_1_1CgSmrOptions.html">emberfield::CgSmrOptions</a></div><div class="ttdoc">配置每次 CG 平滑的预算及真实残差规则。</div><div class="ttdef"><b>Definition</b> Options.cuh:60</div></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
 <a id="a952a9e9dd883d2b7a065250aa614ee91" name="a952a9e9dd883d2b7a065250aa614ee91"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a952a9e9dd883d2b7a065250aa614ee91">&#9670;&#160;</a></span>MemoryStrategy</h2>
 
@@ -373,11 +551,84 @@ requires requires(const Object&amp; left, const Object&amp; right) { { <a class=
 </table>
 </div><div class="memdoc">
 
-<p>AMG 循环：V 单次误差校正、W 双次粗校正、F 嵌套初值后 V 校正。 </p>
+<p>选择 AMG 的 V、W 或 F 循环。 </p>
+<p>V 与 W 在当前非最粗层预平滑后下传残差，再延拓粗层校正并后平滑。 W 第二次访问同一粗层时复用第一次得到的粗层解。F 在嵌套阶段下传右端项， 逐层回传所得近似解，并在该近似解上执行 V 循环。递归到最粗层时调用粗层求解。</p>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespaceemberfield_1_1algorithms_1_1multigrid.html#a3747e6e84ba973492c40f6ba704fd3b7" title="在调用方已准备的层资源上执行一次 V、W 或 F 循环。">emberfield::algorithms::multigrid::executeCycle</a> </dd></dl>
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ac7bd480fd7b9c2c03e05dc144fc8059ca5206560a306a2e085a437fd258eb57ce" name="ac7bd480fd7b9c2c03e05dc144fc8059ca5206560a306a2e085a437fd258eb57ce"></a>V&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ac7bd480fd7b9c2c03e05dc144fc8059ca61e9c06ea9a85a5088a499df6458d276" name="ac7bd480fd7b9c2c03e05dc144fc8059ca61e9c06ea9a85a5088a499df6458d276"></a>W&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ac7bd480fd7b9c2c03e05dc144fc8059ca800618943025315f869e4e1f09471012" name="ac7bd480fd7b9c2c03e05dc144fc8059ca800618943025315f869e4e1f09471012"></a>F&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ac7bd480fd7b9c2c03e05dc144fc8059ca5206560a306a2e085a437fd258eb57ce" name="ac7bd480fd7b9c2c03e05dc144fc8059ca5206560a306a2e085a437fd258eb57ce"></a>V&#160;</td><td class="fielddoc"><p>每个非最粗层对下一粗层执行一次 V 循环。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ac7bd480fd7b9c2c03e05dc144fc8059ca61e9c06ea9a85a5088a499df6458d276" name="ac7bd480fd7b9c2c03e05dc144fc8059ca61e9c06ea9a85a5088a499df6458d276"></a>W&#160;</td><td class="fielddoc"><p>每个非最粗层对下一粗层执行两次 W 循环，第二次沿用粗层解。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ac7bd480fd7b9c2c03e05dc144fc8059ca800618943025315f869e4e1f09471012" name="ac7bd480fd7b9c2c03e05dc144fc8059ca800618943025315f869e4e1f09471012"></a>F&#160;</td><td class="fielddoc"><p>用粗层 F 循环提供嵌套初值，回到当前层执行 V 循环。 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="a0354962952ffa8418a51c38b7fd29488" name="a0354962952ffa8418a51c38b7fd29488"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0354962952ffa8418a51c38b7fd29488">&#9670;&#160;</a></span>IterationKind</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespaceemberfield.html#a0354962952ffa8418a51c38b7fd29488">emberfield::IterationKind</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>标识报告在一次求解中的位置。 </p>
+<p>初始和最终事件可具有相同轮号，例如初始解已满足停止阈值。 递推提前中断时，最终事件也可能是某一轮首次发出的事件。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a0354962952ffa8418a51c38b7fd29488a4f2a91e15af2631ff9424564b8a45fb2" name="a0354962952ffa8418a51c38b7fd29488a4f2a91e15af2631ff9424564b8a45fb2"></a>Initial&#160;</td><td class="fielddoc"><p>在初始近似解上计算真实残差，轮号为零。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a0354962952ffa8418a51c38b7fd29488a86c1e32c05338b57578313d8a6fa892d" name="a0354962952ffa8418a51c38b7fd29488a86c1e32c05338b57578313d8a6fa892d"></a>Iteration&#160;</td><td class="fielddoc"><p>算法报告一处迭代进展，残差来源见 ResidualKind。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a0354962952ffa8418a51c38b7fd29488abeae421a14a34f831c113f61323d1ab3" name="a0354962952ffa8418a51c38b7fd29488abeae421a14a34f831c113f61323d1ab3"></a>Final&#160;</td><td class="fielddoc"><p>使用退出时的真实残差报告终止状态。 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="a01722e347f3e5b9d101daf2414c92b49" name="a01722e347f3e5b9d101daf2414c92b49"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a01722e347f3e5b9d101daf2414c92b49">&#9670;&#160;</a></span>LocalRelaxation</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespaceemberfield.html#a01722e347f3e5b9d101daf2414c92b49">emberfield::LocalRelaxation</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>选择连续行块上的局部校正方法。 </p>
+<p>正向和反向 SOR 按相反行序执行固定次数的扫描，块内校正从零开始。 SSOR 使用对称的前后扫掠，Cholesky 使用保存的局部因子执行前代和回代。 权重为 1 时，SOR 和 SSOR 分别对应 Gauss–Seidel 和对称 Gauss–Seidel。 SSOR 与 Cholesky 需要正对角和数值对称性，Cholesky 还检查局部因子的正有限主元。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a01722e347f3e5b9d101daf2414c92b49a9cb178550db7867c843d946b3bec689a" name="a01722e347f3e5b9d101daf2414c92b49a9cb178550db7867c843d946b3bec689a"></a>ForwardSor&#160;</td><td class="fielddoc"><p>按块内行号正向执行 SOR。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a01722e347f3e5b9d101daf2414c92b49a37f423a4083a8bbf0d3f4ece72d862a0" name="a01722e347f3e5b9d101daf2414c92b49a37f423a4083a8bbf0d3f4ece72d862a0"></a>BackwardSor&#160;</td><td class="fielddoc"><p>按块内行号反向执行 SOR。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a01722e347f3e5b9d101daf2414c92b49a07e96aa4428e9ea3d0ce9314f13e248e" name="a01722e347f3e5b9d101daf2414c92b49a07e96aa4428e9ea3d0ce9314f13e248e"></a>Ssor&#160;</td><td class="fielddoc"><p>组合前后扫描的对称 SOR 动作。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a01722e347f3e5b9d101daf2414c92b49ac84ce85b6bfbfa4ad1983fe305494ab0" name="a01722e347f3e5b9d101daf2414c92b49ac84ce85b6bfbfa4ad1983fe305494ab0"></a>Cholesky&#160;</td><td class="fielddoc"><p>使用局部 Cholesky 因子进行三角求解。 </p>
+</td></tr>
 </table>
 
 </div>
@@ -402,12 +653,17 @@ requires requires(const Object&amp; left, const Object&amp; right) { { <a class=
 </table>
 </div><div class="memdoc">
 
-<p>CUDA 内存类别，分别表示设备、页锁定主机、映射主机及统一内存。 </p>
+<p>标识分配策略对应的地址访问方式。 </p>
+<p>Global 可取得设备地址，Pinned 可取得主机地址，Mapped 可分别取得两端地址， Managed 的两端访问接口返回同一分配地址。调用方通过 MemoryStrategy 传入策略，通过 MemoryType 查询类别。 </p>
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a285ad61bfda9b0767f730d0cb98b75cea4cc6684df7b4a92b1dec6fce3264fac8" name="a285ad61bfda9b0767f730d0cb98b75cea4cc6684df7b4a92b1dec6fce3264fac8"></a>Global&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a285ad61bfda9b0767f730d0cb98b75cea3c5e891bff07947cbae2fda89162df9f" name="a285ad61bfda9b0767f730d0cb98b75cea3c5e891bff07947cbae2fda89162df9f"></a>Pinned&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a285ad61bfda9b0767f730d0cb98b75cea7f672a44d15d9c358a8e9d106d20ac22" name="a285ad61bfda9b0767f730d0cb98b75cea7f672a44d15d9c358a8e9d106d20ac22"></a>Mapped&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a285ad61bfda9b0767f730d0cb98b75cea80c202b1c3fd395a7bfe4d846c914bc3" name="a285ad61bfda9b0767f730d0cb98b75cea80c202b1c3fd395a7bfe4d846c914bc3"></a>Managed&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a285ad61bfda9b0767f730d0cb98b75cea4cc6684df7b4a92b1dec6fce3264fac8" name="a285ad61bfda9b0767f730d0cb98b75cea4cc6684df7b4a92b1dec6fce3264fac8"></a>Global&#160;</td><td class="fielddoc"><p>CUDA 设备全局内存。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a285ad61bfda9b0767f730d0cb98b75cea3c5e891bff07947cbae2fda89162df9f" name="a285ad61bfda9b0767f730d0cb98b75cea3c5e891bff07947cbae2fda89162df9f"></a>Pinned&#160;</td><td class="fielddoc"><p>页锁定主机内存。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a285ad61bfda9b0767f730d0cb98b75cea7f672a44d15d9c358a8e9d106d20ac22" name="a285ad61bfda9b0767f730d0cb98b75cea7f672a44d15d9c358a8e9d106d20ac22"></a>Mapped&#160;</td><td class="fielddoc"><p>同时建立设备映射的页锁定主机内存。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a285ad61bfda9b0767f730d0cb98b75cea80c202b1c3fd395a7bfe4d846c914bc3" name="a285ad61bfda9b0767f730d0cb98b75cea80c202b1c3fd395a7bfe4d846c914bc3"></a>Managed&#160;</td><td class="fielddoc"><p>CUDA 统一管理内存。 </p>
+</td></tr>
 </table>
 
 </div>
@@ -434,18 +690,61 @@ requires requires(const Object&amp; left, const Object&amp; right) { { <a class=
 
 <p>标准ARGB颜色，alpha通道固定为不透明。 </p>
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0beaee38e4d5dd68c4e440825018d549cb47" name="a555a7833a7dcaa8e8fff97cb7777e0beaee38e4d5dd68c4e440825018d549cb47"></a>Red&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bead382816a3cbeed082c9e216e7392eed1" name="a555a7833a7dcaa8e8fff97cb7777e0bead382816a3cbeed082c9e216e7392eed1"></a>Green&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea9594eec95be70e7b1710f730fdda33d9" name="a555a7833a7dcaa8e8fff97cb7777e0bea9594eec95be70e7b1710f730fdda33d9"></a>Blue&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea023c239d2f2538f140a20e72c7b73f20" name="a555a7833a7dcaa8e8fff97cb7777e0bea023c239d2f2538f140a20e72c7b73f20"></a>Cyan&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0beab91cc2c1416fcca942b61c7ac5b1a9ac" name="a555a7833a7dcaa8e8fff97cb7777e0beab91cc2c1416fcca942b61c7ac5b1a9ac"></a>Magenta&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea51e6cd92b6c45f9affdc158ecca2b8b8" name="a555a7833a7dcaa8e8fff97cb7777e0bea51e6cd92b6c45f9affdc158ecca2b8b8"></a>Yellow&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea909cea0c97058cfe2e3ea8d675cb08e1" name="a555a7833a7dcaa8e8fff97cb7777e0bea909cea0c97058cfe2e3ea8d675cb08e1"></a>Orange&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0beab9ba865fec061c9706d2fd7ce49c0cc7" name="a555a7833a7dcaa8e8fff97cb7777e0beab9ba865fec061c9706d2fd7ce49c0cc7"></a>Purple&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea15f6c548bb8353c5d3723be54cb331c0" name="a555a7833a7dcaa8e8fff97cb7777e0bea15f6c548bb8353c5d3723be54cb331c0"></a>SpringGreen&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea188400fdd90b5a730ff7cd842ade6873" name="a555a7833a7dcaa8e8fff97cb7777e0bea188400fdd90b5a730ff7cd842ade6873"></a>LimeGreen&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea0df4dccc4aac3f6f36e00ef2a6a4bfac" name="a555a7833a7dcaa8e8fff97cb7777e0bea0df4dccc4aac3f6f36e00ef2a6a4bfac"></a>Rose&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0beace0e27a9031d2062e7c3c99c9e691432" name="a555a7833a7dcaa8e8fff97cb7777e0beace0e27a9031d2062e7c3c99c9e691432"></a>SkyBlue&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0beaee38e4d5dd68c4e440825018d549cb47" name="a555a7833a7dcaa8e8fff97cb7777e0beaee38e4d5dd68c4e440825018d549cb47"></a>Red&#160;</td><td class="fielddoc"><p>红色。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bead382816a3cbeed082c9e216e7392eed1" name="a555a7833a7dcaa8e8fff97cb7777e0bead382816a3cbeed082c9e216e7392eed1"></a>Green&#160;</td><td class="fielddoc"><p>绿色。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea9594eec95be70e7b1710f730fdda33d9" name="a555a7833a7dcaa8e8fff97cb7777e0bea9594eec95be70e7b1710f730fdda33d9"></a>Blue&#160;</td><td class="fielddoc"><p>蓝色。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea023c239d2f2538f140a20e72c7b73f20" name="a555a7833a7dcaa8e8fff97cb7777e0bea023c239d2f2538f140a20e72c7b73f20"></a>Cyan&#160;</td><td class="fielddoc"><p>青色。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0beab91cc2c1416fcca942b61c7ac5b1a9ac" name="a555a7833a7dcaa8e8fff97cb7777e0beab91cc2c1416fcca942b61c7ac5b1a9ac"></a>Magenta&#160;</td><td class="fielddoc"><p>品红。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea51e6cd92b6c45f9affdc158ecca2b8b8" name="a555a7833a7dcaa8e8fff97cb7777e0bea51e6cd92b6c45f9affdc158ecca2b8b8"></a>Yellow&#160;</td><td class="fielddoc"><p>黄色。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea909cea0c97058cfe2e3ea8d675cb08e1" name="a555a7833a7dcaa8e8fff97cb7777e0bea909cea0c97058cfe2e3ea8d675cb08e1"></a>Orange&#160;</td><td class="fielddoc"><p>橙色。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0beab9ba865fec061c9706d2fd7ce49c0cc7" name="a555a7833a7dcaa8e8fff97cb7777e0beab9ba865fec061c9706d2fd7ce49c0cc7"></a>Purple&#160;</td><td class="fielddoc"><p>紫色。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea15f6c548bb8353c5d3723be54cb331c0" name="a555a7833a7dcaa8e8fff97cb7777e0bea15f6c548bb8353c5d3723be54cb331c0"></a>SpringGreen&#160;</td><td class="fielddoc"><p>春绿色。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea188400fdd90b5a730ff7cd842ade6873" name="a555a7833a7dcaa8e8fff97cb7777e0bea188400fdd90b5a730ff7cd842ade6873"></a>LimeGreen&#160;</td><td class="fielddoc"><p>酸橙绿。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0bea0df4dccc4aac3f6f36e00ef2a6a4bfac" name="a555a7833a7dcaa8e8fff97cb7777e0bea0df4dccc4aac3f6f36e00ef2a6a4bfac"></a>Rose&#160;</td><td class="fielddoc"><p>玫红。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a555a7833a7dcaa8e8fff97cb7777e0beace0e27a9031d2062e7c3c99c9e691432" name="a555a7833a7dcaa8e8fff97cb7777e0beace0e27a9031d2062e7c3c99c9e691432"></a>SkyBlue&#160;</td><td class="fielddoc"><p>天蓝。 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="a935915ac9b5025524803d01003f9050c" name="a935915ac9b5025524803d01003f9050c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a935915ac9b5025524803d01003f9050c">&#9670;&#160;</a></span>ResidualKind</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespaceemberfield.html#a935915ac9b5025524803d01003f9050c">emberfield::ResidualKind</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>区分递推残差和直接重算的真实残差。 </p>
+<p>CG 和 BiCGStab 的普通迭代可报告递推残差，周期性刷新与收敛复核使用真实残差。 <a class="el" href="classemberfield_1_1Richardson.html" title="用独占预条件组件及复用的设备资源执行预条件 Richardson。">Richardson</a> 每轮直接重算残差。当前求解算法的初始事件与最终事件均使用真实残差。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a935915ac9b5025524803d01003f9050ca556c3dd912453ae5cb3095cd5054e6f4" name="a935915ac9b5025524803d01003f9050ca556c3dd912453ae5cb3095cd5054e6f4"></a>Recursive&#160;</td><td class="fielddoc"><p>迭代公式递推得到的残差。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a935915ac9b5025524803d01003f9050caf827cf462f62848df37c5e1e94a4da74" name="a935915ac9b5025524803d01003f9050caf827cf462f62848df37c5e1e94a4da74"></a>True&#160;</td><td class="fielddoc"><p>使用当前解和系数矩阵直接计算的 b - A*x。 </p>
+</td></tr>
 </table>
 
 </div>
@@ -470,17 +769,106 @@ requires requires(const Object&amp; left, const Object&amp; right) { { <a class=
 </table>
 </div><div class="memdoc">
 
-<p>标记求解终止原因。 </p>
+<p>描述求解在数值路径上的终止原因。 </p>
+<p>使用最终真实残差确认收敛。CG 和 BiCGStab 的终止路径会重新计算真实残差， 若它已满足阈值且右端范数有限，返回 Converged。最终残差或右端范数非有限时返回 NonFinite。 </p>
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec" name="ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec"></a>Converged&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ac66a9b7dc83932fe4b590a574bc91c52a89d18cc81de326d8fc836491777795e0" name="ac66a9b7dc83932fe4b590a574bc91c52a89d18cc81de326d8fc836491777795e0"></a>MaxIterations&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ac66a9b7dc83932fe4b590a574bc91c52a15f2edbc1c359d13a40f962a24c058f8" name="ac66a9b7dc83932fe4b590a574bc91c52a15f2edbc1c359d13a40f962a24c058f8"></a>Breakdown&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ac66a9b7dc83932fe4b590a574bc91c52a7b72182d64e36bc04139f756661b3984" name="ac66a9b7dc83932fe4b590a574bc91c52a7b72182d64e36bc04139f756661b3984"></a>NonFinite&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec" name="ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec"></a>Converged&#160;</td><td class="fielddoc"><p>真实残差在停止阈值内。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ac66a9b7dc83932fe4b590a574bc91c52a89d18cc81de326d8fc836491777795e0" name="ac66a9b7dc83932fe4b590a574bc91c52a89d18cc81de326d8fc836491777795e0"></a>MaxIterations&#160;</td><td class="fielddoc"><p>用完迭代预算后仍未达到真实残差阈值。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ac66a9b7dc83932fe4b590a574bc91c52a15f2edbc1c359d13a40f962a24c058f8" name="ac66a9b7dc83932fe4b590a574bc91c52a15f2edbc1c359d13a40f962a24c058f8"></a>Breakdown&#160;</td><td class="fielddoc"><p>Krylov 递推的数值条件失效，例如所需分母为零。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ac66a9b7dc83932fe4b590a574bc91c52a7b72182d64e36bc04139f756661b3984" name="ac66a9b7dc83932fe4b590a574bc91c52a7b72182d64e36bc04139f756661b3984"></a>NonFinite&#160;</td><td class="fielddoc"><p>右端范数、残差或递推中的关键数值为 NaN 或无穷大。 </p>
+</td></tr>
 </table>
 
 </div>
 </div>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="a1b3c59db6d30a9988e6f62addb9ec5fd" name="a1b3c59db6d30a9988e6f62addb9ec5fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b3c59db6d30a9988e6f62addb9ec5fd">&#9670;&#160;</a></span>makeDeviceCsr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;BufferElement T, CsrIndex I&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; emberfield::makeDeviceCsr </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>rows</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>columns</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; I &gt; &amp;&amp;&#160;</td>
+          <td class="paramname"><em>offsets</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; I &gt; &amp;&amp;&#160;</td>
+          <td class="paramname"><em>indices</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;&amp;&#160;</td>
+          <td class="paramname"><em>values</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>校验并接管设备生成的 CSR 缓冲区。 </p>
+<p>构造结果直接采用调用者准备的设备存储，结构校验只回读一个状态字。</p>
+<dl class="section user"><dt>形状和设备校验</dt><dd>检查行列数及条目数可用 I 表示，且 rows+1 不溢出。 偏移长度必须等于 rows+1，列和值长度一致。三个缓冲都使用 Global 存储， 非空列和值须与偏移位于同一设备。随后在偏移所属设备核对零基首尾偏移、 逐行区间和列范围。空行、无序列、重复列与显式零均可通过结构检查。 需要有限系数或有序唯一列的算子另有相应的输入检查。</dd></dl>
+<dl class="section user"><dt>所有权转移</dt><dd>全部检查通过后才移动三个缓冲，并设置结果形状。检查抛出异常时， 传入的右值引用仍持有原缓冲。调用者在检查和接管期间保持设备数据稳定。</dd></dl>
+<dl class="section user"><dt>接管后的使用</dt><dd>例如矩形矩阵包含一行无条目时，对应两个偏移可以相等。 仅靠本入口构造出的矩阵仍允许单行出现重复列或乱序列。 若后续算子要求严格递增且唯一的列索引，应先走规范化流程。 接管成功后，读写结果通过返回矩阵的存储接口进行。</dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>满足 BufferElement 的系数类型。 </td></tr>
+    <tr><td class="paramname">I</td><td>满足 CsrIndex 的结构索引类型。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">rows</td><td>矩阵行数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">columns</td><td>矩阵列数。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">offsets</td><td>设备偏移，成功时移交所有权。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">indices</td><td>设备列号，成功时移交所有权。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">values</td><td>设备数值，成功时移交所有权。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>数组生产已完成，期间无并发写入。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有三组设备存储的 CSR 矩阵。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>形状、条目数或偏移长度超出表示范围。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>缓冲形状、存储或索引不合法。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备校验失败。</td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="fragment"><div class="line"><span class="keyword">auto</span> matrix = <a class="code hl_function" href="namespaceemberfield.html#a1b3c59db6d30a9988e6f62addb9ec5fd">makeDeviceCsr</a>(rows, columns, std::move(offsets), std::move(indices), std::move(values));</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> stored = matrix.nonZeroCount();</div>
+<div class="ttc" id="anamespaceemberfield_html_a1b3c59db6d30a9988e6f62addb9ec5fd"><div class="ttname"><a href="namespaceemberfield.html#a1b3c59db6d30a9988e6f62addb9ec5fd">emberfield::makeDeviceCsr</a></div><div class="ttdeci">CsrMatrix&lt; T, I &gt; makeDeviceCsr(std::size_t rows, std::size_t columns, CudaBuffer&lt; I &gt; &amp;&amp;offsets, CudaBuffer&lt; I &gt; &amp;&amp;indices, CudaBuffer&lt; T &gt; &amp;&amp;values)</div><div class="ttdoc">校验并接管设备生成的 CSR 缓冲区。</div><div class="ttdef"><b>Definition</b> CsrFactory.cuh:74</div></div>
+</div><!-- fragment --> 
+</div>
+</div>
 <a id="a84aa70a5bd264599cf1eb0584d806a30" name="a84aa70a5bd264599cf1eb0584d806a30"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a84aa70a5bd264599cf1eb0584d806a30">&#9670;&#160;</a></span>operator*() <span class="overload">[1/3]</span></h2>
 
@@ -513,20 +901,20 @@ requires requires(const Left&amp; left, const Right&amp; right) { <a class="el" 
 <p>计算支持的代数乘积，向量乘向量为内积，矩阵乘法非逐项乘法。 </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">Left</td><td>左类型。</td></tr>
-    <tr><td class="paramname">Right</td><td>右类型。</td></tr>
+    <tr><td class="paramname">Left</td><td>左类型。 </td></tr>
+    <tr><td class="paramname">Right</td><td>右类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">left</td><td>左对象。</td></tr>
-    <tr><td class="paramname">right</td><td>右对象。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">left</td><td>左对象。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">right</td><td>右对象。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>存在 <a class="el" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b" title="以向量乘法表示实数内积。">linalg::multiply</a> 重载且满足其维度和设备限制。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>标量、向量或矩阵。 <div class="fragment"><div class="line"><span class="keyword">auto</span> product = matrix * vector; </div>
+<dl class="section pre"><dt>Precondition</dt><dd>存在 <a class="el" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b" title="计算实数向量内积。">linalg::multiply</a> 重载且满足其维度和设备限制。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>标量、向量或矩阵。 <div class="fragment"><div class="line"><span class="keyword">auto</span> product = matrix * vector;</div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -562,19 +950,19 @@ template&lt;LinearObject Object&gt; </div>
 <p>右乘标量。 </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">Object</td><td>数据结构类型。</td></tr>
+    <tr><td class="paramname">Object</td><td>数据结构类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">value</td><td>输入。</td></tr>
-    <tr><td class="paramname">factor</td><td>系数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">value</td><td>输入。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">factor</td><td>系数。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>同 linalg::scale。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>缩放结果。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = a * 2; </div>
+<dl class="section pre"><dt>Precondition</dt><dd>同 linalg::scale。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>缩放结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = a * 2;</div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -610,19 +998,19 @@ template&lt;LinearObject Object&gt; </div>
 <p>左乘标量。 </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">Object</td><td>数据结构类型。</td></tr>
+    <tr><td class="paramname">Object</td><td>数据结构类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">factor</td><td>系数。</td></tr>
-    <tr><td class="paramname">value</td><td>输入。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">factor</td><td>系数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">value</td><td>输入。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>同 linalg::scale。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>缩放结果。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = 2 * a; </div>
+<dl class="section pre"><dt>Precondition</dt><dd>同 linalg::scale。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>缩放结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = 2 * a;</div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -656,23 +1044,24 @@ requires requires(const Object&amp; left, const Object&amp; right) { { <a class=
       </table>
 </div><div class="memdoc">
 
-<p>矩阵乘法后覆盖左矩阵。 </p>
+<p>用代数乘积替换左矩阵。 </p>
+<p>只有乘积返回同一对象类型时该重载才参与匹配。先构造乘积再赋值，左矩阵的列数可随结果改变。 新分配生效后，先前借出的数据地址可能失效。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">Object</td><td>矩阵类型。</td></tr>
+    <tr><td class="paramname">Object</td><td>支持该运算的线性代数对象。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">left</td><td>左矩阵。</td></tr>
-    <tr><td class="paramname">right</td><td>右矩阵。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">left</td><td>被替换的左矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">right</td><td>与左矩阵内维匹配的右矩阵。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>乘积类型与左对象一致，内维度匹配。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>左对象引用，结果可改变形状。 <div class="fragment"><div class="line">a *= b; </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>外部操作已完成，输入满足具名运算的维度与设备契约。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>被替换对象的引用。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>构造新结果期间发生的异常会在赋值前传播。 </dd></dl>
 
 </div>
 </div>
@@ -704,23 +1093,24 @@ template&lt;LinearObject Object&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>缩放并覆盖对象。 </p>
+<p>用缩放结果替换对象。 </p>
+<p>先计算独立缩放结果，再转移分配。 新分配生效后，先前借出的数据地址可能失效。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">Object</td><td>数据结构类型。</td></tr>
+    <tr><td class="paramname">Object</td><td>支持该运算的线性代数对象。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">value</td><td>输入输出。</td></tr>
-    <tr><td class="paramname">factor</td><td>系数。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">value</td><td>被替换的对象。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">factor</td><td>缩放系数。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>同标量乘法。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>对象引用。<div class="fragment"><div class="line">a *= 2; </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>外部操作已完成，输入满足具名运算的维度与设备契约。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>被替换对象的引用。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>构造新结果期间发生的异常会在赋值前传播。 </dd></dl>
 
 </div>
 </div>
@@ -761,13 +1151,13 @@ template&lt;LinearObject Object&gt; </div>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">left</td><td>左值。</td></tr>
-    <tr><td class="paramname">right</td><td>右值。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">left</td><td>左值。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">right</td><td>右值。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>形状和设备匹配，满足 <a class="el" href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c" title="计算 x + beta*y。">linalg::add</a> 的限制。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用左策略的新对象。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = a + b; </div>
+<dl class="section return"><dt>Returns</dt><dd>沿用左策略的新对象。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = a + b;</div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -793,18 +1183,18 @@ template&lt;LinearObject Object&gt; </div>
 <p>复制一元正号对象。 </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">Object</td><td>数据结构类型。</td></tr>
+    <tr><td class="paramname">Object</td><td>数据结构类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">value</td><td>输入。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">value</td><td>输入。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>外部访问已同步。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>深拷贝。<div class="fragment"><div class="line"><span class="keyword">auto</span> copy = +a; </div>
+<dl class="section pre"><dt>Precondition</dt><dd>外部访问已同步。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>深拷贝。 <div class="fragment"><div class="line"><span class="keyword">auto</span> copy = +a;</div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -837,23 +1227,24 @@ template&lt;LinearObject Object&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>相加后覆盖左对象。 </p>
+<p>用两对象之和替换左对象。 </p>
+<p>调用加法产生独立结果，成功后才赋值。两个操作数的形状和设备须匹配。 新分配生效后，先前借出的数据地址可能失效。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">Object</td><td>数据结构类型。</td></tr>
+    <tr><td class="paramname">Object</td><td>支持该运算的线性代数对象。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">left</td><td>左对象。</td></tr>
-    <tr><td class="paramname">right</td><td>右对象。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">left</td><td>被替换的左操作数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">right</td><td>与左操作数同形状的右操作数。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>同二元加法。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>左对象引用，保留左策略，底层地址可能改变。 <div class="fragment"><div class="line">a += b; </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>外部操作已完成，输入满足具名运算的维度与设备契约。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>被替换对象的引用。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>构造新结果期间发生的异常会在赋值前传播。 </dd></dl>
 
 </div>
 </div>
@@ -888,19 +1279,19 @@ template&lt;LinearObject Object&gt; </div>
 <p>计算同类型对象之差。 </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">Object</td><td>数据结构类型。</td></tr>
+    <tr><td class="paramname">Object</td><td>数据结构类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">left</td><td>左值。</td></tr>
-    <tr><td class="paramname">right</td><td>右值。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">left</td><td>左值。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">right</td><td>右值。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>同 linalg::subtract。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用左策略的新对象。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = a - b; </div>
+<dl class="section pre"><dt>Precondition</dt><dd>同 linalg::subtract。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>沿用左策略的新对象。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = a - b;</div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -926,18 +1317,18 @@ template&lt;LinearObject Object&gt; </div>
 <p>逐项取负。 </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">Object</td><td>数据结构类型。</td></tr>
+    <tr><td class="paramname">Object</td><td>数据结构类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">value</td><td>输入。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">value</td><td>输入。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>同 linalg::scale。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用输入策略的新对象。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = -a; </div>
+<dl class="section pre"><dt>Precondition</dt><dd>同 linalg::scale。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>沿用输入策略的新对象。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = -a;</div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -970,23 +1361,24 @@ template&lt;LinearObject Object&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>相减后覆盖左对象。 </p>
+<p>用两对象之差替换左对象。 </p>
+<p>调用减法产生独立结果，成功后才赋值。两个操作数的形状和设备须匹配。 新分配生效后，先前借出的数据地址可能失效。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">Object</td><td>数据结构类型。</td></tr>
+    <tr><td class="paramname">Object</td><td>支持该运算的线性代数对象。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">left</td><td>左对象。</td></tr>
-    <tr><td class="paramname">right</td><td>右对象。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">left</td><td>被替换的左操作数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">right</td><td>与左操作数同形状的右操作数。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>同二元减法。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>左对象引用。<div class="fragment"><div class="line">a -= b; </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>外部操作已完成，输入满足具名运算的维度与设备契约。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>被替换对象的引用。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>构造新结果期间发生的异常会在赋值前传播。 </dd></dl>
 
 </div>
 </div>
@@ -1021,19 +1413,19 @@ template&lt;LinearObject Object&gt; </div>
 <p>除以标量。 </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">Object</td><td>数据结构类型。</td></tr>
+    <tr><td class="paramname">Object</td><td>数据结构类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">value</td><td>输入。</td></tr>
-    <tr><td class="paramname">divisor</td><td>除数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">value</td><td>输入。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">divisor</td><td>除数。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>除数非零，否则抛 domain_error，其余同 linalg::scale。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>缩放结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = a / 2; </div>
+<dl class="section pre"><dt>Precondition</dt><dd>除数非零，否则抛 domain_error，其余同 linalg::scale。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>缩放结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = a / 2;</div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -1066,23 +1458,30 @@ template&lt;LinearObject Object&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>除以标量并覆盖对象。 </p>
+<p>用标量除法结果替换对象。 </p>
+<p>先检查除数，再按其倒数缩放，成功后才赋值。 新分配生效后，先前借出的数据地址可能失效。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">Object</td><td>数据结构类型。</td></tr>
+    <tr><td class="paramname">Object</td><td>支持该运算的线性代数对象。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">value</td><td>输入输出。</td></tr>
-    <tr><td class="paramname">divisor</td><td>除数。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">value</td><td>被替换的对象。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">divisor</td><td>非零除数。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>除数非零，其余同标量除法。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>对象引用。<div class="fragment"><div class="line">a /= 2; </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>外部操作已完成，输入满足具名运算的维度与设备契约。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>被替换对象的引用。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::domain_error</td><td>除数为零。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>构造新结果期间发生的异常会在赋值前传播。 </dd></dl>
 
 </div>
 </div>
@@ -1113,7 +1512,7 @@ template&lt;LinearObject Object&gt; </div>
 <p>无参数，不抛出异常。 </p><dl class="section pre"><dt>Precondition</dt><dd>无额外约束，不要求初始化 CUDA 设备。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>包含主版本号、次版本号和修订版本号的版本对象。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> currentVersion = <a class="code hl_function" href="namespaceemberfield.html#adc9ef7486d09c3170e31031ba22c1407">emberfield::version</a>();</div>
 <div class="line"><span class="keyword">const</span> <span class="keywordtype">int</span> minorVersion = currentVersion.minor_;</div>
-<div class="ttc" id="anamespaceemberfield_html_adc9ef7486d09c3170e31031ba22c1407"><div class="ttname"><a href="namespaceemberfield.html#adc9ef7486d09c3170e31031ba22c1407">emberfield::version</a></div><div class="ttdeci">Version version() noexcept</div><div class="ttdoc">查询当前链接的 EmberField 库版本。</div><div class="ttdef"><b>Definition</b> version.cu:10</div></div>
+<div class="ttc" id="anamespaceemberfield_html_adc9ef7486d09c3170e31031ba22c1407"><div class="ttname"><a href="namespaceemberfield.html#adc9ef7486d09c3170e31031ba22c1407">emberfield::version</a></div><div class="ttdeci">Version version() noexcept</div><div class="ttdoc">查询当前链接的 EmberField 库版本。</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

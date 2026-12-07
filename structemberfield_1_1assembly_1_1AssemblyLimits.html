@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>控制符号展开规模的计数预算。  
+<p>为符号组装设置结构规模上限。  
  <a href="structemberfield_1_1assembly_1_1AssemblyLimits.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -107,11 +107,9 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a2c155a575c38abe2320d67334b8b2c4b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>控制符号展开规模的计数预算。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1assembly_1_1AssemblyLimits.html">AssemblyLimits</a> limits; limits.<a class="code hl_variable" href="structemberfield_1_1assembly_1_1AssemblyLimits.html#ae868e3963e1491e48d3fb817e850eb58">maxDofs_</a>=10000; </div>
-<div class="ttc" id="astructemberfield_1_1assembly_1_1AssemblyLimits_html"><div class="ttname"><a href="structemberfield_1_1assembly_1_1AssemblyLimits.html">emberfield::assembly::AssemblyLimits</a></div><div class="ttdoc">控制符号展开规模的计数预算。</div><div class="ttdef"><b>Definition</b> Plan.cuh:16</div></div>
-<div class="ttc" id="astructemberfield_1_1assembly_1_1AssemblyLimits_html_ae868e3963e1491e48d3fb817e850eb58"><div class="ttname"><a href="structemberfield_1_1assembly_1_1AssemblyLimits.html#ae868e3963e1491e48d3fb817e850eb58">emberfield::assembly::AssemblyLimits::maxDofs_</a></div><div class="ttdeci">std::size_t maxDofs_</div><div class="ttdoc">全局未知量上限。</div><div class="ttdef"><b>Definition</b> Plan.cuh:17</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>为符号组装设置结构规模上限。 </p>
+<p>四个上限均为正整数，单位为条目数。局部展开量为各模板自由度数的平方之和， 在合并重复全局坐标前检查。规范 CSR 的预算包括组装补齐的对角槽， 以及后续数值为零的结构槽。两个条目预算分别约束展开和最终结构。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="ae868e3963e1491e48d3fb817e850eb58" name="ae868e3963e1491e48d3fb817e850eb58"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae868e3963e1491e48d3fb817e850eb58">&#9670;&#160;</a></span>maxDofs_</h2>
 
@@ -177,7 +175,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/FEM/Assembly/<a class="el" href="Plan_8cuh_source.html">Plan.cuh</a></li>
+<li>include/Core/DataStructure/FEM/<a class="el" href="Core_2DataStructure_2FEM_2Assembly_8cuh_source.html">Assembly.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

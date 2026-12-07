@@ -89,16 +89,16 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>向量批的设备所有权，结果不自动回读主机。  
+<p>独立持有一批按实体排列的设备局部载荷。  
  <a href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a45f272edd4da0c0fc48036640b076272" id="r_a45f272edd4da0c0fc48036640b076272"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html#a45f272edd4da0c0fc48036640b076272">size</a> () const noexcept</td></tr>
-<tr class="memdesc:a45f272edd4da0c0fc48036640b076272"><td class="mdescLeft">&#160;</td><td class="mdescRight">实体数；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a45f272edd4da0c0fc48036640b076272"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询局部载荷批包含的实体数。  <br /></td></tr>
 <tr class="separator:a45f272edd4da0c0fc48036640b076272"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abb50646abfaad48118a9c3c7f65950fc" id="r_abb50646abfaad48118a9c3c7f65950fc"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html#abb50646abfaad48118a9c3c7f65950fc">dofCount</a> () const noexcept</td></tr>
-<tr class="memdesc:abb50646abfaad48118a9c3c7f65950fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">每实体DOF数；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:abb50646abfaad48118a9c3c7f65950fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询每个局部载荷的条目数。  <br /></td></tr>
 <tr class="separator:abb50646abfaad48118a9c3c7f65950fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac8ef3a21b043f66300bad78285fb9e6c" id="r_ac8ef3a21b043f66300bad78285fb9e6c"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; double &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html#ac8ef3a21b043f66300bad78285fb9e6c">values</a> () const noexcept</td></tr>
 <tr class="memdesc:ac8ef3a21b043f66300bad78285fb9e6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">实体优先的设备结果；无参数无额外前提。  <br /></td></tr>
@@ -113,10 +113,9 @@ Friends</h2></td></tr>
 <tr class="separator:a9bc25ff8c81dc026df98d765ef108528"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>向量批的设备所有权，结果不自动回读主机。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> v=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a3ce60568645913fe89ac0d7f68da2576">integrateVolumeSourceBatch</a>(batch,samples,scales); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a3ce60568645913fe89ac0d7f68da2576"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a3ce60568645913fe89ac0d7f68da2576">emberfield::thermal::integrateVolumeSourceBatch</a></div><div class="ttdeci">GpuLocalVectorBatch integrateVolumeSourceBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; source, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分体源。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:384</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>独立持有一批按实体排列的设备局部载荷。 </p>
+<p>每个实体连续存储 <a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html#abb50646abfaad48118a9c3c7f65950fc" title="查询每个局部载荷的条目数。">dofCount()</a> 个局部条目。 对象共同拥有来源身份，原积分批离开作用域后仍可读取结果。values() 借用设备缓冲区， <a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html#a6192cf4b587c41b1133f4d2215baf31f" title="显式同步回读整个批次；无参数。">copyToHost()</a> 同步回读并返回独立的连续数组。外部使用借用缓冲区时须维持对象寿命。 </p>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a6192cf4b587c41b1133f4d2215baf31f" name="a6192cf4b587c41b1133f4d2215baf31f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6192cf4b587c41b1133f4d2215baf31f">&#9670;&#160;</a></span>copyToHost()</h2>
 
@@ -134,8 +133,7 @@ Friends</h2></td></tr>
 
 <p>显式同步回读整个批次；无参数。 </p>
 <dl class="section pre"><dt>Precondition</dt><dd>无外部异步写。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>拥有的主机数组；CUDA错误传播。<div class="fragment"><div class="line"><span class="keyword">auto</span> host=result.copyToHost(); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有的主机数组；CUDA错误传播。 </dd></dl>
 
 </div>
 </div>
@@ -162,9 +160,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>每实体DOF数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.dofCount(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询每个局部载荷的条目数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。 </dd></dl>
 
 </div>
 </div>
@@ -191,9 +188,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>实体数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.size(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询局部载荷批包含的实体数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。 </dd></dl>
 
 </div>
 </div>
@@ -221,8 +217,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 
 <p>实体优先的设备结果；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.values();</div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。 </dd></dl>
 
 </div>
 </div>
@@ -249,9 +244,8 @@ Friends</h2></td></tr>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following files:<ul>
-<li>include/Simulation/Thermal/<a class="el" href="GpuElementOperations_8cuh_source.html">GpuElementOperations.cuh</a></li>
-<li>src/Simulation/Thermal/<a class="el" href="GpuElementOperations_8cu.html">GpuElementOperations.cu</a></li>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>include/Backend/Thermal/<a class="el" href="GpuElementOperations_8cuh_source.html">GpuElementOperations.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

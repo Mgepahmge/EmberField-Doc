@@ -88,27 +88,34 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>热量守恒报告，缺失值不伪装成零。  
+<p>保存一个状态的储能、功率分解和热平衡判定。  
  <a href="structemberfield_1_1problem_1_1HeatBalanceReport.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:aab876fb8ea95377bf6065e2f799af25d" id="r_aab876fb8ea95377bf6065e2f799af25d"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1HeatBalanceReport.html#aab876fb8ea95377bf6065e2f799af25d">storedEnergyJ_</a></td></tr>
+<tr class="memdesc:aab876fb8ea95377bf6065e2f799af25d"><td class="mdescLeft">&#160;</td><td class="mdescRight">储热量，单位 J。  <br /></td></tr>
 <tr class="separator:aab876fb8ea95377bf6065e2f799af25d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad3f735c7ae24d6f80549674c4d79c242" id="r_ad3f735c7ae24d6f80549674c4d79c242"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1HeatBalanceReport.html#ad3f735c7ae24d6f80549674c4d79c242">storagePowerW_</a></td></tr>
+<tr class="memdesc:ad3f735c7ae24d6f80549674c4d79c242"><td class="mdescLeft">&#160;</td><td class="mdescRight">储热功率，单位 W。  <br /></td></tr>
 <tr class="separator:ad3f735c7ae24d6f80549674c4d79c242"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adce04e0b6337132c8ea2eee3a6a529d8" id="r_adce04e0b6337132c8ea2eee3a6a529d8"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1HeatBalanceReport.html#adce04e0b6337132c8ea2eee3a6a529d8">sourcePowerW_</a></td></tr>
+<tr class="memdesc:adce04e0b6337132c8ea2eee3a6a529d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">体热源功率，单位 W。  <br /></td></tr>
 <tr class="separator:adce04e0b6337132c8ea2eee3a6a529d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a726a0f4b41a1c708fe25cbbbb0ad8f8f" id="r_a726a0f4b41a1c708fe25cbbbb0ad8f8f"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1HeatBalanceReport.html#a726a0f4b41a1c708fe25cbbbb0ad8f8f">prescribedFluxOutW_</a></td></tr>
+<tr class="memdesc:a726a0f4b41a1c708fe25cbbbb0ad8f8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">规定向外热流功率，单位 W。  <br /></td></tr>
 <tr class="separator:a726a0f4b41a1c708fe25cbbbb0ad8f8f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac694630b4445f3b5db3b1b4c8b8187d2" id="r_ac694630b4445f3b5db3b1b4c8b8187d2"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1HeatBalanceReport.html#ac694630b4445f3b5db3b1b4c8b8187d2">convectionOutW_</a></td></tr>
+<tr class="memdesc:ac694630b4445f3b5db3b1b4c8b8187d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">对流向外功率，单位 W。  <br /></td></tr>
 <tr class="separator:ac694630b4445f3b5db3b1b4c8b8187d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4d595868e0715ef3eaa4e2846c5fdd30" id="r_a4d595868e0715ef3eaa4e2846c5fdd30"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1HeatBalanceReport.html#a4d595868e0715ef3eaa4e2846c5fdd30">dirichletOutW_</a></td></tr>
+<tr class="memdesc:a4d595868e0715ef3eaa4e2846c5fdd30"><td class="mdescLeft">&#160;</td><td class="mdescRight">规定温度边界向外反力功率，单位 W。  <br /></td></tr>
 <tr class="separator:a4d595868e0715ef3eaa4e2846c5fdd30"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4ccb4ac11c205a9039fd514bc1ca80f9" id="r_a4ccb4ac11c205a9039fd514bc1ca80f9"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1HeatBalanceReport.html#a4ccb4ac11c205a9039fd514bc1ca80f9">errorW_</a></td></tr>
+<tr class="memdesc:a4ccb4ac11c205a9039fd514bc1ca80f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">热平衡误差，单位 W。  <br /></td></tr>
 <tr class="separator:a4ccb4ac11c205a9039fd514bc1ca80f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a970f788f4c9e535e23ce2a280ce3a440" id="r_a970f788f4c9e535e23ce2a280ce3a440"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1HeatBalanceReport.html#a970f788f4c9e535e23ce2a280ce3a440">toleranceW_</a></td></tr>
-<tr class="memdesc:a970f788f4c9e535e23ce2a280ce3a440"><td class="mdescLeft">&#160;</td><td class="mdescRight">SI能量和功率。  <br /></td></tr>
+<tr class="memdesc:a970f788f4c9e535e23ce2a280ce3a440"><td class="mdescLeft">&#160;</td><td class="mdescRight">热平衡容差，单位 W。  <br /></td></tr>
 <tr class="separator:a970f788f4c9e535e23ce2a280ce3a440"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af2989e46f72516418dbf541192cafea2" id="r_af2989e46f72516418dbf541192cafea2"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1HeatBalanceReport.html#af2989e46f72516418dbf541192cafea2">status_</a> {&quot;disabled&quot;}</td></tr>
 <tr class="memdesc:af2989e46f72516418dbf541192cafea2"><td class="mdescLeft">&#160;</td><td class="mdescRight">disabled/unavailable/passed/warning。  <br /></td></tr>
@@ -118,10 +125,10 @@ Public Attributes</h2></td></tr>
 <tr class="separator:ade8e6d87dad9412d70ee2d65fd3b774f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>热量守恒报告，缺失值不伪装成零。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1HeatBalanceReport.html">HeatBalanceReport</a> r; </div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1HeatBalanceReport_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1HeatBalanceReport.html">emberfield::problem::HeatBalanceReport</a></div><div class="ttdoc">热量守恒报告，缺失值不伪装成零。</div><div class="ttdef"><b>Definition</b> Postprocess.cuh:17</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>保存一个状态的储能、功率分解和热平衡判定。 </p>
+<p>功率统一以 W 表示，边界正值表示离开活动域，体源正值表示输入， 储能功率正值表示储能增加。自然边界明细沿声明顺序排列，规定温度边界反力汇总为一项。</p>
+<dl class="section user"><dt>字段可用性</dt><dd>非初态的平衡误差为储能功率加各项外流再减体源功率。 判定将绝对误差与由 <a class="el" href="structemberfield_1_1problem_1_1EnergyOptions.html" title="控制热平衡诊断是否启用及功率误差容差。">EnergyOptions</a> 确定的容差比较，报告 passed 或 warning。 初态可以报告已知储能和自然边界功率，平衡误差和容差留空，状态为 unavailable。 关闭诊断时状态保持 disabled。空可选值表示该项未提供，数值零表示该项已计算且为零。 </dd></dl>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="ade8e6d87dad9412d70ee2d65fd3b774f" name="ade8e6d87dad9412d70ee2d65fd3b774f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ade8e6d87dad9412d70ee2d65fd3b774f">&#9670;&#160;</a></span>boundaries_</h2>
 
@@ -150,6 +157,8 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>对流向外功率，单位 W。 </p>
+
 </div>
 </div>
 <a id="a4d595868e0715ef3eaa4e2846c5fdd30" name="a4d595868e0715ef3eaa4e2846c5fdd30"></a>
@@ -163,6 +172,8 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>规定温度边界向外反力功率，单位 W。 </p>
 
 </div>
 </div>
@@ -178,6 +189,8 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>热平衡误差，单位 W。 </p>
+
 </div>
 </div>
 <a id="a726a0f4b41a1c708fe25cbbbb0ad8f8f" name="a726a0f4b41a1c708fe25cbbbb0ad8f8f"></a>
@@ -192,6 +205,8 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>规定向外热流功率，单位 W。 </p>
+
 </div>
 </div>
 <a id="adce04e0b6337132c8ea2eee3a6a529d8" name="adce04e0b6337132c8ea2eee3a6a529d8"></a>
@@ -205,6 +220,8 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>体热源功率，单位 W。 </p>
 
 </div>
 </div>
@@ -236,6 +253,8 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>储热功率，单位 W。 </p>
+
 </div>
 </div>
 <a id="aab876fb8ea95377bf6065e2f799af25d" name="aab876fb8ea95377bf6065e2f799af25d"></a>
@@ -249,6 +268,8 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>储热量，单位 J。 </p>
 
 </div>
 </div>
@@ -264,12 +285,12 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>SI能量和功率。 </p>
+<p>热平衡容差，单位 W。 </p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Postprocess_8cuh_source.html">Postprocess.cuh</a></li>
+<li>include/Core/DataStructure/Case/<a class="el" href="Results_8cuh_source.html">Results.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

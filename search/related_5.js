@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['referenceelement_0',['referenceElement',['../classemberfield_1_1fem_1_1ReferenceElement.html#acda21702218e9939571c03494d4ad6e8',1,'emberfield::fem::ReferenceElement']]]
+  ['freezecanonical_0',['freezeCanonical',['../classemberfield_1_1linalg_1_1detail_1_1CanonicalCsrSnapshot.html#af41da226926dd13e4191d5c96f6ad67a',1,'emberfield::linalg::detail::CanonicalCsrSnapshot']]]
 ];

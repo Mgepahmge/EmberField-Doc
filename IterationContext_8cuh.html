@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>EmberField: include/Numerics/LinearAlgebra/IterationContext.cuh File Reference</title>
+<title>EmberField: include/Backend/Solver/LinearAlgebra/IterationContext.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_5c118b1f42a9f01680dfef34ea727e34.html">Numerics</a></li><li class="navelem"><a class="el" href="dir_b78755327e8fde105f2377f9aa4bc3d7.html">LinearAlgebra</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_f4013d3eae64c9c1fb1596877551a6ac.html">Backend</a></li><li class="navelem"><a class="el" href="dir_7b8ad9b28073e0d7699cc8a5f331122b.html">Solver</a></li><li class="navelem"><a class="el" href="dir_77bcc704b8f99b4aabd7eed8b6bb7068.html">LinearAlgebra</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -88,9 +88,11 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>定义迭代计算使用的持久化 CUDA 库句柄、稀疏描述符和工作区。  
+<p>管理迭代算法借用的矩阵及向量执行资源。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Numerics_2LinearAlgebra_2Operations_8cuh_source.html">Numerics/LinearAlgebra/Operations.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="SpmvPlan_8cuh_source.html">Backend/Solver/LinearAlgebra/SpmvPlan.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="LibraryResources_8cuh_source.html">Core/DataStructure/Execution/LibraryResources.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="Iteration_8cuh_source.html">Core/Operators/Vector/Iteration.cuh</a>&gt;</code><br />
 <code>#include &lt;memory&gt;</code><br />
 </div>
 <p><a href="IterationContext_8cuh_source.html">Go to the source code of this file.</a></p>
@@ -98,20 +100,22 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html">emberfield::linalg::IterationContext&lt; T, I &gt;</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有规范化矩阵快照，复用 cuBLAS/cuSPARSE 资源；不可复制。  <a href="classemberfield_1_1linalg_1_1IterationContext.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有与一份规范 CSR 绑定的迭代执行上下文。  <a href="classemberfield_1_1linalg_1_1IterationContext.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
-<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">跨模块的性能分析范围工具。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1linalg" id="r_namespaceemberfield_1_1linalg"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html">emberfield::linalg</a></td></tr>
-<tr class="memdesc:namespaceemberfield_1_1linalg"><td class="mdescLeft">&#160;</td><td class="mdescRight">封装由 cuBLAS 与 cuSPARSE 执行的基础线性代数运算。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1linalg"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供线性代数具名运算及可复用执行上下文。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>定义迭代计算使用的持久化 CUDA 库句柄、稀疏描述符和工作区。 </p>
+<div class="textblock"><p>管理迭代算法借用的矩阵及向量执行资源。 </p>
+<dl class="section author"><dt>Author</dt><dd>Mgepahmge (<a href="https://github.com/Mgepahmge">https://github.com/Mgepahmge</a>) </dd></dl>
+<p>上下文聚合规范 CSR、SpMV 计划和 BLAS 资源。反复调用时可重用执行资源与调用方提供的向量分配。 </p>
 </div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

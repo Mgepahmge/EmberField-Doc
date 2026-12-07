@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>坐标与数值质量选项；入口统一验证。  
+<p>设置仿射几何准备使用的坐标解释和数值门槛。  
  <a href="structemberfield_1_1fem_1_1GeometryOptions.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -100,24 +100,22 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:ae9a328329b4276bc8f628b0ca6a5d0f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">原坐标到米的正比例。  <br /></td></tr>
 <tr class="separator:ae9a328329b4276bc8f628b0ca6a5d0f3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab412016d0e1747e18f95cf786082c55d" id="r_ab412016d0e1747e18f95cf786082c55d"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1fem_1_1GeometryOptions.html#ab412016d0e1747e18f95cf786082c55d">planarTolerance_</a> {1e-12}</td></tr>
-<tr class="memdesc:ab412016d0e1747e18f95cf786082c55d"><td class="mdescLeft">&#160;</td><td class="mdescRight">二维z容差，米。  <br /></td></tr>
+<tr class="memdesc:ab412016d0e1747e18f95cf786082c55d"><td class="mdescLeft">&#160;</td><td class="mdescRight">二维离面坐标绝对值上限，单位 m。  <br /></td></tr>
 <tr class="separator:ab412016d0e1747e18f95cf786082c55d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad4e03e36908e7961e8f989270b5e9dc7" id="r_ad4e03e36908e7961e8f989270b5e9dc7"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1fem_1_1GeometryOptions.html#ad4e03e36908e7961e8f989270b5e9dc7">detTolerance_</a> {128 * std::numeric_limits&lt;double&gt;::epsilon()}</td></tr>
-<tr class="memdesc:ad4e03e36908e7961e8f989270b5e9dc7"><td class="mdescLeft">&#160;</td><td class="mdescRight">无量纲退化门槛。  <br /></td></tr>
+<tr class="memdesc:ad4e03e36908e7961e8f989270b5e9dc7"><td class="mdescLeft">&#160;</td><td class="mdescRight">归一化行列式绝对值的退化门槛。  <br /></td></tr>
 <tr class="separator:ad4e03e36908e7961e8f989270b5e9dc7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa67e822071b9ba1e3f8c4caa666f7775" id="r_aa67e822071b9ba1e3f8c4caa666f7775"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1fem_1_1GeometryOptions.html#aa67e822071b9ba1e3f8c4caa666f7775">maxCondition_</a> {1e12}</td></tr>
-<tr class="memdesc:aa67e822071b9ba1e3f8c4caa666f7775"><td class="mdescLeft">&#160;</td><td class="mdescRight">Frobenius条件数上限。  <br /></td></tr>
+<tr class="memdesc:aa67e822071b9ba1e3f8c4caa666f7775"><td class="mdescLeft">&#160;</td><td class="mdescRight">Frobenius 条件数上限。  <br /></td></tr>
 <tr class="separator:aa67e822071b9ba1e3f8c4caa666f7775"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a309b10787f7472ec9a245582f3ad239d" id="r_a309b10787f7472ec9a245582f3ad239d"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1fem_1_1GeometryOptions.html#a309b10787f7472ec9a245582f3ad239d">normalTolerance_</a> {1e-10}</td></tr>
-<tr class="memdesc:a309b10787f7472ec9a245582f3ad239d"><td class="mdescLeft">&#160;</td><td class="mdescRight">相邻法向反向残差上限。  <br /></td></tr>
+<tr class="memdesc:a309b10787f7472ec9a245582f3ad239d"><td class="mdescLeft">&#160;</td><td class="mdescRight">单位法向、切向正交及相邻法向反向检查的无量纲容差。  <br /></td></tr>
 <tr class="separator:a309b10787f7472ec9a245582f3ad239d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>坐标与数值质量选项；入口统一验证。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1fem_1_1GeometryOptions.html">GeometryOptions</a> o; o.<a class="code hl_variable" href="structemberfield_1_1fem_1_1GeometryOptions.html#ae9a328329b4276bc8f628b0ca6a5d0f3">coordinateScale_</a>=1e-3; </div>
-<div class="ttc" id="astructemberfield_1_1fem_1_1GeometryOptions_html"><div class="ttname"><a href="structemberfield_1_1fem_1_1GeometryOptions.html">emberfield::fem::GeometryOptions</a></div><div class="ttdoc">坐标与数值质量选项；入口统一验证。</div><div class="ttdef"><b>Definition</b> Geometry.cuh:14</div></div>
-<div class="ttc" id="astructemberfield_1_1fem_1_1GeometryOptions_html_ae9a328329b4276bc8f628b0ca6a5d0f3"><div class="ttname"><a href="structemberfield_1_1fem_1_1GeometryOptions.html#ae9a328329b4276bc8f628b0ca6a5d0f3">emberfield::fem::GeometryOptions::coordinateScale_</a></div><div class="ttdeci">double coordinateScale_</div><div class="ttdoc">原坐标到米的正比例。</div><div class="ttdef"><b>Definition</b> Geometry.cuh:16</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>设置仿射几何准备使用的坐标解释和数值门槛。 </p>
+<p>坐标先换算为米。二维模型检查顶点的离面距离并使用 XY 分量， 三维模型保留 XYZ 分量。行列式门槛应用于按最大边长归一化后的 Jacobian。 条件数上限和法向容差均为无量纲值。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="ae9a328329b4276bc8f628b0ca6a5d0f3" name="ae9a328329b4276bc8f628b0ca6a5d0f3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae9a328329b4276bc8f628b0ca6a5d0f3">&#9670;&#160;</a></span>coordinateScale_</h2>
 
@@ -146,7 +144,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>无量纲退化门槛。 </p>
+<p>归一化行列式绝对值的退化门槛。 </p>
 
 </div>
 </div>
@@ -178,7 +176,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Frobenius条件数上限。 </p>
+<p>Frobenius 条件数上限。 </p>
 
 </div>
 </div>
@@ -194,7 +192,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>相邻法向反向残差上限。 </p>
+<p>单位法向、切向正交及相邻法向反向检查的无量纲容差。 </p>
 
 </div>
 </div>
@@ -210,12 +208,12 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>二维z容差，米。 </p>
+<p>二维离面坐标绝对值上限，单位 m。 </p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/FEM/Element/<a class="el" href="Geometry_8cuh_source.html">Geometry.cuh</a></li>
+<li>include/Core/DataStructure/FEM/<a class="el" href="Core_2DataStructure_2FEM_2Geometry_8cuh_source.html">Geometry.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

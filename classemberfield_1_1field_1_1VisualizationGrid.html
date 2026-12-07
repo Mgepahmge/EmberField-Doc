@@ -88,46 +88,64 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>拥有活动输出点、单元布局和来源数组，不依赖VTK或物理求解器。  
+<p>持有结果帧共同使用的静态点、单元、来源标识与全局元数据。  
  <a href="classemberfield_1_1field_1_1VisualizationGrid.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a735b78409d1ede85a60079ddf184a6d3" id="r_a735b78409d1ede85a60079ddf184a6d3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html#a735b78409d1ede85a60079ddf184a6d3">VisualizationGrid</a> (std::vector&lt; std::array&lt; double, 3 &gt; &gt; <a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html#a28a3172ac94cd5a9317483771bab1c6a">points</a>, std::vector&lt; std::uint64_t &gt; <a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html#a15a6b08f176e4262def9ab4d2f342b3b">offsets</a>, std::vector&lt; std::uint64_t &gt; <a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html#a0463d47e383f94ea0226cbcd9f6a8a34">connectivity</a>, std::vector&lt; <a class="el" href="structemberfield_1_1mesh_1_1ElementType.html">mesh::ElementType</a> &gt; <a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html#a2d3679f691341f86deb61123bd85b5c0">layouts</a>, std::vector&lt; <a class="el" href="structemberfield_1_1field_1_1NumericArray.html">NumericArray</a> &gt; <a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html#a25a1fc5d1156e67f4a2736c98a51e6ce">pointIdentity</a>, std::vector&lt; <a class="el" href="structemberfield_1_1field_1_1NumericArray.html">NumericArray</a> &gt; <a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html#ab0bea319b7c1908deac091b38446c9a7">cellIdentity</a>, std::vector&lt; <a class="el" href="structemberfield_1_1field_1_1NumericArray.html">NumericArray</a> &gt; <a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html#ac49aaef5fd19403eea0827b7dd9ec190">metadata</a>)</td></tr>
-<tr class="memdesc:a735b78409d1ede85a60079ddf184a6d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">接管并校验完整可视化网格。  <br /></td></tr>
+<tr class="memdesc:a735b78409d1ede85a60079ddf184a6d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">接管并验证用于结果发布的网格。  <br /></td></tr>
 <tr class="separator:a735b78409d1ede85a60079ddf184a6d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abcc911b80f9c1fef75f13c264b6460e9" id="r_abcc911b80f9c1fef75f13c264b6460e9"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html#abcc911b80f9c1fef75f13c264b6460e9">pointCount</a> () const noexcept</td></tr>
-<tr class="memdesc:abcc911b80f9c1fef75f13c264b6460e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询点数，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:abcc911b80f9c1fef75f13c264b6460e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询输出点数。  <br /></td></tr>
 <tr class="separator:abcc911b80f9c1fef75f13c264b6460e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aefde582abe217a337dbfccb071f038db" id="r_aefde582abe217a337dbfccb071f038db"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html#aefde582abe217a337dbfccb071f038db">cellCount</a> () const noexcept</td></tr>
-<tr class="memdesc:aefde582abe217a337dbfccb071f038db"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询单元数，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:aefde582abe217a337dbfccb071f038db"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询输出单元数。  <br /></td></tr>
 <tr class="separator:aefde582abe217a337dbfccb071f038db"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a28a3172ac94cd5a9317483771bab1c6a" id="r_a28a3172ac94cd5a9317483771bab1c6a"><td class="memItemLeft" align="right" valign="top">std::span&lt; const std::array&lt; double, 3 &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html#a28a3172ac94cd5a9317483771bab1c6a">points</a> () const noexcept</td></tr>
-<tr class="memdesc:a28a3172ac94cd5a9317483771bab1c6a"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用坐标，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a28a3172ac94cd5a9317483771bab1c6a"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用输出点坐标。  <br /></td></tr>
 <tr class="separator:a28a3172ac94cd5a9317483771bab1c6a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a15a6b08f176e4262def9ab4d2f342b3b" id="r_a15a6b08f176e4262def9ab4d2f342b3b"><td class="memItemLeft" align="right" valign="top">std::span&lt; const std::uint64_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html#a15a6b08f176e4262def9ab4d2f342b3b">offsets</a> () const noexcept</td></tr>
-<tr class="memdesc:a15a6b08f176e4262def9ab4d2f342b3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用偏移，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a15a6b08f176e4262def9ab4d2f342b3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用单元连接的行边界。  <br /></td></tr>
 <tr class="separator:a15a6b08f176e4262def9ab4d2f342b3b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0463d47e383f94ea0226cbcd9f6a8a34" id="r_a0463d47e383f94ea0226cbcd9f6a8a34"><td class="memItemLeft" align="right" valign="top">std::span&lt; const std::uint64_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html#a0463d47e383f94ea0226cbcd9f6a8a34">connectivity</a> () const noexcept</td></tr>
-<tr class="memdesc:a0463d47e383f94ea0226cbcd9f6a8a34"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用连接，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a0463d47e383f94ea0226cbcd9f6a8a34"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用扁平单元连接。  <br /></td></tr>
 <tr class="separator:a0463d47e383f94ea0226cbcd9f6a8a34"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2d3679f691341f86deb61123bd85b5c0" id="r_a2d3679f691341f86deb61123bd85b5c0"><td class="memItemLeft" align="right" valign="top">std::span&lt; const <a class="el" href="structemberfield_1_1mesh_1_1ElementType.html">mesh::ElementType</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html#a2d3679f691341f86deb61123bd85b5c0">layouts</a> () const noexcept</td></tr>
-<tr class="memdesc:a2d3679f691341f86deb61123bd85b5c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用布局，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a2d3679f691341f86deb61123bd85b5c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用单元布局。  <br /></td></tr>
 <tr class="separator:a2d3679f691341f86deb61123bd85b5c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a25a1fc5d1156e67f4a2736c98a51e6ce" id="r_a25a1fc5d1156e67f4a2736c98a51e6ce"><td class="memItemLeft" align="right" valign="top">std::span&lt; const <a class="el" href="structemberfield_1_1field_1_1NumericArray.html">NumericArray</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html#a25a1fc5d1156e67f4a2736c98a51e6ce">pointIdentity</a> () const noexcept</td></tr>
-<tr class="memdesc:a25a1fc5d1156e67f4a2736c98a51e6ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用节点来源，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a25a1fc5d1156e67f4a2736c98a51e6ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用点身份数据。  <br /></td></tr>
 <tr class="separator:a25a1fc5d1156e67f4a2736c98a51e6ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab0bea319b7c1908deac091b38446c9a7" id="r_ab0bea319b7c1908deac091b38446c9a7"><td class="memItemLeft" align="right" valign="top">std::span&lt; const <a class="el" href="structemberfield_1_1field_1_1NumericArray.html">NumericArray</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html#ab0bea319b7c1908deac091b38446c9a7">cellIdentity</a> () const noexcept</td></tr>
-<tr class="memdesc:ab0bea319b7c1908deac091b38446c9a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用单元来源，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:ab0bea319b7c1908deac091b38446c9a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用单元身份数据。  <br /></td></tr>
 <tr class="separator:ab0bea319b7c1908deac091b38446c9a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac49aaef5fd19403eea0827b7dd9ec190" id="r_ac49aaef5fd19403eea0827b7dd9ec190"><td class="memItemLeft" align="right" valign="top">std::span&lt; const <a class="el" href="structemberfield_1_1field_1_1NumericArray.html">NumericArray</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html#ac49aaef5fd19403eea0827b7dd9ec190">metadata</a> () const noexcept</td></tr>
-<tr class="memdesc:ac49aaef5fd19403eea0827b7dd9ec190"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用元数据，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:ac49aaef5fd19403eea0827b7dd9ec190"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用全局元数据。  <br /></td></tr>
 <tr class="separator:ac49aaef5fd19403eea0827b7dd9ec190"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>拥有活动输出点、单元布局和来源数组，不依赖VTK或物理求解器。 </p>
-<p>offsets含首项0；文件编码器负责转换为VTU末端偏移。 标准容器RAII，复制深复制，移动后仅析构/赋值；只读对象可并发查询。 </p><div class="fragment"><div class="line"><span class="keyword">auto</span> n=grid.pointCount(); </div>
-</div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<div class="textblock"><p>持有结果帧共同使用的静态点、单元、来源标识与全局元数据。 </p>
+<p>点和单元按输出顺序连续编号。单元 i 的连接位于 [offsets_[i], offsets_[i + 1])，连接项指向零基输出点。layouts_[i] 保存该行的单元布局， 连接中的节点次序遵循该布局的局部节点顺序。编码器可直接按单元遍历，也可按文件需要写出各行的末端偏移。</p>
+<p>点身份数组与点坐标逐项对齐，单元身份数组与布局逐项对齐。全局元数据有独立形状， 适合保存跨多个点或单元共享的属性。三组数组分别维护名称唯一性。 <a class="el" href="classemberfield_1_1field_1_1FieldSnapshot.html" title="在只读共享网格上持有一次采样的点场和单元场。">FieldSnapshot</a> 可通过共享所有权复用同一静态网格。</p>
+<dl class="section user"><dt>生命周期</dt><dd>构造接管输入容器并验证布局。访问器借出只读视图，调用方须在底层存储仍有效期间使用它们。 网格按值复制会复制各个容器，可通过 std::shared_ptr&lt;const VisualizationGrid&gt; 共享网格。</dd></dl>
+<dl class="section user"><dt>使用示例</dt><dd><div class="fragment"><div class="line"><span class="keyword">using </span><a class="code hl_class" href="classemberfield_1_1field_1_1VisualizationGrid.html">emberfield::field::VisualizationGrid</a>;</div>
+<div class="line"><span class="keyword">using </span><a class="code hl_enumeration" href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5">emberfield::mesh::CellFamily</a>;</div>
+<div class="line"><span class="keyword">using </span><a class="code hl_struct" href="structemberfield_1_1mesh_1_1ElementType.html">emberfield::mesh::ElementType</a>;</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">const</span> ElementType triangle{CellFamily::Triangle, 2, 3, 1, <span class="stringliteral">&quot;complete&quot;</span>};</div>
+<div class="line"><span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1field_1_1VisualizationGrid.html">VisualizationGrid</a> grid(</div>
+<div class="line">    {{0.0, 0.0, 0.0}, {1.0, 0.0, 0.0}, {0.0, 1.0, 0.0}},</div>
+<div class="line">    {0, 3}, {0, 1, 2}, {triangle}, {}, {}, {});</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1field_1_1VisualizationGrid.html#a15a6b08f176e4262def9ab4d2f342b3b">offsets</a> = <a class="code hl_function" href="namespaceemberfield_1_1device.html#a6caa12e7fc03499826932052ac452a9e">grid</a>.offsets();</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> firstCell = <a class="code hl_function" href="namespaceemberfield_1_1device.html#a6caa12e7fc03499826932052ac452a9e">grid</a>.connectivity().subspan(<a class="code hl_function" href="classemberfield_1_1field_1_1VisualizationGrid.html#a15a6b08f176e4262def9ab4d2f342b3b">offsets</a>[0], <a class="code hl_function" href="classemberfield_1_1field_1_1VisualizationGrid.html#a15a6b08f176e4262def9ab4d2f342b3b">offsets</a>[1] - <a class="code hl_function" href="classemberfield_1_1field_1_1VisualizationGrid.html#a15a6b08f176e4262def9ab4d2f342b3b">offsets</a>[0]);</div>
+<div class="ttc" id="aclassemberfield_1_1field_1_1VisualizationGrid_html"><div class="ttname"><a href="classemberfield_1_1field_1_1VisualizationGrid.html">emberfield::field::VisualizationGrid</a></div><div class="ttdoc">持有结果帧共同使用的静态点、单元、来源标识与全局元数据。</div><div class="ttdef"><b>Definition</b> Grid.cuh:108</div></div>
+<div class="ttc" id="aclassemberfield_1_1field_1_1VisualizationGrid_html_a15a6b08f176e4262def9ab4d2f342b3b"><div class="ttname"><a href="classemberfield_1_1field_1_1VisualizationGrid.html#a15a6b08f176e4262def9ab4d2f342b3b">emberfield::field::VisualizationGrid::offsets</a></div><div class="ttdeci">std::span&lt; const std::uint64_t &gt; offsets() const noexcept</div><div class="ttdoc">借用单元连接的行边界。</div><div class="ttdef"><b>Definition</b> Grid.cuh:153</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1device_html_a6caa12e7fc03499826932052ac452a9e"><div class="ttname"><a href="namespaceemberfield_1_1device.html#a6caa12e7fc03499826932052ac452a9e">emberfield::device::grid</a></div><div class="ttdeci">unsigned grid(std::size_t n)</div><div class="ttdoc">计算每块 128 线程的有界启动网格。</div><div class="ttdef"><b>Definition</b> DeviceChecks.cuh:111</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1mesh_html_a991e9d640ee67963598a921162985ce5"><div class="ttname"><a href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5">emberfield::mesh::CellFamily</a></div><div class="ttdeci">CellFamily</div><div class="ttdoc">标识参考单元的拓扑族。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:76</div></div>
+<div class="ttc" id="astructemberfield_1_1mesh_1_1ElementType_html"><div class="ttname"><a href="structemberfield_1_1mesh_1_1ElementType.html">emberfield::mesh::ElementType</a></div><div class="ttdoc">描述单元拓扑、阶次以及连接行的局部节点约定。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:112</div></div>
+</div><!-- fragment --> </dd></dl>
+</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a735b78409d1ede85a60079ddf184a6d3" name="a735b78409d1ede85a60079ddf184a6d3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a735b78409d1ede85a60079ddf184a6d3">&#9670;&#160;</a></span>VisualizationGrid()</h2>
 
@@ -184,25 +202,25 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>接管并校验完整可视化网格。 </p>
+<p>接管并验证用于结果发布的网格。 </p>
+<p>要求至少一个点和一个单元。坐标必须有限，偏移从零开始并严格递增， 最后一个偏移等于连接总长度。各行必须与对应布局声明的固定节点数一致， 连接项必须落在点数组范围内。随后校验各组数值数组的形状和组内名称。 点身份数组必须逐点对应，单元身份数组必须逐单元对应。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">points</td><td>米制XYZ。</td></tr>
-    <tr><td class="paramname">offsets</td><td>CSR行界限。</td></tr>
-    <tr><td class="paramname">connectivity</td><td>零基输出点下标。 </td></tr>
-    <tr><td class="paramname">layouts</td><td>每单元中立布局。</td></tr>
-    <tr><td class="paramname">pointIdentity</td><td>节点来源数组。 </td></tr>
-    <tr><td class="paramname">cellIdentity</td><td>单元来源数组。</td></tr>
-    <tr><td class="paramname">metadata</td><td>静态元数据。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">points</td><td>输出点位置，按 x、y、z 排列，单位为米。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">offsets</td><td>单元连接的行边界，长度为单元数加一。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">connectivity</td><td>按布局局部顺序排列的零基输出点下标。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">layouts</td><td>与单元一一对应的固定节点数布局。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">pointIdentity</td><td>与输出点对齐的静态身份数组。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">cellIdentity</td><td>与输出单元对齐的静态身份数组。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">metadata</td><td>各自声明形状的全局元数据数组。</td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>非空网格，索引有效且数组形状一致。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>非法形状；length_error溢出；资源异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> g=<a class="code hl_class" href="classemberfield_1_1field_1_1VisualizationGrid.html">VisualizationGrid</a>(p,o,c,l,pi,ci,m); </div>
-<div class="ttc" id="aclassemberfield_1_1field_1_1VisualizationGrid_html"><div class="ttname"><a href="classemberfield_1_1field_1_1VisualizationGrid.html">emberfield::field::VisualizationGrid</a></div><div class="ttdoc">拥有活动输出点、单元布局和来源数组，不依赖VTK或物理求解器。</div><div class="ttdef"><b>Definition</b> Grid.cuh:37</div></div>
-</div><!-- fragment --> </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>网格结构、坐标、单元布局、数组内容或名称不符合约束。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>数值数组的载荷字节数无法表示。 </td></tr>
+    <tr><td class="paramname">std::bad_alloc</td><td>校验期间分配临时存储失败。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -233,9 +251,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询单元数，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>单元数。<div class="fragment"><div class="line"><span class="keyword">auto</span> n=g.cellCount(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询输出单元数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>单元布局数组的长度。 </dd></dl>
 
 </div>
 </div>
@@ -262,9 +279,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>借用单元来源，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读span。<div class="fragment"><div class="line"><span class="keyword">auto</span> a=g.cellIdentity(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用单元身份数据。 </p>
+<dl class="section return"><dt>Returns</dt><dd>静态单元数组的只读视图。 </dd></dl>
 
 </div>
 </div>
@@ -291,9 +307,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>借用连接，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>生命期内只读span。<div class="fragment"><div class="line"><span class="keyword">auto</span> a=g.connectivity(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用扁平单元连接。 </p>
+<dl class="section return"><dt>Returns</dt><dd>按单元及局部节点排列的只读点索引视图。 </dd></dl>
 
 </div>
 </div>
@@ -320,9 +335,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>借用布局，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>生命期内只读span。<div class="fragment"><div class="line"><span class="keyword">auto</span> a=g.layouts(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用单元布局。 </p>
+<dl class="section return"><dt>Returns</dt><dd>按输出单元编号排列的只读布局视图。 </dd></dl>
 
 </div>
 </div>
@@ -349,9 +363,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>借用元数据，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读span。<div class="fragment"><div class="line"><span class="keyword">auto</span> a=g.metadata(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用全局元数据。 </p>
+<dl class="section return"><dt>Returns</dt><dd>独立于点和单元元组数的只读数组视图。 </dd></dl>
 
 </div>
 </div>
@@ -378,9 +391,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>借用偏移，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>生命期内只读span。<div class="fragment"><div class="line"><span class="keyword">auto</span> a=g.offsets(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用单元连接的行边界。 </p>
+<dl class="section return"><dt>Returns</dt><dd>包含起始零和末端偏移的只读视图。 </dd></dl>
 
 </div>
 </div>
@@ -407,9 +419,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询点数，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>点数。<div class="fragment"><div class="line"><span class="keyword">auto</span> n=g.pointCount(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询输出点数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>坐标数组的长度。 </dd></dl>
 
 </div>
 </div>
@@ -436,9 +447,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>借用节点来源，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读span。<div class="fragment"><div class="line"><span class="keyword">auto</span> a=g.pointIdentity(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用点身份数据。 </p>
+<dl class="section return"><dt>Returns</dt><dd>静态点数组的只读视图。 </dd></dl>
 
 </div>
 </div>
@@ -465,15 +475,13 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>借用坐标，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>生命期内只读span。<div class="fragment"><div class="line"><span class="keyword">auto</span> a=g.points(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用输出点坐标。 </p>
+<dl class="section return"><dt>Returns</dt><dd>按点编号排列的只读米制坐标视图。 </dd></dl>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following files:<ul>
-<li>include/DataStructure/Field/<a class="el" href="Grid_8cuh_source.html">Grid.cuh</a></li>
-<li>src/DataStructure/Field/<a class="el" href="Snapshot_8cu.html">Snapshot.cu</a></li>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>include/Core/DataStructure/Field/<a class="el" href="Grid_8cuh_source.html">Grid.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

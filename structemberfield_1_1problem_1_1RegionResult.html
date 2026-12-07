@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>选择结果与诊断，不把错误当成合法空集合。  
+<p>保存按网格块和块内行排序的成员以及解析诊断。  
  <a href="structemberfield_1_1problem_1_1RegionResult.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -101,10 +101,10 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a6cff125b59e2b508e65e31bc1548638b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>选择结果与诊断，不把错误当成合法空集合。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1problem.html#ac9b847bad12f26f7e4f30b18de435936">resolveRegion</a>(selector,index); </div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_html_ac9b847bad12f26f7e4f30b18de435936"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#ac9b847bad12f26f7e4f30b18de435936">emberfield::problem::resolveRegion</a></div><div class="ttdeci">RegionResult resolveRegion(const RegionSelector &amp;selector, const PhysicalMembership &amp;index, CaseLimits limits={})</div><div class="ttdoc">解析物理组与并交差集合，可独立于算例绑定使用。</div><div class="ttdef"><b>Definition</b> Region.cu:153</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>保存按网格块和块内行排序的成员以及解析诊断。 </p>
+<p>解析有错误时，已返回的成员可能只来自部分分支。使用成员前检查 diagnostics_。</p>
+<p>成员值是零基的块索引和块内行。需要原网格标签时，在同一 Mesh 的对应元素块读取标签数组。成功结果可直接用于活动单元序列或后续物理条件关联。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="adfdeff64b1e938011a370c88911f01ef" name="adfdeff64b1e938011a370c88911f01ef"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adfdeff64b1e938011a370c88911f01ef">&#9670;&#160;</a></span>cells_</h2>
 
@@ -138,7 +138,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Region_8cuh_source.html">Region.cuh</a></li>
+<li>include/Backend/Case/<a class="el" href="Backend_2Case_2Region_8cuh.html">Region.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

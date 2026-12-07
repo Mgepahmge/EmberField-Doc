@@ -90,7 +90,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>组合独立 GPU 运算的非平滑聚合 AMG 预条件子。  
+<p>构建并复用 GPU 聚合层次，为外层迭代提供多重网格校正。  
  <a href="classemberfield_1_1Amg.html#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for emberfield::Amg&lt; T, I &gt;:</div>
@@ -98,20 +98,14 @@ Inheritance diagram for emberfield::Amg&lt; T, I &gt;:</div>
  <div class="center">
   <img src="classemberfield_1_1Amg.png" usemap="#emberfield::Amg_3C_20T_2C_20I_20_3E_map" alt=""/>
   <map id="emberfield::Amg_3C_20T_2C_20I_20_3E_map" name="emberfield::Amg_3C_20T_2C_20I_20_3E_map">
-<area href="classemberfield_1_1Preconditioner.html" title="预条件接口，apply 覆盖输出，不依赖其原值。" alt="emberfield::Preconditioner&lt; T, I &gt;" shape="rect" coords="0,0,213,24"/>
+<area href="classemberfield_1_1Preconditioner.html" title="定义从输入残差或右端到预条件校正向量的多态接口。" alt="emberfield::Preconditioner&lt; T, I &gt;" shape="rect" coords="0,0,213,24"/>
   </map>
 </div></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1Amg_1_1CycleAdapter.html">CycleAdapter</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">非拥有适配器，将独立层运算交给循环调度。  <a href="structemberfield_1_1Amg_1_1CycleAdapter.html#details">More...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1Amg_1_1Level.html">Level</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">组合一层运算、独立前后平滑器及传输缓存。  <a href="structemberfield_1_1Amg_1_1Level.html#details">More...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1Amg_1_1State.html">State</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">完整层次的事务性所有者。  <a href="structemberfield_1_1Amg_1_1State.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1Amg_1_1SmootherFactories.html">SmootherFactories</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存三种平滑阶段各自的组件工厂。  <a href="structemberfield_1_1Amg_1_1SmootherFactories.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
@@ -122,69 +116,107 @@ Public Types</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a0b19baac13d86108fd4b62b3dc3c8eea" id="r_a0b19baac13d86108fd4b62b3dc3c8eea"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html#a0b19baac13d86108fd4b62b3dc3c8eea">Amg</a> (<a class="el" href="structemberfield_1_1AmgOptions.html">AmgOptions</a>&lt; T &gt; options={}, <a class="el" href="classemberfield_1_1Amg.html#a145d14958f9feb29f493629f1d37abac">SmootherFactory</a> factory={})</td></tr>
-<tr class="memdesc:a0b19baac13d86108fd4b62b3dc3c8eea"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存配置及可选工厂。  <br /></td></tr>
-<tr class="separator:a0b19baac13d86108fd4b62b3dc3c8eea"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a26cfae1bddede5766f2c06168ad65914" id="r_a26cfae1bddede5766f2c06168ad65914"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html#a26cfae1bddede5766f2c06168ad65914">~Amg</a> () override</td></tr>
-<tr class="memdesc:a26cfae1bddede5766f2c06168ad65914"><td class="mdescLeft">&#160;</td><td class="mdescRight">释放层次及 GPU 缓存，无参数、无返回值。  <br /></td></tr>
-<tr class="separator:a26cfae1bddede5766f2c06168ad65914"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae0a55133363bc0e4ed9bb76480403291" id="r_ae0a55133363bc0e4ed9bb76480403291"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html#ae0a55133363bc0e4ed9bb76480403291">Amg</a> (<a class="el" href="structemberfield_1_1AmgPreOptions.html">AmgPreOptions</a>&lt; T &gt; options={}, <a class="el" href="structemberfield_1_1Amg_1_1SmootherFactories.html">SmootherFactories</a> factories={})</td></tr>
+<tr class="memdesc:ae0a55133363bc0e4ed9bb76480403291"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存 AMG 选项和各阶段的平滑器工厂。  <br /></td></tr>
+<tr class="separator:ae0a55133363bc0e4ed9bb76480403291"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f609e6e24412ca67468ea5604407711" id="r_a2f609e6e24412ca67468ea5604407711"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html#a2f609e6e24412ca67468ea5604407711">Amg</a> (<a class="el" href="structemberfield_1_1AmgPreOptions.html">AmgPreOptions</a>&lt; T &gt; options, <a class="el" href="classemberfield_1_1Amg.html#a145d14958f9feb29f493629f1d37abac">SmootherFactory</a> factory)</td></tr>
+<tr class="memdesc:a2f609e6e24412ca67468ea5604407711"><td class="mdescLeft">&#160;</td><td class="mdescRight">将同一工厂的两份实例用于前平滑和后平滑。  <br /></td></tr>
+<tr class="separator:a2f609e6e24412ca67468ea5604407711"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a90482de61fee712979ae62cbc873070d" id="r_a90482de61fee712979ae62cbc873070d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html#a90482de61fee712979ae62cbc873070d">~Amg</a> () override=default</td></tr>
+<tr class="memdesc:a90482de61fee712979ae62cbc873070d"><td class="mdescLeft">&#160;</td><td class="mdescRight">释放层次及 GPU 缓存，无参数、无返回值。  <br /></td></tr>
+<tr class="separator:a90482de61fee712979ae62cbc873070d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a98a524d09ac4d741e6f9b0730de39363" id="r_a98a524d09ac4d741e6f9b0730de39363"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html#a98a524d09ac4d741e6f9b0730de39363">Amg</a> (const <a class="el" href="classemberfield_1_1Amg.html">Amg</a> &amp;)=delete</td></tr>
 <tr class="memdesc:a98a524d09ac4d741e6f9b0730de39363"><td class="mdescLeft">&#160;</td><td class="mdescRight">独占层次不可复制。  <br /></td></tr>
 <tr class="separator:a98a524d09ac4d741e6f9b0730de39363"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a92f7274eb144f7b6e0c39cdedcf85bb6" id="r_a92f7274eb144f7b6e0c39cdedcf85bb6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1Amg.html">Amg</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html#a92f7274eb144f7b6e0c39cdedcf85bb6">operator=</a> (const <a class="el" href="classemberfield_1_1Amg.html">Amg</a> &amp;)=delete</td></tr>
 <tr class="memdesc:a92f7274eb144f7b6e0c39cdedcf85bb6"><td class="mdescLeft">&#160;</td><td class="mdescRight">独占层次不可复制。  <br /></td></tr>
 <tr class="separator:a92f7274eb144f7b6e0c39cdedcf85bb6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9e10f110bd8fbada4d83b9a5e469ad53" id="r_a9e10f110bd8fbada4d83b9a5e469ad53"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html#a9e10f110bd8fbada4d83b9a5e469ad53">Amg</a> (<a class="el" href="classemberfield_1_1Amg.html">Amg</a> &amp;&amp;other) noexcept</td></tr>
-<tr class="memdesc:a9e10f110bd8fbada4d83b9a5e469ad53"><td class="mdescLeft">&#160;</td><td class="mdescRight">转移层次所有权。  <br /></td></tr>
-<tr class="separator:a9e10f110bd8fbada4d83b9a5e469ad53"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1c5bd8dc957be8da19b37c40405f6ef5" id="r_a1c5bd8dc957be8da19b37c40405f6ef5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1Amg.html">Amg</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html#a1c5bd8dc957be8da19b37c40405f6ef5">operator=</a> (<a class="el" href="classemberfield_1_1Amg.html">Amg</a> &amp;&amp;other) noexcept</td></tr>
-<tr class="memdesc:a1c5bd8dc957be8da19b37c40405f6ef5"><td class="mdescLeft">&#160;</td><td class="mdescRight">转移层次所有权。  <br /></td></tr>
-<tr class="separator:a1c5bd8dc957be8da19b37c40405f6ef5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a654ab02559784918ad962257c9e9b21c" id="r_a654ab02559784918ad962257c9e9b21c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html#a654ab02559784918ad962257c9e9b21c">Amg</a> (<a class="el" href="classemberfield_1_1Amg.html">Amg</a> &amp;&amp;other) noexcept=default</td></tr>
+<tr class="memdesc:a654ab02559784918ad962257c9e9b21c"><td class="mdescLeft">&#160;</td><td class="mdescRight">转移层次所有权。  <br /></td></tr>
+<tr class="separator:a654ab02559784918ad962257c9e9b21c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa79fa14e738d951b8f45968e650ea771" id="r_aa79fa14e738d951b8f45968e650ea771"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1Amg.html">Amg</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html#aa79fa14e738d951b8f45968e650ea771">operator=</a> (<a class="el" href="classemberfield_1_1Amg.html">Amg</a> &amp;&amp;other) noexcept=default</td></tr>
+<tr class="memdesc:aa79fa14e738d951b8f45968e650ea771"><td class="mdescLeft">&#160;</td><td class="mdescRight">转移层次所有权。  <br /></td></tr>
+<tr class="separator:aa79fa14e738d951b8f45968e650ea771"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a72a7dd9433d716f4083804e0fd681455" id="r_a72a7dd9433d716f4083804e0fd681455"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html#a72a7dd9433d716f4083804e0fd681455">setup</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix) override</td></tr>
-<tr class="memdesc:a72a7dd9433d716f4083804e0fd681455"><td class="mdescLeft">&#160;</td><td class="mdescRight">构建层次、因子、组件和缓存，失败保留旧状态。  <br /></td></tr>
+<tr class="memdesc:a72a7dd9433d716f4083804e0fd681455"><td class="mdescLeft">&#160;</td><td class="mdescRight">从输入矩阵构建并提交完整的 AMG 层次。  <br /></td></tr>
 <tr class="separator:a72a7dd9433d716f4083804e0fd681455"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae780567072bc4c203c6e953295b26837" id="r_ae780567072bc4c203c6e953295b26837"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html#ae780567072bc4c203c6e953295b26837">apply</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x) override</td></tr>
-<tr class="memdesc:ae780567072bc4c203c6e953295b26837"><td class="mdescLeft">&#160;</td><td class="mdescRight">从零执行配置的 V/W/F 循环，覆盖输出。  <br /></td></tr>
+<tr class="memdesc:ae780567072bc4c203c6e953295b26837"><td class="mdescLeft">&#160;</td><td class="mdescRight">从零初值执行一次多重网格循环并写回首层校正。  <br /></td></tr>
 <tr class="separator:ae780567072bc4c203c6e953295b26837"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac2f00ba56746dbad3ab4d7bbd999080d" id="r_ac2f00ba56746dbad3ab4d7bbd999080d"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html#ac2f00ba56746dbad3ab4d7bbd999080d">levelCount</a> () const noexcept</td></tr>
-<tr class="memdesc:ac2f00ba56746dbad3ab4d7bbd999080d"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询层数，无参数、无约束。  <br /></td></tr>
+<tr class="memdesc:ac2f00ba56746dbad3ab4d7bbd999080d"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询当前已准备层次的层数。  <br /></td></tr>
 <tr class="separator:ac2f00ba56746dbad3ab4d7bbd999080d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aca0aca75398675903850e62be97ab614" id="r_aca0aca75398675903850e62be97ab614"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="structemberfield_1_1AmgLevelStatistics.html">AmgLevelStatistics</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html#aca0aca75398675903850e62be97ab614">levelStatistics</a> () const</td></tr>
-<tr class="memdesc:aca0aca75398675903850e62be97ab614"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询层统计，无参数。  <br /></td></tr>
+<tr class="memdesc:aca0aca75398675903850e62be97ab614"><td class="mdescLeft">&#160;</td><td class="mdescRight">取得从细到粗排列的层统计。  <br /></td></tr>
 <tr class="separator:aca0aca75398675903850e62be97ab614"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acacf907bcf2980f9068c3a20ae9c7aae" id="r_acacf907bcf2980f9068c3a20ae9c7aae"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html#acacf907bcf2980f9068c3a20ae9c7aae">stopReason</a> () const</td></tr>
-<tr class="memdesc:acacf907bcf2980f9068c3a20ae9c7aae"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询停止原因，无参数。  <br /></td></tr>
+<tr class="memdesc:acacf907bcf2980f9068c3a20ae9c7aae"><td class="mdescLeft">&#160;</td><td class="mdescRight">取得末层停止粗化的原因。  <br /></td></tr>
 <tr class="separator:acacf907bcf2980f9068c3a20ae9c7aae"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad6be95ff218474cf839729663cd97a99" id="r_ad6be95ff218474cf839729663cd97a99"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html#ad6be95ff218474cf839729663cd97a99">coarseSolver</a> () const</td></tr>
-<tr class="memdesc:ad6be95ff218474cf839729663cd97a99"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询粗层路径，无参数。  <br /></td></tr>
+<tr class="memdesc:ad6be95ff218474cf839729663cd97a99"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询当前末层选用的求解路径。  <br /></td></tr>
 <tr class="separator:ad6be95ff218474cf839729663cd97a99"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad97ab4ec25956af3acef8a3c74861824" id="r_ad97ab4ec25956af3acef8a3c74861824"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; std::size_t &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Amg.html#ad97ab4ec25956af3acef8a3c74861824">lastCycleVisits</a> () const</td></tr>
-<tr class="memdesc:ad97ab4ec25956af3acef8a3c74861824"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询最近 apply 的每层访问数，无参数。  <br /></td></tr>
+<tr class="memdesc:ad97ab4ec25956af3acef8a3c74861824"><td class="mdescLeft">&#160;</td><td class="mdescRight">取得各层循环访问次数。  <br /></td></tr>
 <tr class="separator:ad97ab4ec25956af3acef8a3c74861824"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classemberfield_1_1Preconditioner"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classemberfield_1_1Preconditioner')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classemberfield_1_1Preconditioner.html">emberfield::Preconditioner&lt; T, I &gt;</a></td></tr>
 <tr class="memitem:a40a773efb94c664f09102e5ddf615056 inherit pub_methods_classemberfield_1_1Preconditioner" id="r_a40a773efb94c664f09102e5ddf615056"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Preconditioner.html#a40a773efb94c664f09102e5ddf615056">~Preconditioner</a> ()=default</td></tr>
-<tr class="memdesc:a40a773efb94c664f09102e5ddf615056 inherit pub_methods_classemberfield_1_1Preconditioner"><td class="mdescLeft">&#160;</td><td class="mdescRight">多态释放资源，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:a40a773efb94c664f09102e5ddf615056 inherit pub_methods_classemberfield_1_1Preconditioner"><td class="mdescLeft">&#160;</td><td class="mdescRight">通过基类指针析构具体实现并释放其资源。  <br /></td></tr>
 <tr class="separator:a40a773efb94c664f09102e5ddf615056 inherit pub_methods_classemberfield_1_1Preconditioner"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;linalg::Scalar T, CsrIndex I = int&gt;<br />
-class emberfield::Amg&lt; T, I &gt;</div><p>组合独立 GPU 运算的非平滑聚合 AMG 预条件子。 </p>
+class emberfield::Amg&lt; T, I &gt;</div><p>构建并复用 GPU 聚合层次，为外层迭代提供多重网格校正。 </p>
+<p>每次 apply 将给定右端映射为首层校正。Backend 保存层次和设备资源， Core 根据配置组织一次 V、W 或 F 循环。实例可独立应用，也可经 <a class="el" href="classemberfield_1_1Preconditioner.html" title="定义从输入残差或右端到预条件校正向量的多态接口。">Preconditioner</a> 接口 交给外层求解器，由外层求解器在准备系数矩阵时调用 setup。</p>
+<dl class="section user"><dt>输入矩阵与数值契约</dt><dd>输入须为非空有限 CSR 方阵。粗化使用 double 系数和 32 位索引，原矩阵的行数须小于 INT_MAX，存储条目数须至多为 INT_MAX / 2。各层须有非零对角，并在粗化精度和 应用精度中均具有有限的倒数。使用 PCG 时，调用方还须保证整个预条件动作固定、线性 且对称正定。固定预算的 Krylov 平滑可能随右端改变系数，应按实际组合判断适用性。</dd></dl>
+<dl class="section user"><dt>准备、应用与复用</dt><dd><ol type="1">
+<li>构造时保存 AMG 配置与工厂。启用的细层阶段各自取得独立的平滑器实例。</li>
+<li>setup 在矩阵设备上从首层逐次粗化。每层保存矩阵上下文与工作向量，有下一层时再保存 传输表及启用的平滑器。末层不超过 64 行时尝试部分主元 LU，无法取得可用因子时启用回退工厂。</li>
+<li>apply 保存右端，从零开始运行配置的循环，再把校正复制到调用方的输出向量。 对同一系数矩阵的后续右端可复用已准备的资源。系数或稀疏结构改变后须重新 setup。</li>
+</ol>
+</dd></dl>
+<dl class="section user"><dt>所有权与失败边界</dt><dd>各层持有独立的矩阵和工作状态。成功准备后可释放原矩阵。实例禁止复制，移动时转移层次和工厂。 重新准备的候选与旧层次可同时占用显存。候选准备失败时，上一成功层次仍可服务原矩阵。 apply 中途失败可能留下部分工作向量及访问统计。调用方须串行使用同一实例，并在引用的层统计失效前读取或复制。</dd></dl>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>float/double。</td></tr>
-    <tr><td class="paramname">I</td><td>32/64 位索引。 </td></tr>
+    <tr><td class="paramname">T</td><td>应用阶段矩阵和向量的实数精度，支持 float 和 double。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 索引类型，须满足 CsrIndex。内部粗化仍遵守 32 位容量限制。</td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section user"><dt>算法与组件</dt><dd>使用用户非公开 YHAMG-GPU 原生路径：GPU 双向强图、两阶段同步互选匹配与图收缩、 两轮单点吸收、分片常数 P、直接归并 Ac=P^T*A*P。每聚合最多四点，粗矩阵非零数 不增加。不使用平滑延拓、截断、SpGEMM 或 cuSOLVER。AMG 源文件内的独立运算负责 setup、传输、粗解与循环调度；内部类型不会通过安装头文件公开。Amg 组合这些元件与 每层独立 Smoother，不继承存储类型。 </dd></dl>
-<dl class="section user"><dt>粗层和停止</dt><dd>所有层验证有限数值、非零对角和有限倒数。目标阶数、最大层数、空强图或不能收缩 均可终止。粗层 &lt;=64 阶使用 GPU 部分主元 LU，阈值与参考一致；奇异 LU 或较大 终止层采用固定 coarseSweeps 次 Jacobi，保持参考的 fallback 行为。 </dd></dl>
-<dl class="section user"><dt>循环与初值</dt><dd>V 单次误差递归；W 对同一粗右端迭代两次且第二次保留第一次解；F 先限制原右端 递归生成初值、延拓覆盖、再作 V 修正，与参考 F 语义一致。apply 从零开始，允许 rhs/x 别名，保持输出策略和地址。固定层次与固定次数构成线性近似逆动作。 </dd></dl>
-<dl class="section user"><dt>生命周期与执行</dt><dd>setup 完整构建临时状态，成功才替换，失败保留旧状态。apply 复用缓存，不可并发。 原生 setup 使用 double/int；float/宽索引在 GPU 边界转换，结构受 int32 容量限制。 迭代计算使用 T/I。融合内核与 CUDA Graph 未绑定到组件，因此不承诺参考原版性能； 此处保留完整数值阶段，并用解耦运算支持三种调度。 <div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1AmgOptions.html">AmgOptions&lt;double&gt;</a> o; o.<a class="code hl_variable" href="structemberfield_1_1AmgOptions.html#ab307fcdc74a2b7d23923f50bf95fc5aa">cycle_</a>=<a class="code hl_enumvalue" href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca800618943025315f869e4e1f09471012">AmgCycle::F</a>; <a class="code hl_class" href="classemberfield_1_1Amg.html">Amg&lt;double&gt;</a> amg(o); amg.setup(a); amg.apply(b,z);</div>
-<div class="ttc" id="aclassemberfield_1_1Amg_html"><div class="ttname"><a href="classemberfield_1_1Amg.html">emberfield::Amg</a></div><div class="ttdoc">组合独立 GPU 运算的非平滑聚合 AMG 预条件子。</div><div class="ttdef"><b>Definition</b> Amg.cuh:59</div></div>
-<div class="ttc" id="anamespaceemberfield_html_ac7bd480fd7b9c2c03e05dc144fc8059ca800618943025315f869e4e1f09471012"><div class="ttname"><a href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca800618943025315f869e4e1f09471012">emberfield::AmgCycle::F</a></div><div class="ttdeci">@ F</div></div>
-<div class="ttc" id="astructemberfield_1_1AmgOptions_html"><div class="ttname"><a href="structemberfield_1_1AmgOptions.html">emberfield::AmgOptions</a></div><div class="ttdoc">配置 YHAMG-GPU 原生聚合层次和循环。</div><div class="ttdef"><b>Definition</b> Amg.cuh:18</div></div>
-<div class="ttc" id="astructemberfield_1_1AmgOptions_html_ab307fcdc74a2b7d23923f50bf95fc5aa"><div class="ttname"><a href="structemberfield_1_1AmgOptions.html#ab307fcdc74a2b7d23923f50bf95fc5aa">emberfield::AmgOptions::cycle_</a></div><div class="ttdeci">AmgCycle cycle_</div><div class="ttdoc">循环类型。</div><div class="ttdef"><b>Definition</b> Amg.cuh:28</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section user"><dt>使用示例</dt><dd>matrix 是满足上述契约的 CSR 方阵。rhs 与 correction 已在矩阵设备上分配，长度等于矩阵行数。 示例配置独立的分阶段平滑器，再经抽象预条件接口准备和应用。 <div class="fragment"><div class="line"><span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1JacobiSmrOptions.html">emberfield::JacobiSmrOptions&lt;double&gt;</a> preOptions{1, 0.75};</div>
+<div class="line"><span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1JacobiSmrOptions.html">emberfield::JacobiSmrOptions&lt;double&gt;</a> postOptions{2, 0.75};</div>
+<div class="line"> </div>
+<div class="line"><a class="code hl_struct" href="structemberfield_1_1Amg_1_1SmootherFactories.html">emberfield::Amg&lt;double&gt;::SmootherFactories</a> factories;</div>
+<div class="line">factories.<a class="code hl_variable" href="structemberfield_1_1Amg_1_1SmootherFactories.html#a372ef95dd684e12763f0a6a02ce04f3e">pre_</a> = [preOptions] {</div>
+<div class="line">    <span class="keywordflow">return</span> std::make_unique&lt;emberfield::Jacobi&lt;double&gt;&gt;(preOptions);</div>
+<div class="line">};</div>
+<div class="line">factories.<a class="code hl_variable" href="structemberfield_1_1Amg_1_1SmootherFactories.html#a1d616260903acb02e5fce1bf8de247c4">post_</a> = [postOptions] {</div>
+<div class="line">    <span class="keywordflow">return</span> std::make_unique&lt;emberfield::Jacobi&lt;double&gt;&gt;(postOptions);</div>
+<div class="line">};</div>
+<div class="line"> </div>
+<div class="line"><a class="code hl_struct" href="structemberfield_1_1AmgPreOptions.html">emberfield::AmgPreOptions&lt;double&gt;</a> options;</div>
+<div class="line">options.<a class="code hl_variable" href="structemberfield_1_1AmgPreOptions.html#a225142cd523e085a1c34ac054b7b40c2">cycle_</a> = <a class="code hl_enumvalue" href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca61e9c06ea9a85a5088a499df6458d276">emberfield::AmgCycle::W</a>;</div>
+<div class="line"><span class="keyword">auto</span> amg = std::make_unique&lt;emberfield::Amg&lt;double&gt;&gt;(options, std::move(factories));</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>&amp; hierarchy = *amg;</div>
+<div class="line">std::unique_ptr&lt;emberfield::Preconditioner&lt;double&gt;&gt; action = std::move(amg);</div>
+<div class="line">action-&gt;setup(matrix);</div>
+<div class="line">action-&gt;apply(rhs, correction);</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> layers = hierarchy.levelCount();</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> visits = hierarchy.lastCycleVisits();</div>
+<div class="line"><span class="comment">// correction 可供外层迭代使用。visits 是本次应用的统计副本。</span></div>
+<div class="ttc" id="anamespaceemberfield_html_ac7bd480fd7b9c2c03e05dc144fc8059ca61e9c06ea9a85a5088a499df6458d276"><div class="ttname"><a href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca61e9c06ea9a85a5088a499df6458d276">emberfield::AmgCycle::W</a></div><div class="ttdeci">@ W</div><div class="ttdoc">每个非最粗层对下一粗层执行两次 W 循环，第二次沿用粗层解。</div></div>
+<div class="ttc" id="astructemberfield_1_1AmgPreOptions_html"><div class="ttname"><a href="structemberfield_1_1AmgPreOptions.html">emberfield::AmgPreOptions</a></div><div class="ttdoc">保存 AMG 的粗化策略、循环类型和细层平滑开关。</div><div class="ttdef"><b>Definition</b> Options.cuh:66</div></div>
+<div class="ttc" id="astructemberfield_1_1AmgPreOptions_html_a225142cd523e085a1c34ac054b7b40c2"><div class="ttname"><a href="structemberfield_1_1AmgPreOptions.html#a225142cd523e085a1c34ac054b7b40c2">emberfield::AmgPreOptions::cycle_</a></div><div class="ttdeci">AmgCycle cycle_</div><div class="ttdoc">循环类型。</div><div class="ttdef"><b>Definition</b> Options.cuh:75</div></div>
+<div class="ttc" id="astructemberfield_1_1Amg_1_1SmootherFactories_html"><div class="ttname"><a href="structemberfield_1_1Amg_1_1SmootherFactories.html">emberfield::Amg::SmootherFactories</a></div><div class="ttdoc">保存三种平滑阶段各自的组件工厂。</div><div class="ttdef"><b>Definition</b> Amg.cuh:132</div></div>
+<div class="ttc" id="astructemberfield_1_1Amg_1_1SmootherFactories_html_a1d616260903acb02e5fce1bf8de247c4"><div class="ttname"><a href="structemberfield_1_1Amg_1_1SmootherFactories.html#a1d616260903acb02e5fce1bf8de247c4">emberfield::Amg::SmootherFactories::post_</a></div><div class="ttdeci">SmootherFactory post_</div><div class="ttdoc">后平滑工厂。</div><div class="ttdef"><b>Definition</b> Amg.cuh:134</div></div>
+<div class="ttc" id="astructemberfield_1_1Amg_1_1SmootherFactories_html_a372ef95dd684e12763f0a6a02ce04f3e"><div class="ttname"><a href="structemberfield_1_1Amg_1_1SmootherFactories.html#a372ef95dd684e12763f0a6a02ce04f3e">emberfield::Amg::SmootherFactories::pre_</a></div><div class="ttdeci">SmootherFactory pre_</div><div class="ttdoc">前平滑工厂。</div><div class="ttdef"><b>Definition</b> Amg.cuh:133</div></div>
+<div class="ttc" id="astructemberfield_1_1JacobiSmrOptions_html"><div class="ttname"><a href="structemberfield_1_1JacobiSmrOptions.html">emberfield::JacobiSmrOptions</a></div><div class="ttdoc">控制单次 Jacobi 平滑调用内部的扫描次数和权重。</div><div class="ttdef"><b>Definition</b> Options.cuh:23</div></div>
+</div><!-- fragment --></dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="classemberfield_1_1Preconditioner.html" title="定义从输入残差或右端到预条件校正向量的多态接口。">emberfield::Preconditioner</a> </dd>
+<dd>
+<a class="el" href="structemberfield_1_1AmgPreOptions.html" title="保存 AMG 的粗化策略、循环类型和细层平滑开关。">emberfield::AmgPreOptions</a> </dd>
+<dd>
+<a class="el" href="namespaceemberfield_1_1algorithms_1_1multigrid.html#a3747e6e84ba973492c40f6ba704fd3b7" title="在调用方已准备的层资源上执行一次 V、W 或 F 循环。">emberfield::algorithms::multigrid::executeCycle</a> </dd></dl>
 </div><h2 class="groupheader">Member Typedef Documentation</h2>
 <a id="a145d14958f9feb29f493629f1d37abac" name="a145d14958f9feb29f493629f1d37abac"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a145d14958f9feb29f493629f1d37abac">&#9670;&#160;</a></span>SmootherFactory</h2>
@@ -205,13 +237,13 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 </div>
 </div>
 <h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a0b19baac13d86108fd4b62b3dc3c8eea" name="a0b19baac13d86108fd4b62b3dc3c8eea"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0b19baac13d86108fd4b62b3dc3c8eea">&#9670;&#160;</a></span>Amg() <span class="overload">[1/3]</span></h2>
+<a id="ae0a55133363bc0e4ed9bb76480403291" name="ae0a55133363bc0e4ed9bb76480403291"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0a55133363bc0e4ed9bb76480403291">&#9670;&#160;</a></span>Amg() <span class="overload">[1/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -219,14 +251,14 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
         <tr>
           <td class="memname"><a class="el" href="classemberfield_1_1Amg.html">emberfield::Amg</a>&lt; T, I &gt;::Amg </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="structemberfield_1_1AmgOptions.html">AmgOptions</a>&lt; T &gt;&#160;</td>
+          <td class="paramtype"><a class="el" href="structemberfield_1_1AmgPreOptions.html">AmgPreOptions</a>&lt; T &gt;&#160;</td>
           <td class="paramname"><em>options</em> = <code>{}</code>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classemberfield_1_1Amg.html#a145d14958f9feb29f493629f1d37abac">SmootherFactory</a>&#160;</td>
-          <td class="paramname"><em>factory</em> = <code>{}</code>&#160;</td>
+          <td class="paramtype"><a class="el" href="structemberfield_1_1Amg_1_1SmootherFactories.html">SmootherFactories</a>&#160;</td>
+          <td class="paramname"><em>factories</em> = <code>{}</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -236,32 +268,92 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">explicit</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>保存配置及可选工厂。 </p>
+<p>保存 AMG 选项和各阶段的平滑器工厂。 </p>
+<p>构造阶段检查层数、粗层目标、匹配轮数、强连接阈值与循环枚举。 空的前后工厂分别补为一次 <a class="el" href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。">Jacobi</a> 扫描，空的粗层回退工厂补为八次 <a class="el" href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。">Jacobi</a> 扫描， 三者的默认权重均为 0.75。此时只选择构造方式，矩阵资源在 setup 中创建。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">options</td><td>配置。</td></tr>
-    <tr><td class="paramname">factory</td><td>分别为前后平滑创建组件。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">options</td><td>AMG 层次构建和循环选项。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">factories</td><td>按值接收的组件工厂，允许为空。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>配置合法；注入平滑器提供固定线性动作。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。</dd></dl>
-<p>默认使用独立 Jacobi，扫描数取 pre/postSweeps；注入工厂时扫描数由 返回组件定义。对应 sweeps 为零仍跳过阶段。粗层 fallback 不使用工厂。 </p><div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1Amg.html">Amg&lt;double&gt;</a> amg(options); </div>
-</div><!-- fragment --> 
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>层数、粗阶数、匹配轮数、阈值或循环取值无效。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>工厂对象的复制及存储分配异常向调用方传播。</dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structemberfield_1_1Amg_1_1SmootherFactories.html" title="保存三种平滑阶段各自的组件工厂。">emberfield::Amg::SmootherFactories</a> </dd></dl>
+
 </div>
 </div>
-<a id="a26cfae1bddede5766f2c06168ad65914" name="a26cfae1bddede5766f2c06168ad65914"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a26cfae1bddede5766f2c06168ad65914">&#9670;&#160;</a></span>~Amg()</h2>
+<a id="a2f609e6e24412ca67468ea5604407711" name="a2f609e6e24412ca67468ea5604407711"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f609e6e24412ca67468ea5604407711">&#9670;&#160;</a></span>Amg() <span class="overload">[2/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classemberfield_1_1Amg.html">emberfield::Amg</a>&lt; T, I &gt;::Amg </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structemberfield_1_1AmgPreOptions.html">AmgPreOptions</a>&lt; T &gt;&#160;</td>
+          <td class="paramname"><em>options</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1Amg.html#a145d14958f9feb29f493629f1d37abac">SmootherFactory</a>&#160;</td>
+          <td class="paramname"><em>factory</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>将同一工厂的两份实例用于前平滑和后平滑。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">options</td><td>AMG 层次构建和循环选项。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">factory</td><td>可复制的工厂，每次调用返回独立的组件。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>AMG 选项不合法。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>粗层回退采用默认 Jacobi。工厂为空时，前后平滑也采用各自的默认值。 </dd></dl>
+
+</div>
+</div>
+<a id="a90482de61fee712979ae62cbc873070d" name="a90482de61fee712979ae62cbc873070d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a90482de61fee712979ae62cbc873070d">&#9670;&#160;</a></span>~Amg()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -281,13 +373,16 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
 </div><div class="memdoc">
 
 <p>释放层次及 GPU 缓存，无参数、无返回值。 </p>
-<dl class="section pre"><dt>Precondition</dt><dd>无并发访问。 <div class="fragment"><div class="line">{ <a class="code hl_class" href="classemberfield_1_1Amg.html">Amg&lt;double&gt;</a> amg; } </div>
+<dl class="section pre"><dt>Precondition</dt><dd>无并发访问。 <div class="fragment"><div class="line">{</div>
+<div class="line">    <a class="code hl_class" href="classemberfield_1_1Amg.html">Amg&lt;double&gt;</a> amg;</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassemberfield_1_1Amg_html"><div class="ttname"><a href="classemberfield_1_1Amg.html">emberfield::Amg</a></div><div class="ttdoc">构建并复用 GPU 聚合层次，为外层迭代提供多重网格校正。</div><div class="ttdef"><b>Definition</b> Amg.cuh:108</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
 </div>
 <a id="a98a524d09ac4d741e6f9b0730de39363" name="a98a524d09ac4d741e6f9b0730de39363"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a98a524d09ac4d741e6f9b0730de39363">&#9670;&#160;</a></span>Amg() <span class="overload">[2/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a98a524d09ac4d741e6f9b0730de39363">&#9670;&#160;</a></span>Amg() <span class="overload">[3/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -316,13 +411,13 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 
 </div>
 </div>
-<a id="a9e10f110bd8fbada4d83b9a5e469ad53" name="a9e10f110bd8fbada4d83b9a5e469ad53"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9e10f110bd8fbada4d83b9a5e469ad53">&#9670;&#160;</a></span>Amg() <span class="overload">[3/3]</span></h2>
+<a id="a654ab02559784918ad962257c9e9b21c" name="a654ab02559784918ad962257c9e9b21c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a654ab02559784918ad962257c9e9b21c">&#9670;&#160;</a></span>Amg() <span class="overload">[4/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -345,12 +440,12 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
 <p>转移层次所有权。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>来源。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>来源。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无并发访问。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1Amg.html">Amg&lt;double&gt;</a> moved(std::move(amg)); </div>
+<dl class="section pre"><dt>Precondition</dt><dd>无并发访问。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1Amg.html">Amg&lt;double&gt;</a> moved(std::move(amg));</div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -362,7 +457,7 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -387,22 +482,37 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>从零执行配置的 V/W/F 循环，覆盖输出。 </p>
+<p>从零初值执行一次多重网格循环并写回首层校正。 </p>
+<p>确认已有准备状态后，核对向量长度与设备，并把 rhs 复制到首层内部向量。 随后将访问计数清零，通过 CycleAdapter 把工作向量和已准备的层操作借给 Core。 输出的初值不参与本次计算。</p>
+<dl class="section user"><dt>循环与写回</dt><dd>V 循环在每个可粗化层前平滑、限制残差、求粗层误差、延拓累加并后平滑。 W 循环在同一粗右端上再次递归，第二次继续使用第一次得到的粗层近似解。 F 循环先限制原右端以构造嵌套初值，再用 V 循环校正。末层根据 setup 的结果调用 LU 或回退平滑。整个循环成功后才将首层解复制到 x，并保留 x 的原存储策略。</dd></dl>
+<dl class="section user"><dt>重复应用</dt><dd>对同一矩阵的多个右端复用各层矩阵、因子、平滑器和缓冲区。 每次应用的开销随实际访问的层和配置的平滑动作增长，可通过 lastCycleVisits 读取访问次数。 F 循环中在同一层发起的 V 校正也记作一次访问。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">rhs</td><td>右端。</td></tr>
-    <tr><td class="paramname">x</td><td>输出，可与 rhs 别名。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rhs</td><td>首层右端，长度等于首层行数，可与 x 引用同一对象。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">x</td><td>接收首层校正，长度和设备与 rhs 及首层矩阵一致。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>setup 成功，尺寸设备匹配，支持全部内存策略。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。</dd></dl>
-<p>先保存 rhs；调度逐层调用独立平滑、残差、限制、延拓及粗层求解接口。 不判断收敛容差，调用方求解器负责真实残差验证。</p><div class="fragment"><div class="line">amg.apply(b,z); </div>
+<dl class="section pre"><dt>Precondition</dt><dd>setup 已成功，输入输出的外部访问已同步，同一实例串行使用。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>尚无已准备状态。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>向量尺寸或设备不匹配。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>循环中抛出的异常向调用方传播，此时尚未执行最终写回，内部工作区与访问计数可能已部分更新。 </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="classemberfield_1_1Amg.html#ad97ab4ec25956af3acef8a3c74861824" title="取得各层循环访问次数。">emberfield::Amg::lastCycleVisits</a> </dd>
+<dd>
+<a class="el" href="namespaceemberfield_1_1algorithms_1_1multigrid.html#a3747e6e84ba973492c40f6ba704fd3b7" title="在调用方已准备的层资源上执行一次 V、W 或 F 循环。">emberfield::algorithms::multigrid::executeCycle</a></dd></dl>
+<div class="fragment"><div class="line">amg.apply(rhs, correction);</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> visits = amg.lastCycleVisits();</div>
+<div class="line"><span class="comment">// correction 保存首层校正，visits 是本次循环的统计副本。</span></div>
 </div><!-- fragment --> 
 <p>Implements <a class="el" href="classemberfield_1_1Preconditioner.html#ae33b9b9cc388340733d9a693f2714dda">emberfield::Preconditioner&lt; T, I &gt;</a>.</p>
 
@@ -414,7 +524,10 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">const std::string &amp; <a class="el" href="classemberfield_1_1Amg.html">emberfield::Amg</a>&lt; T, I &gt;::coarseSolver </td>
@@ -423,12 +536,21 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
           <td> const</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>查询粗层路径，无参数。 </p>
-<dl class="section pre"><dt>Precondition</dt><dd>setup 成功。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>描述。<div class="fragment"><div class="line">amg.coarseSolver(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询当前末层选用的求解路径。 </p>
+<dl class="section return"><dt>Returns</dt><dd>描述直接 LU、默认 <a class="el" href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。">Jacobi</a> 回退或自定义回退的只读字符串引用。替换或销毁该状态后，引用失效。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>尚无已准备状态。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -438,7 +560,10 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">const std::vector&lt; std::size_t &gt; &amp; <a class="el" href="classemberfield_1_1Amg.html">emberfield::Amg</a>&lt; T, I &gt;::lastCycleVisits </td>
@@ -447,12 +572,21 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
           <td> const</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>查询最近 apply 的每层访问数，无参数。 </p>
-<dl class="section pre"><dt>Precondition</dt><dd>setup 成功。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>计数。<div class="fragment"><div class="line">amg.lastCycleVisits(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>取得各层循环访问次数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>按层号排列的只读引用。setup 后计数为零，后续有效的 apply 会重置并更新计数。 循环异常中止时可见部分计数，成功替换或销毁状态后引用失效。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>尚无已准备状态。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -462,7 +596,7 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -476,14 +610,13 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询层数，无参数、无约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>层数。<div class="fragment"><div class="line">amg.levelCount(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询当前已准备层次的层数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>从输入层到末层的总层数。未成功准备时返回零。 </dd></dl>
 
 </div>
 </div>
@@ -493,7 +626,10 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">const std::vector&lt; <a class="el" href="structemberfield_1_1AmgLevelStatistics.html">AmgLevelStatistics</a> &gt; &amp; <a class="el" href="classemberfield_1_1Amg.html">emberfield::Amg</a>&lt; T, I &gt;::levelStatistics </td>
@@ -502,28 +638,37 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
           <td> const</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>查询层统计，无参数。 </p>
-<dl class="section pre"><dt>Precondition</dt><dd>setup 成功。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>只读统计。<div class="fragment"><div class="line">amg.levelStatistics(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>取得从细到粗排列的层统计。 </p>
+<dl class="section return"><dt>Returns</dt><dd>当前状态中统计数组的只读引用。成功替换或销毁该状态后，引用失效。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>尚无已准备状态。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
-<a id="a1c5bd8dc957be8da19b37c40405f6ef5" name="a1c5bd8dc957be8da19b37c40405f6ef5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1c5bd8dc957be8da19b37c40405f6ef5">&#9670;&#160;</a></span>operator=() <span class="overload">[1/2]</span></h2>
+<a id="aa79fa14e738d951b8f45968e650ea771" name="aa79fa14e738d951b8f45968e650ea771"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa79fa14e738d951b8f45968e650ea771">&#9670;&#160;</a></span>operator=() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classemberfield_1_1Amg.html">Amg</a>&lt; T, I &gt; &amp; <a class="el" href="classemberfield_1_1Amg.html">emberfield::Amg</a>&lt; T, I &gt;::operator= </td>
+          <td class="memname"><a class="el" href="classemberfield_1_1Amg.html">Amg</a> &amp; <a class="el" href="classemberfield_1_1Amg.html">emberfield::Amg</a>&lt; T, I &gt;::operator= </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="classemberfield_1_1Amg.html">Amg</a>&lt; T, I &gt; &amp;&amp;&#160;</td>
           <td class="paramname"><em>other</em></td><td>)</td>
@@ -540,12 +685,12 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
 <p>转移层次所有权。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>来源。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>来源。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无并发访问。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>当前对象。 <div class="fragment"><div class="line">moved = std::move(amg); </div>
+<dl class="section pre"><dt>Precondition</dt><dd>无并发访问。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>当前对象。 <div class="fragment"><div class="line">moved = std::move(amg);</div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -586,7 +731,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -601,29 +746,38 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>构建层次、因子、组件和缓存，失败保留旧状态。 </p>
+<p>从输入矩阵构建并提交完整的 AMG 层次。 </p>
+<p>准备期间由作用域守卫切换到矩阵设备，并在离开作用域时恢复原设备。 输入先复制到设备全局存储，再转换并规范化为内部粗化格式。重复位置在规范化时求和。 首层和后续各层都在原生精度下检查数值和对角，转换为应用类型后再检查逆对角。</p>
+<dl class="section user"><dt>逐层构造与停止条件</dt><dd>当前层的运算上下文、右端项、近似解和残差随层保存。单层粗化依次检查尺寸目标、层数上限、 空强图和聚合后能否严格缩小。成功粗化时保存传输表、聚合统计及已启用的平滑器， 再将得到的粗矩阵用作下一层输入。停止时将当前层作为末层。</dd></dl>
+<dl class="section user"><dt>粗层路径与提交</dt><dd>末层至多 64 行时尝试 GPU 部分主元 LU。若分解报告奇异，或末层尺寸超过直接求解容量， 则调用粗层回退工厂并准备返回的平滑器。最后分配逐层访问计数，再用完整候选替换旧状态。 输入矩阵在此之后可独立释放，下一次 apply 可复用本次创建的全部层资源。 排序和匹配工作区仅在本次准备期间存活，供各层依次借用。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">matrix</td><td>输入方阵。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>待准备的有限非空 CSR 方阵，借用到本函数返回。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>非空有限，各层对角有效，原生图容量可表示。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。</dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>调用方已同步对 matrix 的外部访问。行数小于 INT_MAX，存储条目数至多为 INT_MAX / 2。 各层须满足对角要求，且所选平滑器的矩阵前置条件成立。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>非法数值、对角或空工厂。 </td></tr>
-    <tr><td class="paramname">std::length_error</td><td>原生图容量不足。<div class="fragment"><div class="line">amg.setup(a); </div>
-</div><!-- fragment --> </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>矩阵形状、结构、有限性或对角检查失败，或工厂返回空指针。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>矩阵转换超出原生索引容量。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备切换、分配或设备运算失败。 </td></tr>
   </table>
   </dd>
 </dl>
-
+<dl class="section note"><dt>Note</dt><dd>工厂和平滑器抛出的异常向调用方传播。候选构建失败时保留此前成功的状态。 </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespaceemberfield_1_1algorithms_1_1multigrid.html#afa43c7d11db4913752ce3f19a49fb54b" title="尝试构造一个阶数严格缩小的下一层。">emberfield::algorithms::multigrid::coarsenLevel</a> </dd>
+<dd>
+<a class="el" href="classemberfield_1_1Amg.html#aca0aca75398675903850e62be97ab614" title="取得从细到粗排列的层统计。">emberfield::Amg::levelStatistics</a></dd></dl>
+<div class="fragment"><div class="line">amg.setup(matrix);</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>&amp; levels = amg.levelStatistics();</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>&amp; coarsePath = amg.coarseSolver();</div>
+</div><!-- fragment --> 
 <p>Implements <a class="el" href="classemberfield_1_1Preconditioner.html#a15279e3c7808968a0f693cdb68cf02b3">emberfield::Preconditioner&lt; T, I &gt;</a>.</p>
 
 </div>
@@ -634,7 +788,10 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">const std::string &amp; <a class="el" href="classemberfield_1_1Amg.html">emberfield::Amg</a>&lt; T, I &gt;::stopReason </td>
@@ -643,18 +800,26 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
           <td> const</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>查询停止原因，无参数。 </p>
-<dl class="section pre"><dt>Precondition</dt><dd>setup 成功。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>描述。<div class="fragment"><div class="line">amg.stopReason(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>取得末层停止粗化的原因。 </p>
+<dl class="section return"><dt>Returns</dt><dd>当前状态保存的原因字符串的只读引用。替换或销毁该状态后，引用失效。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>尚无已准备状态。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following files:<ul>
-<li>include/Solver/Preconditioner/<a class="el" href="Amg_8cuh_source.html">Amg.cuh</a></li>
-<li>src/Solver/Preconditioner/<a class="el" href="Amg_8cu.html">Amg.cu</a></li>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>include/Backend/Solver/Preconditioner/<a class="el" href="Amg_8cuh_source.html">Amg.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

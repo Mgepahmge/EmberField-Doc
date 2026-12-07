@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>EmberField: 算例输入与网格绑定</title>
+<title>EmberField: 算例配置</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -77,93 +77,272 @@ $(function() {
 
 </div><!-- top -->
 <div><div class="header">
-  <div class="headertitle"><div class="title">算例输入与网格绑定</div></div>
+  <div class="headertitle"><div class="title">算例配置</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="autotoc_md35"></a> </p>
-<h1><a class="anchor" id="autotoc_md36"></a>
-分层接口</h1>
-<p><code>problem::CaseDefinition</code>是与JSON、Mesh和CUDA无关的宿主值模型。<code>validateCase</code>校验程序化定义；<code>io::readCase/loadCase</code>负责严格配置协议；<code>problem::bindCase</code>接受定义与<code>shared_ptr&lt;const mesh::Mesh&gt;</code>，产生不可变<code>BoundCase</code>。调用方不得通过其他可变别名修改该Mesh。</p>
-<p>绑定拥有定义快照及网格共享所有权，单元引用使用块索引与块内索引，持久标签不充当数组下标。坐标缩放由<code>BoundCase::position</code>统一执行，不原地修改Mesh。求解器缓存、矩阵、初始猜测和时间状态不进入网格模型。</p>
-<h1><a class="anchor" id="autotoc_md37"></a>
-JSON协议</h1>
-<p>配置为UTF-8 JSON，<code>schemaVersion</code>必填整数1；字段和枚举区分大小写。拒绝重复键（含转义后同名）、未知字段、非整数标签和非法数字语法。所有JSON整数字面量须在int64范围内，越界不回退浮点。默认限额为16MiB、1000000值、1MiB单字符串、128层JSON、64层选择器、100条诊断；调用者可通过<code>CaseLimits</code>调整，限额不能为0。</p>
-<p>原生算例快速运行指南见<a class="el" href="md_docs_2native-case-example.html">原生算例示例</a>。完整示例为<code>example/cases/steady.json</code>和<code>transient.json</code>，其网格为同目录<code>plate.msh</code>。相对网格/输出路径基于配置文件目录，不执行环境变量和命令替换。</p>
+<div class="textblock"><p><a class="anchor" id="autotoc_md20"></a> 算例由一个 UTF-8 JSON 文件和该文件引用的 Gmsh 网格组成。网格提供活动域和边界的物理组，JSON 指定材料、物理条件、求解选项及输出请求。键名及枚举值区分大小写。每个对象拒绝未知键和重复键。正整数选项应写成 <code>1</code> 等整数字面量，布尔值使用 <code>true</code> 或 <code>false</code>。所有物理数值取有限值。</p>
+<h1><a class="anchor" id="autotoc_md21"></a>
+根字段</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
-<th class="markdownTableHeadNone">根字段   </th><th class="markdownTableHeadNone">语义及默认    </th></tr>
+<th class="markdownTableHeadNone">字段   </th><th class="markdownTableHeadNone">要求   </th><th class="markdownTableHeadNone">含义    </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">name、description   </td><td class="markdownTableBodyNone">可选显示信息    </td></tr>
+<td class="markdownTableBodyNone"><code>schemaVersion</code>   </td><td class="markdownTableBodyNone">必填整数，目前为 <code>1</code>   </td><td class="markdownTableBodyNone">算例协议版本。    </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">mesh   </td><td class="markdownTableBodyNone">path必填；format默认msh；coordinateScale默认1，必须严格正    </td></tr>
+<td class="markdownTableBodyNone"><code>name</code>、<code>description</code>   </td><td class="markdownTableBodyNone">可选字符串   </td><td class="markdownTableBodyNone">算例显示名及说明。    </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">analysis   </td><td class="markdownTableBodyNone">type为steady/transient、space为planar2d/solid3d、domain必填；二维thickness必填且正；三维禁止厚度；geometryTolerance默认1e-12m    </td></tr>
+<td class="markdownTableBodyNone"><code>mesh</code>、<code>analysis</code>   </td><td class="markdownTableBodyNone">必填对象   </td><td class="markdownTableBodyNone">网格来源、空间和活动域。    </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">materials   </td><td class="markdownTableBodyNone">非空数组；id唯一、conductivity必填且正；displayName可选    </td></tr>
+<td class="markdownTableBodyNone"><code>materials</code>、<code>materialAssignments</code>   </td><td class="markdownTableBodyNone">必填非空数组   </td><td class="markdownTableBodyNone">材料目录及活动域上的材料分配。    </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">materialAssignments   </td><td class="markdownTableBodyNone">非空数组；每项id、region、material必填；活动单元必须恰好分配一次    </td></tr>
+<td class="markdownTableBodyNone"><code>sources</code>、<code>boundaries</code>   </td><td class="markdownTableBodyNone">可选数组，默认空   </td><td class="markdownTableBodyNone">体源及边界条件。    </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">sources   </td><td class="markdownTableBodyNone">默认空；每项id、region、kind=volumetric、value；不同源在交叠区域相加    </td></tr>
+<td class="markdownTableBodyNone"><code>boundaryPolicy</code>   </td><td class="markdownTableBodyNone">可选对象   </td><td class="markdownTableBodyNone">未覆盖边界及叠加规则。    </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">boundaries   </td><td class="markdownTableBodyNone">默认空；每项id、region、kind和专有参数；类型见下    </td></tr>
+<td class="markdownTableBodyNone"><code>initialState</code>、<code>time</code>   </td><td class="markdownTableBodyNone">瞬态必填，稳态禁止   </td><td class="markdownTableBodyNone">初始温度及物理时间区间。    </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">boundaryPolicy   </td><td class="markdownTableBodyNone">defaultBoundary仅adiabatic；naturalOverlap为error（默认）或add    </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">initialState   </td><td class="markdownTableBodyNone">仅瞬态且必填，defaultTemperature必填；overrides默认空，每项id、region、temperature    </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">time   </td><td class="markdownTableBodyNone">仅瞬态且必填，start/end/step；end&gt;start，step&gt;0；method仅backwardEuler；maxSteps默认1000000    </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">discretization   </td><td class="markdownTableBodyNone">family仅lagrangeContinuous，order默认1且正，quadrature仅auto    </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">linearSolver   </td><td class="markdownTableBodyNone">method默认bicgstab，也接受cg；预条件子仅identity；relativeTolerance默认1e-8，absoluteTolerance默认1e-12，maxIterations默认1000；initialGuess默认zero，瞬态可用previousStep    </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">output   </td><td class="markdownTableBodyNone">format为vtu；默认temperature，可选梯度/热流、编码、监测、热量与资源预算，详见<a class="el" href="md_docs_2results.html">结果输出</a>；CLI输出路径覆盖directory；overwrite默认false；瞬态schedule默认每步，includeInitial/includeFinal默认true   </td></tr>
+<td class="markdownTableBodyNone"><code>discretization</code>、<code>linearSolver</code>、<code>output</code>   </td><td class="markdownTableBodyNone">可选对象   </td><td class="markdownTableBodyNone">离散、求解及输出选项。   </td></tr>
 </table>
-<p>显式整数选项不接受<code>1.0</code>或<code>1e0</code>；布尔不接受0/1。常量字段写为<code>{"kind":"constant","value":300}</code>。瞬态体源与边界还可使用下述时间表；材料和初态保持常量。尚不支持张量、温度依赖和空间表达式。</p>
-<h2><a class="anchor" id="autotoc_md38"></a>
-时间表</h2>
-<div class="fragment"><div class="line">{&quot;kind&quot;:&quot;timeTable&quot;,&quot;interpolation&quot;:&quot;linear&quot;,&quot;outside&quot;:&quot;error&quot;,</div>
-<div class="line"> &quot;points&quot;:[{&quot;time&quot;:0,&quot;value&quot;:300},{&quot;time&quot;:2,&quot;value&quot;:320}]}</div>
-</div><!-- fragment --><table class="markdownTable">
+<h1><a class="anchor" id="autotoc_md22"></a>
+网格与分析</h1>
+<table class="markdownTable">
 <tr class="markdownTableHead">
-<th class="markdownTableHeadNone">字段   </th><th class="markdownTableHeadNone">类型、默认值与约束    </th></tr>
+<th class="markdownTableHeadNone">字段   </th><th class="markdownTableHeadNone">要求与含义    </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">kind   </td><td class="markdownTableBodyNone">必填字符串timeTable，与constant互斥    </td></tr>
+<td class="markdownTableBodyNone"><code>mesh.path</code>   </td><td class="markdownTableBodyNone">必填，MSH 文件路径。相对路径以算例 JSON 所在目录为基准。    </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">interpolation   </td><td class="markdownTableBodyNone">必填linear或previous；线性至少2点，previous至少1点    </td></tr>
+<td class="markdownTableBodyNone"><code>mesh.format</code>   </td><td class="markdownTableBodyNone">默认 <code>msh</code>，仅接受该值。支持 MSH 2.2 与 4.1 的 ASCII 和二进制文件。    </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">outside   </td><td class="markdownTableBodyNone">error（默认）拒绝外推；hold延续首末值    </td></tr>
+<td class="markdownTableBodyNone"><code>mesh.coordinateScale</code>   </td><td class="markdownTableBodyNone">默认 <code>1</code>，严格正。缩放后的坐标单位为 m，例如毫米网格用 <code>0.001</code>。    </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">points   </td><td class="markdownTableBodyNone">必填有序非空数组，不自动排序、不合并节点    </td></tr>
+<td class="markdownTableBodyNone"><code>analysis.type</code>   </td><td class="markdownTableBodyNone">必填，<code>steady</code> 或 <code>transient</code>。    </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">points[].time   </td><td class="markdownTableBodyNone">有限绝对物理时间，单位s；转换成double后必须严格递增    </td></tr>
+<td class="markdownTableBodyNone"><code>analysis.space</code>   </td><td class="markdownTableBodyNone">必填，<code>planar2d</code> 或 <code>solid3d</code>。活动单元分别使用 Triangle3 或 Tet4。    </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">points[].value   </td><td class="markdownTableBodyNone">有限物理值，单位由父字段决定   </td></tr>
+<td class="markdownTableBodyNone"><code>analysis.domain</code>   </td><td class="markdownTableBodyNone">必填区域选择器，选出维数为 2 或 3 的活动域。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>analysis.thickness</code>   </td><td class="markdownTableBodyNone">二维必填，严格正，单位 m。三维禁止提供。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>analysis.geometryTolerance</code>   </td><td class="markdownTableBodyNone">默认 <code>1e-12</code> m。二维活动节点缩放后的 z 坐标须处于全局 XY 平面的允许容差内。   </td></tr>
 </table>
-<p>允许的父字段为sources[].value、temperature边界的temperature、outwardFlux边界的flux、convection边界的coefficient和ambientTemperature。稳态、材料物性、初始温度禁止时间表。温度和环境温度全表非负，换热系数全表非负，体源与外向通量允许负值。error表必须覆盖time.start至time.end；hold允许单侧或全部运行区间处于表外，仍检查全部节点物理范围。线性插值与保持不会越过节点值范围。</p>
-<p>linear在相邻节点之间插值；previous在区间[t_i,t_{i+1})取v_i，精确落在节点t_i时取新值v_i。time是绝对时间，不减去time.start。所有区间内表节点自动插入名义网格start+k*step，不改变后续名义节点；重复时刻合并，不生成零时间步。maxSteps限制插入事件后的实际步数，运行前预检；输出everySteps按实际步号计数。</p>
-<p>全部外载荷与规定温度采用后向Euler的步末右连续值，包括跳变节点。事件对齐不等于精确积分脉冲：例如Q在t=1跳变，新值也用于终点为1的这一步，有限步长下会存在时间离散误差。需要更高时间精度时缩小step。h和环境温度分别插值，再计算h*T∞，不对端点乘积直接插值；乘积溢出时终止并记录失败尝试。</p>
-<p>共享温度DOF上的多条约束须在整个闭区间相容，而非仅初态相同；比较联合分段节点和真实左极限。相容性采用精确数值比较，不使用近似容差合并边界。初态仍须满足g(time.start)。完整可运行示例见example/cases/time-varying.json。</p>
-<p>材料热容量采用density与specificHeat同时提供，或者volumetricHeatCapacity单独提供；三项均须严格正，两种方式互斥。稳态允许缺省全部热容量，瞬态所有材料必须具备热容量。密度与比热乘积不得溢出。</p>
-<h1><a class="anchor" id="autotoc_md39"></a>
-单位与物理语义</h1>
-<p>内部固定SI：坐标m、时间s、绝对温度K、导热率W/(m K)、密度kg/m³、比热J/(kg K)、体热容J/(m³ K)、体源W/m³、热流W/m²、换热系数W/(m² K)。温度必须非负，不将20自动理解为摄氏度。所有浮点量须有限。</p>
-<p>二维为全局XY平面内的平面传热，活动节点缩放后z应在容差内为0，厚度以米输入。任意三维曲面不等于二维平面；轴对称、表面导热和杆模型尚不支持。</p>
-<p>外向热流定义为q·n，其中q=-K grad(T)，正号为热量流出。边界类型：temperature使用temperature；outwardFlux使用flux（可正可负）；convection使用非负coefficient与非负ambientTemperature。输入总功率W不能冒充体源W/m³。</p>
-<h1><a class="anchor" id="autotoc_md40"></a>
-区域选择与边界</h1>
-<p>物理组选择为<code>{"kind":"physicalGroup","dimension":2,"tag":11}</code>，或将tag替换为name，二者必须恰选一种。标签是维数限定的有符号正整数；名称在同维必须唯一。组成员可以无名；只有名字没有单元会报告空选择。</p>
-<p>并交分别使用kind=union/intersection与非空items数组；差集使用kind=difference、base和remove。集合去重且同维，空最终结果错误。块级显式分组覆盖实体分组，显式空表禁止重新继承。</p>
-<p>材料、源、初温覆盖不得选中活动域外单元。重复材料分配即使引用同一材料也错误；不同体源可以叠加。未使用材料为警告。初温区域覆盖不得相互重叠，初温与数值初猜分离。</p>
-<p>外边界由活动单元侧判断，不能把所有低维物理组当外边界。独立<code>buildFacetTopology</code>支持完整一阶Triangle3/Quad4/Tet4/Hex8/Prism6/Pyramid5，按完整节点身份匹配，不按坐标合并。高阶/自定义布局留下阻断项，不静默降阶。低维单元必须与活动外侧匹配；内部/孤立侧拒绝，非流形域拒绝。</p>
-<p>自然边界同侧叠加默认拒绝，显式add允许多个自然条件相加；同侧温度与自然条件永远不允许混用。全区间相容的温度约束可共用同侧；不同侧交汇时，在条件准备阶段核对共享DOF的温度曲线与起点初温。未覆盖外侧默认绝热，拓扑完整时报告覆盖摘要。</p>
-<p>首期无法证明多分区/幽灵文件全域完整性，保守拒绝；partitionCount为0/1且没有幽灵与非1分区成员时可绑定，仍需后续系统检查。Mesh周期元数据不自动施加温度周期条件。</p>
-<h1><a class="anchor" id="autotoc_md41"></a>
-错误与能力边界</h1>
-<p>预期输入错误通过<code>Diagnostics</code>返回，含code、path、对象id、可选网格tag、中文消息/建议与来源位置。路径为JSON Pointer；文件来源列号按UTF-8字节计。静态语义错误可聚合；语法/类型转换遇到首个错误停止。诊断限长仍保留错误状态和省略数。</p>
-<p>配置失败无definition，绑定失败无bound；已有输入与旧绑定不变。系统分配异常向上传递，零限额或非绝对流读取基目录抛invalid_argument。普通IO失败返回IO_ERROR；调用方自行给流启用异常时可能抛ios_base::failure。输出目录不在加载阶段创建或清空。</p>
-<p>成功绑定不等于可执行。高阶温度空间或非首期域单元的后端限制放在独立capability报告；几何、DOF、可解性、组装、结果输出保留pending项目，<code>executable()</code>据此为false；这个报告描述绑定阶段，不随后续处理改变。完整离散与GPU组装调用见<a class="el" href="md_docs_2assembly-system.html">全局组装与线性系统</a>，solve-case示例按配置创建CG/BiCGStab并进行时间推进；VTU输出器另属独立职责。CG的SPD数学前提、每个连通分量的纯Neumann问题及未来AMG适配不得被配置解析替代。</p>
-<p>解析依赖为项目内picojson原样副本，见<code>third-party/README.md</code>与其原始BSD-2-Clause许可证。公开头文件不暴露第三方类型，安装消费者无需JSON包。所有者指定副本的精确版本未核实，以SHA256定位，不宣称使用某个发布版本。 </p>
+<h2><a class="anchor" id="autotoc_md23"></a>
+区域选择器</h2>
+<p>区域选择器用于活动域、材料分配、体源、边界、初始覆盖和区域监测。</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone"><code>kind</code>   </th><th class="markdownTableHeadNone">其他字段   </th><th class="markdownTableHeadNone">选择结果    </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>physicalGroup</code>   </td><td class="markdownTableBodyNone"><code>dimension</code> 为 0 至 3 的整数，<code>tag</code> 为正整型标签或 <code>name</code> 为非空名称，二选一   </td><td class="markdownTableBodyNone">选择对应维数的物理组。按名称选择时，同维名称必须唯一。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>union</code>   </td><td class="markdownTableBodyNone"><code>items</code> 为非空选择器数组   </td><td class="markdownTableBodyNone">选中任一子选择器的成员。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>intersection</code>   </td><td class="markdownTableBodyNone"><code>items</code> 为非空选择器数组   </td><td class="markdownTableBodyNone">选中所有子选择器共有的成员。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>difference</code>   </td><td class="markdownTableBodyNone"><code>base</code>、<code>remove</code> 均为选择器   </td><td class="markdownTableBodyNone">从 <code>base</code> 中移除 <code>remove</code> 选中的成员。   </td></tr>
+</table>
+<p>集合操作的各分支须同维，最终选择必须非空。材料、体源和初始覆盖选择活动域内的同维单元。边界选择低一维的活动域外侧，二维用线组，三维用面组。内部侧或孤立边界单元无法用作外边界。区域监测使用所选区域与活动域的非空交集。</p>
+<div class="fragment"><div class="line">{</div>
+<div class="line">  &quot;kind&quot;: &quot;difference&quot;,</div>
+<div class="line">  &quot;base&quot;: {&quot;kind&quot;: &quot;physicalGroup&quot;, &quot;dimension&quot;: 2, &quot;name&quot;: &quot;plate&quot;},</div>
+<div class="line">  &quot;remove&quot;: {&quot;kind&quot;: &quot;physicalGroup&quot;, &quot;dimension&quot;: 2, &quot;tag&quot;: 12}</div>
+<div class="line">}</div>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md24"></a>
+标量值</h1>
+<p>常量写作 <code>{"kind": "constant", "value": 300}</code>，两个字段均必填。温度使用绝对温度 K，数值非负。体源和外向通量允许负值。</p>
+<p>瞬态体源、规定温度、外向通量、换热系数和环境温度也接受时间表。材料物性和初始温度使用常量。</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">时间表字段   </th><th class="markdownTableHeadNone">要求与含义    </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>kind</code>   </td><td class="markdownTableBodyNone">必填 <code>timeTable</code>。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>interpolation</code>   </td><td class="markdownTableBodyNone">必填。<code>linear</code> 在相邻点之间线性取值，至少两点。<code>previous</code> 保持上一节点的值，到达新节点时立即使用新值，至少一点。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>outside</code>   </td><td class="markdownTableBodyNone">默认 <code>error</code>，表须覆盖整个计算区间。<code>hold</code> 在表两侧延续首末值。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>points</code>   </td><td class="markdownTableBodyNone">必填数组，每项含数值 <code>time</code> 和 <code>value</code>。时间以绝对秒数表示，按严格递增顺序填写，值沿用父字段单位和范围。   </td></tr>
+</table>
+<p>区间内的表节点成为时间步端点，重合时刻只计一次。各步按步末时刻取得源和边界值。输出步号及 <code>time.maxSteps</code> 以实际执行的步数为准。</p>
+<div class="fragment"><div class="line">{</div>
+<div class="line">  &quot;kind&quot;: &quot;timeTable&quot;,</div>
+<div class="line">  &quot;interpolation&quot;: &quot;linear&quot;,</div>
+<div class="line">  &quot;outside&quot;: &quot;error&quot;,</div>
+<div class="line">  &quot;points&quot;: [</div>
+<div class="line">    {&quot;time&quot;: 0, &quot;value&quot;: 300},</div>
+<div class="line">    {&quot;time&quot;: 2, &quot;value&quot;: 304}</div>
+<div class="line">  ]</div>
+<div class="line">}</div>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md25"></a>
+材料、体源与边界</h1>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">位置   </th><th class="markdownTableHeadNone">字段   </th><th class="markdownTableHeadNone">要求与含义    </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>materials[]</code>   </td><td class="markdownTableBodyNone"><code>id</code>、<code>displayName</code>   </td><td class="markdownTableBodyNone"><code>id</code> 必填且唯一，<code>displayName</code> 为可选显示名。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>materials[]</code>   </td><td class="markdownTableBodyNone"><code>conductivity</code>   </td><td class="markdownTableBodyNone">必填且严格正，单位 W/(m K)。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>materials[]</code>   </td><td class="markdownTableBodyNone"><code>density</code>、<code>specificHeat</code>   </td><td class="markdownTableBodyNone">热容量的一种输入方式，两者同时提供且严格正，单位为 kg/m³、J/(kg K)。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>materials[]</code>   </td><td class="markdownTableBodyNone"><code>volumetricHeatCapacity</code>   </td><td class="markdownTableBodyNone">热容量的另一种输入方式，严格正，单位 J/(m³ K)，与密度和比热方式互斥。瞬态材料须选择一种方式，稳态可省略。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>materialAssignments[]</code>   </td><td class="markdownTableBodyNone"><code>id</code>、<code>region</code>、<code>material</code>   </td><td class="markdownTableBodyNone">均必填。区域内的单元使用 <code>material</code> 指向的材料 ID，每个活动单元须恰好分配一次。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>sources[]</code>   </td><td class="markdownTableBodyNone"><code>id</code>、<code>region</code>、<code>kind</code>、<code>value</code>   </td><td class="markdownTableBodyNone">均必填。<code>kind</code> 为 <code>volumetric</code>。体源值为单位体积热功率 W/m³，重叠体源相加。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>boundaries[]</code>   </td><td class="markdownTableBodyNone"><code>id</code>、<code>region</code>、<code>kind</code>   </td><td class="markdownTableBodyNone">均必填。同一列表内 ID 唯一，专有字段按类型填写。   </td></tr>
+</table>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">边界 <code>kind</code>   </th><th class="markdownTableHeadNone">必填专有字段   </th><th class="markdownTableHeadNone">值与单位    </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>temperature</code>   </td><td class="markdownTableBodyNone"><code>temperature</code>   </td><td class="markdownTableBodyNone">规定温度，非负，K。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>outwardFlux</code>   </td><td class="markdownTableBodyNone"><code>flux</code>   </td><td class="markdownTableBodyNone">外向热流密度，W/m²。正值流出，负值流入。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>convection</code>   </td><td class="markdownTableBodyNone"><code>coefficient</code>、<code>ambientTemperature</code>   </td><td class="markdownTableBodyNone">换热系数为非负 W/(m² K)，环境温度为非负 K。   </td></tr>
+</table>
+<p><code>boundaryPolicy.defaultBoundary</code> 仅接受 <code>adiabatic</code>，未指定的外侧默认绝热。<code>boundaryPolicy.naturalOverlap</code> 默认为 <code>error</code>，也可选 <code>add</code>，使同侧的通量和对流贡献可以叠加。同侧的规定温度与自然边界互斥。共享温度自由度上的规定温度必须在整个运行区间相容。</p>
+<h1><a class="anchor" id="autotoc_md26"></a>
+初态、时间与求解选项</h1>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">字段   </th><th class="markdownTableHeadNone">要求与含义    </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>initialState.defaultTemperature</code>   </td><td class="markdownTableBodyNone">瞬态必填，活动域的默认绝对温度。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>initialState.overrides</code>   </td><td class="markdownTableBodyNone">可选数组，默认空。每项必填 <code>id</code>、<code>region</code> 和 <code>temperature</code>。覆盖区域不可重叠，共享自由度的初温须一致。起点初温须满足当时的规定温度。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>time.start</code>、<code>time.end</code>、<code>time.step</code>   </td><td class="markdownTableBodyNone">瞬态必填，单位 s。<code>end &gt; start</code>，<code>step &gt; 0</code>。末步可缩短。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>time.method</code>、<code>time.maxSteps</code>   </td><td class="markdownTableBodyNone">方法默认且仅接受 <code>backwardEuler</code>。步数上限默认 <code>1000000</code>，为正整数。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>discretization.family</code>、<code>order</code>、<code>quadrature</code>   </td><td class="markdownTableBodyNone">默认依次为 <code>lagrangeContinuous</code>、<code>1</code>、<code>auto</code>，当前热求解支持该组合。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>linearSolver.method</code>   </td><td class="markdownTableBodyNone">默认 <code>bicgstab</code>，也可选 <code>cg</code>。使用 CG 时系统须满足对称正定条件。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>linearSolver.relativeTolerance</code>、<code>absoluteTolerance</code>   </td><td class="markdownTableBodyNone">默认 <code>1e-8</code>、<code>1e-12</code>，均非负且至少一项为正。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>linearSolver.maxIterations</code>   </td><td class="markdownTableBodyNone">默认 <code>1000</code>，为正整数，须在有符号 int 范围内。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>linearSolver.initialGuess</code>   </td><td class="markdownTableBodyNone">默认 <code>zero</code>。瞬态可选 <code>previousStep</code>，沿用上一已接受温度作为求解初猜。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>linearSolver.preconditioner</code>   </td><td class="markdownTableBodyNone">对象，提供 <code>kind</code> 及该类型允许的可选字段。默认 <code>{"kind": "identity"}</code>。   </td></tr>
+</table>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">预条件子 <code>kind</code>   </th><th class="markdownTableHeadNone">可选字段及默认值   </th><th class="markdownTableHeadNone">使用条件    </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>identity</code>   </td><td class="markdownTableBodyNone">无   </td><td class="markdownTableBodyNone">默认选项。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>diagonal</code>   </td><td class="markdownTableBodyNone">无   </td><td class="markdownTableBodyNone">对角值严格正且倒数有限。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>blockSor</code>   </td><td class="markdownTableBodyNone"><code>blockSize=32</code>、<code>omega=1</code>、<code>localSweeps=1</code>、<code>direction="forward"</code>、<code>maxDeviceBytes=536870912</code>   </td><td class="markdownTableBodyNone">仅 BiCGStab，方向可选 <code>forward</code> 或 <code>backward</code>。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>blockSsor</code>   </td><td class="markdownTableBodyNone"><code>blockSize=32</code>、<code>omega=1</code>、<code>maxDeviceBytes=536870912</code>   </td><td class="markdownTableBodyNone">要求矩阵数值对称且对角值严格正。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>blockCholesky</code>   </td><td class="markdownTableBodyNone"><code>blockSize=32</code>、<code>maxDeviceBytes=536870912</code>   </td><td class="markdownTableBodyNone">要求矩阵数值对称且局部主子块正定。   </td></tr>
+</table>
+<p><code>blockSize</code> 为 1 至 128，<code>omega</code> 在开区间 (0, 2) 内，<code>localSweeps</code> 为正整数且不超过 <code>INT_MAX</code>。<code>maxDeviceBytes</code> 是局部预条件子自身的设备预算，单位字节。</p>
+<h1><a class="anchor" id="autotoc_md27"></a>
+输出设置</h1>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">字段   </th><th class="markdownTableHeadNone">默认值   </th><th class="markdownTableHeadNone">用途与约束    </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>output.directory</code>   </td><td class="markdownTableBodyNone"><code>results</code>   </td><td class="markdownTableBodyNone">发布目录。CLI 根据命令行路径规则确定实际目录。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>output.format</code>   </td><td class="markdownTableBodyNone"><code>vtu</code>   </td><td class="markdownTableBodyNone">场格式，仅支持该值。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>output.encoding</code>   </td><td class="markdownTableBodyNone"><code>appendedRaw</code>   </td><td class="markdownTableBodyNone">追加二进制格式，也可选 <code>ascii</code>。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>output.fields</code>   </td><td class="markdownTableBodyNone"><code>["temperature"]</code>   </td><td class="markdownTableBodyNone">必须包含温度，可另选 <code>temperatureGradient</code>、<code>heatFlux</code>，每项只能出现一次。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>output.overwrite</code>   </td><td class="markdownTableBodyNone"><code>false</code>   </td><td class="markdownTableBodyNone">设为 <code>true</code> 才允许备份并替换有效的旧 EmberField 结果目录。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>output.schedule</code>   </td><td class="markdownTableBodyNone">瞬态每步   </td><td class="markdownTableBodyNone">仅瞬态可显式给出。对象包含 <code>kind: "everySteps"</code> 和正整数 <code>interval</code>，按实际步号保存场。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>output.includeInitial</code>   </td><td class="markdownTableBodyNone">瞬态为 <code>true</code>   </td><td class="markdownTableBodyNone">仅瞬态可显式给出，控制初态场文件。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>output.includeFinal</code>   </td><td class="markdownTableBodyNone"><code>true</code>   </td><td class="markdownTableBodyNone">瞬态强制保存末帧。若末步同时命中保存间隔，只写一次。稳态要求为 <code>true</code>。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>output.energy.enabled</code>   </td><td class="markdownTableBodyNone"><code>true</code>   </td><td class="markdownTableBodyNone">输出热量诊断。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>output.energy.absoluteToleranceW</code>   </td><td class="markdownTableBodyNone"><code>1e-8</code>   </td><td class="markdownTableBodyNone">热量诊断的绝对容差，单位 W，非负。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>output.energy.relativeTolerance</code>   </td><td class="markdownTableBodyNone"><code>1e-8</code>   </td><td class="markdownTableBodyNone">热量诊断的相对容差，非负。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>output.monitors</code>   </td><td class="markdownTableBodyNone"><code>[]</code>   </td><td class="markdownTableBodyNone">定义要逐状态记录的监测值。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>output.limits</code>   </td><td class="markdownTableBodyNone">默认资源预算   </td><td class="markdownTableBodyNone">所有字段为正整数。包含 <code>maxPoints</code>、<code>maxCells</code>、<code>maxHostBytes</code>、<code>maxDeviceBytes</code>、<code>maxFrames</code>、<code>maxMonitors</code>、<code>maxOutputBytes</code> 及 <code>batchCells</code>。其中 <code>batchCells</code> 默认 <code>4096</code>，表示设备后处理批大小。   </td></tr>
+</table>
+<p>输出资源预算的默认值及覆盖规则见 <a class="el" href="md_docs_2limits.html">资源限制配置</a>。生成文件及字段见 <a class="el" href="md_docs_2result.html">结果文件</a>。</p>
+<h2><a class="anchor" id="autotoc_md28"></a>
+监测项</h2>
+<p>各项均填唯一 <code>id</code> 和 <code>kind</code>。</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone"><code>kind</code>   </th><th class="markdownTableHeadNone">专有字段   </th><th class="markdownTableHeadNone">约束    </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>node</code>   </td><td class="markdownTableBodyNone"><code>nodeTag</code>   </td><td class="markdownTableBodyNone">必填正整数的十进制字符串，例如 <code>"1"</code>。节点须位于活动域。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>point</code>   </td><td class="markdownTableBodyNone"><code>positionM</code>、<code>toleranceM</code>   </td><td class="markdownTableBodyNone">三个米制坐标必填，容差为非负米制数值，默认 <code>1e-10</code>。点须位于活动域内或允许的定位容差内。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>region</code>   </td><td class="markdownTableBodyNone"><code>region</code>、<code>statistics</code>   </td><td class="markdownTableBodyNone">两者必填。统计量数组非空且不重复，支持 <code>temperatureMin</code>、<code>temperatureMax</code>、<code>temperatureMean</code> 及仅瞬态可用的 <code>storedEnergy</code>。平均温度按体积加权。   </td></tr>
+</table>
+<h1><a class="anchor" id="autotoc_md29"></a>
+完整算例</h1>
+<p>以下瞬态配置可与仓库的 <code>example/cases/plate.msh</code> 放在同一目录。网格中的二维组 11 是板体，线组 24 是左侧。示例将左侧温度从 300 K 提升到 304 K，并记录板体平均温度和储热量。</p>
+<div class="fragment"><div class="line">{</div>
+<div class="line">  &quot;schemaVersion&quot;: 1,</div>
+<div class="line">  &quot;name&quot;: &quot;plate-ramp&quot;,</div>
+<div class="line">  &quot;mesh&quot;: {&quot;path&quot;: &quot;plate.msh&quot;, &quot;coordinateScale&quot;: 0.001},</div>
+<div class="line">  &quot;analysis&quot;: {</div>
+<div class="line">    &quot;type&quot;: &quot;transient&quot;,</div>
+<div class="line">    &quot;space&quot;: &quot;planar2d&quot;,</div>
+<div class="line">    &quot;thickness&quot;: 0.01,</div>
+<div class="line">    &quot;domain&quot;: {&quot;kind&quot;: &quot;physicalGroup&quot;, &quot;dimension&quot;: 2, &quot;tag&quot;: 11}</div>
+<div class="line">  },</div>
+<div class="line">  &quot;materials&quot;: [</div>
+<div class="line">    {</div>
+<div class="line">      &quot;id&quot;: &quot;solid&quot;,</div>
+<div class="line">      &quot;conductivity&quot;: {&quot;kind&quot;: &quot;constant&quot;, &quot;value&quot;: 15},</div>
+<div class="line">      &quot;volumetricHeatCapacity&quot;: {&quot;kind&quot;: &quot;constant&quot;, &quot;value&quot;: 3900000}</div>
+<div class="line">    }</div>
+<div class="line">  ],</div>
+<div class="line">  &quot;materialAssignments&quot;: [</div>
+<div class="line">    {&quot;id&quot;: &quot;body&quot;, &quot;region&quot;: {&quot;kind&quot;: &quot;physicalGroup&quot;, &quot;dimension&quot;: 2, &quot;tag&quot;: 11}, &quot;material&quot;: &quot;solid&quot;}</div>
+<div class="line">  ],</div>
+<div class="line">  &quot;boundaries&quot;: [</div>
+<div class="line">    {</div>
+<div class="line">      &quot;id&quot;: &quot;left&quot;,</div>
+<div class="line">      &quot;kind&quot;: &quot;temperature&quot;,</div>
+<div class="line">      &quot;region&quot;: {&quot;kind&quot;: &quot;physicalGroup&quot;, &quot;dimension&quot;: 1, &quot;tag&quot;: 24},</div>
+<div class="line">      &quot;temperature&quot;: {</div>
+<div class="line">        &quot;kind&quot;: &quot;timeTable&quot;,</div>
+<div class="line">        &quot;interpolation&quot;: &quot;linear&quot;,</div>
+<div class="line">        &quot;points&quot;: [{&quot;time&quot;: 0, &quot;value&quot;: 300}, {&quot;time&quot;: 2, &quot;value&quot;: 304}]</div>
+<div class="line">      }</div>
+<div class="line">    }</div>
+<div class="line">  ],</div>
+<div class="line">  &quot;initialState&quot;: {&quot;defaultTemperature&quot;: {&quot;kind&quot;: &quot;constant&quot;, &quot;value&quot;: 300}},</div>
+<div class="line">  &quot;time&quot;: {&quot;start&quot;: 0, &quot;end&quot;: 2, &quot;step&quot;: 0.5},</div>
+<div class="line">  &quot;linearSolver&quot;: {&quot;initialGuess&quot;: &quot;previousStep&quot;},</div>
+<div class="line">  &quot;output&quot;: {</div>
+<div class="line">    &quot;encoding&quot;: &quot;ascii&quot;,</div>
+<div class="line">    &quot;fields&quot;: [&quot;temperature&quot;, &quot;temperatureGradient&quot;, &quot;heatFlux&quot;],</div>
+<div class="line">    &quot;schedule&quot;: {&quot;kind&quot;: &quot;everySteps&quot;, &quot;interval&quot;: 2},</div>
+<div class="line">    &quot;monitors&quot;: [</div>
+<div class="line">      {</div>
+<div class="line">        &quot;id&quot;: &quot;body&quot;,</div>
+<div class="line">        &quot;kind&quot;: &quot;region&quot;,</div>
+<div class="line">        &quot;region&quot;: {&quot;kind&quot;: &quot;physicalGroup&quot;, &quot;dimension&quot;: 2, &quot;tag&quot;: 11},</div>
+<div class="line">        &quot;statistics&quot;: [&quot;temperatureMean&quot;, &quot;storedEnergy&quot;]</div>
+<div class="line">      }</div>
+<div class="line">    ]</div>
+<div class="line">  }</div>
+<div class="line">}</div>
+</div><!-- fragment --><p>仓库还提供可直接读取的 <code>example/cases/steady.json</code>、<code>example/cases/transient.json</code> 和 <code>example/cases/time-varying.json</code>。运行方式见 <a class="el" href="md_docs_2user__guide.html">用户手册</a>。 </p>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
 <!-- start footer part -->

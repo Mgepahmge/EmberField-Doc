@@ -88,17 +88,20 @@ $(function() {
   <div class="headertitle"><div class="title">emberfield::field Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>表示结果发布所需的静态网格、数值数组与采样快照。  
+<a href="namespaceemberfield_1_1field.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1FieldSnapshot.html">FieldSnapshot</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">共享只读网格并拥有一帧物理场，不借用求解器缓存。  <a href="classemberfield_1_1field_1_1FieldSnapshot.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">在只读共享网格上持有一次采样的点场和单元场。  <a href="classemberfield_1_1field_1_1FieldSnapshot.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1field_1_1NumericArray.html">NumericArray</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保持标量类型的主机数值数组，64位标签不经过浮点转换。  <a href="structemberfield_1_1field_1_1NumericArray.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存命名的多分量数组及其原始标量类型。  <a href="structemberfield_1_1field_1_1NumericArray.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html">VisualizationGrid</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有活动输出点、单元布局和来源数组，不依赖VTK或物理求解器。  <a href="classemberfield_1_1field_1_1VisualizationGrid.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有结果帧共同使用的静态点、单元、来源标识与全局元数据。  <a href="classemberfield_1_1field_1_1VisualizationGrid.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
@@ -106,16 +109,18 @@ Enumerations</h2></td></tr>
 <tr class="memitem:a40b072da925aee58610dc759ca6a3fcf" id="r_a40b072da925aee58610dc759ca6a3fcf"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1field.html#a40b072da925aee58610dc759ca6a3fcf">SampleKind</a> { <a class="el" href="namespaceemberfield_1_1field.html#a40b072da925aee58610dc759ca6a3fcfa4f2a91e15af2631ff9424564b8a45fb2">Initial</a>
 , <a class="el" href="namespaceemberfield_1_1field.html#a40b072da925aee58610dc759ca6a3fcfa382ab522931673c11e398ead1b7b1678">Accepted</a>
  }</td></tr>
-<tr class="memdesc:a40b072da925aee58610dc759ca6a3fcf"><td class="mdescLeft">&#160;</td><td class="mdescRight">区分给定初态和通过数值接受检查的结果。  <a href="namespaceemberfield_1_1field.html#a40b072da925aee58610dc759ca6a3fcf">More...</a><br /></td></tr>
+<tr class="memdesc:a40b072da925aee58610dc759ca6a3fcf"><td class="mdescLeft">&#160;</td><td class="mdescRight">区分给定初态与求解流程接受的状态。  <a href="namespaceemberfield_1_1field.html#a40b072da925aee58610dc759ca6a3fcf">More...</a><br /></td></tr>
 <tr class="separator:a40b072da925aee58610dc759ca6a3fcf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a4ca9c6fd6eadf5098f3cd0b7f997de2e" id="r_a4ca9c6fd6eadf5098f3cd0b7f997de2e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1field.html#a4ca9c6fd6eadf5098f3cd0b7f997de2e">validateText</a> (std::string_view value)</td></tr>
-<tr class="memdesc:a4ca9c6fd6eadf5098f3cd0b7f997de2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">校验XML可表达的UTF-8字符串。  <br /></td></tr>
+<tr class="memdesc:a4ca9c6fd6eadf5098f3cd0b7f997de2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">校验文本是否可作为 XML 字符数据表达。  <br /></td></tr>
 <tr class="separator:a4ca9c6fd6eadf5098f3cd0b7f997de2e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Enumeration Type Documentation</h2>
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>表示结果发布所需的静态网格、数值数组与采样快照。 </p>
+</div><h2 class="groupheader">Enumeration Type Documentation</h2>
 <a id="a40b072da925aee58610dc759ca6a3fcf" name="a40b072da925aee58610dc759ca6a3fcf"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a40b072da925aee58610dc759ca6a3fcf">&#9670;&#160;</a></span>SampleKind</h2>
 
@@ -136,10 +141,13 @@ Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>区分给定初态和通过数值接受检查的结果。 </p>
+<p>区分给定初态与求解流程接受的状态。 </p>
+<p>发布流程设置类别，供消费者解释帧的来源。 </p>
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a40b072da925aee58610dc759ca6a3fcfa4f2a91e15af2631ff9424564b8a45fb2" name="a40b072da925aee58610dc759ca6a3fcfa4f2a91e15af2631ff9424564b8a45fb2"></a>Initial&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a40b072da925aee58610dc759ca6a3fcfa382ab522931673c11e398ead1b7b1678" name="a40b072da925aee58610dc759ca6a3fcfa382ab522931673c11e398ead1b7b1678"></a>Accepted&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a40b072da925aee58610dc759ca6a3fcfa4f2a91e15af2631ff9424564b8a45fb2" name="a40b072da925aee58610dc759ca6a3fcfa4f2a91e15af2631ff9424564b8a45fb2"></a>Initial&#160;</td><td class="fielddoc"><p>初始状态采样。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a40b072da925aee58610dc759ca6a3fcfa382ab522931673c11e398ead1b7b1678" name="a40b072da925aee58610dc759ca6a3fcfa382ab522931673c11e398ead1b7b1678"></a>Accepted&#160;</td><td class="fielddoc"><p>已接受的求解状态采样。 </p>
+</td></tr>
 </table>
 
 </div>
@@ -161,17 +169,20 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>校验XML可表达的UTF-8字符串。 </p>
+<p>校验文本是否可作为 XML 字符数据表达。 </p>
+<p>逐个解码 UTF-8 序列并检查所得码点是否位于 XML 允许的字符范围。 允许空字符串以及合法的 XML 文本字符，转义工作由输出编码器负责。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">value</td><td>文本。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">value</td><td>待校验的 UTF-8 字符串视图。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值；非法UTF-8或XML控制字符invalid_argument。<div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1field.html#a4ca9c6fd6eadf5098f3cd0b7f997de2e">validateText</a>(<span class="stringliteral">&quot;steel&quot;</span>); </div>
-<div class="ttc" id="anamespaceemberfield_1_1field_html_a4ca9c6fd6eadf5098f3cd0b7f997de2e"><div class="ttname"><a href="namespaceemberfield_1_1field.html#a4ca9c6fd6eadf5098f3cd0b7f997de2e">emberfield::field::validateText</a></div><div class="ttdeci">void validateText(std::string_view value)</div><div class="ttdoc">校验XML可表达的UTF-8字符串。</div><div class="ttdef"><b>Definition</b> Snapshot.cu:26</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>UTF-8 序列非法或字符超出 XML 允许范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

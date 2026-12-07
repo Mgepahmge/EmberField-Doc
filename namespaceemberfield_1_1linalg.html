@@ -90,39 +90,35 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>封装由 cuBLAS 与 cuSPARSE 执行的基础线性代数运算。  
+<p>提供线性代数具名运算及可复用执行上下文。  
 <a href="namespaceemberfield_1_1linalg.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:namespaceemberfield_1_1linalg_1_1detail" id="r_namespaceemberfield_1_1linalg_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html">detail</a></td></tr>
-<tr class="memdesc:namespaceemberfield_1_1linalg_1_1detail"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供线性代数内部设备管理、库调用与结果传输设施。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1linalg_1_1detail"><td class="mdescLeft">&#160;</td><td class="mdescRight">线性代数内部不可变矩阵导入与拥有语义。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1CoarseLu.html">CoarseLu</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用部分主元 LU 求解有界的小规模粗层系统；不依赖 cuSOLVER。  <a href="classemberfield_1_1linalg_1_1CoarseLu.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">为小规模非空 CSR 方阵建立可重复使用的主机 LU 计划。  <a href="classemberfield_1_1linalg_1_1CoarseLu.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html">IterationContext</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有规范化矩阵快照，复用 cuBLAS/cuSPARSE 资源；不可复制。  <a href="classemberfield_1_1linalg_1_1IterationContext.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有与一份规范 CSR 绑定的迭代执行上下文。  <a href="classemberfield_1_1linalg_1_1IterationContext.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="concepts" name="concepts"></a>
 Concepts</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">concept &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="conceptemberfield_1_1linalg_1_1Scalar.html">Scalar</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">线性代数后端支持的实数精度。 <br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">限定矩阵、向量和求解器模板的计算精度。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a8362142dd88b0083bc755acadf32d3a7" id="r_a8362142dd88b0083bc755acadf32d3a7"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
-<tr class="memitem:a8362142dd88b0083bc755acadf32d3a7"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a8362142dd88b0083bc755acadf32d3a7">inverseDiagonal</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix)</td></tr>
-<tr class="memdesc:a8362142dd88b0083bc755acadf32d3a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">提取并校验方阵的逆对角线，合并重复项。  <br /></td></tr>
-<tr class="separator:a8362142dd88b0083bc755acadf32d3a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3f28a2f153dcb9b7cacdd9c738aaf7bc" id="r_a3f28a2f153dcb9b7cacdd9c738aaf7bc"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
 <tr class="memitem:a3f28a2f153dcb9b7cacdd9c738aaf7bc"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">scale</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;vector, std::type_identity_t&lt; T &gt; factor)</td></tr>
-<tr class="memdesc:a3f28a2f153dcb9b7cacdd9c738aaf7bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算向量缩放。  <br /></td></tr>
+<tr class="memdesc:a3f28a2f153dcb9b7cacdd9c738aaf7bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">按给定系数缩放向量。  <br /></td></tr>
 <tr class="separator:a3f28a2f153dcb9b7cacdd9c738aaf7bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a803fdab1c327652e2c11265f058c7a9c" id="r_a803fdab1c327652e2c11265f058c7a9c"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
 <tr class="memitem:a803fdab1c327652e2c11265f058c7a9c"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c">add</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;y, std::type_identity_t&lt; T &gt; beta=T{1})</td></tr>
@@ -130,39 +126,39 @@ Functions</h2></td></tr>
 <tr class="separator:a803fdab1c327652e2c11265f058c7a9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6734abf0971e7841980b7d3c849a19aa" id="r_a6734abf0971e7841980b7d3c849a19aa"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
 <tr class="memitem:a6734abf0971e7841980b7d3c849a19aa"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a6734abf0971e7841980b7d3c849a19aa">subtract</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;y)</td></tr>
-<tr class="memdesc:a6734abf0971e7841980b7d3c849a19aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算向量差。  <br /></td></tr>
+<tr class="memdesc:a6734abf0971e7841980b7d3c849a19aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算两个同形状向量的差。  <br /></td></tr>
 <tr class="separator:a6734abf0971e7841980b7d3c849a19aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2b605b5772e9820a9c3304685096aa7f" id="r_a2b605b5772e9820a9c3304685096aa7f"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
 <tr class="memitem:a2b605b5772e9820a9c3304685096aa7f"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a2b605b5772e9820a9c3304685096aa7f">axpy</a> (std::type_identity_t&lt; T &gt; alpha, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;y)</td></tr>
-<tr class="memdesc:a2b605b5772e9820a9c3304685096aa7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算 alpha*x+y。  <br /></td></tr>
+<tr class="memdesc:a2b605b5772e9820a9c3304685096aa7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">按值计算 alpha*x + y。  <br /></td></tr>
 <tr class="separator:a2b605b5772e9820a9c3304685096aa7f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa793a4e4b18c098316085b249ddea594" id="r_aa793a4e4b18c098316085b249ddea594"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
 <tr class="memitem:aa793a4e4b18c098316085b249ddea594"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#aa793a4e4b18c098316085b249ddea594">dot</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;y)</td></tr>
-<tr class="memdesc:aa793a4e4b18c098316085b249ddea594"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算实数内积。  <br /></td></tr>
+<tr class="memdesc:aa793a4e4b18c098316085b249ddea594"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算实数向量内积。  <br /></td></tr>
 <tr class="separator:aa793a4e4b18c098316085b249ddea594"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0855687174b3d90c0d442cd0945ebc3b" id="r_a0855687174b3d90c0d442cd0945ebc3b"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
 <tr class="memitem:a0855687174b3d90c0d442cd0945ebc3b"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">multiply</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;y)</td></tr>
-<tr class="memdesc:a0855687174b3d90c0d442cd0945ebc3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">以向量乘法表示实数内积。  <br /></td></tr>
+<tr class="memdesc:a0855687174b3d90c0d442cd0945ebc3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算实数向量内积。  <br /></td></tr>
 <tr class="separator:a0855687174b3d90c0d442cd0945ebc3b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0ca8e06f7aaee0d639ad6c9b83b2a52c" id="r_a0ca8e06f7aaee0d639ad6c9b83b2a52c"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
 <tr class="memitem:a0ca8e06f7aaee0d639ad6c9b83b2a52c"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a0ca8e06f7aaee0d639ad6c9b83b2a52c">norm2</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;vector)</td></tr>
-<tr class="memdesc:a0ca8e06f7aaee0d639ad6c9b83b2a52c"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算向量二范数。  <br /></td></tr>
+<tr class="memdesc:a0ca8e06f7aaee0d639ad6c9b83b2a52c"><td class="mdescLeft">&#160;</td><td class="mdescRight">求向量二范数。  <br /></td></tr>
 <tr class="separator:a0ca8e06f7aaee0d639ad6c9b83b2a52c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae69f30073314c54f6323ddd8e90e7751" id="r_ae69f30073314c54f6323ddd8e90e7751"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
 <tr class="memitem:ae69f30073314c54f6323ddd8e90e7751"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#ae69f30073314c54f6323ddd8e90e7751">norm1</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;vector)</td></tr>
-<tr class="memdesc:ae69f30073314c54f6323ddd8e90e7751"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算向量一范数（绝对值之和）。  <br /></td></tr>
+<tr class="memdesc:ae69f30073314c54f6323ddd8e90e7751"><td class="mdescLeft">&#160;</td><td class="mdescRight">求向量一范数。  <br /></td></tr>
 <tr class="separator:ae69f30073314c54f6323ddd8e90e7751"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a98c2bed64cb65d554ab0d99380637307" id="r_a98c2bed64cb65d554ab0d99380637307"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
 <tr class="memitem:a98c2bed64cb65d554ab0d99380637307"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1DenseMatrix.html">DenseMatrix</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a98c2bed64cb65d554ab0d99380637307">scale</a> (const <a class="el" href="classemberfield_1_1DenseMatrix.html">DenseMatrix</a>&lt; T &gt; &amp;matrix, std::type_identity_t&lt; T &gt; factor)</td></tr>
-<tr class="memdesc:a98c2bed64cb65d554ab0d99380637307"><td class="mdescLeft">&#160;</td><td class="mdescRight">缩放稠密矩阵。  <br /></td></tr>
+<tr class="memdesc:a98c2bed64cb65d554ab0d99380637307"><td class="mdescLeft">&#160;</td><td class="mdescRight">按给定系数缩放稠密矩阵。  <br /></td></tr>
 <tr class="separator:a98c2bed64cb65d554ab0d99380637307"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9ce71094e22c14e0fa901bdeb828d40a" id="r_a9ce71094e22c14e0fa901bdeb828d40a"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
 <tr class="memitem:a9ce71094e22c14e0fa901bdeb828d40a"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1DenseMatrix.html">DenseMatrix</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a9ce71094e22c14e0fa901bdeb828d40a">add</a> (const <a class="el" href="classemberfield_1_1DenseMatrix.html">DenseMatrix</a>&lt; T &gt; &amp;a, const <a class="el" href="classemberfield_1_1DenseMatrix.html">DenseMatrix</a>&lt; T &gt; &amp;b, std::type_identity_t&lt; T &gt; beta=T{1})</td></tr>
-<tr class="memdesc:a9ce71094e22c14e0fa901bdeb828d40a"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算稠密矩阵 a+beta*b。  <br /></td></tr>
+<tr class="memdesc:a9ce71094e22c14e0fa901bdeb828d40a"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算 a + beta*b。  <br /></td></tr>
 <tr class="separator:a9ce71094e22c14e0fa901bdeb828d40a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aab8603ccffa69ecf65c421c5ee4004b8" id="r_aab8603ccffa69ecf65c421c5ee4004b8"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
 <tr class="memitem:aab8603ccffa69ecf65c421c5ee4004b8"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1DenseMatrix.html">DenseMatrix</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#aab8603ccffa69ecf65c421c5ee4004b8">subtract</a> (const <a class="el" href="classemberfield_1_1DenseMatrix.html">DenseMatrix</a>&lt; T &gt; &amp;a, const <a class="el" href="classemberfield_1_1DenseMatrix.html">DenseMatrix</a>&lt; T &gt; &amp;b)</td></tr>
-<tr class="memdesc:aab8603ccffa69ecf65c421c5ee4004b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算稠密矩阵差。  <br /></td></tr>
+<tr class="memdesc:aab8603ccffa69ecf65c421c5ee4004b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算两个同形状稠密矩阵的差。  <br /></td></tr>
 <tr class="separator:aab8603ccffa69ecf65c421c5ee4004b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9d26035c27a846bd4b422360fdd900d9" id="r_a9d26035c27a846bd4b422360fdd900d9"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
 <tr class="memitem:a9d26035c27a846bd4b422360fdd900d9"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1DenseMatrix.html">DenseMatrix</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a9d26035c27a846bd4b422360fdd900d9">transpose</a> (const <a class="el" href="classemberfield_1_1DenseMatrix.html">DenseMatrix</a>&lt; T &gt; &amp;matrix)</td></tr>
@@ -170,51 +166,80 @@ Functions</h2></td></tr>
 <tr class="separator:a9d26035c27a846bd4b422360fdd900d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a04d2cccf20d0e9c5fb36982ea9037efd" id="r_a04d2cccf20d0e9c5fb36982ea9037efd"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
 <tr class="memitem:a04d2cccf20d0e9c5fb36982ea9037efd"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a04d2cccf20d0e9c5fb36982ea9037efd">multiply</a> (const <a class="el" href="classemberfield_1_1DenseMatrix.html">DenseMatrix</a>&lt; T &gt; &amp;matrix, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;vector)</td></tr>
-<tr class="memdesc:a04d2cccf20d0e9c5fb36982ea9037efd"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算稠密矩阵向量积。  <br /></td></tr>
+<tr class="memdesc:a04d2cccf20d0e9c5fb36982ea9037efd"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算稠密矩阵与向量的乘积。  <br /></td></tr>
 <tr class="separator:a04d2cccf20d0e9c5fb36982ea9037efd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4b1d3b28924cffe0d46e0658e220036a" id="r_a4b1d3b28924cffe0d46e0658e220036a"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
 <tr class="memitem:a4b1d3b28924cffe0d46e0658e220036a"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1DenseMatrix.html">DenseMatrix</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a4b1d3b28924cffe0d46e0658e220036a">multiply</a> (const <a class="el" href="classemberfield_1_1DenseMatrix.html">DenseMatrix</a>&lt; T &gt; &amp;a, const <a class="el" href="classemberfield_1_1DenseMatrix.html">DenseMatrix</a>&lt; T &gt; &amp;b)</td></tr>
-<tr class="memdesc:a4b1d3b28924cffe0d46e0658e220036a"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算稠密矩阵乘积。  <br /></td></tr>
+<tr class="memdesc:a4b1d3b28924cffe0d46e0658e220036a"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算两个稠密矩阵的代数乘积。  <br /></td></tr>
 <tr class="separator:a4b1d3b28924cffe0d46e0658e220036a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adc87e56926a1269579c691c2854ff8ef" id="r_adc87e56926a1269579c691c2854ff8ef"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
 <tr class="memitem:adc87e56926a1269579c691c2854ff8ef"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#adc87e56926a1269579c691c2854ff8ef">frobeniusNorm</a> (const <a class="el" href="classemberfield_1_1DenseMatrix.html">DenseMatrix</a>&lt; T &gt; &amp;matrix)</td></tr>
-<tr class="memdesc:adc87e56926a1269579c691c2854ff8ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算稠密矩阵 Frobenius 范数。  <br /></td></tr>
+<tr class="memdesc:adc87e56926a1269579c691c2854ff8ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">求稠密矩阵的 Frobenius 范数。  <br /></td></tr>
 <tr class="separator:adc87e56926a1269579c691c2854ff8ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4216a617e88f6192cb24faecb46eee87" id="r_a4216a617e88f6192cb24faecb46eee87"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
 <tr class="memitem:a4216a617e88f6192cb24faecb46eee87"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a4216a617e88f6192cb24faecb46eee87">scale</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix, std::type_identity_t&lt; T &gt; factor)</td></tr>
-<tr class="memdesc:a4216a617e88f6192cb24faecb46eee87"><td class="mdescLeft">&#160;</td><td class="mdescRight">缩放 CSR 数值，保持原稀疏结构（含重复项）不变。  <br /></td></tr>
+<tr class="memdesc:a4216a617e88f6192cb24faecb46eee87"><td class="mdescLeft">&#160;</td><td class="mdescRight">按给定系数缩放CSR 矩阵。  <br /></td></tr>
 <tr class="separator:a4216a617e88f6192cb24faecb46eee87"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2ce8dcfe03bb72e9ff3a5849c173f9cd" id="r_a2ce8dcfe03bb72e9ff3a5849c173f9cd"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
 <tr class="memitem:a2ce8dcfe03bb72e9ff3a5849c173f9cd"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a2ce8dcfe03bb72e9ff3a5849c173f9cd">multiply</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;vector)</td></tr>
-<tr class="memdesc:a2ce8dcfe03bb72e9ff3a5849c173f9cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算 CSR 与向量乘积（SpMV）。  <br /></td></tr>
+<tr class="memdesc:a2ce8dcfe03bb72e9ff3a5849c173f9cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算CSR矩阵与向量的乘积。  <br /></td></tr>
 <tr class="separator:a2ce8dcfe03bb72e9ff3a5849c173f9cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1c946e76a0e849ee6c452003dc22e7ce" id="r_a1c946e76a0e849ee6c452003dc22e7ce"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
 <tr class="memitem:a1c946e76a0e849ee6c452003dc22e7ce"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1DenseMatrix.html">DenseMatrix</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a1c946e76a0e849ee6c452003dc22e7ce">multiply</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix, const <a class="el" href="classemberfield_1_1DenseMatrix.html">DenseMatrix</a>&lt; T &gt; &amp;dense)</td></tr>
-<tr class="memdesc:a1c946e76a0e849ee6c452003dc22e7ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算 CSR 与稠密矩阵乘积（SpMM）。  <br /></td></tr>
+<tr class="memdesc:a1c946e76a0e849ee6c452003dc22e7ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算 CSR 与稠密矩阵的乘积。  <br /></td></tr>
 <tr class="separator:a1c946e76a0e849ee6c452003dc22e7ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a58003fe2aa9e9ad90fc97b4e63608c45" id="r_a58003fe2aa9e9ad90fc97b4e63608c45"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
 <tr class="memitem:a58003fe2aa9e9ad90fc97b4e63608c45"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a58003fe2aa9e9ad90fc97b4e63608c45">add</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;a, const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;b, std::type_identity_t&lt; T &gt; beta=T{1})</td></tr>
-<tr class="memdesc:a58003fe2aa9e9ad90fc97b4e63608c45"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算 CSR 的 a+beta*b。  <br /></td></tr>
+<tr class="memdesc:a58003fe2aa9e9ad90fc97b4e63608c45"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算 a + beta*b。  <br /></td></tr>
 <tr class="separator:a58003fe2aa9e9ad90fc97b4e63608c45"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5579bb27531f38b93b5335281797aed4" id="r_a5579bb27531f38b93b5335281797aed4"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
 <tr class="memitem:a5579bb27531f38b93b5335281797aed4"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a5579bb27531f38b93b5335281797aed4">subtract</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;a, const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;b)</td></tr>
-<tr class="memdesc:a5579bb27531f38b93b5335281797aed4"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算 CSR 矩阵差。  <br /></td></tr>
+<tr class="memdesc:a5579bb27531f38b93b5335281797aed4"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算两个同形状CSR 矩阵的差。  <br /></td></tr>
 <tr class="separator:a5579bb27531f38b93b5335281797aed4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2e103b5da5fce77f3685687c2e227bdc" id="r_a2e103b5da5fce77f3685687c2e227bdc"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
 <tr class="memitem:a2e103b5da5fce77f3685687c2e227bdc"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a2e103b5da5fce77f3685687c2e227bdc">transpose</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix)</td></tr>
-<tr class="memdesc:a2e103b5da5fce77f3685687c2e227bdc"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 转置 CSR。  <br /></td></tr>
+<tr class="memdesc:a2e103b5da5fce77f3685687c2e227bdc"><td class="mdescLeft">&#160;</td><td class="mdescRight">转置CSR矩阵。  <br /></td></tr>
 <tr class="separator:a2e103b5da5fce77f3685687c2e227bdc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab5b14c380afbe7e2502af9799c0b9897" id="r_ab5b14c380afbe7e2502af9799c0b9897"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
 <tr class="memitem:ab5b14c380afbe7e2502af9799c0b9897"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#ab5b14c380afbe7e2502af9799c0b9897">multiply</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;a, const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;b)</td></tr>
-<tr class="memdesc:ab5b14c380afbe7e2502af9799c0b9897"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算 CSR 矩阵乘积（SpGEMM）。  <br /></td></tr>
+<tr class="memdesc:ab5b14c380afbe7e2502af9799c0b9897"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算两个CSR矩阵的代数乘积。  <br /></td></tr>
 <tr class="separator:ab5b14c380afbe7e2502af9799c0b9897"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae032ef106ba8c27e5e6fff07313314bc" id="r_ae032ef106ba8c27e5e6fff07313314bc"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
 <tr class="memitem:ae032ef106ba8c27e5e6fff07313314bc"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#ae032ef106ba8c27e5e6fff07313314bc">frobeniusNorm</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix)</td></tr>
-<tr class="memdesc:ae032ef106ba8c27e5e6fff07313314bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算 CSR 的 Frobenius 范数，先合并重复项。  <br /></td></tr>
+<tr class="memdesc:ae032ef106ba8c27e5e6fff07313314bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">求CSR矩阵的 Frobenius 范数。  <br /></td></tr>
 <tr class="separator:ae032ef106ba8c27e5e6fff07313314bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8362142dd88b0083bc755acadf32d3a7" id="r_a8362142dd88b0083bc755acadf32d3a7"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
+<tr class="memitem:a8362142dd88b0083bc755acadf32d3a7"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg.html#a8362142dd88b0083bc755acadf32d3a7">inverseDiagonal</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix)</td></tr>
+<tr class="memdesc:a8362142dd88b0083bc755acadf32d3a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">在主机逐行计算逆对角，并在矩阵设备上返回独立向量。  <br /></td></tr>
+<tr class="separator:a8362142dd88b0083bc755acadf32d3a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>封装由 cuBLAS 与 cuSPARSE 执行的基础线性代数运算。 </p>
+<div class="textblock"><p>提供线性代数具名运算及可复用执行上下文。 </p>
+<p>具名运算返回独立的向量、矩阵或主机标量。调度以输入所属的 CUDA 设备为准。 稠密数组采用行主序。CSR 加法、转置与稀疏乘积在内部使用 32 位结构索引，即使公开类型使用 64 位索引。 需要对同一矩阵反复执行计算时，可构造 <a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html" title="持有与一份规范 CSR 绑定的迭代执行上下文。">IterationContext</a> 并复用已分配输出。</p>
+<dl class="section user"><dt>使用示例</dt><dd><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Solver_2LinearAlgebra_2Operations_8cuh.html">Backend/Solver/LinearAlgebra/Operations.cuh</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"> </div>
+<div class="line">std::vector&lt;double&gt; combineProducts() {</div>
+<div class="line">    <span class="keyword">const</span> <span class="keywordtype">double</span> coefficients[]{2.0, -1.0, 0.0, 3.0};</div>
+<div class="line">    <span class="keyword">const</span> <span class="keywordtype">double</span> data[]{4.0, 1.0};</div>
+<div class="line">    <a class="code hl_class" href="classemberfield_1_1DenseMatrix.html">emberfield::DenseMatrix&lt;double&gt;</a> input(2, 2, <a class="code hl_struct" href="structemberfield_1_1PinnedMemory.html">emberfield::PinnedMemory</a>{});</div>
+<div class="line">    input.<a class="code hl_function" href="classemberfield_1_1DenseMatrix.html#abf6be28ba39f92114178e287aee268b7">copyFromHost</a>(coefficients);</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1Vector.html">emberfield::Vector&lt;double&gt;</a> vector(data, <a class="code hl_struct" href="structemberfield_1_1PinnedMemory.html">emberfield::PinnedMemory</a>{});</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_function" href="namespaceemberfield_1_1thermal_1_1detail.html#a69336b3e0e00ebe32a88bf3439253ab2">product</a> = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">emberfield::linalg::multiply</a>(input, vector);</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> combined = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a2b605b5772e9820a9c3304685096aa7f">emberfield::linalg::axpy</a>(0.5, vector, product);</div>
+<div class="line">    std::vector&lt;double&gt; result(combined.size());</div>
+<div class="line">    combined.copyToHost(result);</div>
+<div class="line">    <span class="keywordflow">return</span> result;</div>
+<div class="line">}</div>
+<div class="ttc" id="aSolver_2LinearAlgebra_2Operations_8cuh_html"><div class="ttname"><a href="Solver_2LinearAlgebra_2Operations_8cuh.html">Operations.cuh</a></div><div class="ttdoc">提供按值返回的向量、稠密矩阵及 CSR 运算。</div></div>
+<div class="ttc" id="aclassemberfield_1_1DenseMatrix_html"><div class="ttname"><a href="classemberfield_1_1DenseMatrix.html">emberfield::DenseMatrix</a></div><div class="ttdoc">拥有固定行列尺寸的行主序稠密矩阵。</div><div class="ttdef"><b>Definition</b> DenseMatrix.cuh:51</div></div>
+<div class="ttc" id="aclassemberfield_1_1DenseMatrix_html_abf6be28ba39f92114178e287aee268b7"><div class="ttname"><a href="classemberfield_1_1DenseMatrix.html#abf6be28ba39f92114178e287aee268b7">emberfield::DenseMatrix::copyFromHost</a></div><div class="ttdeci">void copyFromHost(std::span&lt; const T &gt; values)</div><div class="ttdoc">导入矩阵的全部行主序元素。</div><div class="ttdef"><b>Definition</b> DenseMatrix.cuh:170</div></div>
+<div class="ttc" id="aclassemberfield_1_1Vector_html"><div class="ttname"><a href="classemberfield_1_1Vector.html">emberfield::Vector</a></div><div class="ttdoc">拥有线性代数向量或工作向量所使用的连续一维存储。</div><div class="ttdef"><b>Definition</b> Vector.cuh:47</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a0855687174b3d90c0d442cd0945ebc3b"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">emberfield::linalg::multiply</a></div><div class="ttdeci">T multiply(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">计算实数向量内积。</div><div class="ttdef"><b>Definition</b> Operations.cuh:245</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a2b605b5772e9820a9c3304685096aa7f"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a2b605b5772e9820a9c3304685096aa7f">emberfield::linalg::axpy</a></div><div class="ttdeci">Vector&lt; T &gt; axpy(std::type_identity_t&lt; T &gt; alpha, const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">按值计算 alpha*x + y。</div><div class="ttdef"><b>Definition</b> Operations.cuh:199</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_1_1detail_html_a69336b3e0e00ebe32a88bf3439253ab2"><div class="ttname"><a href="namespaceemberfield_1_1thermal_1_1detail.html#a69336b3e0e00ebe32a88bf3439253ab2">emberfield::thermal::detail::product</a></div><div class="ttdeci">std::size_t product(std::size_t a, std::size_t b, std::size_t limit)</div><div class="ttdoc">数组大小受检乘法。</div><div class="ttdef"><b>Definition</b> GpuBatchAccess.cuh:51</div></div>
+<div class="ttc" id="astructemberfield_1_1PinnedMemory_html"><div class="ttname"><a href="structemberfield_1_1PinnedMemory.html">emberfield::PinnedMemory</a></div><div class="ttdoc">使用 cudaMallocHost 分配页锁定的主机暂存区。包装层仅提供主机访问。</div><div class="ttdef"><b>Definition</b> Memory.cuh:44</div></div>
+</div><!-- fragment --> </dd></dl>
 </div><h2 class="groupheader">Function Documentation</h2>
 <a id="a58003fe2aa9e9ad90fc97b4e63608c45" name="a58003fe2aa9e9ad90fc97b4e63608c45"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a58003fe2aa9e9ad90fc97b4e63608c45">&#9670;&#160;</a></span>add() <span class="overload">[1/3]</span></h2>
@@ -250,26 +275,33 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算 CSR 的 a+beta*b。 </p>
+<p>计算 a + beta*b。 </p>
+<p>核对形状和库索引范围，分别规范化两个输入，再调用库按坐标合并。主机结果恢复成 I 类型的 CSR。两端均无存储条目时，直接构造同形状空模式。加法还受归并前两侧规范条目数之和的 32 位上限约束。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
-    <tr><td class="paramname">I</td><td>索引。 </td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 的有符号索引类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">a</td><td>左矩阵。</td></tr>
-    <tr><td class="paramname">b</td><td>右矩阵。</td></tr>
-    <tr><td class="paramname">beta</td><td>右系数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">a</td><td>左CSR 矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">b</td><td>右CSR 矩阵，形状与左操作数一致。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">beta</td><td>施加于第二个操作数的系数，默认 1。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>形状和设备一致，行列及非零数适配 int，外部访问已同步。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用 a 策略和索引类型的规范化 CSR。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c">emberfield::linalg::add</a>(a, b); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a803fdab1c327652e2c11265f058c7a9c"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c">emberfield::linalg::add</a></div><div class="ttdeci">Vector&lt; T &gt; add(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y, std::type_identity_t&lt; T &gt; beta=T{1})</div><div class="ttdoc">计算 x + beta*y。</div><div class="ttdef"><b>Definition</b> Operations.cuh:190</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。非空分配的设备编号须一致。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有独立存储的结果，策略沿用左操作数。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>输入形状或设备不相容。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -307,24 +339,32 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算稠密矩阵 a+beta*b。 </p>
+<p>计算 a + beta*b。 </p>
+<p>把左操作数复制到新分配的全局存储，暂存右操作数并执行线性组合。零元素时跳过计算，最后按左操作数的策略返回。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">a</td><td>左矩阵。</td></tr>
-    <tr><td class="paramname">b</td><td>右矩阵。</td></tr>
-    <tr><td class="paramname">beta</td><td>右系数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">a</td><td>左稠密矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">b</td><td>右稠密矩阵，形状与左操作数一致。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">beta</td><td>施加于第二个操作数的系数，默认 1。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>形状和设备一致，元素数不超过 INT_MAX，外部访问已同步。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用 a 策略的新矩阵。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c">emberfield::linalg::add</a>(a, b); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。非空分配的设备编号须一致。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有独立存储的结果，策略沿用左操作数。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>输入形状或设备不相容。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -363,23 +403,31 @@ template&lt;Scalar T&gt; </div>
 </div><div class="memdoc">
 
 <p>计算 x + beta*y。 </p>
+<p>把左操作数复制到新分配的全局存储，暂存右操作数并执行线性组合。零元素时跳过计算，最后按左操作数的策略返回。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>浮点精度。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">x</td><td>左向量。</td></tr>
-    <tr><td class="paramname">y</td><td>右向量。</td></tr>
-    <tr><td class="paramname">beta</td><td>右系数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>左向量。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">y</td><td>右向量，形状与左操作数一致。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">beta</td><td>施加于第二个操作数的系数，默认 1。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>长度和设备一致，外部访问已同步，尺寸不超过 INT_MAX。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用 x 策略的新向量。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c">emberfield::linalg::add</a>(x, y); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。非空分配的设备编号须一致。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有独立存储的结果，策略沿用左操作数。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>输入形状或设备不相容。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -417,25 +465,32 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算 alpha*x+y。 </p>
+<p>按值计算 alpha*x + y。 </p>
+<p>复用以 y 为左操作数的加法。结果分配和内存策略由 y 决定。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">alpha</td><td>系数。</td></tr>
-    <tr><td class="paramname">x</td><td>输入。</td></tr>
-    <tr><td class="paramname">y</td><td>输入。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">alpha</td><td>x 的缩放系数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>等长源向量。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">y</td><td>提供未缩放项的向量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>同 <a class="el" href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c" title="计算 x + beta*y。">add()</a>。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用 y 策略的新向量，输入不改变。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a2b605b5772e9820a9c3304685096aa7f">emberfield::linalg::axpy</a>(2.0, x, y); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a2b605b5772e9820a9c3304685096aa7f"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a2b605b5772e9820a9c3304685096aa7f">emberfield::linalg::axpy</a></div><div class="ttdeci">Vector&lt; T &gt; axpy(std::type_identity_t&lt; T &gt; alpha, const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">计算 alpha*x+y。</div><div class="ttdef"><b>Definition</b> Operations.cuh:219</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。非空分配的设备编号须一致。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>独立拥有线性组合的新向量。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>输入形状或设备不相容。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -467,24 +522,31 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算实数内积。 </p>
+<p>计算实数向量内积。 </p>
+<p>校验等长输入及设备，在全局设备副本上计算。空向量内积为零。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">x</td><td>左向量。</td></tr>
-    <tr><td class="paramname">y</td><td>右向量。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>左向量。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">y</td><td>同长度的右向量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>长度和设备一致，外部访问已同步，尺寸不超过 INT_MAX。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>内积，空向量为 0。 <div class="fragment"><div class="line"><span class="keyword">auto</span> value = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#aa793a4e4b18c098316085b249ddea594">emberfield::linalg::dot</a>(x, y); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_aa793a4e4b18c098316085b249ddea594"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#aa793a4e4b18c098316085b249ddea594">emberfield::linalg::dot</a></div><div class="ttdeci">T dot(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">计算实数内积。</div><div class="ttdef"><b>Definition</b> Operations.cuh:227</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。非空分配的设备编号须一致。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>主机上的内积值。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>输入形状或设备不相容。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -506,24 +568,30 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算 CSR 的 Frobenius 范数，先合并重复项。 </p>
+<p>求CSR矩阵的 Frobenius 范数。 </p>
+<p>先按坐标归并重复条目，再计算规范数组的二范数。无存储条目时返回零。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
-    <tr><td class="paramname">I</td><td>索引。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 的有符号索引类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">matrix</td><td>输入。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>待规约矩阵。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>规范化后非零数不超过 INT_MAX，外部访问已同步。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>矩阵范数。 <div class="fragment"><div class="line"><span class="keyword">auto</span> value = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#adc87e56926a1269579c691c2854ff8ef">emberfield::linalg::frobeniusNorm</a>(matrix); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_adc87e56926a1269579c691c2854ff8ef"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#adc87e56926a1269579c691c2854ff8ef">emberfield::linalg::frobeniusNorm</a></div><div class="ttdeci">T frobeniusNorm(const DenseMatrix&lt; T &gt; &amp;matrix)</div><div class="ttdoc">计算稠密矩阵 Frobenius 范数。</div><div class="ttdef"><b>Definition</b> Operations.cuh:393</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>主机上的 Frobenius 范数。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -545,22 +613,29 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算稠密矩阵 Frobenius 范数。 </p>
+<p>求稠密矩阵的 Frobenius 范数。 </p>
+<p>在连续设备副本上计算所有元素的二范数。零元素矩阵返回零。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">matrix</td><td>输入。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>待规约矩阵。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>元素数不超过 INT_MAX，外部访问已同步。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>范数。 <div class="fragment"><div class="line"><span class="keyword">auto</span> value = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#adc87e56926a1269579c691c2854ff8ef">emberfield::linalg::frobeniusNorm</a>(matrix); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>主机上的 Frobenius 范数。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -582,25 +657,34 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>提取并校验方阵的逆对角线，合并重复项。 </p>
+<p>在主机逐行计算逆对角，并在矩阵设备上返回独立向量。 </p>
+<p>在矩阵所属设备建立作用域，复制行偏移、列号和系数到主机。 逐行按输入顺序累加所有对角条目，再检查对角及倒数是否有限、对角是否非零。 例如同一行的对角贡献 2 与 3 对应倒数 1/5，正负贡献相消为零时拒绝。 有限负对角允许通过。对角以外的数值不参加本检查。 设矩阵有 N 行、M 个存储条目，扫描与主机暂存规模均为 O(N+M)。 结果上传后，离开作用域恢复调用前的设备。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
-    <tr><td class="paramname">I</td><td>索引。</td></tr>
+    <tr><td class="paramname">T</td><td>系数和倒数使用的实数精度。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 结构索引类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">matrix</td><td>输入方阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>只读的有效 CSR 方阵。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>非空方阵，对角线非零、有限且倒数有限。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>global 逆对角线向量。 <div class="fragment"><div class="line"><span class="keyword">auto</span> inverse = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a8362142dd88b0083bc755acadf32d3a7">inverseDiagonal</a>(a); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a8362142dd88b0083bc755acadf32d3a7"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a8362142dd88b0083bc755acadf32d3a7">emberfield::linalg::inverseDiagonal</a></div><div class="ttdeci">Vector&lt; T &gt; inverseDiagonal(const CsrMatrix&lt; T, I &gt; &amp;matrix)</div><div class="ttdoc">提取并校验方阵的逆对角线，合并重复项。</div><div class="ttdef"><b>Definition</b> Diagonal.cuh:15</div></div>
-</div><!-- fragment --> </dd></dl>
-
+<dl class="section pre"><dt>Precondition</dt><dd>调用方已同步矩阵的外部写入。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>长度等于矩阵行数的全局设备向量。其存储独立于 matrix。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>矩阵为空或不是方阵，或对角缺失、为零、非有限或倒数非有限。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备切换、数据传输或设备分配失败。</td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> inverse = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a8362142dd88b0083bc755acadf32d3a7">inverseDiagonal</a>(matrix);</div>
+<div class="line"><span class="comment">// inverse 可借给针对 matrix 准备的 Jacobi 运算。</span></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a8362142dd88b0083bc755acadf32d3a7"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a8362142dd88b0083bc755acadf32d3a7">emberfield::linalg::inverseDiagonal</a></div><div class="ttdeci">Vector&lt; T &gt; inverseDiagonal(const CsrMatrix&lt; T, I &gt; &amp;matrix)</div><div class="ttdoc">在主机逐行计算逆对角，并在矩阵设备上返回独立向量。</div><div class="ttdef"><b>Definition</b> Diagonal.cuh:41</div></div>
+</div><!-- fragment --> 
 </div>
 </div>
 <a id="ab5b14c380afbe7e2502af9799c0b9897" name="ab5b14c380afbe7e2502af9799c0b9897"></a>
@@ -631,25 +715,32 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算 CSR 矩阵乘积（SpGEMM）。 </p>
+<p>计算两个CSR矩阵的代数乘积。 </p>
+<p>任一输入无条目时构造规定形状的空模式。其余情形分别准备 32 位规范 CSR，委托库完成乘积及输出模式构建，再将主机返回数据恢复为 I 索引和左操作数的内存策略。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
-    <tr><td class="paramname">I</td><td>索引。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 的有符号索引类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">a</td><td>左矩阵。</td></tr>
-    <tr><td class="paramname">b</td><td>右矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">a</td><td>左矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">b</td><td>右矩阵，行数等于左矩阵列数。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>内维度和设备一致，行列、输入及输出非零数适配 int，外部访问已同步。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用 a 策略和索引类型的规范化 CSR。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">emberfield::linalg::multiply</a>(a, b); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a0855687174b3d90c0d442cd0945ebc3b"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">emberfield::linalg::multiply</a></div><div class="ttdeci">T multiply(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">以向量乘法表示实数内积。</div><div class="ttdef"><b>Definition</b> Operations.cuh:244</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。非空分配的设备编号须一致。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>形状为左行数乘右列数，采用左矩阵策略的新矩阵。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>输入形状或设备不相容。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -681,24 +772,32 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算 CSR 与稠密矩阵乘积（SpMM）。 </p>
+<p>计算 CSR 与稠密矩阵的乘积。 </p>
+<p>在共同设备规范化左矩阵并暂存右矩阵，以行主序写入独立结果。左矩阵无条目或右矩阵无列时直接清零。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
-    <tr><td class="paramname">I</td><td>索引。 </td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 的有符号索引类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">matrix</td><td>左 CSR。</td></tr>
-    <tr><td class="paramname">dense</td><td>右矩阵。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>左 CSR。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dense</td><td>行主序右矩阵，行数等于左矩阵列数。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>内维度和设备一致，外部访问已同步。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用左策略的行主序矩阵。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">emberfield::linalg::multiply</a>(sparse, dense); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。非空分配的设备编号须一致。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>形状为左行数乘右列数、采用左矩阵策略的稠密结果。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>输入形状或设备不相容。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -730,24 +829,32 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算 CSR 与向量乘积（SpMV）。 </p>
+<p>计算CSR矩阵与向量的乘积。 </p>
+<p>在共同设备上规范化 CSR 并复制输入向量，使用稀疏库乘法。零存储条目路径清零已分配结果。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
-    <tr><td class="paramname">I</td><td>索引。 </td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 的有符号索引类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">matrix</td><td>左矩阵。</td></tr>
-    <tr><td class="paramname">vector</td><td>右向量。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>左矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">vector</td><td>右向量，长度等于矩阵列数。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>内维度和设备一致，外部访问已同步。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用矩阵策略的新向量，支持 32/64 位结构索引。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">emberfield::linalg::multiply</a>(matrix, vector); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。非空分配的设备编号须一致。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>长度为矩阵行数、采用矩阵存储策略的新向量。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>输入形状或设备不相容。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -779,23 +886,31 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算稠密矩阵乘积。 </p>
+<p>计算两个稠密矩阵的代数乘积。 </p>
+<p>分配行主序结果，非零尺寸时将两个操作数暂存到设备全局内存并调用矩阵乘法。维度含零时清零结果缓冲区。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">a</td><td>左矩阵。</td></tr>
-    <tr><td class="paramname">b</td><td>右矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">a</td><td>左矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">b</td><td>右矩阵，行数等于左矩阵列数。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>内维度和设备一致，维度不超过 INT_MAX，外部访问已同步。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用 a 策略的新矩阵。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">emberfield::linalg::multiply</a>(a, b); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。非空分配的设备编号须一致。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>形状为左行数乘右列数，采用左矩阵策略的新矩阵。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>输入形状或设备不相容。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -827,23 +942,31 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算稠密矩阵向量积。 </p>
+<p>计算稠密矩阵与向量的乘积。 </p>
+<p>在共同设备上建立输入副本并执行行主序矩阵向量乘法。零内维时清零结果，零行时返回空向量。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">matrix</td><td>左矩阵。</td></tr>
-    <tr><td class="paramname">vector</td><td>右向量。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>左矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">vector</td><td>右向量，长度等于矩阵列数。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>内维度和设备一致，维度不超过 INT_MAX，外部访问已同步。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用矩阵策略的新向量。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">emberfield::linalg::multiply</a>(matrix, vector); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。非空分配的设备编号须一致。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>长度为矩阵行数、采用矩阵存储策略的新向量。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>输入形状或设备不相容。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -875,23 +998,31 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>以向量乘法表示实数内积。 </p>
+<p>计算实数向量内积。 </p>
+<p>转发给 dot，沿用相同形状、设备和计数规则。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">x</td><td>左向量。</td></tr>
-    <tr><td class="paramname">y</td><td>右向量。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>左向量。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">y</td><td>同长度的右向量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>同 <a class="el" href="namespaceemberfield_1_1linalg.html#aa793a4e4b18c098316085b249ddea594" title="计算实数内积。">dot()</a>。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>内积标量。<div class="fragment"><div class="line"><span class="keyword">auto</span> value = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a0855687174b3d90c0d442cd0945ebc3b">emberfield::linalg::multiply</a>(x, y); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。非空分配的设备编号须一致。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>主机上的内积值。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>输入形状或设备不相容。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -913,23 +1044,29 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算向量一范数（绝对值之和）。 </p>
+<p>求向量一范数。 </p>
+<p>在所属设备复制为全局存储，再执行库规约。空向量返回零。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">vector</td><td>输入。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">vector</td><td>待规约向量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>同 <a class="el" href="namespaceemberfield_1_1linalg.html#a0ca8e06f7aaee0d639ad6c9b83b2a52c" title="计算向量二范数。">norm2()</a>。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>一范数，空向量为 0。<div class="fragment"><div class="line"><span class="keyword">auto</span> value = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#ae69f30073314c54f6323ddd8e90e7751">emberfield::linalg::norm1</a>(vector); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_ae69f30073314c54f6323ddd8e90e7751"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#ae69f30073314c54f6323ddd8e90e7751">emberfield::linalg::norm1</a></div><div class="ttdeci">T norm1(const Vector&lt; T &gt; &amp;vector)</div><div class="ttdoc">计算向量一范数（绝对值之和）。</div><div class="ttdef"><b>Definition</b> Operations.cuh:267</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>主机标量，等于分量绝对值之和。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -951,23 +1088,29 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算向量二范数。 </p>
+<p>求向量二范数。 </p>
+<p>在所属设备复制为全局存储，再执行库规约。空向量返回零。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">vector</td><td>输入。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">vector</td><td>待规约向量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>外部访问已同步，尺寸不超过 INT_MAX。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>二范数，空向量为 0。 <div class="fragment"><div class="line"><span class="keyword">auto</span> value = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a0ca8e06f7aaee0d639ad6c9b83b2a52c">emberfield::linalg::norm2</a>(vector); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a0ca8e06f7aaee0d639ad6c9b83b2a52c"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a0ca8e06f7aaee0d639ad6c9b83b2a52c">emberfield::linalg::norm2</a></div><div class="ttdeci">T norm2(const Vector&lt; T &gt; &amp;vector)</div><div class="ttdoc">计算向量二范数。</div><div class="ttdef"><b>Definition</b> Operations.cuh:253</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>主机标量，等于平方和的平方根。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -999,25 +1142,31 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>缩放 CSR 数值，保持原稀疏结构（含重复项）不变。 </p>
+<p>按给定系数缩放CSR 矩阵。 </p>
+<p>复制原 CSR 并缩放单独暂存的系数，再经主机将它们写入结果。条目顺序、重复坐标及显式零均沿用原结构。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
-    <tr><td class="paramname">I</td><td>索引。 </td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 的有符号索引类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">matrix</td><td>输入。</td></tr>
-    <tr><td class="paramname">factor</td><td>系数。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>待缩放的CSR 矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">factor</td><td>乘到每个元素上的因子。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>非零数不超过 INT_MAX，外部访问已同步。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用输入策略的新 CSR；数值缩放由 cuBLAS 完成。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">emberfield::linalg::scale</a>(matrix, 2.0); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a3f28a2f153dcb9b7cacdd9c738aaf7bc"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">emberfield::linalg::scale</a></div><div class="ttdeci">Vector&lt; T &gt; scale(const Vector&lt; T &gt; &amp;vector, std::type_identity_t&lt; T &gt; factor)</div><div class="ttdoc">计算向量缩放。</div><div class="ttdef"><b>Definition</b> Operations.cuh:173</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>沿用输入策略并独立拥有存储的CSR 矩阵。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -1049,23 +1198,30 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>缩放稠密矩阵。 </p>
+<p>按给定系数缩放稠密矩阵。 </p>
+<p>分配全局设备结果，复制输入后做连续数组缩放。零元素时跳过库运算。返回前将结果转换回输入的存储策略。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">matrix</td><td>输入。</td></tr>
-    <tr><td class="paramname">factor</td><td>系数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>待缩放的稠密矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">factor</td><td>乘到每个元素上的因子。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>元素数不超过 INT_MAX，外部访问已同步。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用输入策略的新矩阵。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">emberfield::linalg::scale</a>(matrix, 2.0); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>沿用输入策略并独立拥有存储的稠密矩阵。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -1097,23 +1253,30 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算向量缩放。 </p>
+<p>按给定系数缩放向量。 </p>
+<p>分配全局设备结果，复制输入后做连续数组缩放。零元素时跳过库运算。返回前将结果转换回输入的存储策略。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>float 或 double。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">vector</td><td>输入。</td></tr>
-    <tr><td class="paramname">factor</td><td>系数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">vector</td><td>待缩放的向量。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">factor</td><td>乘到每个元素上的因子。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>外部异步访问已结束，元素数不超过 INT_MAX。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用输入策略的新向量。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a3f28a2f153dcb9b7cacdd9c738aaf7bc">emberfield::linalg::scale</a>(vector, 2.0); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>沿用输入策略并独立拥有存储的向量。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -1145,25 +1308,32 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算 CSR 矩阵差。 </p>
+<p>计算两个同形状CSR 矩阵的差。 </p>
+<p>使用右系数为 -1 的加法路径，继承其设备与容量检查。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
-    <tr><td class="paramname">I</td><td>索引。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 的有符号索引类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">a</td><td>左矩阵。</td></tr>
-    <tr><td class="paramname">b</td><td>右矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">a</td><td>左CSR 矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">b</td><td>右CSR 矩阵，形状与左操作数一致。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>同 <a class="el" href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c" title="计算 x + beta*y。">add()</a>。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>规范化 CSR。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a6734abf0971e7841980b7d3c849a19aa">emberfield::linalg::subtract</a>(a, b); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a6734abf0971e7841980b7d3c849a19aa"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a6734abf0971e7841980b7d3c849a19aa">emberfield::linalg::subtract</a></div><div class="ttdeci">Vector&lt; T &gt; subtract(const Vector&lt; T &gt; &amp;x, const Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">计算向量差。</div><div class="ttdef"><b>Definition</b> Operations.cuh:210</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。非空分配的设备编号须一致。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有独立存储的差，策略沿用左操作数。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>输入形状或设备不相容。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -1195,23 +1365,31 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算稠密矩阵差。 </p>
+<p>计算两个同形状稠密矩阵的差。 </p>
+<p>使用右系数为 -1 的加法路径，继承其设备与容量检查。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">a</td><td>左矩阵。</td></tr>
-    <tr><td class="paramname">b</td><td>右矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">a</td><td>左稠密矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">b</td><td>右稠密矩阵，形状与左操作数一致。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>同 <a class="el" href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c" title="计算 x + beta*y。">add()</a>。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用 a 策略的新矩阵。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a6734abf0971e7841980b7d3c849a19aa">emberfield::linalg::subtract</a>(a, b); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。非空分配的设备编号须一致。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有独立存储的差，策略沿用左操作数。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>输入形状或设备不相容。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -1243,23 +1421,31 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算向量差。 </p>
+<p>计算两个同形状向量的差。 </p>
+<p>使用右系数为 -1 的加法路径，继承其设备与容量检查。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">x</td><td>左向量。</td></tr>
-    <tr><td class="paramname">y</td><td>右向量。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>左向量。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">y</td><td>右向量，形状与左操作数一致。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>同 <a class="el" href="namespaceemberfield_1_1linalg.html#a803fdab1c327652e2c11265f058c7a9c" title="计算 x + beta*y。">add()</a>。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用 x 策略的新向量。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a6734abf0971e7841980b7d3c849a19aa">emberfield::linalg::subtract</a>(x, y); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。非空分配的设备编号须一致。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有独立存储的差，策略沿用左操作数。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>输入形状或设备不相容。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -1281,24 +1467,30 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>用 cuSPARSE 转置 CSR。 </p>
+<p>转置CSR矩阵。 </p>
+<p>将非空模式转为 32 位规范 CSR，转换库结果的索引类型和内存策略。零条目路径构造互换行列数的空模式。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
-    <tr><td class="paramname">I</td><td>索引。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 的有符号索引类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">matrix</td><td>输入。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>待转置矩阵。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>行列和非零数适配 int，外部访问已同步。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用输入策略和索引类型的规范化转置 CSR。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a9d26035c27a846bd4b422360fdd900d9">emberfield::linalg::transpose</a>(matrix); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_html_a9d26035c27a846bd4b422360fdd900d9"><div class="ttname"><a href="namespaceemberfield_1_1linalg.html#a9d26035c27a846bd4b422360fdd900d9">emberfield::linalg::transpose</a></div><div class="ttdeci">DenseMatrix&lt; T &gt; transpose(const DenseMatrix&lt; T &gt; &amp;matrix)</div><div class="ttdoc">转置稠密矩阵。</div><div class="ttdef"><b>Definition</b> Operations.cuh:329</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>维度互换、沿用原存储策略的新矩阵。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -1321,21 +1513,28 @@ template&lt;Scalar T&gt; </div>
 </div><div class="memdoc">
 
 <p>转置稠密矩阵。 </p>
+<p>复制到全局设备缓冲，再按输出形状写入行主序结果。任一维为零时只构造互换维度后的结果。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">matrix</td><td>输入。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>待转置矩阵。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>行列数不超过 INT_MAX，外部访问已同步。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>沿用输入策略的行主序转置矩阵。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg.html#a9d26035c27a846bd4b422360fdd900d9">emberfield::linalg::transpose</a>(matrix); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>维度互换、沿用原存储策略的新矩阵。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>

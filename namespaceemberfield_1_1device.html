@@ -94,20 +94,20 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1device_1_1ErrorFlag.html">ErrorFlag</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">同步检查候选运算状态；状态非零时拒绝发布。  <a href="classemberfield_1_1device_1_1ErrorFlag.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有一个可供设备算子累计失败状态的整数。  <a href="classemberfield_1_1device_1_1ErrorFlag.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:acaee41d639c1cd7c8de0555a2e8c2c1e" id="r_acaee41d639c1cd7c8de0555a2e8c2c1e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1device.html#acaee41d639c1cd7c8de0555a2e8c2c1e">check</a> (cudaError_t status)</td></tr>
-<tr class="memdesc:acaee41d639c1cd7c8de0555a2e8c2c1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查CUDA调用。  <br /></td></tr>
+<tr class="memdesc:acaee41d639c1cd7c8de0555a2e8c2c1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">将组装或线性系统路径的 CUDA 失败状态转为异常。  <br /></td></tr>
 <tr class="separator:acaee41d639c1cd7c8de0555a2e8c2c1e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a66898c47b1f7fba4e5286c238c79e0be" id="r_a66898c47b1f7fba4e5286c238c79e0be"><td class="memTemplParams" colspan="2">template&lt;BufferElement T&gt; </td></tr>
 <tr class="memitem:a66898c47b1f7fba4e5286c238c79e0be"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1device.html#a66898c47b1f7fba4e5286c238c79e0be">require</a> (const <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;b, int expected)</td></tr>
-<tr class="memdesc:a66898c47b1f7fba4e5286c238c79e0be"><td class="mdescLeft">&#160;</td><td class="mdescRight">验证global缓冲区设备。  <br /></td></tr>
+<tr class="memdesc:a66898c47b1f7fba4e5286c238c79e0be"><td class="mdescLeft">&#160;</td><td class="mdescRight">校验当前设备及 Global 缓冲区的归属。  <br /></td></tr>
 <tr class="separator:a66898c47b1f7fba4e5286c238c79e0be"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6caa12e7fc03499826932052ac452a9e" id="r_a6caa12e7fc03499826932052ac452a9e"><td class="memItemLeft" align="right" valign="top">unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1device.html#a6caa12e7fc03499826932052ac452a9e">grid</a> (std::size_t n)</td></tr>
-<tr class="memdesc:a6caa12e7fc03499826932052ac452a9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算有界网格。  <br /></td></tr>
+<tr class="memdesc:a6caa12e7fc03499826932052ac452a9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算每块 128 线程的有界启动网格。  <br /></td></tr>
 <tr class="separator:a6caa12e7fc03499826932052ac452a9e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
@@ -137,17 +137,19 @@ Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>检查CUDA调用。 </p>
+<p>将组装或线性系统路径的 CUDA 失败状态转为异常。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">status</td><td>返回码。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">status</td><td>CUDA 运行时调用返回的状态。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回，失败CudaError。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1device.html#acaee41d639c1cd7c8de0555a2e8c2c1e">check</a>(cudaGetLastError()); </div>
-<div class="ttc" id="anamespaceemberfield_1_1device_html_acaee41d639c1cd7c8de0555a2e8c2c1e"><div class="ttname"><a href="namespaceemberfield_1_1device.html#acaee41d639c1cd7c8de0555a2e8c2c1e">emberfield::device::check</a></div><div class="ttdeci">void check(cudaError_t status)</div><div class="ttdoc">检查CUDA调用。</div><div class="ttdef"><b>Definition</b> DeviceChecks.cuh:14</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>状态不是 cudaSuccess。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -175,17 +177,15 @@ Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>计算有界网格。 </p>
+<p>计算每块 128 线程的有界启动网格。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">n</td><td>非零工作量。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>正的逻辑工作量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>n&gt;0。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>128线程块数。 <div class="fragment"><div class="line">kernel&lt;&lt;&lt;<a class="code hl_function" href="namespaceemberfield_1_1device.html#a6caa12e7fc03499826932052ac452a9e">grid</a>(n),128&gt;&gt;&gt;(...); </div>
-<div class="ttc" id="anamespaceemberfield_1_1device_html_a6caa12e7fc03499826932052ac452a9e"><div class="ttname"><a href="namespaceemberfield_1_1device.html#a6caa12e7fc03499826932052ac452a9e">emberfield::device::grid</a></div><div class="ttdeci">unsigned grid(std::size_t n)</div><div class="ttdoc">计算有界网格。</div><div class="ttdef"><b>Definition</b> DeviceChecks.cuh:53</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>n 大于零。规模超过网格容量时，设备核须按网格步长覆盖剩余项。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>向上取整得到的块数，上限为 65535。 </dd></dl>
 
 </div>
 </div>
@@ -217,24 +217,28 @@ template&lt;BufferElement T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>验证global缓冲区设备。 </p>
+<p>校验当前设备及 Global 缓冲区的归属。 </p>
+<p>先查询线程当前 CUDA 设备，再检查当前设备等于 expected、缓冲区采用 Global 策略。 非空缓冲还必须记录相同的所属设备。空缓冲仍检查策略及当前设备。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>缓冲元素。</td></tr>
+    <tr><td class="paramname">T</td><td>满足 BufferElement 的元素类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">b</td><td>输入。</td></tr>
-    <tr><td class="paramname">expected</td><td>预期设备。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">b</td><td>待核对的缓冲区。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">expected</td><td>本次操作要求的 CUDA 设备编号。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回，策略或设备错误invalid_argument。<div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1device.html#a66898c47b1f7fba4e5286c238c79e0be">require</a>(b,device); </div>
-<div class="ttc" id="anamespaceemberfield_1_1device_html_a66898c47b1f7fba4e5286c238c79e0be"><div class="ttname"><a href="namespaceemberfield_1_1device.html#a66898c47b1f7fba4e5286c238c79e0be">emberfield::device::require</a></div><div class="ttdeci">void require(const CudaBuffer&lt; T &gt; &amp;b, int expected)</div><div class="ttdoc">验证global缓冲区设备。</div><div class="ttdef"><b>Definition</b> DeviceChecks.cuh:22</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>查询当前设备失败。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>存储策略或设备归属不满足约定。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

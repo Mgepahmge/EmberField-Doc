@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['数值失败与资源_0',['数值失败与资源',['../md_docs_2thermal-preparation.html#autotoc_md96',1,'']]]
+  ['资源限制配置_0',['资源限制配置',['../md_docs_2limits.html',1,'']]]
 ];

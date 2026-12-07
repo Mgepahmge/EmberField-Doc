@@ -1,9 +1,25 @@
 var searchData=
 [
-  ['temperaturespace_2ecu_0',['TemperatureSpace.cu',['../TemperatureSpace_8cu.html',1,'']]],
-  ['temperaturespace_2ecuh_1',['TemperatureSpace.cuh',['../TemperatureSpace_8cuh.html',1,'']]],
-  ['temporal_2ecu_2',['Temporal.cu',['../Temporal_8cu.html',1,'']]],
-  ['temporal_2ecuh_3',['Temporal.cuh',['../Temporal_8cuh.html',1,'']]],
-  ['thermal_2dpreparation_2emd_4',['thermal-preparation.md',['../thermal-preparation_8md.html',1,'']]],
-  ['thermalsampling_2ecuh_5',['ThermalSampling.cuh',['../ThermalSampling_8cuh.html',1,'']]]
+  ['samples_2ecuh_0',['Samples.cuh',['../Samples_8cuh.html',1,'']]],
+  ['scalar_2ecuh_1',['Scalar.cuh',['../Scalar_8cuh.html',1,'']]],
+  ['scalarfield_2ecuh_2',['ScalarField.cuh',['../ScalarField_8cuh.html',1,'']]],
+  ['scatter_2ecuh_3',['scatter.cuh',['../Algorithms_2FEM_2Scatter_8cuh.html',1,'(Global Namespace)'],['../Kernel_2Assembly_2Scatter_8cuh.html',1,'(Global Namespace)'],['../Operators_2Assembly_2Scatter_8cuh.html',1,'(Global Namespace)']]],
+  ['session_2ecuh_4',['Session.cuh',['../Session_8cuh.html',1,'']]],
+  ['simplexlocation_2ecuh_5',['SimplexLocation.cuh',['../SimplexLocation_8cuh.html',1,'']]],
+  ['smoothedcorrection_2ecuh_6',['SmoothedCorrection.cuh',['../SmoothedCorrection_8cuh.html',1,'']]],
+  ['smoother_2ecuh_7',['Smoother.cuh',['../Smoother_8cuh.html',1,'']]],
+  ['snapshot_2ecuh_8',['Snapshot.cuh',['../Snapshot_8cuh.html',1,'']]],
+  ['solver_2ecuh_9',['Solver.cuh',['../Solver_8cuh.html',1,'']]],
+  ['solveresult_2ecuh_10',['SolveResult.cuh',['../SolveResult_8cuh.html',1,'']]],
+  ['solvesession_2ecuh_11',['SolveSession.cuh',['../SolveSession_8cuh.html',1,'']]],
+  ['space_2ecuh_12',['Space.cuh',['../Space_8cuh.html',1,'']]],
+  ['spmv_2ecuh_13',['Spmv.cuh',['../Spmv_8cuh.html',1,'']]],
+  ['spmvplan_2ecuh_14',['SpmvPlan.cuh',['../SpmvPlan_8cuh.html',1,'']]],
+  ['spmvresources_2ecuh_15',['SpmvResources.cuh',['../SpmvResources_8cuh.html',1,'']]],
+  ['stepplan_2ecuh_16',['StepPlan.cuh',['../StepPlan_8cuh.html',1,'']]],
+  ['stepsystemcache_2ecuh_17',['StepSystemCache.cuh',['../StepSystemCache_8cuh.html',1,'']]],
+  ['storagevalidation_2ecuh_18',['storagevalidation.cuh',['../Kernel_2Sparse_2StorageValidation_8cuh.html',1,'(Global Namespace)'],['../Operators_2Sparse_2StorageValidation_8cuh.html',1,'(Global Namespace)']]],
+  ['symbolicassembly_2ecuh_19',['SymbolicAssembly.cuh',['../SymbolicAssembly_8cuh.html',1,'']]],
+  ['system_2ecuh_20',['system.cuh',['../Core_2Operators_2Sparse_2System_8cuh.html',1,'(Global Namespace)'],['../Core_2Kernel_2Sparse_2System_8cuh.html',1,'(Global Namespace)'],['../Backend_2Case_2System_8cuh.html',1,'(Global Namespace)']]],
+  ['systemassembly_2ecuh_21',['SystemAssembly.cuh',['../SystemAssembly_8cuh.html',1,'']]]
 ];

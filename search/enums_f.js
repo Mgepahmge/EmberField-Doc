@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['vtuencoding_0',['VtuEncoding',['../namespaceemberfield_1_1io.html#a1e6ad37e7a20ba65d330875434560ca2',1,'emberfield::io']]]
+  ['uimode_0',['UiMode',['../namespaceemberfield_1_1cli.html#aa525ac3c4a1667e5804a62e087cf6b25',1,'emberfield::cli']]]
 ];

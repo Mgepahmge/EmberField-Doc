@@ -89,35 +89,66 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>组合成功几何和条件，不持久保存全部单元矩阵。  
+<p>共同持有原活动域上的仿射几何和热物理关联。  
  <a href="classemberfield_1_1problem_1_1PreparedThermalCase.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ade27fd1941f2ab3f5edde7f31f3a6f4c" id="r_ade27fd1941f2ab3f5edde7f31f3a6f4c"><td class="memItemLeft" align="right" valign="top">const std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1PreparedGeometry.html">fem::PreparedGeometry</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html#ade27fd1941f2ab3f5edde7f31f3a6f4c">geometry</a> () const noexcept</td></tr>
-<tr class="memdesc:ade27fd1941f2ab3f5edde7f31f3a6f4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">几何准备；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:ade27fd1941f2ab3f5edde7f31f3a6f4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询联合准备的仿射几何对象。  <br /></td></tr>
 <tr class="separator:ade27fd1941f2ab3f5edde7f31f3a6f4c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a22caefd243b21643f7c0b5683f6bc14a" id="r_a22caefd243b21643f7c0b5683f6bc14a"><td class="memItemLeft" align="right" valign="top">const std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1PreparedConditions.html">PreparedConditions</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html#a22caefd243b21643f7c0b5683f6bc14a">conditions</a> () const noexcept</td></tr>
-<tr class="memdesc:a22caefd243b21643f7c0b5683f6bc14a"><td class="mdescLeft">&#160;</td><td class="mdescRight">条件准备；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a22caefd243b21643f7c0b5683f6bc14a"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询联合准备的物理条件对象。  <br /></td></tr>
 <tr class="separator:a22caefd243b21643f7c0b5683f6bc14a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa7a8dae3360340388c7ce0eddf2966d7" id="r_aa7a8dae3360340388c7ce0eddf2966d7"><td class="memItemLeft" align="right" valign="top">const std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">fem::FiniteElementSpace</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html#aa7a8dae3360340388c7ce0eddf2966d7">space</a> () const noexcept</td></tr>
-<tr class="memdesc:aa7a8dae3360340388c7ce0eddf2966d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">唯一空间；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:aa7a8dae3360340388c7ce0eddf2966d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询几何与条件共用的温度空间。  <br /></td></tr>
 <tr class="separator:aa7a8dae3360340388c7ce0eddf2966d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad43c5d43279cbe8189046e99a0ce3e1a" id="r_ad43c5d43279cbe8189046e99a0ce3e1a"><td class="memItemLeft" align="right" valign="top">const std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1BoundCase.html">BoundCase</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html#ad43c5d43279cbe8189046e99a0ce3e1a">bound</a> () const noexcept</td></tr>
-<tr class="memdesc:ad43c5d43279cbe8189046e99a0ce3e1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">绑定定义；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:ad43c5d43279cbe8189046e99a0ce3e1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询条件对象所持有的原绑定。  <br /></td></tr>
 <tr class="separator:ad43c5d43279cbe8189046e99a0ce3e1a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:a485962f04c85769100ef4fb0b57c59db" id="r_a485962f04c85769100ef4fb0b57c59db"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1PreparationResult.html">PreparationResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html#a485962f04c85769100ef4fb0b57c59db">prepareThermalCase</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1BoundCase.html">BoundCase</a> &gt;, std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">fem::FiniteElementSpace</a> &gt;, const <a class="el" href="structemberfield_1_1problem_1_1PreparationOptions.html">PreparationOptions</a> &amp;)</td></tr>
-<tr class="memdesc:a485962f04c85769100ef4fb0b57c59db"><td class="mdescLeft">&#160;</td><td class="mdescRight">联合准备。  <br /></td></tr>
-<tr class="separator:a485962f04c85769100ef4fb0b57c59db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aafa979040e1841de050174c04ceb491f" id="r_aafa979040e1841de050174c04ceb491f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1PreparationResult.html">PreparationResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html#aafa979040e1841de050174c04ceb491f">prepareThermalCase</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1BoundCase.html">BoundCase</a> &gt; <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html#ad43c5d43279cbe8189046e99a0ce3e1a">bound</a>, std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">fem::FiniteElementSpace</a> &gt; <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html#aa7a8dae3360340388c7ce0eddf2966d7">space</a>, const <a class="el" href="structemberfield_1_1problem_1_1PreparationOptions.html">PreparationOptions</a> &amp;options)</td></tr>
+<tr class="memdesc:aafa979040e1841de050174c04ceb491f"><td class="mdescLeft">&#160;</td><td class="mdescRight">联合准备同一温度空间上的仿射几何和热物理条件。  <br /></td></tr>
+<tr class="separator:aafa979040e1841de050174c04ceb491f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>组合成功几何和条件，不持久保存全部单元矩阵。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> p=<a class="code hl_friend" href="classemberfield_1_1problem_1_1PreparedThermalCase.html#a485962f04c85769100ef4fb0b57c59db">prepareThermalCase</a>(b,s).<a class="code hl_function" href="classemberfield_1_1problem_1_1PreparationResult.html#a5680bd53b52b1ff8091529b967132055">prepared</a>(); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1PreparationResult_html_a5680bd53b52b1ff8091529b967132055"><div class="ttname"><a href="classemberfield_1_1problem_1_1PreparationResult.html#a5680bd53b52b1ff8091529b967132055">emberfield::problem::PreparationResult::prepared</a></div><div class="ttdeci">const std::shared_ptr&lt; const PreparedThermalCase &gt; &amp; prepared() const noexcept</div><div class="ttdoc">完整联合对象；无参数无额外前提。</div><div class="ttdef"><b>Definition</b> Preparation.cuh:72</div></div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1PreparedThermalCase_html_a485962f04c85769100ef4fb0b57c59db"><div class="ttname"><a href="classemberfield_1_1problem_1_1PreparedThermalCase.html#a485962f04c85769100ef4fb0b57c59db">emberfield::problem::PreparedThermalCase::prepareThermalCase</a></div><div class="ttdeci">friend PreparationResult prepareThermalCase(std::shared_ptr&lt; const BoundCase &gt;, std::shared_ptr&lt; const fem::FiniteElementSpace &gt;, const PreparationOptions &amp;)</div><div class="ttdoc">联合准备。</div><div class="ttdef"><b>Definition</b> Preparation.cu:12</div></div>
+<div class="textblock"><p>共同持有原活动域上的仿射几何和热物理关联。 </p>
+<p><a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html#ade27fd1941f2ab3f5edde7f31f3a6f4c" title="查询联合准备的仿射几何对象。">geometry()</a> 与 <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html#a22caefd243b21643f7c0b5683f6bc14a" title="查询联合准备的物理条件对象。">conditions()</a> 共享同一份温度空间及其局部顺序，通过条件对象保有绑定和定义。几何描述已缩放的物理单元与侧。条件描述相同活动行上的材料、体源和边界。调用者可以从联合对象读取单元或侧的局部贡献，或复用同一对象创建组装计划。</p>
+<p>工厂以共享只读指针发布完整上下文。局部时变积分要求快照的计划引用该对象本身。修改网格、活动域、离散设置或条件后，从新输入重新构建绑定、空间和准备对象。</p>
+<dl class="section user"><dt>同源工厂</dt><dd></dd></dl>
+<p>单独得到的几何和条件可以各有自己的生命周期。联合结果从同一次准备中取得两者，供符号组装、时变演化和后处理共享。独立取样可按活动行读取体项，按自然项序号读取边界贡献。后续工厂可据指针身份确认上述对象仍来自同一活动域。</p>
+<dl class="section user"><dt>使用示例</dt><dd></dd></dl>
+<div class="fragment"><div class="line">std::optional&lt;double&gt; firstConductivityEntry(</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1problem_1_1CaseDefinition.html">emberfield::problem::CaseDefinition</a>&amp; definition,</div>
+<div class="line">    <span class="keyword">const</span> std::shared_ptr&lt;const emberfield::mesh::Mesh&gt;&amp; mesh) {</div>
+<div class="line">    <span class="keyword">using namespace </span><a class="code hl_namespace" href="namespaceemberfield_1_1problem.html">emberfield::problem</a>;</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> binding = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#a58f7268ec53ed602f9c9aa6db21f396b">bindCase</a>(definition, mesh);</div>
+<div class="line">    <span class="keywordflow">if</span> (!binding.bound_) {</div>
+<div class="line">        <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line">    }</div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> numbered = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#aab6c8632cc8eed9cc52d40ba87794962">buildTemperatureSpace</a>(*binding.bound_);</div>
+<div class="line">    <span class="keywordflow">if</span> (!numbered.space_) {</div>
+<div class="line">        <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line">    }</div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> result = <a class="code hl_friend" href="classemberfield_1_1problem_1_1PreparedThermalCase.html#aafa979040e1841de050174c04ceb491f">prepareThermalCase</a>(binding.bound_, numbered.space_);</div>
+<div class="line">    <span class="keywordflow">if</span> (!result.ok()) {</div>
+<div class="line">        <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line">    }</div>
+<div class="line"> </div>
+<div class="line">    <span class="comment">// 此路径用于首个活动单元的体源均为常量的算例。</span></div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> terms = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#aceccb7b2282b404938747bf1af8e540d">evaluateCellTerms</a>(*result.prepared(), 0);</div>
+<div class="line">    <span class="keywordflow">return</span> terms.conductivity().entries().front();</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1PreparedThermalCase_html_aafa979040e1841de050174c04ceb491f"><div class="ttname"><a href="classemberfield_1_1problem_1_1PreparedThermalCase.html#aafa979040e1841de050174c04ceb491f">emberfield::problem::PreparedThermalCase::prepareThermalCase</a></div><div class="ttdeci">friend PreparationResult prepareThermalCase(std::shared_ptr&lt; const BoundCase &gt; bound, std::shared_ptr&lt; const fem::FiniteElementSpace &gt; space, const PreparationOptions &amp;options)</div><div class="ttdoc">联合准备同一温度空间上的仿射几何和热物理条件。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html"><div class="ttname"><a href="namespaceemberfield_1_1problem.html">emberfield::problem</a></div><div class="ttdoc">物理算例的组装适配，不承担通用稀疏运算。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a58f7268ec53ed602f9c9aa6db21f396b"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a58f7268ec53ed602f9c9aa6db21f396b">emberfield::problem::bindCase</a></div><div class="ttdeci">BindResult bindCase(const CaseDefinition &amp;definition, std::shared_ptr&lt; const mesh::Mesh &gt; mesh, CaseLimits limits={})</div><div class="ttdoc">将内存算例的活动域、材料和热条件解析到共享网格。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_aab6c8632cc8eed9cc52d40ba87794962"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#aab6c8632cc8eed9cc52d40ba87794962">emberfield::problem::buildTemperatureSpace</a></div><div class="ttdeci">TemperatureSpaceResult buildTemperatureSpace(const BoundCase &amp;bound, fem::SpaceLimits limits={})</div><div class="ttdoc">按绑定活动行生成连续 Lagrange 元型并构建温度自由度编号。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_aceccb7b2282b404938747bf1af8e540d"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#aceccb7b2282b404938747bf1af8e540d">emberfield::problem::evaluateCellTerms</a></div><div class="ttdeci">ThermalCellTerms evaluateCellTerms(const PreparedThermalCase &amp;prepared, std::size_t cellRow, const EvaluatedThermalState *state=nullptr)</div><div class="ttdoc">对指定活动行积分导热刚度、瞬态容量与体源载荷。</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html">emberfield::problem::CaseDefinition</a></div><div class="ttdoc">持有热传导算例的完整内存定义。</div><div class="ttdef"><b>Definition</b> Definition.cuh:428</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="ad43c5d43279cbe8189046e99a0ce3e1a" name="ad43c5d43279cbe8189046e99a0ce3e1a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad43c5d43279cbe8189046e99a0ce3e1a">&#9670;&#160;</a></span>bound()</h2>
@@ -142,9 +173,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>绑定定义；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.bound(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询条件对象所持有的原绑定。 </p>
+<dl class="section return"><dt>Returns</dt><dd>条件对象所持有的原绑定。 </dd></dl>
 
 </div>
 </div>
@@ -171,9 +201,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>条件准备；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.conditions(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询联合准备的物理条件对象。 </p>
+<dl class="section return"><dt>Returns</dt><dd>联合准备的物理条件对象。 </dd></dl>
 
 </div>
 </div>
@@ -200,9 +229,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>几何准备；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.geometry(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询联合准备的仿射几何对象。 </p>
+<dl class="section return"><dt>Returns</dt><dd>联合准备的仿射几何对象。 </dd></dl>
 
 </div>
 </div>
@@ -229,15 +257,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>唯一空间；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.space(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询几何与条件共用的温度空间。 </p>
+<dl class="section return"><dt>Returns</dt><dd>几何与条件共用的温度空间。 </dd></dl>
 
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="a485962f04c85769100ef4fb0b57c59db" name="a485962f04c85769100ef4fb0b57c59db"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a485962f04c85769100ef4fb0b57c59db">&#9670;&#160;</a></span>prepareThermalCase</h2>
+<a id="aafa979040e1841de050174c04ceb491f" name="aafa979040e1841de050174c04ceb491f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aafa979040e1841de050174c04ceb491f">&#9670;&#160;</a></span>prepareThermalCase</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -261,7 +288,7 @@ Friends</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="structemberfield_1_1problem_1_1PreparationOptions.html">PreparationOptions</a> &amp;&#160;</td>
-          <td class="paramname"><em>options</em> = <code>{}</code>&#160;</td>
+          <td class="paramname"><em>options</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -276,23 +303,26 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>联合准备。 </p>
+<p>联合准备同一温度空间上的仿射几何和热物理条件。 </p>
+<p>验证选项后检查输入指针、网格对象身份、活动行顺序、分析维数和连续 P1 元型。超出单元或全局自由度预算时提前返回。几何阶段共享原空间及绑定的活动侧拓扑，按定义缩放为米制坐标，并检查仿射映射的数值质量。几何求值失败转换为诊断，能定位时附原网格单元标签。</p>
+<p>即使几何求值失败，仍核对固定二次体、侧积分规则目录并尝试准备条件。积分兼容阶段只核对规则精度，具体单元与侧的积分在局部积分或组装时进行。条件阶段检查材料、源、自然侧、规定温度及适用的瞬态初值。</p>
+<p>成功对象持有几何及条件，两者使用同一空间。只在几何和条件均成功且聚合诊断无错误时发布。调用方可查询三个阶段状态，区分提前退出与进入阶段后的失败。</p>
+<dl class="section user"><dt>阶段状态的使用</dt><dd></dd></dl>
+<p>预检失败时各阶段保持 NotRun。几何求值失败后仍尝试条件检查，以便一次取得独立的几何和边界问题。几何阈值影响具体单元是否可用于积分，固定二次目录检查只确认选用规则可满足最低多项式精度。调用方可将 stage() 与带单元标签的诊断合用，再核对 ok() 后取得对象。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">bound</td><td>绑定。</td></tr>
-    <tr><td class="paramname">space</td><td>精确同源空间。</td></tr>
-    <tr><td class="paramname">options</td><td>策略。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">bound</td><td>原绑定对象的共享所有权。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">space</td><td>与绑定共享原网格、活动顺序和离散方式的温度空间。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">options</td><td>几何质量阈值、展开预算和诊断容量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>原始Mesh不经别名修改。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>本次阶段结果与完整准备对象；不生成A,b。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>使用期间保持原网格不变。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>本次阶段状态、诊断及成功时的联合上下文。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>非法策略；系统异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_friend" href="classemberfield_1_1problem_1_1PreparedThermalCase.html#a485962f04c85769100ef4fb0b57c59db">prepareThermalCase</a>(<a class="code hl_function" href="classemberfield_1_1problem_1_1PreparedThermalCase.html#ad43c5d43279cbe8189046e99a0ce3e1a">bound</a>,<a class="code hl_function" href="classemberfield_1_1problem_1_1PreparedThermalCase.html#aa7a8dae3360340388c7ce0eddf2966d7">space</a>); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1PreparedThermalCase_html_aa7a8dae3360340388c7ce0eddf2966d7"><div class="ttname"><a href="classemberfield_1_1problem_1_1PreparedThermalCase.html#aa7a8dae3360340388c7ce0eddf2966d7">emberfield::problem::PreparedThermalCase::space</a></div><div class="ttdeci">const std::shared_ptr&lt; const fem::FiniteElementSpace &gt; &amp; space() const noexcept</div><div class="ttdoc">唯一空间；无参数无额外前提。</div><div class="ttdef"><b>Definition</b> Preparation.cuh:49</div></div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1PreparedThermalCase_html_ad43c5d43279cbe8189046e99a0ce3e1a"><div class="ttname"><a href="classemberfield_1_1problem_1_1PreparedThermalCase.html#ad43c5d43279cbe8189046e99a0ce3e1a">emberfield::problem::PreparedThermalCase::bound</a></div><div class="ttdeci">const std::shared_ptr&lt; const BoundCase &gt; &amp; bound() const noexcept</div><div class="ttdoc">绑定定义；无参数无额外前提。</div><div class="ttdef"><b>Definition</b> Preparation.cuh:53</div></div>
-</div><!-- fragment --> </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>准备选项无效。 </td></tr>
+    <tr><td class="paramname">std::logic_error</td><td>固定二次积分规则目录失效或准备数据违反内部不变量。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -300,7 +330,7 @@ Friends</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Preparation_8cuh_source.html">Preparation.cuh</a></li>
+<li>include/Backend/Case/<a class="el" href="Preparation_8cuh_source.html">Preparation.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

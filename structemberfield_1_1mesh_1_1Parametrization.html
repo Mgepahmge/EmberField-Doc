@@ -89,7 +89,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>离散实体的参数化采样，不是CAD模型或算例配置。  
+<p>保存离散曲线或曲面的参数化样本。  
  <a href="structemberfield_1_1mesh_1_1Parametrization.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -107,15 +107,13 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a599ad5fffcfb56b807651443dba64a6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">按样本连续排列的数值。  <br /></td></tr>
 <tr class="separator:a599ad5fffcfb56b807651443dba64a6c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3f3222e67159f25ead0c65116d949df5" id="r_a3f3222e67159f25ead0c65116d949df5"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::array&lt; int, 3 &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1Parametrization.html#a3f3222e67159f25ead0c65116d949df5">triangles_</a></td></tr>
-<tr class="memdesc:a3f3222e67159f25ead0c65116d949df5"><td class="mdescLeft">&#160;</td><td class="mdescRight">曲面采样的三角划分，原始局部索引约定。  <br /></td></tr>
+<tr class="memdesc:a3f3222e67159f25ead0c65116d949df5"><td class="mdescLeft">&#160;</td><td class="mdescRight">按局部样本索引记录曲面三角形，曲线中为空。  <br /></td></tr>
 <tr class="separator:a3f3222e67159f25ead0c65116d949df5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>离散实体的参数化采样，不是CAD模型或算例配置。 </p>
-<p>曲线每样本为xyz,u；曲面为xyz,uv,最大及最小曲率方向，共11值。 三角形连接使用本采样表的局部索引，不是网格节点标签。 </p><div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1mesh_1_1Parametrization.html">Parametrization</a> p; p.<a class="code hl_variable" href="structemberfield_1_1mesh_1_1Parametrization.html#aba052262773931e7c9d907532e4ec000">entity_</a>={1,1}; </div>
-<div class="ttc" id="astructemberfield_1_1mesh_1_1Parametrization_html"><div class="ttname"><a href="structemberfield_1_1mesh_1_1Parametrization.html">emberfield::mesh::Parametrization</a></div><div class="ttdoc">离散实体的参数化采样，不是CAD模型或算例配置。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:139</div></div>
-<div class="ttc" id="astructemberfield_1_1mesh_1_1Parametrization_html_aba052262773931e7c9d907532e4ec000"><div class="ttname"><a href="structemberfield_1_1mesh_1_1Parametrization.html#aba052262773931e7c9d907532e4ec000">emberfield::mesh::Parametrization::entity_</a></div><div class="ttdeci">EntityKey entity_</div><div class="ttdoc">维度1或2。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:140</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>保存离散曲线或曲面的参数化样本。 </p>
+<p>曲线每个样本含三个空间坐标和参数 u。曲面每个样本含三个空间坐标、 两个参数 u、v 及最大和最小曲率方向各三个分量。曲面三角划分引用该表的零基样本位置。 </p>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="afdcba172587823851eb4801fe5f7399c" name="afdcba172587823851eb4801fe5f7399c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afdcba172587823851eb4801fe5f7399c">&#9670;&#160;</a></span>operator==()</h2>
 
@@ -189,12 +187,12 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>曲面采样的三角划分，原始局部索引约定。 </p>
+<p>按局部样本索引记录曲面三角形，曲线中为空。 </p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/DataStructure/Mesh/<a class="el" href="Mesh_8cuh_source.html">Mesh.cuh</a></li>
+<li>include/Core/DataStructure/Mesh/<a class="el" href="Mesh_8cuh_source.html">Mesh.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

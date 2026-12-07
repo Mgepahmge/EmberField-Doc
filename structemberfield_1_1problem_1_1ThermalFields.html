@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>一个接受态的完整后处理结果。  
+<p>汇总一次温度场后处理调用的结果。  
  <a href="structemberfield_1_1problem_1_1ThermalFields.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -103,15 +103,16 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a4d08d1d465cb4111c6ce92915f343186"><td class="mdescLeft">&#160;</td><td class="mdescRight">顺序监测。  <br /></td></tr>
 <tr class="separator:a4d08d1d465cb4111c6ce92915f343186"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae669c6e0c3214bc9f01cebe737ca65fe" id="r_ae669c6e0c3214bc9f01cebe737ca65fe"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ThermalFields.html#ae669c6e0c3214bc9f01cebe737ca65fe">minimumK_</a> {}</td></tr>
+<tr class="memdesc:ae669c6e0c3214bc9f01cebe737ca65fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">活动域最低温度，单位 K。  <br /></td></tr>
 <tr class="separator:ae669c6e0c3214bc9f01cebe737ca65fe"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad90ddd5bdf525d18c90de408684324af" id="r_ad90ddd5bdf525d18c90de408684324af"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ThermalFields.html#ad90ddd5bdf525d18c90de408684324af">maximumK_</a> {}</td></tr>
-<tr class="memdesc:ad90ddd5bdf525d18c90de408684324af"><td class="mdescLeft">&#160;</td><td class="mdescRight">全活动极值。  <br /></td></tr>
+<tr class="memdesc:ad90ddd5bdf525d18c90de408684324af"><td class="mdescLeft">&#160;</td><td class="mdescRight">活动域最高温度，单位 K。  <br /></td></tr>
 <tr class="separator:ad90ddd5bdf525d18c90de408684324af"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>一个接受态的完整后处理结果。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> r=plan.evaluate(m,t,<span class="keyword">nullptr</span>,{},0,{}); </div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>汇总一次温度场后处理调用的结果。 </p>
+<p>minimumK_ 和 maximumK_ 描述活动域温度范围。energy_ 保存独立的热平衡报告， monitors_ 保存定义所请求的监测值。同一个区域监测可能产生多条统计记录。 snapshot_ 仅在请求保存场时持有一份独立快照。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a91d22ccb86055917e8c430f2adf78236" name="a91d22ccb86055917e8c430f2adf78236"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a91d22ccb86055917e8c430f2adf78236">&#9670;&#160;</a></span>energy_</h2>
 
@@ -140,7 +141,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>全活动极值。 </p>
+<p>活动域最高温度，单位 K。 </p>
 
 </div>
 </div>
@@ -155,6 +156,8 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>活动域最低温度，单位 K。 </p>
 
 </div>
 </div>
@@ -191,7 +194,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Postprocess_8cuh_source.html">Postprocess.cuh</a></li>
+<li>include/Core/DataStructure/Case/<a class="el" href="Results_8cuh_source.html">Results.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

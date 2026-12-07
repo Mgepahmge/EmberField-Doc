@@ -87,11 +87,14 @@ $(function() {
   <div class="headertitle"><div class="title">emberfield::problem::detail Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>热运行内部时间系统缓存。  
+<a href="namespaceemberfield_1_1problem_1_1detail.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1detail_1_1ThermalAssemblyAccess.html">ThermalAssemblyAccess</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">仅发布完整热组装对象。  <a href="classemberfield_1_1problem_1_1detail_1_1ThermalAssemblyAccess.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1detail_1_1ThermalStepSystemCache.html">ThermalStepSystemCache</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">同源不可变S/M、精确dt与固定约束集决定缓存身份；旧读者不受覆盖。  <a href="classemberfield_1_1problem_1_1detail_1_1ThermalStepSystemCache.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
@@ -118,7 +121,9 @@ Functions</h2></td></tr>
 <tr class="memdesc:a915fee7b6e688d233b3967bdf37deef7"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取材料有效体热容。  <br /></td></tr>
 <tr class="separator:a915fee7b6e688d233b3967bdf37deef7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Function Documentation</h2>
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>热运行内部时间系统缓存。 </p>
+</div><h2 class="groupheader">Function Documentation</h2>
 <a id="a360f60b4f1fa33b927912d3776cbf4ee" name="a360f60b4f1fa33b927912d3776cbf4ee"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a360f60b4f1fa33b927912d3776cbf4ee">&#9670;&#160;</a></span>consume()</h2>
 
@@ -168,16 +173,18 @@ Functions</h2></td></tr>
 <p>消费受限计数。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">used</td><td>已消费。</td></tr>
-    <tr><td class="paramname">count</td><td>增量。</td></tr>
-    <tr><td class="paramname">limit</td><td>上限。</td></tr>
-    <tr><td class="paramname">d</td><td>诊断。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">used</td><td>已消费。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">count</td><td>增量。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">limit</td><td>上限。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">d</td><td>诊断。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>used&lt;=limit。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>是否可增加；失败不改used。<div class="fragment"><div class="line"><span class="keywordflow">if</span>(!<a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#a360f60b4f1fa33b927912d3776cbf4ee">consume</a>(n,count,limit,d)) <span class="keywordflow">return</span>; </div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a360f60b4f1fa33b927912d3776cbf4ee"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a360f60b4f1fa33b927912d3776cbf4ee">emberfield::problem::detail::consume</a></div><div class="ttdeci">bool consume(std::size_t &amp;used, std::size_t count, std::size_t limit, Diagnostics &amp;d)</div><div class="ttdoc">消费受限计数。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:53</div></div>
+<dl class="section pre"><dt>Precondition</dt><dd>used&lt;=limit。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>是否可增加；失败不改used。 <div class="fragment"><div class="line"><span class="keywordflow">if</span> (!<a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#a360f60b4f1fa33b927912d3776cbf4ee">consume</a>(n, count, limit, d)) {</div>
+<div class="line">    <span class="keywordflow">return</span>;</div>
+<div class="line">}</div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a360f60b4f1fa33b927912d3776cbf4ee"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a360f60b4f1fa33b927912d3776cbf4ee">emberfield::problem::detail::consume</a></div><div class="ttdeci">bool consume(std::size_t &amp;used, std::size_t count, std::size_t limit, Diagnostics &amp;d)</div><div class="ttdoc">消费受限计数。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:91</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -225,15 +232,17 @@ Functions</h2></td></tr>
 <p>校验bound与space的精确关联。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">b</td><td>绑定。</td></tr>
-    <tr><td class="paramname">s</td><td>空间。</td></tr>
-    <tr><td class="paramname">d</td><td>追加诊断。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">b</td><td>绑定。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">s</td><td>空间。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">d</td><td>追加诊断。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>输入引用有效。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>是否通过本次核对。<div class="fragment"><div class="line"><span class="keywordflow">if</span>(!<a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#a6dde5bd9d8e1835ca8a16b75f0755508">context</a>(b,s,d)) <span class="keywordflow">return</span>; </div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a6dde5bd9d8e1835ca8a16b75f0755508"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a6dde5bd9d8e1835ca8a16b75f0755508">emberfield::problem::detail::context</a></div><div class="ttdeci">bool context(const BoundCase &amp;b, const fem::FiniteElementSpace &amp;s, Diagnostics &amp;d)</div><div class="ttdoc">校验bound与space的精确关联。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:20</div></div>
+<dl class="section pre"><dt>Precondition</dt><dd>输入引用有效。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>是否通过本次核对。 <div class="fragment"><div class="line"><span class="keywordflow">if</span> (!<a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#a6dde5bd9d8e1835ca8a16b75f0755508">context</a>(b, s, d)) {</div>
+<div class="line">    <span class="keywordflow">return</span>;</div>
+<div class="line">}</div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a6dde5bd9d8e1835ca8a16b75f0755508"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a6dde5bd9d8e1835ca8a16b75f0755508">emberfield::problem::detail::context</a></div><div class="ttdeci">bool context(const BoundCase &amp;b, const fem::FiniteElementSpace &amp;s, Diagnostics &amp;d)</div><div class="ttdoc">校验bound与space的精确关联。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:46</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -275,14 +284,14 @@ Functions</h2></td></tr>
 <p>获得DOF原始tag。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">s</td><td>空间。</td></tr>
-    <tr><td class="paramname">dof</td><td>全局DOF。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">s</td><td>空间。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dof</td><td>全局DOF。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>dof有效。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>节点tag或空。<div class="fragment"><div class="line"><span class="keyword">auto</span> tag=<a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#ae58a6641ac3bf706bbaa40a71005b7ff">dofTag</a>(s,i); </div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_ae58a6641ac3bf706bbaa40a71005b7ff"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#ae58a6641ac3bf706bbaa40a71005b7ff">emberfield::problem::detail::dofTag</a></div><div class="ttdeci">std::optional&lt; std::uint64_t &gt; dofTag(const fem::FiniteElementSpace &amp;s, fem::DofIndex dof)</div><div class="ttdoc">获得DOF原始tag。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:63</div></div>
+<dl class="section return"><dt>Returns</dt><dd>节点tag或空。 <div class="fragment"><div class="line"><span class="keyword">auto</span> tag = <a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#ae58a6641ac3bf706bbaa40a71005b7ff">dofTag</a>(s, i);</div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_ae58a6641ac3bf706bbaa40a71005b7ff"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#ae58a6641ac3bf706bbaa40a71005b7ff">emberfield::problem::detail::dofTag</a></div><div class="ttdeci">std::optional&lt; std::uint64_t &gt; dofTag(const fem::FiniteElementSpace &amp;s, fem::DofIndex dof)</div><div class="ttdoc">获得DOF原始tag。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:109</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -342,17 +351,17 @@ Functions</h2></td></tr>
 <p>添加准备错误。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">d</td><td>诊断。</td></tr>
-    <tr><td class="paramname">code</td><td>稳定码。</td></tr>
-    <tr><td class="paramname">message</td><td>中文说明。 </td></tr>
-    <tr><td class="paramname">id</td><td>配置id。</td></tr>
-    <tr><td class="paramname">tag</td><td>可选网格tag。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">d</td><td>诊断。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">code</td><td>稳定码。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">message</td><td>中文说明。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">id</td><td>配置id。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">tag</td><td>可选网格tag。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>追加无返回，系统异常传播。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#aac1c6a0d584fa4208034567977d656a3">issue</a>(d,<span class="stringliteral">&quot;CONTEXT&quot;</span>,<span class="stringliteral">&quot;空间错配&quot;</span>); </div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_aac1c6a0d584fa4208034567977d656a3"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#aac1c6a0d584fa4208034567977d656a3">emberfield::problem::detail::issue</a></div><div class="ttdeci">void issue(Diagnostics &amp;d, std::string code, std::string message, std::string id={}, std::optional&lt; std::uint64_t &gt; tag={})</div><div class="ttdoc">添加准备错误。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:14</div></div>
+<dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>追加无返回，系统异常传播。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#aac1c6a0d584fa4208034567977d656a3">issue</a>(d, <span class="stringliteral">&quot;CONTEXT&quot;</span>, <span class="stringliteral">&quot;空间错配&quot;</span>);</div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_aac1c6a0d584fa4208034567977d656a3"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#aac1c6a0d584fa4208034567977d656a3">emberfield::problem::detail::issue</a></div><div class="ttdeci">void issue(Diagnostics &amp;d, std::string code, std::string message, std::string id={}, std::optional&lt; std::uint64_t &gt; tag={})</div><div class="ttdoc">添加准备错误。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:29</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -384,13 +393,13 @@ Functions</h2></td></tr>
 <p>读取有限非负温度并规范化零。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">field</td><td>场。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">field</td><td>场。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>已经静态校验。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>温度；若内部不变量被破坏则logic_error。<div class="fragment"><div class="line"><span class="keyword">auto</span> t=<a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#a3969af7878e7e32eefee11248b70f059">temperature</a>(field); </div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a3969af7878e7e32eefee11248b70f059"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a3969af7878e7e32eefee11248b70f059">emberfield::problem::detail::temperature</a></div><div class="ttdeci">double temperature(const ScalarField &amp;field)</div><div class="ttdoc">读取有限非负温度并规范化零。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:69</div></div>
+<dl class="section return"><dt>Returns</dt><dd>温度；若内部不变量被破坏则logic_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> t = <a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#a3969af7878e7e32eefee11248b70f059">temperature</a>(field);</div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a3969af7878e7e32eefee11248b70f059"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a3969af7878e7e32eefee11248b70f059">emberfield::problem::detail::temperature</a></div><div class="ttdeci">double temperature(const ScalarField &amp;field)</div><div class="ttdoc">读取有限非负温度并规范化零。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:122</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -432,14 +441,14 @@ Functions</h2></td></tr>
 <p>读取材料有效体热容。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">m</td><td>已验证材料。</td></tr>
-    <tr><td class="paramname">cell</td><td>单元。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m</td><td>已验证材料。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">cell</td><td>单元。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>热容形式合法。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>正有限cV；乘积范围失败EvaluationError。 <div class="fragment"><div class="line"><span class="keyword">auto</span> c=<a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#a915fee7b6e688d233b3967bdf37deef7">thermalCapacity</a>(material,cell); </div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a915fee7b6e688d233b3967bdf37deef7"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a915fee7b6e688d233b3967bdf37deef7">emberfield::problem::detail::thermalCapacity</a></div><div class="ttdeci">double thermalCapacity(const Material &amp;m, mesh::CellRef cell)</div><div class="ttdoc">读取材料有效体热容。</div><div class="ttdef"><b>Definition</b> ThermalSampling.cuh:17</div></div>
+<dl class="section pre"><dt>Precondition</dt><dd>热容形式合法。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>正有限cV；乘积范围失败EvaluationError。 <div class="fragment"><div class="line"><span class="keyword">auto</span> c = <a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#a915fee7b6e688d233b3967bdf37deef7">thermalCapacity</a>(material, cell);</div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a915fee7b6e688d233b3967bdf37deef7"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a915fee7b6e688d233b3967bdf37deef7">emberfield::problem::detail::thermalCapacity</a></div><div class="ttdeci">double thermalCapacity(const Material &amp;m, mesh::CellRef cell)</div><div class="ttdoc">读取材料有效体热容。</div><div class="ttdef"><b>Definition</b> ThermalSampling.cuh:35</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -471,13 +480,13 @@ Functions</h2></td></tr>
 <p>读取唯一厚度因子。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">p</td><td>联合对象。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">p</td><td>联合对象。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>已准备。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>二维米制厚度或三维1。<div class="fragment"><div class="line"><span class="keyword">auto</span> s=<a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#a43df8d75b0353b894260f06c1fd10098">thermalSectionScale</a>(p); </div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a43df8d75b0353b894260f06c1fd10098"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a43df8d75b0353b894260f06c1fd10098">emberfield::problem::detail::thermalSectionScale</a></div><div class="ttdeci">double thermalSectionScale(const PreparedThermalCase &amp;p)</div><div class="ttdoc">读取唯一厚度因子。</div><div class="ttdef"><b>Definition</b> ThermalSampling.cuh:10</div></div>
+<dl class="section return"><dt>Returns</dt><dd>二维米制厚度或三维1。 <div class="fragment"><div class="line"><span class="keyword">auto</span> s = <a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#a43df8d75b0353b894260f06c1fd10098">thermalSectionScale</a>(p);</div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a43df8d75b0353b894260f06c1fd10098"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a43df8d75b0353b894260f06c1fd10098">emberfield::problem::detail::thermalSectionScale</a></div><div class="ttdeci">double thermalSectionScale(const PreparedThermalCase &amp;p)</div><div class="ttdoc">读取唯一厚度因子。</div><div class="ttdef"><b>Definition</b> ThermalSampling.cuh:21</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

@@ -89,41 +89,40 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>保存本次阶段结论，不修改BoundCase旧pending。  
+<p>保存联合准备的阶段结论、诊断和完整上下文。  
  <a href="classemberfield_1_1problem_1_1PreparationResult.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a3edd6228eb134747bc2ae43f2e0456ff" id="r_a3edd6228eb134747bc2ae43f2e0456ff"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1PreparationResult.html#a3edd6228eb134747bc2ae43f2e0456ff">PreparationResult</a> (std::size_t limit)</td></tr>
-<tr class="memdesc:a3edd6228eb134747bc2ae43f2e0456ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">初始化诊断预算。  <br /></td></tr>
+<tr class="memdesc:a3edd6228eb134747bc2ae43f2e0456ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">初始化限长诊断并将各阶段置为 NotRun。  <br /></td></tr>
 <tr class="separator:a3edd6228eb134747bc2ae43f2e0456ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5680bd53b52b1ff8091529b967132055" id="r_a5680bd53b52b1ff8091529b967132055"><td class="memItemLeft" align="right" valign="top">const std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1PreparationResult.html#a5680bd53b52b1ff8091529b967132055">prepared</a> () const noexcept</td></tr>
-<tr class="memdesc:a5680bd53b52b1ff8091529b967132055"><td class="mdescLeft">&#160;</td><td class="mdescRight">完整联合对象；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a5680bd53b52b1ff8091529b967132055"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询准备对象的共享指针，准备失败时为空。  <br /></td></tr>
 <tr class="separator:a5680bd53b52b1ff8091529b967132055"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac286d85899cabfa9a2a2539f07f91d19" id="r_ac286d85899cabfa9a2a2539f07f91d19"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html">Diagnostics</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1PreparationResult.html#ac286d85899cabfa9a2a2539f07f91d19">diagnostics</a> () const noexcept</td></tr>
-<tr class="memdesc:ac286d85899cabfa9a2a2539f07f91d19"><td class="mdescLeft">&#160;</td><td class="mdescRight">本次诊断；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:ac286d85899cabfa9a2a2539f07f91d19"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询本次联合准备诊断。  <br /></td></tr>
 <tr class="separator:ac286d85899cabfa9a2a2539f07f91d19"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3198abe40169f8582a742c01891320de" id="r_a3198abe40169f8582a742c01891320de"><td class="memItemLeft" align="right" valign="top">const std::array&lt; <a class="el" href="namespaceemberfield_1_1problem.html#a24364affa4e3736a2ee7d6db60dbd751">StageStatus</a>, 3 &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1PreparationResult.html#a3198abe40169f8582a742c01891320de">stages</a> () const noexcept</td></tr>
-<tr class="memdesc:a3198abe40169f8582a742c01891320de"><td class="mdescLeft">&#160;</td><td class="mdescRight">各阶段状态；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a3198abe40169f8582a742c01891320de"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询按 PreparationStage 枚举顺序排列的阶段状态。  <br /></td></tr>
 <tr class="separator:a3198abe40169f8582a742c01891320de"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac3a8c0e340677de80243b6b6eecb27a3" id="r_ac3a8c0e340677de80243b6b6eecb27a3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1problem.html#a24364affa4e3736a2ee7d6db60dbd751">StageStatus</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1PreparationResult.html#ac3a8c0e340677de80243b6b6eecb27a3">stage</a> (<a class="el" href="namespaceemberfield_1_1problem.html#a3670ecdabd436f1726bb84dbb41c34d2">PreparationStage</a> value) const</td></tr>
-<tr class="memdesc:ac3a8c0e340677de80243b6b6eecb27a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询阶段。  <br /></td></tr>
+<tr class="memdesc:ac3a8c0e340677de80243b6b6eecb27a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询指定准备阶段的执行结论。  <br /></td></tr>
 <tr class="separator:ac3a8c0e340677de80243b6b6eecb27a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad6cf7ff8cea739d26c2e754624a818eb" id="r_ad6cf7ff8cea739d26c2e754624a818eb"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1PreparationResult.html#ad6cf7ff8cea739d26c2e754624a818eb">ok</a> () const noexcept</td></tr>
-<tr class="memdesc:ad6cf7ff8cea739d26c2e754624a818eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断当前准备是否成功；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:ad6cf7ff8cea739d26c2e754624a818eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断三个阶段是否通过且已发布无错误的准备对象。  <br /></td></tr>
 <tr class="separator:ad6cf7ff8cea739d26c2e754624a818eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:a485962f04c85769100ef4fb0b57c59db" id="r_a485962f04c85769100ef4fb0b57c59db"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1PreparationResult.html">PreparationResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1PreparationResult.html#a485962f04c85769100ef4fb0b57c59db">prepareThermalCase</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1BoundCase.html">BoundCase</a> &gt;, std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">fem::FiniteElementSpace</a> &gt;, const <a class="el" href="structemberfield_1_1problem_1_1PreparationOptions.html">PreparationOptions</a> &amp;)</td></tr>
-<tr class="memdesc:a485962f04c85769100ef4fb0b57c59db"><td class="mdescLeft">&#160;</td><td class="mdescRight">联合准备。  <br /></td></tr>
-<tr class="separator:a485962f04c85769100ef4fb0b57c59db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aafa979040e1841de050174c04ceb491f" id="r_aafa979040e1841de050174c04ceb491f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1PreparationResult.html">PreparationResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1PreparationResult.html#aafa979040e1841de050174c04ceb491f">prepareThermalCase</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1BoundCase.html">BoundCase</a> &gt; bound, std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">fem::FiniteElementSpace</a> &gt; space, const <a class="el" href="structemberfield_1_1problem_1_1PreparationOptions.html">PreparationOptions</a> &amp;options)</td></tr>
+<tr class="memdesc:aafa979040e1841de050174c04ceb491f"><td class="mdescLeft">&#160;</td><td class="mdescRight">联合准备同一温度空间上的仿射几何和热物理条件。  <br /></td></tr>
+<tr class="separator:aafa979040e1841de050174c04ceb491f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>保存本次阶段结论，不修改BoundCase旧pending。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_friend" href="classemberfield_1_1problem_1_1PreparationResult.html#a485962f04c85769100ef4fb0b57c59db">prepareThermalCase</a>(b,s); <span class="keywordflow">if</span>(!r.ok()) inspect(r.diagnostics()); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1PreparationResult_html_a485962f04c85769100ef4fb0b57c59db"><div class="ttname"><a href="classemberfield_1_1problem_1_1PreparationResult.html#a485962f04c85769100ef4fb0b57c59db">emberfield::problem::PreparationResult::prepareThermalCase</a></div><div class="ttdeci">friend PreparationResult prepareThermalCase(std::shared_ptr&lt; const BoundCase &gt;, std::shared_ptr&lt; const fem::FiniteElementSpace &gt;, const PreparationOptions &amp;)</div><div class="ttdoc">联合准备。</div><div class="ttdef"><b>Definition</b> Preparation.cu:12</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<div class="textblock"><p>保存联合准备的阶段结论、诊断和完整上下文。 </p>
+<p>阶段数组按 PreparationStage 的枚举顺序保存。输入预检失败时各阶段仍为 NotRun。几何求值失败时标记 Geometry 为 Failed，随后可继续取得规则目录和条件阶段的结论。ok() 要求三个阶段通过、成功对象存在且没有错误诊断。 </p>
+</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a3edd6228eb134747bc2ae43f2e0456ff" name="a3edd6228eb134747bc2ae43f2e0456ff"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3edd6228eb134747bc2ae43f2e0456ff">&#9670;&#160;</a></span>PreparationResult()</h2>
 
@@ -148,17 +147,13 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>初始化诊断预算。 </p>
+<p>初始化限长诊断并将各阶段置为 NotRun。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">limit</td><td>正预算。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">limit</td><td>大于零的诊断容量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>limit&gt;0。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1problem_1_1PreparationResult.html">PreparationResult</a> r(100); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1PreparationResult_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1PreparationResult.html">emberfield::problem::PreparationResult</a></div><div class="ttdoc">保存本次阶段结论，不修改BoundCase旧pending。</div><div class="ttdef"><b>Definition</b> Preparation.cuh:65</div></div>
-</div><!-- fragment --> </dd></dl>
 
 </div>
 </div>
@@ -186,9 +181,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>本次诊断；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.diagnostics(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询本次联合准备诊断。 </p>
+<dl class="section return"><dt>Returns</dt><dd>本次联合准备诊断。 </dd></dl>
 
 </div>
 </div>
@@ -215,9 +209,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>判断当前准备是否成功；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>三阶段全部通过且有成功对象无错误。<div class="fragment"><div class="line"><span class="keywordflow">if</span>(r.ok()) use(r.prepared()); </div>
-</div><!-- fragment --> </dd></dl>
+<p>判断三个阶段是否通过且已发布无错误的准备对象。 </p>
+<dl class="section return"><dt>Returns</dt><dd>成功时为 true。 </dd></dl>
 
 </div>
 </div>
@@ -244,9 +237,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>完整联合对象；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.prepared(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询准备对象的共享指针，准备失败时为空。 </p>
+<dl class="section return"><dt>Returns</dt><dd>准备对象的共享指针，准备失败时为空。 </dd></dl>
 
 </div>
 </div>
@@ -274,17 +266,20 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询阶段。 </p>
+<p>查询指定准备阶段的执行结论。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">value</td><td>阶段枚举。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">value</td><td>对应阶段的枚举值。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>结论，非法枚举out_of_range。<div class="fragment"><div class="line"><span class="keyword">auto</span> status=r.stage(<a class="code hl_enumvalue" href="namespaceemberfield_1_1problem.html#a3670ecdabd436f1726bb84dbb41c34d2ad9c6333623e6357515fcbf17be806273">PreparationStage::Geometry</a>); </div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_html_a3670ecdabd436f1726bb84dbb41c34d2ad9c6333623e6357515fcbf17be806273"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a3670ecdabd436f1726bb84dbb41c34d2ad9c6333623e6357515fcbf17be806273">emberfield::problem::PreparationStage::Geometry</a></div><div class="ttdeci">@ Geometry</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>阶段尚未运行、通过或失败的状态。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::out_of_range</td><td>枚举值超出阶段数组范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -311,15 +306,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>各阶段状态；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.stages(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询按 PreparationStage 枚举顺序排列的阶段状态。 </p>
+<dl class="section return"><dt>Returns</dt><dd>按 PreparationStage 枚举顺序排列的阶段状态。 </dd></dl>
 
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="a485962f04c85769100ef4fb0b57c59db" name="a485962f04c85769100ef4fb0b57c59db"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a485962f04c85769100ef4fb0b57c59db">&#9670;&#160;</a></span>prepareThermalCase</h2>
+<a id="aafa979040e1841de050174c04ceb491f" name="aafa979040e1841de050174c04ceb491f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aafa979040e1841de050174c04ceb491f">&#9670;&#160;</a></span>prepareThermalCase</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -343,7 +337,7 @@ Friends</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="structemberfield_1_1problem_1_1PreparationOptions.html">PreparationOptions</a> &amp;&#160;</td>
-          <td class="paramname"><em>options</em> = <code>{}</code>&#160;</td>
+          <td class="paramname"><em>options</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -358,21 +352,26 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>联合准备。 </p>
+<p>联合准备同一温度空间上的仿射几何和热物理条件。 </p>
+<p>验证选项后检查输入指针、网格对象身份、活动行顺序、分析维数和连续 P1 元型。超出单元或全局自由度预算时提前返回。几何阶段共享原空间及绑定的活动侧拓扑，按定义缩放为米制坐标，并检查仿射映射的数值质量。几何求值失败转换为诊断，能定位时附原网格单元标签。</p>
+<p>即使几何求值失败，仍核对固定二次体、侧积分规则目录并尝试准备条件。积分兼容阶段只核对规则精度，具体单元与侧的积分在局部积分或组装时进行。条件阶段检查材料、源、自然侧、规定温度及适用的瞬态初值。</p>
+<p>成功对象持有几何及条件，两者使用同一空间。只在几何和条件均成功且聚合诊断无错误时发布。调用方可查询三个阶段状态，区分提前退出与进入阶段后的失败。</p>
+<dl class="section user"><dt>阶段状态的使用</dt><dd></dd></dl>
+<p>预检失败时各阶段保持 NotRun。几何求值失败后仍尝试条件检查，以便一次取得独立的几何和边界问题。几何阈值影响具体单元是否可用于积分，固定二次目录检查只确认选用规则可满足最低多项式精度。调用方可将 <a class="el" href="classemberfield_1_1problem_1_1PreparationResult.html#ac3a8c0e340677de80243b6b6eecb27a3" title="查询指定准备阶段的执行结论。">stage()</a> 与带单元标签的诊断合用，再核对 <a class="el" href="classemberfield_1_1problem_1_1PreparationResult.html#ad6cf7ff8cea739d26c2e754624a818eb" title="判断三个阶段是否通过且已发布无错误的准备对象。">ok()</a> 后取得对象。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">bound</td><td>绑定。</td></tr>
-    <tr><td class="paramname">space</td><td>精确同源空间。</td></tr>
-    <tr><td class="paramname">options</td><td>策略。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">bound</td><td>原绑定对象的共享所有权。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">space</td><td>与绑定共享原网格、活动顺序和离散方式的温度空间。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">options</td><td>几何质量阈值、展开预算和诊断容量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>原始Mesh不经别名修改。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>本次阶段结果与完整准备对象；不生成A,b。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>使用期间保持原网格不变。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>本次阶段状态、诊断及成功时的联合上下文。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>非法策略；系统异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_friend" href="classemberfield_1_1problem_1_1PreparationResult.html#a485962f04c85769100ef4fb0b57c59db">prepareThermalCase</a>(bound,space); </div>
-</div><!-- fragment --> </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>准备选项无效。 </td></tr>
+    <tr><td class="paramname">std::logic_error</td><td>固定二次积分规则目录失效或准备数据违反内部不变量。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -380,7 +379,7 @@ Friends</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Preparation_8cuh_source.html">Preparation.cuh</a></li>
+<li>include/Backend/Case/<a class="el" href="Preparation_8cuh_source.html">Preparation.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

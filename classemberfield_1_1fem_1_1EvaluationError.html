@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>拥有数值失败信息，调用者不得用零贡献掩盖失败。  
+<p>保存有限元计算失败的类别、阶段和可选定位信息。  
  <a href="classemberfield_1_1fem_1_1EvaluationError.html#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for emberfield::fem::EvaluationError:</div>
@@ -100,35 +100,31 @@ Inheritance diagram for emberfield::fem::EvaluationError:</div>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a46852a72ee9fb06377deb22fa80aa56b" id="r_a46852a72ee9fb06377deb22fa80aa56b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html#a46852a72ee9fb06377deb22fa80aa56b">EvaluationError</a> (<a class="el" href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959">EvaluationCode</a> <a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html#afe67fd8ff1f2a87e8be65f92156eb8f0">code</a>, <a class="el" href="namespaceemberfield_1_1fem.html#a19975863e12d33d0460926a1c5ccfc1d">EvaluationStage</a> <a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html#a6ab53ba9c71093da788efaa42a3aca68">stage</a>, std::string message, std::optional&lt; <a class="el" href="structemberfield_1_1mesh_1_1CellRef.html">mesh::CellRef</a> &gt; <a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html#a4122ca16776e91e69edfd36d8addfd4c">cell</a>={}, std::optional&lt; std::size_t &gt; <a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html#a9fb367a823d1acf62e1ef9fb902f826e">localSide</a>={}, std::optional&lt; std::size_t &gt; <a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html#a7a62b4a4201cd9668ffd1e71feb019c0">quadraturePoint</a>={}, std::optional&lt; std::size_t &gt; <a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html#a4a207bb20d4077341e617aa02db747ac">localDof</a>={})</td></tr>
-<tr class="memdesc:a46852a72ee9fb06377deb22fa80aa56b"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造失败信息。  <br /></td></tr>
+<tr class="memdesc:a46852a72ee9fb06377deb22fa80aa56b"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造带阶段和可选网格位置的求值异常。  <br /></td></tr>
 <tr class="separator:a46852a72ee9fb06377deb22fa80aa56b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afe67fd8ff1f2a87e8be65f92156eb8f0" id="r_afe67fd8ff1f2a87e8be65f92156eb8f0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959">EvaluationCode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html#afe67fd8ff1f2a87e8be65f92156eb8f0">code</a> () const noexcept</td></tr>
-<tr class="memdesc:afe67fd8ff1f2a87e8be65f92156eb8f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询稳定代码；无参数无前提。  <br /></td></tr>
+<tr class="memdesc:afe67fd8ff1f2a87e8be65f92156eb8f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取异常的错误分类。  <br /></td></tr>
 <tr class="separator:afe67fd8ff1f2a87e8be65f92156eb8f0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6ab53ba9c71093da788efaa42a3aca68" id="r_a6ab53ba9c71093da788efaa42a3aca68"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1fem.html#a19975863e12d33d0460926a1c5ccfc1d">EvaluationStage</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html#a6ab53ba9c71093da788efaa42a3aca68">stage</a> () const noexcept</td></tr>
-<tr class="memdesc:a6ab53ba9c71093da788efaa42a3aca68"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询阶段；无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a6ab53ba9c71093da788efaa42a3aca68"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取失败的计算阶段。  <br /></td></tr>
 <tr class="separator:a6ab53ba9c71093da788efaa42a3aca68"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4122ca16776e91e69edfd36d8addfd4c" id="r_a4122ca16776e91e69edfd36d8addfd4c"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html#a4122ca16776e91e69edfd36d8addfd4c">cell</a> () const noexcept</td></tr>
-<tr class="memdesc:a4122ca16776e91e69edfd36d8addfd4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询单元；无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a4122ca16776e91e69edfd36d8addfd4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">取得关联的母单元。  <br /></td></tr>
 <tr class="separator:a4122ca16776e91e69edfd36d8addfd4c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9fb367a823d1acf62e1ef9fb902f826e" id="r_a9fb367a823d1acf62e1ef9fb902f826e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html#a9fb367a823d1acf62e1ef9fb902f826e">localSide</a> () const noexcept</td></tr>
-<tr class="memdesc:a9fb367a823d1acf62e1ef9fb902f826e"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询局部侧；无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a9fb367a823d1acf62e1ef9fb902f826e"><td class="mdescLeft">&#160;</td><td class="mdescRight">取得关联的局部侧。  <br /></td></tr>
 <tr class="separator:a9fb367a823d1acf62e1ef9fb902f826e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7a62b4a4201cd9668ffd1e71feb019c0" id="r_a7a62b4a4201cd9668ffd1e71feb019c0"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html#a7a62b4a4201cd9668ffd1e71feb019c0">quadraturePoint</a> () const noexcept</td></tr>
-<tr class="memdesc:a7a62b4a4201cd9668ffd1e71feb019c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询积分点；无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a7a62b4a4201cd9668ffd1e71feb019c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">取得关联的求积点。  <br /></td></tr>
 <tr class="separator:a7a62b4a4201cd9668ffd1e71feb019c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4a207bb20d4077341e617aa02db747ac" id="r_a4a207bb20d4077341e617aa02db747ac"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html#a4a207bb20d4077341e617aa02db747ac">localDof</a> () const noexcept</td></tr>
-<tr class="memdesc:a4a207bb20d4077341e617aa02db747ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询局部DOF；无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a4a207bb20d4077341e617aa02db747ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">取得关联的局部自由度。  <br /></td></tr>
 <tr class="separator:a4a207bb20d4077341e617aa02db747ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>拥有数值失败信息，调用者不得用零贡献掩盖失败。 </p>
-<div class="fragment"><div class="line"><span class="keywordflow">throw</span> <a class="code hl_class" href="classemberfield_1_1fem_1_1EvaluationError.html">EvaluationError</a>(<a class="code hl_enumvalue" href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959a2c975a8aad57f63041bb146a5d004379">EvaluationCode::DegenerateCell</a>,<a class="code hl_enumvalue" href="namespaceemberfield_1_1fem.html#a19975863e12d33d0460926a1c5ccfc1dad9c6333623e6357515fcbf17be806273">EvaluationStage::Geometry</a>,<span class="stringliteral">&quot;退化单元&quot;</span>,<a class="code hl_function" href="classemberfield_1_1fem_1_1EvaluationError.html#a4122ca16776e91e69edfd36d8addfd4c">cell</a>);</div>
-<div class="ttc" id="aclassemberfield_1_1fem_1_1EvaluationError_html"><div class="ttname"><a href="classemberfield_1_1fem_1_1EvaluationError.html">emberfield::fem::EvaluationError</a></div><div class="ttdoc">拥有数值失败信息，调用者不得用零贡献掩盖失败。</div><div class="ttdef"><b>Definition</b> EvaluationError.cuh:31</div></div>
-<div class="ttc" id="aclassemberfield_1_1fem_1_1EvaluationError_html_a4122ca16776e91e69edfd36d8addfd4c"><div class="ttname"><a href="classemberfield_1_1fem_1_1EvaluationError.html#a4122ca16776e91e69edfd36d8addfd4c">emberfield::fem::EvaluationError::cell</a></div><div class="ttdeci">auto cell() const noexcept</div><div class="ttdoc">查询单元；无参数无前提。</div><div class="ttdef"><b>Definition</b> EvaluationError.cuh:48</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1fem_html_a19975863e12d33d0460926a1c5ccfc1dad9c6333623e6357515fcbf17be806273"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#a19975863e12d33d0460926a1c5ccfc1dad9c6333623e6357515fcbf17be806273">emberfield::fem::EvaluationStage::Geometry</a></div><div class="ttdeci">@ Geometry</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1fem_html_a7c291f1fc07c0e6ca63a125da4681959a2c975a8aad57f63041bb146a5d004379"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959a2c975a8aad57f63041bb146a5d004379">emberfield::fem::EvaluationCode::DegenerateCell</a></div><div class="ttdeci">@ DegenerateCell</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<div class="textblock"><p>保存有限元计算失败的类别、阶段和可选定位信息。 </p>
+<p>继承 std::runtime_error，持有供人阅读的消息。分类与阶段可用于上层构造结构化诊断。 cell_ 可关联失败的母单元，三个可选索引分别指出局部侧、求积点或局部自由度。 只填写有依据的位置，空值和索引零含义不同。捕获后可通过访问器取得独立的定位值。 </p>
+</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a46852a72ee9fb06377deb22fa80aa56b" name="a46852a72ee9fb06377deb22fa80aa56b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a46852a72ee9fb06377deb22fa80aa56b">&#9670;&#160;</a></span>EvaluationError()</h2>
 
@@ -193,24 +189,25 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>构造失败信息。 </p>
+<p>构造带阶段和可选网格位置的求值异常。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">code</td><td>稳定代码。</td></tr>
-    <tr><td class="paramname">stage</td><td>阶段。</td></tr>
-    <tr><td class="paramname">message</td><td>中文说明。 </td></tr>
-    <tr><td class="paramname">cell</td><td>可选母单元。</td></tr>
-    <tr><td class="paramname">localSide</td><td>可选局部侧。</td></tr>
-    <tr><td class="paramname">quadraturePoint</td><td>可选积分点。 </td></tr>
-    <tr><td class="paramname">localDof</td><td>可选局部自由度。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">code</td><td>稳定的错误类别。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">stage</td><td>发生失败的计算阶段。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">message</td><td>供人阅读的诊断消息。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">cell</td><td>可选母单元身份。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">localSide</td><td>可选的零基局部侧号。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">quadraturePoint</td><td>可选的零基求积点索引。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">localDof</td><td>可选的零基局部自由度索引。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>上下文有实际依据。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值；分配异常传播。 <div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1fem_1_1EvaluationError.html">EvaluationError</a> e(<a class="code hl_function" href="classemberfield_1_1fem_1_1EvaluationError.html#afe67fd8ff1f2a87e8be65f92156eb8f0">code</a>,<a class="code hl_function" href="classemberfield_1_1fem_1_1EvaluationError.html#a6ab53ba9c71093da788efaa42a3aca68">stage</a>,<span class="stringliteral">&quot;无法表示结果&quot;</span>); </div>
-<div class="ttc" id="aclassemberfield_1_1fem_1_1EvaluationError_html_a6ab53ba9c71093da788efaa42a3aca68"><div class="ttname"><a href="classemberfield_1_1fem_1_1EvaluationError.html#a6ab53ba9c71093da788efaa42a3aca68">emberfield::fem::EvaluationError::stage</a></div><div class="ttdeci">EvaluationStage stage() const noexcept</div><div class="ttdoc">查询阶段；无参数无前提。</div><div class="ttdef"><b>Definition</b> EvaluationError.cuh:46</div></div>
-<div class="ttc" id="aclassemberfield_1_1fem_1_1EvaluationError_html_afe67fd8ff1f2a87e8be65f92156eb8f0"><div class="ttname"><a href="classemberfield_1_1fem_1_1EvaluationError.html#afe67fd8ff1f2a87e8be65f92156eb8f0">emberfield::fem::EvaluationError::code</a></div><div class="ttdeci">EvaluationCode code() const noexcept</div><div class="ttdoc">查询稳定代码；无参数无前提。</div><div class="ttdef"><b>Definition</b> EvaluationError.cuh:44</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::bad_alloc</td><td>保存异常消息时分配失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -238,9 +235,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询单元；无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>可选身份。<div class="fragment"><div class="line"><span class="keyword">auto</span> c=e.cell(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>取得关联的母单元。 </p>
+<dl class="section return"><dt>Returns</dt><dd>可选的网格单元身份值。 </dd></dl>
 
 </div>
 </div>
@@ -267,9 +263,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询稳定代码；无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>代码。<div class="fragment"><div class="line"><span class="keyword">auto</span> c=e.code(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>读取异常的错误分类。 </p>
+<dl class="section return"><dt>Returns</dt><dd>构造时保存的错误类别。 </dd></dl>
 
 </div>
 </div>
@@ -296,9 +291,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询局部DOF；无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>可选序号。<div class="fragment"><div class="line"><span class="keyword">auto</span> a=e.localDof(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>取得关联的局部自由度。 </p>
+<dl class="section return"><dt>Returns</dt><dd>有依据时返回零基局部自由度索引。 </dd></dl>
 
 </div>
 </div>
@@ -325,9 +319,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询局部侧；无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>可选序号。<div class="fragment"><div class="line"><span class="keyword">auto</span> s=e.localSide(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>取得关联的局部侧。 </p>
+<dl class="section return"><dt>Returns</dt><dd>有依据时返回零基局部侧号。 </dd></dl>
 
 </div>
 </div>
@@ -354,9 +347,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询积分点；无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>可选序号。<div class="fragment"><div class="line"><span class="keyword">auto</span> q=e.quadraturePoint(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>取得关联的求积点。 </p>
+<dl class="section return"><dt>Returns</dt><dd>有依据时返回零基求积点索引。 </dd></dl>
 
 </div>
 </div>
@@ -383,14 +375,13 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询阶段；无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>阶段。<div class="fragment"><div class="line"><span class="keyword">auto</span> s=e.stage(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>读取失败的计算阶段。 </p>
+<dl class="section return"><dt>Returns</dt><dd>构造时保存的阶段。 </dd></dl>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/FEM/Element/<a class="el" href="EvaluationError_8cuh_source.html">EvaluationError.cuh</a></li>
+<li>include/Core/DataStructure/FEM/<a class="el" href="EvaluationError_8cuh_source.html">EvaluationError.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

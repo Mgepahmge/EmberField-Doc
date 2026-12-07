@@ -88,23 +88,34 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>保存当前网格有效物理归属；支持无名组与块级空覆盖。  
+<p>保存当前网格中的有效物理归属及名称查找表。  
  <a href="structemberfield_1_1problem_1_1PhysicalMembership.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:ad8f9c72bab527f13e037768d7d5c3353" id="r_ad8f9c72bab527f13e037768d7d5c3353"><td class="memItemLeft" align="right" valign="top">std::map&lt; <a class="el" href="namespaceemberfield_1_1problem.html#a784397f383618a9f5eb63a318b931d34">GroupKey</a>, std::vector&lt; <a class="el" href="structemberfield_1_1mesh_1_1CellRef.html">mesh::CellRef</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1PhysicalMembership.html#ad8f9c72bab527f13e037768d7d5c3353">members_</a></td></tr>
-<tr class="memdesc:ad8f9c72bab527f13e037768d7d5c3353"><td class="mdescLeft">&#160;</td><td class="mdescRight">组到排序、去重单元表。  <br /></td></tr>
+<tr class="memdesc:ad8f9c72bab527f13e037768d7d5c3353"><td class="mdescLeft">&#160;</td><td class="mdescRight">按块和块内行号追加的成员记录。  <br /></td></tr>
 <tr class="separator:ad8f9c72bab527f13e037768d7d5c3353"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4df4bb363c4da4670bfe51d71b6cea60" id="r_a4df4bb363c4da4670bfe51d71b6cea60"><td class="memItemLeft" align="right" valign="top">std::map&lt; std::pair&lt; int, std::string &gt;, std::set&lt; std::int64_t &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1PhysicalMembership.html#a4df4bb363c4da4670bfe51d71b6cea60">names_</a></td></tr>
-<tr class="memdesc:a4df4bb363c4da4670bfe51d71b6cea60"><td class="mdescLeft">&#160;</td><td class="mdescRight">名字到标签集合，保留歧义。  <br /></td></tr>
+<tr class="memdesc:a4df4bb363c4da4670bfe51d71b6cea60"><td class="mdescLeft">&#160;</td><td class="mdescRight">同维同名的全部候选物理标签。  <br /></td></tr>
 <tr class="separator:a4df4bb363c4da4670bfe51d71b6cea60"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>保存当前网格有效物理归属；支持无名组与块级空覆盖。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> index=<a class="code hl_function" href="namespaceemberfield_1_1problem.html#a6867b81777678b028c8128f62473d235">buildPhysicalMembership</a>(mesh); </div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_html_a6867b81777678b028c8128f62473d235"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a6867b81777678b028c8128f62473d235">emberfield::problem::buildPhysicalMembership</a></div><div class="ttdeci">PhysicalMembership buildPhysicalMembership(const mesh::Mesh &amp;mesh, std::size_t maxEntries=1000000)</div><div class="ttdoc">为Mesh建立有效物理分组索引。</div><div class="ttdef"><b>Definition</b> Region.cu:11</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>保存当前网格中的有效物理归属及名称查找表。 </p>
+<p>members_ 以维度和物理标签为键。声明过的物理组可对应空成员表，缺少名称的组仍可使用标签查询。 构建时优先使用块级物理标签列表，显式空列表表示该块没有物理归属。缺省时尝试从分类实体继承， 同键的分区实体优先于原始实体。成员按块及块内行号依次追加，来源重复声明标签时可产生重复引用。</p>
+<p>names_ 保存同维同名组的全部候选标签。按名称选择时，可区分名称不存在、唯一匹配和歧义。 单元引用借助构建索引时的网格解释。改变物理归属或重新排列块和行后须重新构建。</p>
+<dl class="section user"><dt>使用示例</dt><dd>示例调用 <a class="el" href="Core_2Algorithms_2Mesh_2Region_8cuh.html" title="建立物理组成员索引并计算区域选择表达式。">Core/Algorithms/Mesh/Region.cuh</a> 中的索引构建函数，查询一个已知的二维组。 <div class="fragment"><div class="line">std::size_t countSurfaceMembers(<span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1mesh_1_1Mesh.html">emberfield::mesh::Mesh</a>&amp; mesh, std::int64_t physicalTag) {</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> index = <a class="code hl_function" href="namespaceemberfield_1_1algorithms_1_1mesh.html#a68dce955c860f7da57a2900b4ce0630b">emberfield::algorithms::mesh::indexPhysicalGroups</a>(mesh, 1000000);</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> group = index.members_.find({2, physicalTag});</div>
+<div class="line">    <span class="keywordflow">if</span> (group == index.members_.end()) {</div>
+<div class="line">        <span class="keywordflow">return</span> 0;</div>
+<div class="line">    }</div>
+<div class="line">    <span class="keywordflow">return</span> group-&gt;second.size();</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassemberfield_1_1mesh_1_1Mesh_html"><div class="ttname"><a href="classemberfield_1_1mesh_1_1Mesh.html">emberfield::mesh::Mesh</a></div><div class="ttdoc">接管宿主网格并提供经结构校验的节点标签和单元连接查询。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:276</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1algorithms_1_1mesh_html_a68dce955c860f7da57a2900b4ce0630b"><div class="ttname"><a href="namespaceemberfield_1_1algorithms_1_1mesh.html#a68dce955c860f7da57a2900b4ce0630b">emberfield::algorithms::mesh::indexPhysicalGroups</a></div><div class="ttdeci">problem::PhysicalMembership indexPhysicalGroups(const emberfield::mesh::Mesh &amp;mesh, std::size_t maxEntries)</div><div class="ttdoc">建立物理组维数、标签、名称与网格单元引用之间的索引。</div></div>
+</div><!-- fragment --> </dd></dl>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="ad8f9c72bab527f13e037768d7d5c3353" name="ad8f9c72bab527f13e037768d7d5c3353"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad8f9c72bab527f13e037768d7d5c3353">&#9670;&#160;</a></span>members_</h2>
 
@@ -117,7 +128,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>组到排序、去重单元表。 </p>
+<p>按块和块内行号追加的成员记录。 </p>
 
 </div>
 </div>
@@ -133,12 +144,12 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>名字到标签集合，保留歧义。 </p>
+<p>同维同名的全部候选物理标签。 </p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Region_8cuh_source.html">Region.cuh</a></li>
+<li>include/Core/DataStructure/Mesh/<a class="el" href="PhysicalMembership_8cuh_source.html">PhysicalMembership.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

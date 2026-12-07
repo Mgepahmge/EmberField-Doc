@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>物理分析定义，不包含离散空间和求解器。  
+<p>定义分析时域、活动区域及几何尺度。  
  <a href="structemberfield_1_1problem_1_1Analysis.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -103,18 +103,16 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a719ff4a7f78d13dc0d7fa3bd51f1507a"><td class="mdescLeft">&#160;</td><td class="mdescRight">非空活动域。  <br /></td></tr>
 <tr class="separator:a719ff4a7f78d13dc0d7fa3bd51f1507a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a83a248629e949b9c5da4f8923afdabfc" id="r_a83a248629e949b9c5da4f8923afdabfc"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1Analysis.html#a83a248629e949b9c5da4f8923afdabfc">thickness_</a></td></tr>
-<tr class="memdesc:a83a248629e949b9c5da4f8923afdabfc"><td class="mdescLeft">&#160;</td><td class="mdescRight">二维厚度，米；三维禁止。  <br /></td></tr>
+<tr class="memdesc:a83a248629e949b9c5da4f8923afdabfc"><td class="mdescLeft">&#160;</td><td class="mdescRight">二维厚度，单位 m，必须为正。三维留空。  <br /></td></tr>
 <tr class="separator:a83a248629e949b9c5da4f8923afdabfc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af5e867385831096fe95928ec4b3cee3f" id="r_af5e867385831096fe95928ec4b3cee3f"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1Analysis.html#af5e867385831096fe95928ec4b3cee3f">geometryTolerance_</a> {1e-12}</td></tr>
 <tr class="memdesc:af5e867385831096fe95928ec4b3cee3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">XY平面检查容差，米。  <br /></td></tr>
 <tr class="separator:af5e867385831096fe95928ec4b3cee3f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>物理分析定义，不包含离散空间和求解器。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1Analysis.html">Analysis</a> a; a.<a class="code hl_variable" href="structemberfield_1_1problem_1_1Analysis.html#a83a248629e949b9c5da4f8923afdabfc">thickness_</a>=0.01; </div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1Analysis_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1Analysis.html">emberfield::problem::Analysis</a></div><div class="ttdoc">物理分析定义，不包含离散空间和求解器。</div><div class="ttdef"><b>Definition</b> Definition.cuh:42</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1Analysis_html_a83a248629e949b9c5da4f8923afdabfc"><div class="ttname"><a href="structemberfield_1_1problem_1_1Analysis.html#a83a248629e949b9c5da4f8923afdabfc">emberfield::problem::Analysis::thickness_</a></div><div class="ttdeci">std::optional&lt; double &gt; thickness_</div><div class="ttdoc">二维厚度，米；三维禁止。</div><div class="ttdef"><b>Definition</b> Definition.cuh:46</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>定义分析时域、活动区域及几何尺度。 </p>
+<p>默认是二维稳态。二维须提供有限正厚度，三维使用实体体积且 thickness_ 留空。 活动域在二维选择面单元，在三维选择体单元。geometryTolerance_ 以缩放后的米制坐标计。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a719ff4a7f78d13dc0d7fa3bd51f1507a" name="a719ff4a7f78d13dc0d7fa3bd51f1507a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a719ff4a7f78d13dc0d7fa3bd51f1507a">&#9670;&#160;</a></span>domain_</h2>
 
@@ -175,7 +173,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>二维厚度，米；三维禁止。 </p>
+<p>二维厚度，单位 m，必须为正。三维留空。 </p>
 
 </div>
 </div>
@@ -196,7 +194,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Definition_8cuh_source.html">Definition.cuh</a></li>
+<li>include/Core/DataStructure/Case/<a class="el" href="Definition_8cuh_source.html">Definition.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

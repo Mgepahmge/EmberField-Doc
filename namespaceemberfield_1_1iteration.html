@@ -82,27 +82,54 @@ $(function() {
 </div><!-- top -->
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">emberfield::iteration Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>提供求解组件共享的矩阵和向量前置条件检查。  
+<p>检查迭代求解所需的矩阵、尺寸和设备前置条件。  
 <a href="namespaceemberfield_1_1iteration.html#details">More...</a></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1iteration_1_1BiCgStabResources.html">BiCgStabResources</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有 <a class="el" href="classemberfield_1_1BiCgStab.html" title="用独占预条件组件及复用的设备资源执行BiCGStab。">BiCgStab</a> 递推所需的矩阵上下文与独立工作向量。  <a href="structemberfield_1_1iteration_1_1BiCgStabResources.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1iteration_1_1CgResources.html">CgResources</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有 Cg 递推所需的矩阵上下文与独立工作向量。  <a href="structemberfield_1_1iteration_1_1CgResources.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1iteration_1_1KrylovSmoothing.html">KrylovSmoothing</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">从给定近似解执行有界 CG 或 BiCGStab 更新。  <a href="classemberfield_1_1iteration_1_1KrylovSmoothing.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1iteration_1_1LocalBlockExecution.html">LocalBlockExecution</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">在给定设备上准备并复用一个固定的分块校正动作。  <a href="classemberfield_1_1iteration_1_1LocalBlockExecution.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1iteration_1_1LocalRelaxationParameters.html">LocalRelaxationParameters</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">记录两种分块组件共用的局部准备参数。  <a href="structemberfield_1_1iteration_1_1LocalRelaxationParameters.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1iteration_1_1LocalRelaxationResources.html">LocalRelaxationResources</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">准备规范系数快照及固定分块校正计划。  <a href="classemberfield_1_1iteration_1_1LocalRelaxationResources.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1iteration_1_1PreconditionerSmoothing.html">PreconditionerSmoothing</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有前后阶段及其复用的矩阵计划和工作向量。  <a href="classemberfield_1_1iteration_1_1PreconditionerSmoothing.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:abd30b273412032ac938c47921ed222fe" id="r_abd30b273412032ac938c47921ed222fe"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T, CsrIndex I&gt; </td></tr>
 <tr class="memitem:abd30b273412032ac938c47921ed222fe"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1iteration.html#abd30b273412032ac938c47921ed222fe">validateMatrix</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix)</td></tr>
-<tr class="memdesc:abd30b273412032ac938c47921ed222fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查非空方阵。  <br /></td></tr>
+<tr class="memdesc:abd30b273412032ac938c47921ed222fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查矩阵是否为非空方阵。  <br /></td></tr>
 <tr class="separator:abd30b273412032ac938c47921ed222fe"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad447ac00e94b7eb6ba18be1eba94c6bc" id="r_ad447ac00e94b7eb6ba18be1eba94c6bc"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T&gt; </td></tr>
 <tr class="memitem:ad447ac00e94b7eb6ba18be1eba94c6bc"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1iteration.html#ad447ac00e94b7eb6ba18be1eba94c6bc">validateVectors</a> (std::size_t n, int device, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x)</td></tr>
-<tr class="memdesc:ad447ac00e94b7eb6ba18be1eba94c6bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查向量尺寸与设备。  <br /></td></tr>
+<tr class="memdesc:ad447ac00e94b7eb6ba18be1eba94c6bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查向量长度和 CUDA 设备是否与迭代状态匹配。  <br /></td></tr>
 <tr class="separator:ad447ac00e94b7eb6ba18be1eba94c6bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>提供求解组件共享的矩阵和向量前置条件检查。 </p>
+<div class="textblock"><p>检查迭代求解所需的矩阵、尺寸和设备前置条件。 </p>
+<p>提供分块平滑和预条件主体共用的内部执行资源。</p>
+<p>提供求解组件共享的矩阵和向量前置条件检查。 </p>
 </div><h2 class="groupheader">Function Documentation</h2>
 <a id="abd30b273412032ac938c47921ed222fe" name="abd30b273412032ac938c47921ed222fe"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abd30b273412032ac938c47921ed222fe">&#9670;&#160;</a></span>validateMatrix()</h2>
@@ -122,24 +149,26 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>检查非空方阵。 </p>
+<p>检查矩阵是否为非空方阵。 </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
-    <tr><td class="paramname">I</td><td>索引。</td></tr>
+    <tr><td class="paramname">T</td><td>系数精度。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 索引类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">matrix</td><td>输入。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>待验证的系数矩阵，只读取行列数。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无额外约束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1iteration.html#abd30b273412032ac938c47921ed222fe">validateMatrix</a>(matrix); </div>
-<div class="ttc" id="anamespaceemberfield_1_1iteration_html_abd30b273412032ac938c47921ed222fe"><div class="ttname"><a href="namespaceemberfield_1_1iteration.html#abd30b273412032ac938c47921ed222fe">emberfield::iteration::validateMatrix</a></div><div class="ttdeci">void validateMatrix(const CsrMatrix&lt; T, I &gt; &amp;matrix)</div><div class="ttdoc">检查非空方阵。</div><div class="ttdef"><b>Definition</b> IterationValidation.cuh:13</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>行数为零或行列数不同。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -183,26 +212,28 @@ template&lt;linalg::Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>检查向量尺寸与设备。 </p>
-<dl class="tparams"><dt>Template Parameters</dt><dd>
+<p>检查向量长度和 CUDA 设备是否与迭代状态匹配。 </p>
+<p>两个向量长度均须等于 n。所有非负设备编号须一致，负编号表示未绑定设备。 </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
+    <tr><td class="paramname">T</td><td>向量精度。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">n</td><td>维度。</td></tr>
-    <tr><td class="paramname">device</td><td>所属设备。 </td></tr>
-    <tr><td class="paramname">rhs</td><td>右端项。</td></tr>
-    <tr><td class="paramname">x</td><td>解。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>期望长度。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">device</td><td>已准备状态的设备编号，负值表示无设备约束。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rhs</td><td>输入向量，只读取元数据。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>解向量，只读取元数据。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无额外约束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1iteration.html#ad447ac00e94b7eb6ba18be1eba94c6bc">validateVectors</a>(n, device, rhs, x); </div>
-<div class="ttc" id="anamespaceemberfield_1_1iteration_html_ad447ac00e94b7eb6ba18be1eba94c6bc"><div class="ttname"><a href="namespaceemberfield_1_1iteration.html#ad447ac00e94b7eb6ba18be1eba94c6bc">emberfield::iteration::validateVectors</a></div><div class="ttdeci">void validateVectors(std::size_t n, int device, const Vector&lt; T &gt; &amp;rhs, const Vector&lt; T &gt; &amp;x)</div><div class="ttdoc">检查向量尺寸与设备。</div><div class="ttdef"><b>Definition</b> IterationValidation.cuh:23</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>向量长度或非负设备编号不匹配。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

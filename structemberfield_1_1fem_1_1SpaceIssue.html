@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>单条空间诊断，可携带单元与局部自由度位置。  
+<p>记录编号警告或错误，并在可定位时附上原网格单元与局部位置。  
  <a href="structemberfield_1_1fem_1_1SpaceIssue.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -110,11 +110,9 @@ Public Attributes</h2></td></tr>
 <tr class="separator:ac542d3488f20c3969c091c1e4a9271d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>单条空间诊断，可携带单元与局部自由度位置。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1fem_1_1SpaceIssue.html">SpaceIssue</a> issue; issue.code_=<a class="code hl_enumvalue" href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347a22cdf3ef7526f09dc43e32de781f52b6">SpaceIssueCode::EmptyActive</a>; </div>
-<div class="ttc" id="anamespaceemberfield_1_1fem_html_a1b8a2d4c3e034abf7344a4f31351b347a22cdf3ef7526f09dc43e32de781f52b6"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347a22cdf3ef7526f09dc43e32de781f52b6">emberfield::fem::SpaceIssueCode::EmptyActive</a></div><div class="ttdeci">@ EmptyActive</div></div>
-<div class="ttc" id="astructemberfield_1_1fem_1_1SpaceIssue_html"><div class="ttname"><a href="structemberfield_1_1fem_1_1SpaceIssue.html">emberfield::fem::SpaceIssue</a></div><div class="ttdoc">单条空间诊断，可携带单元与局部自由度位置。</div><div class="ttdef"><b>Definition</b> Space.cuh:37</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>记录编号警告或错误，并在可定位时附上原网格单元与局部位置。 </p>
+<p>cell_ 使用原网格的块号和块内行，localDof_ 使用单元局部顺序。例如重复节点可同时携带母单元及重复位置。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a48e93e28167374b29af860753c55ce8b" name="a48e93e28167374b29af860753c55ce8b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a48e93e28167374b29af860753c55ce8b">&#9670;&#160;</a></span>cell_</h2>
 
@@ -196,7 +194,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/FEM/Space/<a class="el" href="Space_8cuh_source.html">Space.cuh</a></li>
+<li>include/Backend/FEM/Space/<a class="el" href="Space_8cuh_source.html">Space.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

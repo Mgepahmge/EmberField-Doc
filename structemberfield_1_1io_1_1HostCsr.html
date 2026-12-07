@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>保存主机端双精度、32 位索引 CSR 数据。  
+<p>按值持有双精度数值和 int 索引的主机 CSR。  
  <a href="structemberfield_1_1io_1_1HostCsr.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -110,10 +110,12 @@ Public Attributes</h2></td></tr>
 <tr class="separator:ab4f848280e9745921f648db59a143867"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>保存主机端双精度、32 位索引 CSR 数据。 </p>
-<p>输入坐标可乱序或重复，读取后按行整理，重复项保留供后续规范化。 </p><div class="fragment"><div class="line"><span class="keyword">auto</span> host = <a class="code hl_function" href="namespaceemberfield_1_1io.html#ab279832778d2c7e038717d2d13d018ac">readMatrixMarket</a>(stream); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_ab279832778d2c7e038717d2d13d018ac"><div class="ttname"><a href="namespaceemberfield_1_1io.html#ab279832778d2c7e038717d2d13d018ac">emberfield::io::readMatrixMarket</a></div><div class="ttdeci">HostCsr readMatrixMarket(std::istream &amp;input)</div><div class="ttdoc">解析 Matrix Market coordinate real/integer general/symmetric。</div><div class="ttdef"><b>Definition</b> MatrixMarket.cu:36</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>按值持有双精度数值和 int 索引的主机 CSR。 </p>
+<p>offsets_ 长度为 rows_ + 1，以零开始，末项等于 indices_ 和 values_ 的长度。第 r 行占用从 offsets_[r] 到 offsets_[r</p><ul>
+<li>1] 的半开区间。空行对应相邻的相等偏移，零行矩阵的偏移仍包含首项零。</li>
+</ul>
+<p>同一行的条目按坐标解析与镜像展开后的出现顺序保存，可以含重复列和显式零。需要规范 CSR 的下游应按其输入契约整理列顺序及重复项。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a6df53edced22af7cc84fae48b6b87b49" name="a6df53edced22af7cc84fae48b6b87b49"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6df53edced22af7cc84fae48b6b87b49">&#9670;&#160;</a></span>columns_</h2>
 
@@ -195,7 +197,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/IO/Matrix/<a class="el" href="MatrixMarket_8cuh_source.html">MatrixMarket.cuh</a></li>
+<li>include/Frontend/IO/Matrix/<a class="el" href="MatrixMarket_8cuh.html">MatrixMarket.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

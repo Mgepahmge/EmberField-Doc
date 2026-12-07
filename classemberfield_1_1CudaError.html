@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>保存 CUDA 运行时失败信息的异常。  
+<p>保留一次 CUDA 运行时失败的错误码与操作上下文。  
  <a href="classemberfield_1_1CudaError.html#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for emberfield::CudaError:</div>
@@ -100,21 +100,16 @@ Inheritance diagram for emberfield::CudaError:</div>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:af741dabe98bb585522095c3a91cad27b" id="r_af741dabe98bb585522095c3a91cad27b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaError.html#af741dabe98bb585522095c3a91cad27b">CudaError</a> (cudaError_t <a class="el" href="classemberfield_1_1CudaError.html#aa30c872312a20f1fe27bc839fce1c607">code</a>, const char *operation)</td></tr>
-<tr class="memdesc:af741dabe98bb585522095c3a91cad27b"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造 CUDA 异常。  <br /></td></tr>
+<tr class="memdesc:af741dabe98bb585522095c3a91cad27b"><td class="mdescLeft">&#160;</td><td class="mdescRight">将错误码与操作名称组合成异常。  <br /></td></tr>
 <tr class="separator:af741dabe98bb585522095c3a91cad27b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa30c872312a20f1fe27bc839fce1c607" id="r_aa30c872312a20f1fe27bc839fce1c607"><td class="memItemLeft" align="right" valign="top">cudaError_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaError.html#aa30c872312a20f1fe27bc839fce1c607">code</a> () const noexcept</td></tr>
-<tr class="memdesc:aa30c872312a20f1fe27bc839fce1c607"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询错误码，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:aa30c872312a20f1fe27bc839fce1c607"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取记录的 CUDA 状态。  <br /></td></tr>
 <tr class="separator:aa30c872312a20f1fe27bc839fce1c607"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>保存 CUDA 运行时失败信息的异常。 </p>
-<div class="fragment"><div class="line"><span class="keywordflow">try</span> { <span class="keywordflow">throw</span> <a class="code hl_class" href="classemberfield_1_1CudaError.html">emberfield::CudaError</a>(cudaErrorMemoryAllocation, <span class="stringliteral">&quot;cudaMalloc&quot;</span>); }</div>
-<div class="line"><span class="keywordflow">catch</span> (<span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1CudaError.html">emberfield::CudaError</a>&amp; error) {</div>
-<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1CudaError.html#aa30c872312a20f1fe27bc839fce1c607">code</a> = error.<a class="code hl_function" href="classemberfield_1_1CudaError.html#aa30c872312a20f1fe27bc839fce1c607">code</a>();</div>
-<div class="line">}</div>
-<div class="ttc" id="aclassemberfield_1_1CudaError_html"><div class="ttname"><a href="classemberfield_1_1CudaError.html">emberfield::CudaError</a></div><div class="ttdoc">保存 CUDA 运行时失败信息的异常。</div><div class="ttdef"><b>Definition</b> Memory.cuh:52</div></div>
-<div class="ttc" id="aclassemberfield_1_1CudaError_html_aa30c872312a20f1fe27bc839fce1c607"><div class="ttname"><a href="classemberfield_1_1CudaError.html#aa30c872312a20f1fe27bc839fce1c607">emberfield::CudaError::code</a></div><div class="ttdeci">cudaError_t code() const noexcept</div><div class="ttdoc">查询错误码，无参数、无额外约束。</div><div class="ttdef"><b>Definition</b> Memory.cu:293</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<div class="textblock"><p>保留一次 CUDA 运行时失败的错误码与操作上下文。 </p>
+<p><a class="el" href="classemberfield_1_1CudaError.html#aa30c872312a20f1fe27bc839fce1c607" title="读取记录的 CUDA 状态。">code()</a> 用于按错误码分支处理，what() 返回操作名称与 CUDA 提供的错误说明。 该类型可通过 std::runtime_error 基类捕获。 </p>
+</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="af741dabe98bb585522095c3a91cad27b" name="af741dabe98bb585522095c3a91cad27b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af741dabe98bb585522095c3a91cad27b">&#9670;&#160;</a></span>CudaError()</h2>
 
@@ -141,17 +136,20 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>构造 CUDA 异常。 </p>
+<p>将错误码与操作名称组合成异常。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">code</td><td>CUDA 错误码。</td></tr>
-    <tr><td class="paramname">operation</td><td>操作名称。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">code</td><td>CUDA 运行时错误码。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">operation</td><td>构造期间有效的 NUL 结尾操作名称。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>operation 非空。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1CudaError.html">emberfield::CudaError</a> error(cudaErrorMemoryAllocation, <span class="stringliteral">&quot;cudaMalloc&quot;</span>); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::bad_alloc</td><td>生成异常消息时分配失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -179,15 +177,13 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询错误码，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>CUDA 错误码。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1CudaError.html#aa30c872312a20f1fe27bc839fce1c607">code</a> = error.code(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>读取记录的 CUDA 状态。 </p>
+<dl class="section return"><dt>Returns</dt><dd>构造时提供的错误码。 </dd></dl>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following files:<ul>
-<li>include/DataStructure/Storage/<a class="el" href="Memory_8cuh_source.html">Memory.cuh</a></li>
-<li>src/DataStructure/Storage/<a class="el" href="Memory_8cu.html">Memory.cu</a></li>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>include/Core/DataStructure/Storage/<a class="el" href="DataStructure_2Storage_2Memory_8cuh_source.html">Memory.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

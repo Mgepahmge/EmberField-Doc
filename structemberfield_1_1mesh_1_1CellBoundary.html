@@ -89,7 +89,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>显式单元边界关联，可表达多面体面、非流形及不同维度单元关联。  
+<p>按持久单元标签记录显式的余维一边界和相对方向。允许只记录部分边界。  
  <a href="structemberfield_1_1mesh_1_1CellBoundary.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -104,14 +104,12 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:ad01899690ee2e12f60060d85430da778"><td class="mdescLeft">&#160;</td><td class="mdescRight">上维单元标签。  <br /></td></tr>
 <tr class="separator:ad01899690ee2e12f60060d85430da778"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7fd4539e1cba2e9bf99b0711041a6255" id="r_a7fd4539e1cba2e9bf99b0711041a6255"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::pair&lt; <a class="el" href="namespaceemberfield_1_1mesh.html#ab03c81f9567c6502225ad8c84ec5232d">Tag</a>, int &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1CellBoundary.html#a7fd4539e1cba2e9bf99b0711041a6255">boundary_</a></td></tr>
-<tr class="memdesc:a7fd4539e1cba2e9bf99b0711041a6255"><td class="mdescLeft">&#160;</td><td class="mdescRight">下维单元标签及相对方向。  <br /></td></tr>
+<tr class="memdesc:a7fd4539e1cba2e9bf99b0711041a6255"><td class="mdescLeft">&#160;</td><td class="mdescRight">低一维单元的持久标签及方向 +1 或 -1。  <br /></td></tr>
 <tr class="separator:a7fd4539e1cba2e9bf99b0711041a6255"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>显式单元边界关联，可表达多面体面、非流形及不同维度单元关联。 </p>
-<p>不要求所有边界都显式给出，不能用缺失记录推断物理外边界。 </p><div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1mesh_1_1CellBoundary.html">CellBoundary</a> boundary{10,{{3,1},{4,-1}}}; </div>
-<div class="ttc" id="astructemberfield_1_1mesh_1_1CellBoundary_html"><div class="ttname"><a href="structemberfield_1_1mesh_1_1CellBoundary.html">emberfield::mesh::CellBoundary</a></div><div class="ttdoc">显式单元边界关联，可表达多面体面、非流形及不同维度单元关联。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:98</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>按持久单元标签记录显式的余维一边界和相对方向。允许只记录部分边界。 </p>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a25989e1fc4b4b8cad82fb66625db81fc" name="a25989e1fc4b4b8cad82fb66625db81fc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a25989e1fc4b4b8cad82fb66625db81fc">&#9670;&#160;</a></span>operator==()</h2>
 
@@ -153,7 +151,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>下维单元标签及相对方向。 </p>
+<p>低一维单元的持久标签及方向 +1 或 -1。 </p>
 
 </div>
 </div>
@@ -174,7 +172,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/DataStructure/Mesh/<a class="el" href="Mesh_8cuh_source.html">Mesh.cuh</a></li>
+<li>include/Core/DataStructure/Mesh/<a class="el" href="Mesh_8cuh_source.html">Mesh.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

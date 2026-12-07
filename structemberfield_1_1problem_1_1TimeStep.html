@@ -88,29 +88,31 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>实际推进区间，最后一步可能较短。  
+<p>表示从最近接受时刻出发的一次实际推进区间。  
  <a href="structemberfield_1_1problem_1_1TimeStep.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a998b2fdf356367591bb7fd4c6b642403" id="r_a998b2fdf356367591bb7fd4c6b642403"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1TimeStep.html#a998b2fdf356367591bb7fd4c6b642403">index_</a> {}</td></tr>
-<tr class="memdesc:a998b2fdf356367591bb7fd4c6b642403"><td class="mdescLeft">&#160;</td><td class="mdescRight">从1开始的步编号。  <br /></td></tr>
+<tr class="memdesc:a998b2fdf356367591bb7fd4c6b642403"><td class="mdescLeft">&#160;</td><td class="mdescRight">从 1 开始的实际步编号，含事件插入步。  <br /></td></tr>
 <tr class="separator:a998b2fdf356367591bb7fd4c6b642403"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a74337884a7756d035344cc2011a4ec8a" id="r_a74337884a7756d035344cc2011a4ec8a"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1TimeStep.html#a74337884a7756d035344cc2011a4ec8a">start_</a> {}</td></tr>
-<tr class="memdesc:a74337884a7756d035344cc2011a4ec8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">区间起点秒数。  <br /></td></tr>
+<tr class="memdesc:a74337884a7756d035344cc2011a4ec8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">上一次接受的时刻，单位为秒。  <br /></td></tr>
 <tr class="separator:a74337884a7756d035344cc2011a4ec8a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1e422770899cc30e2f79d21a75086322" id="r_a1e422770899cc30e2f79d21a75086322"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1TimeStep.html#a1e422770899cc30e2f79d21a75086322">end_</a> {}</td></tr>
-<tr class="memdesc:a1e422770899cc30e2f79d21a75086322"><td class="mdescLeft">&#160;</td><td class="mdescRight">区间终点秒数。  <br /></td></tr>
+<tr class="memdesc:a1e422770899cc30e2f79d21a75086322"><td class="mdescLeft">&#160;</td><td class="mdescRight">本步候选终点，单位为秒。  <br /></td></tr>
 <tr class="separator:a1e422770899cc30e2f79d21a75086322"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6aa7ea0298b742178cde3abed9659713" id="r_a6aa7ea0298b742178cde3abed9659713"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1TimeStep.html#a6aa7ea0298b742178cde3abed9659713">duration_</a> {}</td></tr>
-<tr class="memdesc:a6aa7ea0298b742178cde3abed9659713"><td class="mdescLeft">&#160;</td><td class="mdescRight">实际正步长秒数。  <br /></td></tr>
+<tr class="memdesc:a6aa7ea0298b742178cde3abed9659713"><td class="mdescLeft">&#160;</td><td class="mdescRight">有限正步长 end_ - start_，单位为秒。  <br /></td></tr>
 <tr class="separator:a6aa7ea0298b742178cde3abed9659713"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>实际推进区间，最后一步可能较短。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> s=<a class="code hl_function" href="namespaceemberfield_1_1problem.html#a8f76bc99d5c57058c35237af742d2ce3">nextTimeStep</a>(t,0,0); </div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_html_a8f76bc99d5c57058c35237af742d2ce3"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a8f76bc99d5c57058c35237af742d2ce3">emberfield::problem::nextTimeStep</a></div><div class="ttdeci">std::optional&lt; TimeStep &gt; nextTimeStep(const TimeOptions &amp;options, double current, std::size_t completedSteps)</div><div class="ttdoc">计算下一实际区间，不预分配全时间序列。</div><div class="ttdef"><b>Definition</b> System.cu:100</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>表示从最近接受时刻出发的一次实际推进区间。 </p>
+<p>候选步以秒为单位，满足 end_ &gt; start_，duration_ 为两者之差。 固定步长路径可在终点截短步长。事件调度还可在名义节点之间插入时变条件的分段点， 因此推进公式使用实际 duration_。候选生成时编号等于已接受步数加一。 试算和验收期间应保留候选的原始字段，提交时会逐项核对。</p>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a3b515552baa9f47526e8f002bcce7fd7" title="从已接受游标查看下一个事件分割时间步。">emberfield::algorithms::thermal::peekTimeStep</a> </dd>
+<dd>
+<a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a3b515552baa9f47526e8f002bcce7fd7" title="从已接受游标查看下一个事件分割时间步。">emberfield::algorithms::thermal::peekTimeStep</a> </dd></dl>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a6aa7ea0298b742178cde3abed9659713" name="a6aa7ea0298b742178cde3abed9659713"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6aa7ea0298b742178cde3abed9659713">&#9670;&#160;</a></span>duration_</h2>
 
@@ -123,7 +125,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>实际正步长秒数。 </p>
+<p>有限正步长 end_ - start_，单位为秒。 </p>
 
 </div>
 </div>
@@ -139,7 +141,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>区间终点秒数。 </p>
+<p>本步候选终点，单位为秒。 </p>
 
 </div>
 </div>
@@ -155,7 +157,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>从1开始的步编号。 </p>
+<p>从 1 开始的实际步编号，含事件插入步。 </p>
 
 </div>
 </div>
@@ -171,12 +173,12 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>区间起点秒数。 </p>
+<p>上一次接受的时刻，单位为秒。 </p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="System_8cuh_source.html">System.cuh</a></li>
+<li>include/Core/DataStructure/Thermal/<a class="el" href="Time_8cuh_source.html">Time.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

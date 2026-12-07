@@ -88,25 +88,22 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>全域初温与互斥覆盖。  
+<p>为瞬态物理初态提供全域温度与局部覆盖。  
  <a href="structemberfield_1_1problem_1_1InitialState.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a5340472f4b78859adfc60ce97609ba43" id="r_a5340472f4b78859adfc60ce97609ba43"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1InitialState.html#a5340472f4b78859adfc60ce97609ba43">defaultTemperature_</a> {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td></tr>
-<tr class="memdesc:a5340472f4b78859adfc60ce97609ba43"><td class="mdescLeft">&#160;</td><td class="mdescRight">必需全域默认初温。  <br /></td></tr>
+<tr class="memdesc:a5340472f4b78859adfc60ce97609ba43"><td class="mdescLeft">&#160;</td><td class="mdescRight">必需全域默认绝对温度。  <br /></td></tr>
 <tr class="separator:a5340472f4b78859adfc60ce97609ba43"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1f0f2c023fb8d7f5d55b505a4edfaffc" id="r_a1f0f2c023fb8d7f5d55b505a4edfaffc"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structemberfield_1_1problem_1_1InitialOverride.html">InitialOverride</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1InitialState.html#a1f0f2c023fb8d7f5d55b505a4edfaffc">overrides_</a></td></tr>
 <tr class="memdesc:a1f0f2c023fb8d7f5d55b505a4edfaffc"><td class="mdescLeft">&#160;</td><td class="mdescRight">可选不重叠覆盖。  <br /></td></tr>
 <tr class="separator:a1f0f2c023fb8d7f5d55b505a4edfaffc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>全域初温与互斥覆盖。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1InitialState.html">InitialState</a> i; i.<a class="code hl_variable" href="structemberfield_1_1problem_1_1InitialState.html#a5340472f4b78859adfc60ce97609ba43">defaultTemperature_</a>=<a class="code hl_struct" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{300}; </div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1ConstantScalar_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ConstantScalar.html">emberfield::problem::ConstantScalar</a></div><div class="ttdoc">有限常量，单位由使用位置决定。</div><div class="ttdef"><b>Definition</b> ScalarField.cuh:10</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1InitialState_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1InitialState.html">emberfield::problem::InitialState</a></div><div class="ttdoc">全域初温与互斥覆盖。</div><div class="ttdef"><b>Definition</b> Definition.cuh:108</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1InitialState_html_a5340472f4b78859adfc60ce97609ba43"><div class="ttname"><a href="structemberfield_1_1problem_1_1InitialState.html#a5340472f4b78859adfc60ce97609ba43">emberfield::problem::InitialState::defaultTemperature_</a></div><div class="ttdeci">ScalarField defaultTemperature_</div><div class="ttdoc">必需全域默认初温。</div><div class="ttdef"><b>Definition</b> Definition.cuh:109</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>为瞬态物理初态提供全域温度与局部覆盖。 </p>
+<p>先采用默认常量温度，再对选中单元应用互不重叠的覆盖。 初值归并时，共享自由度上的来源须一致，并且必须满足起始时刻的规定温度。 数值求解初猜由 <a class="el" href="structemberfield_1_1problem_1_1LinearOptions.html" title="保存线性方法、预条件子、容差和数值初猜策略。">LinearOptions</a> 单独决定。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a5340472f4b78859adfc60ce97609ba43" name="a5340472f4b78859adfc60ce97609ba43"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5340472f4b78859adfc60ce97609ba43">&#9670;&#160;</a></span>defaultTemperature_</h2>
 
@@ -119,7 +116,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>必需全域默认初温。 </p>
+<p>必需全域默认绝对温度。 </p>
 
 </div>
 </div>
@@ -140,7 +137,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Definition_8cuh_source.html">Definition.cuh</a></li>
+<li>include/Core/DataStructure/Case/<a class="el" href="Definition_8cuh_source.html">Definition.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

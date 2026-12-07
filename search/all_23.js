@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['分层与单位_0',['分层与单位',['../md_docs_2thermal-preparation.html#autotoc_md93',1,'']]],
-  ['分层接口_1',['分层接口',['../md_docs_2assembly-system.html#autotoc_md22',1,'分层接口'],['../md_docs_2case.html#autotoc_md36',1,'分层接口']]],
-  ['分量诊断_2',['分量诊断',['../md_docs_2assembly-system.html#autotoc_md25',1,'']]]
+  ['完整算例_0',['完整算例',['../md_docs_2case.html#autotoc_md29',1,'']]],
+  ['完整默认值_1',['完整默认值',['../md_docs_2limits.html#autotoc_md34',1,'']]]
 ];

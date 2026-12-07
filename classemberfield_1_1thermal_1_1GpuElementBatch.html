@@ -89,7 +89,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>不可变设备积分数据，与配置/材料查找解耦，可供多次独立批积分复用。  
+<p>持有可反复积分的同形状设备求积表。  
  <a href="classemberfield_1_1thermal_1_1GpuElementBatch.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -122,10 +122,29 @@ Friends</h2></td></tr>
 <tr class="separator:a9bc25ff8c81dc026df98d765ef108528"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>不可变设备积分数据，与配置/材料查找解耦，可供多次独立批积分复用。 </p>
-<p>体梯度[(e*q+r)*n+a]*d+k；值[(e*q+r)*n+a]；权重[e*q+r]。 每个批次保存来源上下文，结果与来源身份绑定；无跨设备隐式复制。 </p><div class="fragment"><div class="line"><span class="keyword">auto</span> batch=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#ae7762b36ced108612562626e4d136a0e">uploadCellBatch</a>(tables); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_ae7762b36ced108612562626e4d136a0e"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#ae7762b36ced108612562626e4d136a0e">emberfield::thermal::uploadCellBatch</a></div><div class="ttdeci">GpuElementBatch uploadCellBatch(std::span&lt; const fem::CellIntegrationData &gt; tables, GpuBatchLimits limits={})</div><div class="ttdoc">上传同形状体积分表。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:348</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>持有可反复积分的同形状设备求积表。 </p>
+<p>上传工厂按输入表顺序排列实体。设 q 为每实体点数、n 为局部自由度数、 d 为母单元维数，则每实体分别占 q 个权重、q*n 个基值以及体批中的 q*n*d 个梯度。 边界批保存迹基值，维数仍取母单元维数。物理权重已含几何测度，二维厚度在积分时传入。</p>
+<dl class="section user"><dt>来源与复用</dt><dd>同批表须属于同一有限元空间实例，并具有相同的维数、自由度数、点数和求积精度。 上传后设备数据独立于原表。批次及结果共同持有来源身份，定位数值异常时可追溯到批行、 母单元和可选局部侧号。同一批可用于不同系数或不同物理项，计算时须选择批次所属设备。 分别上传同一组表会建立不同的来源身份。</dd></dl>
+<dl class="section user"><dt>使用示例</dt><dd>两组体源按同一批的实体与求积点顺序采样，先在设备相加，再一次性回读。 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="GpuElementOperations_8cuh.html">Backend/Thermal/GpuElementOperations.cuh</a>&gt;</span></div>
+<div class="line"> </div>
+<div class="line">std::vector&lt;double&gt; integrateTwoSources(</div>
+<div class="line">    std::span&lt;const emberfield::fem::CellIntegrationData&gt; tables,</div>
+<div class="line">    std::span&lt;const double&gt; firstSource, std::span&lt;const double&gt; secondSource,</div>
+<div class="line">    std::span&lt;const double&gt; sectionScales) {</div>
+<div class="line">    <span class="keyword">using namespace </span><a class="code hl_namespace" href="namespaceemberfield_1_1thermal.html">emberfield::thermal</a>;</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> batch = <a class="code hl_function" href="namespaceemberfield_1_1thermal.html#ae7762b36ced108612562626e4d136a0e">uploadCellBatch</a>(tables);</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> first = <a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a3ce60568645913fe89ac0d7f68da2576">integrateVolumeSourceBatch</a>(batch, firstSource, sectionScales);</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> second = <a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a3ce60568645913fe89ac0d7f68da2576">integrateVolumeSourceBatch</a>(batch, secondSource, sectionScales);</div>
+<div class="line">    <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a234ebfb3273889ddbc6e7a2d6d242bc7">addLocalVectorBatches</a>(batch, first, second).<a class="code hl_function" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html#a6192cf4b587c41b1133f4d2215baf31f">copyToHost</a>();</div>
+<div class="line">}</div>
+<div class="ttc" id="aGpuElementOperations_8cuh_html"><div class="ttname"><a href="GpuElementOperations_8cuh.html">GpuElementOperations.cuh</a></div><div class="ttdoc">提供设备求积表的上传、复用和批量局部热积分。</div></div>
+<div class="ttc" id="aclassemberfield_1_1thermal_1_1GpuLocalVectorBatch_html_a6192cf4b587c41b1133f4d2215baf31f"><div class="ttname"><a href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html#a6192cf4b587c41b1133f4d2215baf31f">emberfield::thermal::GpuLocalVectorBatch::copyToHost</a></div><div class="ttdeci">std::vector&lt; double &gt; copyToHost() const</div><div class="ttdoc">显式同步回读整个批次；无参数。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html">emberfield::thermal</a></div><div class="ttdoc">提供局部热积分、GPU 批计算及热场后处理接口。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a234ebfb3273889ddbc6e7a2d6d242bc7"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a234ebfb3273889ddbc6e7a2d6d242bc7">emberfield::thermal::addLocalVectorBatches</a></div><div class="ttdeci">GpuLocalVectorBatch addLocalVectorBatches(const GpuElementBatch &amp;batch, const GpuLocalVectorBatch &amp;left, const GpuLocalVectorBatch &amp;right)</div><div class="ttdoc">在设备上相加两份同源局部载荷。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a3ce60568645913fe89ac0d7f68da2576"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a3ce60568645913fe89ac0d7f68da2576">emberfield::thermal::integrateVolumeSourceBatch</a></div><div class="ttdeci">GpuLocalVectorBatch integrateVolumeSourceBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; source, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">计算 GPU 批量体源载荷。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_ae7762b36ced108612562626e4d136a0e"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#ae7762b36ced108612562626e4d136a0e">emberfield::thermal::uploadCellBatch</a></div><div class="ttdeci">GpuElementBatch uploadCellBatch(std::span&lt; const fem::CellIntegrationData &gt; tables, GpuBatchLimits limits={})</div><div class="ttdoc">上传同形状的体积分表。</div></div>
+</div><!-- fragment --> </dd></dl>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a686998f36bcd40a72ec0ab6933d58fe1" name="a686998f36bcd40a72ec0ab6933d58fe1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a686998f36bcd40a72ec0ab6933d58fe1">&#9670;&#160;</a></span>deviceId()</h2>
 
@@ -150,8 +169,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 
 <p>分配所属设备；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.deviceId(); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。 </dd></dl>
 
 </div>
 </div>
@@ -179,8 +197,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 
 <p>母元维数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.dimension(); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。 </dd></dl>
 
 </div>
 </div>
@@ -208,8 +225,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 
 <p>每实体DOF数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.dofCount(); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。 </dd></dl>
 
 </div>
 </div>
@@ -237,8 +253,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 
 <p>实际精度；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.exactDegree(); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。 </dd></dl>
 
 </div>
 </div>
@@ -266,8 +281,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 
 <p>体或侧；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.kind(); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。 </dd></dl>
 
 </div>
 </div>
@@ -295,8 +309,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 
 <p>每实体积分点数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.pointCount();</div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。 </dd></dl>
 
 </div>
 </div>
@@ -324,8 +337,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 
 <p>实体数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.size(); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。 </dd></dl>
 
 </div>
 </div>
@@ -353,7 +365,7 @@ Friends</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Simulation/Thermal/<a class="el" href="GpuElementOperations_8cuh_source.html">GpuElementOperations.cuh</a></li>
+<li>include/Backend/Thermal/<a class="el" href="GpuElementOperations_8cuh_source.html">GpuElementOperations.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

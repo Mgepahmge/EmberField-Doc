@@ -89,48 +89,69 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>组合持有规范CSR图、局部条目槽映射及编号共现连通分量。  
+<p>保存主机侧符号结构、原始模板、条目映射和连通分量。  
  <a href="classemberfield_1_1assembly_1_1AssemblyPlan.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a29709807ca4fbb9082ef507cf0575b92" id="r_a29709807ca4fbb9082ef507cf0575b92"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#a29709807ca4fbb9082ef507cf0575b92">dofCount</a> () const noexcept</td></tr>
-<tr class="memdesc:a29709807ca4fbb9082ef507cf0575b92"><td class="mdescLeft">&#160;</td><td class="mdescRight">全局维度，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a29709807ca4fbb9082ef507cf0575b92"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询全局矩阵阶数。  <br /></td></tr>
 <tr class="separator:a29709807ca4fbb9082ef507cf0575b92"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aae3151e3eb5ab78f2cc9bcafdbf6a99e" id="r_aae3151e3eb5ab78f2cc9bcafdbf6a99e"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="namespaceemberfield_1_1assembly.html#afa41aa1270d850231f55f8e0e303eb24">DofList</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#aae3151e3eb5ab78f2cc9bcafdbf6a99e">stencils</a> () const noexcept</td></tr>
-<tr class="memdesc:aae3151e3eb5ab78f2cc9bcafdbf6a99e"><td class="mdescLeft">&#160;</td><td class="mdescRight">模板数，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:aae3151e3eb5ab78f2cc9bcafdbf6a99e"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用原始模板序列。  <br /></td></tr>
 <tr class="separator:aae3151e3eb5ab78f2cc9bcafdbf6a99e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afaeb5d728be87ae8299403f832c1ebb4" id="r_afaeb5d728be87ae8299403f832c1ebb4"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="namespaceemberfield_1_1assembly.html#ad1e72741d205e0a3005595ec76616a84">Index</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#afaeb5d728be87ae8299403f832c1ebb4">rowOffsets</a> () const noexcept</td></tr>
-<tr class="memdesc:afaeb5d728be87ae8299403f832c1ebb4"><td class="mdescLeft">&#160;</td><td class="mdescRight">行偏移，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:afaeb5d728be87ae8299403f832c1ebb4"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用 CSR 行偏移。  <br /></td></tr>
 <tr class="separator:afaeb5d728be87ae8299403f832c1ebb4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab672b50fb53f454c00ae673afb64a7ca" id="r_ab672b50fb53f454c00ae673afb64a7ca"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="namespaceemberfield_1_1assembly.html#ad1e72741d205e0a3005595ec76616a84">Index</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#ab672b50fb53f454c00ae673afb64a7ca">columns</a> () const noexcept</td></tr>
-<tr class="memdesc:ab672b50fb53f454c00ae673afb64a7ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">列索引，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:ab672b50fb53f454c00ae673afb64a7ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用规范 CSR 的列索引。  <br /></td></tr>
 <tr class="separator:ab672b50fb53f454c00ae673afb64a7ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2fce2af1896a7a0f90a9bdcdcb1cf66f" id="r_a2fce2af1896a7a0f90a9bdcdcb1cf66f"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; std::size_t &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#a2fce2af1896a7a0f90a9bdcdcb1cf66f">matrixOffsets</a> () const noexcept</td></tr>
-<tr class="memdesc:a2fce2af1896a7a0f90a9bdcdcb1cf66f"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩阵模板偏移，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a2fce2af1896a7a0f90a9bdcdcb1cf66f"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询局部方阵的平铺偏移。  <br /></td></tr>
 <tr class="separator:a2fce2af1896a7a0f90a9bdcdcb1cf66f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a06022875e957ceb4ca6c4e24c7c0e261" id="r_a06022875e957ceb4ca6c4e24c7c0e261"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; std::size_t &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#a06022875e957ceb4ca6c4e24c7c0e261">vectorOffsets</a> () const noexcept</td></tr>
-<tr class="memdesc:a06022875e957ceb4ca6c4e24c7c0e261"><td class="mdescLeft">&#160;</td><td class="mdescRight">向量模板偏移，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a06022875e957ceb4ca6c4e24c7c0e261"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询局部载荷的平铺偏移。  <br /></td></tr>
 <tr class="separator:a06022875e957ceb4ca6c4e24c7c0e261"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a198d17f3df2a726829dc71ce3f227b8d" id="r_a198d17f3df2a726829dc71ce3f227b8d"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="namespaceemberfield_1_1assembly.html#ad1e72741d205e0a3005595ec76616a84">Index</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#a198d17f3df2a726829dc71ce3f227b8d">matrixSlots</a> () const noexcept</td></tr>
-<tr class="memdesc:a198d17f3df2a726829dc71ce3f227b8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">局部矩阵槽映射，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a198d17f3df2a726829dc71ce3f227b8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用局部方阵条目到全局 CSR 的映射。  <br /></td></tr>
 <tr class="separator:a198d17f3df2a726829dc71ce3f227b8d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af86e970ecc119d9f26964b4440902429" id="r_af86e970ecc119d9f26964b4440902429"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; std::size_t &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#af86e970ecc119d9f26964b4440902429">components</a> () const noexcept</td></tr>
-<tr class="memdesc:af86e970ecc119d9f26964b4440902429"><td class="mdescLeft">&#160;</td><td class="mdescRight">逐DOF分量编号，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:af86e970ecc119d9f26964b4440902429"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询逐自由度的分量编号。  <br /></td></tr>
 <tr class="separator:af86e970ecc119d9f26964b4440902429"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa471f293c562b6d40b6b80dc9b628e53" id="r_aa471f293c562b6d40b6b80dc9b628e53"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#aa471f293c562b6d40b6b80dc9b628e53">componentCount</a> () const noexcept</td></tr>
-<tr class="memdesc:aa471f293c562b6d40b6b80dc9b628e53"><td class="mdescLeft">&#160;</td><td class="mdescRight">分量数，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:aa471f293c562b6d40b6b80dc9b628e53"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询自由度共现图的分量总数。  <br /></td></tr>
 <tr class="separator:aa471f293c562b6d40b6b80dc9b628e53"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:a40f96064dabb0203cc1ff43364e7a541" id="r_a40f96064dabb0203cc1ff43364e7a541"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html">AssemblyPlan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#a40f96064dabb0203cc1ff43364e7a541">buildAssemblyPlan</a> (std::size_t, std::span&lt; const <a class="el" href="namespaceemberfield_1_1assembly.html#afa41aa1270d850231f55f8e0e303eb24">DofList</a> &gt;, <a class="el" href="structemberfield_1_1assembly_1_1AssemblyLimits.html">AssemblyLimits</a>)</td></tr>
-<tr class="memdesc:a40f96064dabb0203cc1ff43364e7a541"><td class="mdescLeft">&#160;</td><td class="mdescRight">构建全对角、行内排序唯一的CSR模式和局部位置映射。  <br /></td></tr>
-<tr class="separator:a40f96064dabb0203cc1ff43364e7a541"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adc1d647d8ca7f23eebbdfa9f2b065c6f" id="r_adc1d647d8ca7f23eebbdfa9f2b065c6f"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html">AssemblyPlan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#adc1d647d8ca7f23eebbdfa9f2b065c6f">buildAssemblyPlan</a> (std::size_t <a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#a29709807ca4fbb9082ef507cf0575b92">dofCount</a>, std::span&lt; const <a class="el" href="namespaceemberfield_1_1assembly.html#afa41aa1270d850231f55f8e0e303eb24">DofList</a> &gt; <a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#aae3151e3eb5ab78f2cc9bcafdbf6a99e">stencils</a>, <a class="el" href="structemberfield_1_1assembly_1_1AssemblyLimits.html">AssemblyLimits</a> limits)</td></tr>
+<tr class="memdesc:adc1d647d8ca7f23eebbdfa9f2b065c6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">从有序自由度模板构建全局 CSR 图和数值散入索引。  <br /></td></tr>
+<tr class="separator:adc1d647d8ca7f23eebbdfa9f2b065c6f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>组合持有规范CSR图、局部条目槽映射及编号共现连通分量。 </p>
-<p>所有索引保持64位；持久内存O(N+nnz+局部条目)。 仅工厂构造成功对象，复制拥有独立数组，移动后仅可析构或赋值。 </p><div class="fragment"><div class="line"><span class="keyword">auto</span> slot=p-&gt;matrixSlots()[p-&gt;matrixOffsets()[e]]; </div>
+<div class="textblock"><p>保存主机侧符号结构、原始模板、条目映射和连通分量。 </p>
+<p>构建入口复制模板并返回共享只读计划。全局矩阵拥有每个自由度的对角槽，每行列索引严格升序。rowOffsets() 及 <a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#ab672b50fb53f454c00ae673afb64a7ca" title="借用规范 CSR 的列索引。">columns()</a> 共同描述固定稀疏图，矩阵实际数值由后续累加器持有。</p>
+<dl class="section user"><dt>局部条目布局</dt><dd>设第 e 个模板有 m 个自由度。matrixOffsets()[e] 与下一偏移之间恰好有 m² 个槽映射，条目 q = i × m + j 对应该模板第 i 和第 j 个自由度组成的坐标。vectorOffsets() 对应长度为 m 的载荷段，第 i 项的全局目标直接取模板的第 i 个自由度。不同模板的条目可以对应同一目标。</dd></dl>
+<dl class="section user"><dt>分量与复用</dt><dd><a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#af86e970ecc119d9f26964b4440902429" title="查询逐自由度的分量编号。">components()</a>[d] 给出自由度 d 所在的零基连通分量。孤立自由度也取得分量，数值为零的条目仍属于符号结构。替换局部矩阵和载荷时可复用原计划，修改模板顺序、编号或局部尺寸时重新构建。原输入模板离开作用域后，计划仍拥有各查询使用的存储。</dd></dl>
+<dl class="section user"><dt>使用示例</dt><dd></dd></dl>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;stdexcept&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><a class="code hl_typedef" href="namespaceemberfield_1_1assembly.html#ad1e72741d205e0a3005595ec76616a84">emberfield::assembly::Index</a> sharedDiagonalSlot() {</div>
+<div class="line">    <span class="keyword">using namespace </span><a class="code hl_namespace" href="namespaceemberfield_1_1assembly.html">emberfield::assembly</a>;</div>
+<div class="line">    <span class="keyword">const</span> std::vector&lt;DofList&gt; <a class="code hl_function" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#aae3151e3eb5ab78f2cc9bcafdbf6a99e">stencils</a>{{0, 1}, {1, 2}};</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> plan = <a class="code hl_friend" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#adc1d647d8ca7f23eebbdfa9f2b065c6f">buildAssemblyPlan</a>(3, <a class="code hl_function" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#aae3151e3eb5ab78f2cc9bcafdbf6a99e">stencils</a>);</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> firstDiagonal = plan-&gt;matrixOffsets()[0] + 3;</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> secondDiagonal = plan-&gt;matrixOffsets()[1];</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> slot = plan-&gt;matrixSlots()[firstDiagonal];</div>
+<div class="line">    <span class="keywordflow">if</span> (slot != plan-&gt;matrixSlots()[secondDiagonal]) {</div>
+<div class="line">        <span class="keywordflow">throw</span> std::logic_error(<span class="stringliteral">&quot;两个模板应共享自由度 1 的对角槽&quot;</span>);</div>
+<div class="line">    }</div>
+<div class="line">    <span class="keywordflow">return</span> slot;</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassemberfield_1_1assembly_1_1AssemblyPlan_html_aae3151e3eb5ab78f2cc9bcafdbf6a99e"><div class="ttname"><a href="classemberfield_1_1assembly_1_1AssemblyPlan.html#aae3151e3eb5ab78f2cc9bcafdbf6a99e">emberfield::assembly::AssemblyPlan::stencils</a></div><div class="ttdeci">const std::vector&lt; DofList &gt; &amp; stencils() const noexcept</div><div class="ttdoc">借用原始模板序列。</div><div class="ttdef"><b>Definition</b> Plan.cuh:94</div></div>
+<div class="ttc" id="aclassemberfield_1_1assembly_1_1AssemblyPlan_html_adc1d647d8ca7f23eebbdfa9f2b065c6f"><div class="ttname"><a href="classemberfield_1_1assembly_1_1AssemblyPlan.html#adc1d647d8ca7f23eebbdfa9f2b065c6f">emberfield::assembly::AssemblyPlan::buildAssemblyPlan</a></div><div class="ttdeci">friend std::shared_ptr&lt; const AssemblyPlan &gt; buildAssemblyPlan(std::size_t dofCount, std::span&lt; const DofList &gt; stencils, AssemblyLimits limits)</div><div class="ttdoc">从有序自由度模板构建全局 CSR 图和数值散入索引。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1assembly_html"><div class="ttname"><a href="namespaceemberfield_1_1assembly.html">emberfield::assembly</a></div><div class="ttdoc">提供局部贡献到全局规范稀疏结构的独立组装。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1assembly_html_ad1e72741d205e0a3005595ec76616a84"><div class="ttname"><a href="namespaceemberfield_1_1assembly.html#ad1e72741d205e0a3005595ec76616a84">emberfield::assembly::Index</a></div><div class="ttdeci">std::int64_t Index</div><div class="ttdoc">CSR行偏移和列索引。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:13</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="ab672b50fb53f454c00ae673afb64a7ca" name="ab672b50fb53f454c00ae673afb64a7ca"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab672b50fb53f454c00ae673afb64a7ca">&#9670;&#160;</a></span>columns()</h2>
@@ -155,9 +176,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>列索引，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读数组。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; c=p.columns(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用规范 CSR 的列索引。 </p>
+<dl class="section return"><dt>Returns</dt><dd>行内唯一且升序的全局列号数组引用。 </dd></dl>
 
 </div>
 </div>
@@ -184,9 +204,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>分量数，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>包含孤立DOF的分量数。<div class="fragment"><div class="line"><span class="keyword">auto</span> n=p.componentCount(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询自由度共现图的分量总数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>包括孤立自由度在内的分量数。 </dd></dl>
 
 </div>
 </div>
@@ -213,9 +232,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>逐DOF分量编号，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>稠密0起编号。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; x=p.components(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询逐自由度的分量编号。 </p>
+<dl class="section return"><dt>Returns</dt><dd>长度等于全局阶数的零基标签数组引用。 </dd></dl>
 
 </div>
 </div>
@@ -242,9 +260,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>全局维度，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>N。<div class="fragment"><div class="line"><span class="keyword">auto</span> n=p.dofCount(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询全局矩阵阶数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>全局自由度总数。 </dd></dl>
 
 </div>
 </div>
@@ -271,9 +288,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>矩阵模板偏移，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>局部宽度平方前缀和。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; x=p.matrixOffsets(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询局部方阵的平铺偏移。 </p>
+<dl class="section return"><dt>Returns</dt><dd>长度为模板数加一的平方宽度前缀和数组引用。 </dd></dl>
 
 </div>
 </div>
@@ -300,9 +316,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>局部矩阵槽映射，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>平铺局部条目对应CSR位置。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; x=p.matrixSlots();</div>
-</div><!-- fragment --> </dd></dl>
+<p>借用局部方阵条目到全局 CSR 的映射。 </p>
+<dl class="section return"><dt>Returns</dt><dd>与所有行主序局部方阵条目逐项对应的 CSR 数值槽引用。 </dd></dl>
 
 </div>
 </div>
@@ -329,9 +344,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>行偏移，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读数组。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; r=p.rowOffsets(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用 CSR 行偏移。 </p>
+<dl class="section return"><dt>Returns</dt><dd>长度为全局自由度数加一的数组引用，末项为列索引数组长度。 </dd></dl>
 
 </div>
 </div>
@@ -358,9 +372,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>模板数，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>模板数。<div class="fragment"><div class="line"><span class="keyword">auto</span> e=p.stencils().size(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用原始模板序列。 </p>
+<dl class="section return"><dt>Returns</dt><dd>按构建输入顺序保存的模板数组引用。 </dd></dl>
 
 </div>
 </div>
@@ -387,15 +400,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>向量模板偏移，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>局部宽度前缀和。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; x=p.vectorOffsets(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询局部载荷的平铺偏移。 </p>
+<dl class="section return"><dt>Returns</dt><dd>长度为模板数加一的模板宽度前缀和数组引用。 </dd></dl>
 
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="a40f96064dabb0203cc1ff43364e7a541" name="a40f96064dabb0203cc1ff43364e7a541"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a40f96064dabb0203cc1ff43364e7a541">&#9670;&#160;</a></span>buildAssemblyPlan</h2>
+<a id="adc1d647d8ca7f23eebbdfa9f2b065c6f" name="adc1d647d8ca7f23eebbdfa9f2b065c6f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adc1d647d8ca7f23eebbdfa9f2b065c6f">&#9670;&#160;</a></span>buildAssemblyPlan</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -419,7 +431,7 @@ Friends</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype"><a class="el" href="structemberfield_1_1assembly_1_1AssemblyLimits.html">AssemblyLimits</a>&#160;</td>
-          <td class="paramname"><em>limits</em> = <code>{}</code>&#160;</td>
+          <td class="paramname"><em>limits</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -434,25 +446,24 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>构建全对角、行内排序唯一的CSR模式和局部位置映射。 </p>
+<p>从有序自由度模板构建全局 CSR 图和数值散入索引。 </p>
+<p>先检查全局维度、模板数、条目展开规模及编号范围，再验证各模板内部的自由度唯一性。模板本身及模板内自由度保留输入次序。每个长度为 m 的模板贡献 m² 个候选坐标，另为每行预留对角坐标，包含没有任何局部贡献的自由度。</p>
+<dl class="section user"><dt>坐标归并与预算</dt><dd>Core 将候选按行、列排序去重，检查规范坐标数量后，填充行偏移、列索引和逐条目的 CSR 槽映射。maxLocalEntries_ 限制去重前的局部矩阵展开，maxNonzeros_ 限制去重后的全局结构。两个模板可共同指向一个 CSR 槽。模板列表为空时仍可构建纯对角符号图。</dd></dl>
+<dl class="section user"><dt>发布与后续使用</dt><dd>算法按模板中的共现关系连接自由度，为符号图提供独立的分量标签。所有表构建完成后发布只读计划。数值组装可复用相同计划，但须按原模板与局部条目次序提供数值。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">dofCount</td><td>全局维度。</td></tr>
-    <tr><td class="paramname">stencils</td><td>每个局部模板的有序编号。 </td></tr>
-    <tr><td class="paramname">limits</td><td>正预算。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dofCount</td><td>全局自由度总数，须为正。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">stencils</td><td>按数值组装顺序排列的模板，单个模板至少含一个自由度。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">limits</td><td>全局自由度、模板、局部矩阵条目和全局非零槽的上限。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>模板内编号唯一且小于dofCount。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>共享只读计划；不调用CUDA。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有结构、模板、映射与分量标签的共享只读计划。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>零维度、重复编号或非法预算。 </td></tr>
-    <tr><td class="paramname">std::out_of_range</td><td>编号越界。</td></tr>
-    <tr><td class="paramname">std::length_error</td><td>计数/索引超限。 <div class="fragment"><div class="line"><span class="keyword">auto</span> p=<a class="code hl_friend" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#a40f96064dabb0203cc1ff43364e7a541">buildAssemblyPlan</a>(3,<a class="code hl_function" href="classemberfield_1_1assembly_1_1AssemblyPlan.html#aae3151e3eb5ab78f2cc9bcafdbf6a99e">stencils</a>); </div>
-<div class="ttc" id="aclassemberfield_1_1assembly_1_1AssemblyPlan_html_a40f96064dabb0203cc1ff43364e7a541"><div class="ttname"><a href="classemberfield_1_1assembly_1_1AssemblyPlan.html#a40f96064dabb0203cc1ff43364e7a541">emberfield::assembly::AssemblyPlan::buildAssemblyPlan</a></div><div class="ttdeci">friend std::shared_ptr&lt; const AssemblyPlan &gt; buildAssemblyPlan(std::size_t, std::span&lt; const DofList &gt;, AssemblyLimits)</div><div class="ttdoc">构建全对角、行内排序唯一的CSR模式和局部位置映射。</div><div class="ttdef"><b>Definition</b> Plan.cu:13</div></div>
-<div class="ttc" id="aclassemberfield_1_1assembly_1_1AssemblyPlan_html_aae3151e3eb5ab78f2cc9bcafdbf6a99e"><div class="ttname"><a href="classemberfield_1_1assembly_1_1AssemblyPlan.html#aae3151e3eb5ab78f2cc9bcafdbf6a99e">emberfield::assembly::AssemblyPlan::stencils</a></div><div class="ttdeci">const std::vector&lt; DofList &gt; &amp; stencils() const noexcept</div><div class="ttdoc">模板数，无参数无前提。</div><div class="ttdef"><b>Definition</b> Plan.cuh:41</div></div>
-</div><!-- fragment --> </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>零维度、零预算、空模板或模板内自由度重复。 </td></tr>
+    <tr><td class="paramname">std::out_of_range</td><td>模板中的自由度超出全局范围。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>预算不足或坐标长度、编号超出可表示范围。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -460,7 +471,7 @@ Friends</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/FEM/Assembly/<a class="el" href="Plan_8cuh_source.html">Plan.cuh</a></li>
+<li>include/Backend/FEM/Assembly/<a class="el" href="Plan_8cuh_source.html">Plan.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

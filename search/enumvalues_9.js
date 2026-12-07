@@ -1,6 +1,8 @@
 var searchData=
 [
   ['lengthmismatch_0',['LengthMismatch',['../namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347aefe3ddb6bb6a51712447485fd452d87d',1,'emberfield::fem']]],
-  ['limegreen_1',['LimeGreen',['../namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bea188400fdd90b5a730ff7cd842ade6873',1,'emberfield']]],
-  ['linear_2',['Linear',['../namespaceemberfield_1_1problem.html#aa1bfbb1c2e1ac68331b6aeb5f01162dea32a843da6ea40ab3b17a3421ccdf671b',1,'emberfield::problem']]]
+  ['levellimit_1',['LevelLimit',['../namespaceemberfield_1_1algorithms_1_1multigrid.html#a7f2643c38d2dd77dbcb5a0d8cd5d97aaae365e47cc1cff260cc17b47754967fdc',1,'emberfield::algorithms::multigrid']]],
+  ['limegreen_2',['LimeGreen',['../namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bea188400fdd90b5a730ff7cd842ade6873',1,'emberfield']]],
+  ['linear_3',['Linear',['../namespaceemberfield_1_1problem.html#aa1bfbb1c2e1ac68331b6aeb5f01162dea32a843da6ea40ab3b17a3421ccdf671b',1,'emberfield::problem']]],
+  ['loading_4',['Loading',['../namespaceemberfield_1_1problem.html#a8c8f3a0c1af47c38e95c3b585f23a569a16bfbf9c462762cf1cba4134ec53c504',1,'emberfield::problem']]]
 ];

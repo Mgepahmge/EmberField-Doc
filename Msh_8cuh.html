@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>EmberField: include/IO/Mesh/Msh.cuh File Reference</title>
+<title>EmberField: include/Frontend/IO/Mesh/Msh.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_cab52edb0a880aba27eada31817ee90d.html">IO</a></li><li class="navelem"><a class="el" href="dir_1fb2864bf5521de4fc1bc8b3ef6841bf.html">Mesh</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_a8a55fb53a07408a3888a8b571e5219f.html">Frontend</a></li><li class="navelem"><a class="el" href="dir_3090cb90a4c5d5efdf3c2fab3a469120.html">IO</a></li><li class="navelem"><a class="el" href="dir_add2f0a4f34a6fbd0d9714bc63d7fba2.html">Mesh</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -90,9 +90,9 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>定义与网格本体分离的MSH格式适配、限额和文件文档容器。  
+<p>在 Gmsh MSH 文件和 EmberField 网格文档之间转换。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Mesh_8cuh_source.html">DataStructure/Mesh/Mesh.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Mesh_8cuh_source.html">Core/DataStructure/Mesh/Mesh.cuh</a>&gt;</code><br />
 <code>#include &lt;filesystem&gt;</code><br />
 <code>#include &lt;iosfwd&gt;</code><br />
 <code>#include &lt;map&gt;</code><br />
@@ -102,19 +102,19 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1io_1_1MshLimits.html">emberfield::io::MshLimits</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">文件读取的资源限额，可按算例规模显式提高。  <a href="structemberfield_1_1io_1_1MshLimits.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">限制 MSH 输入字节数及解析数组的记录数。  <a href="structemberfield_1_1io_1_1MshLimits.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1io_1_1MshSection.html">emberfield::io::MshSection</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存未知ASCII扩展段，属于文件而不是拓扑。  <a href="structemberfield_1_1io_1_1MshSection.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存未知 ASCII 段的名称和正文。  <a href="structemberfield_1_1io_1_1MshSection.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1io_1_1MshDocument.html">emberfield::io::MshDocument</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">文件文档组合拥有中立网格及兼容性信息。  <a href="structemberfield_1_1io_1_1MshDocument.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">按值持有中立网格和重新写出时可用的文件信息。  <a href="structemberfield_1_1io_1_1MshDocument.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
-<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">跨模块的性能分析范围工具。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1io" id="r_namespaceemberfield_1_1io"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html">emberfield::io</a></td></tr>
 <tr class="memdesc:namespaceemberfield_1_1io"><td class="mdescLeft">&#160;</td><td class="mdescRight">资源文件适配层，不向计算模块暴露JSON类型。 <br /></td></tr>
@@ -136,23 +136,25 @@ Enumerations</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:ab814ca6a05d6c9501214dfda1a19d465" id="r_ab814ca6a05d6c9501214dfda1a19d465"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1io_1_1MshDocument.html">MshDocument</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#ab814ca6a05d6c9501214dfda1a19d465">emberfield::io::readMsh</a> (std::istream &amp;input, <a class="el" href="structemberfield_1_1io_1_1MshLimits.html">MshLimits</a> limits={})</td></tr>
-<tr class="memdesc:ab814ca6a05d6c9501214dfda1a19d465"><td class="mdescLeft">&#160;</td><td class="mdescRight">解析MSH4.1 ASCII/二进制或MSH2.2 ASCII/二进制。  <br /></td></tr>
+<tr class="memdesc:ab814ca6a05d6c9501214dfda1a19d465"><td class="mdescLeft">&#160;</td><td class="mdescRight">从流读取完整的 MSH 2.2 或 4.1 网格文档。  <br /></td></tr>
 <tr class="separator:ab814ca6a05d6c9501214dfda1a19d465"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afa82a753521635c6a7a38534434cbafa" id="r_afa82a753521635c6a7a38534434cbafa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#afa82a753521635c6a7a38534434cbafa">emberfield::io::writeMsh</a> (std::ostream &amp;output, const <a class="el" href="structemberfield_1_1io_1_1MshDocument.html">MshDocument</a> &amp;document, <a class="el" href="namespaceemberfield_1_1io.html#a842ee5c4459ebdeb6367d50e5fd00ba2">MshEncoding</a> encoding=<a class="el" href="namespaceemberfield_1_1io.html#a842ee5c4459ebdeb6367d50e5fd00ba2a76b8d0dcd02ccaf203c167ced6d7ef31">MshEncoding::Ascii</a>, <a class="el" href="namespaceemberfield_1_1io.html#a644e315fee52c7673193c06964fb5ffc">MshVersion</a> <a class="el" href="namespaceemberfield.html#adc9ef7486d09c3170e31031ba22c1407">version</a>=<a class="el" href="namespaceemberfield_1_1io.html#a644e315fee52c7673193c06964fb5ffca4d96868eccc243bcb7a56481c269c444">MshVersion::V41</a>)</td></tr>
-<tr class="memdesc:afa82a753521635c6a7a38534434cbafa"><td class="mdescLeft">&#160;</td><td class="mdescRight">将文档写为所选MSH版本，写入前验证可表示性，不静默降级。  <br /></td></tr>
+<tr class="memdesc:afa82a753521635c6a7a38534434cbafa"><td class="mdescLeft">&#160;</td><td class="mdescRight">依据指定协议编码网格文档，再向借用流写出。  <br /></td></tr>
 <tr class="separator:afa82a753521635c6a7a38534434cbafa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac8765008e232ea51aca188a262980522" id="r_ac8765008e232ea51aca188a262980522"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1io_1_1MshDocument.html">MshDocument</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#ac8765008e232ea51aca188a262980522">emberfield::io::loadMsh</a> (const std::filesystem::path &amp;path, <a class="el" href="structemberfield_1_1io_1_1MshLimits.html">MshLimits</a> limits={})</td></tr>
-<tr class="memdesc:ac8765008e232ea51aca188a262980522"><td class="mdescLeft">&#160;</td><td class="mdescRight">从二进制方式打开的文件加载网格。  <br /></td></tr>
+<tr class="memdesc:ac8765008e232ea51aca188a262980522"><td class="mdescLeft">&#160;</td><td class="mdescRight">以二进制模式打开路径并委托流入口解析。  <br /></td></tr>
 <tr class="separator:ac8765008e232ea51aca188a262980522"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a45d7c112507a7ab2bfc533d8cac72c14" id="r_a45d7c112507a7ab2bfc533d8cac72c14"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#a45d7c112507a7ab2bfc533d8cac72c14">emberfield::io::saveMsh</a> (const std::filesystem::path &amp;path, const <a class="el" href="structemberfield_1_1io_1_1MshDocument.html">MshDocument</a> &amp;document, <a class="el" href="namespaceemberfield_1_1io.html#a842ee5c4459ebdeb6367d50e5fd00ba2">MshEncoding</a> encoding=<a class="el" href="namespaceemberfield_1_1io.html#a842ee5c4459ebdeb6367d50e5fd00ba2a76b8d0dcd02ccaf203c167ced6d7ef31">MshEncoding::Ascii</a>, <a class="el" href="namespaceemberfield_1_1io.html#a644e315fee52c7673193c06964fb5ffc">MshVersion</a> <a class="el" href="namespaceemberfield.html#adc9ef7486d09c3170e31031ba22c1407">version</a>=<a class="el" href="namespaceemberfield_1_1io.html#a644e315fee52c7673193c06964fb5ffca4d96868eccc243bcb7a56481c269c444">MshVersion::V41</a>)</td></tr>
-<tr class="memdesc:a45d7c112507a7ab2bfc533d8cac72c14"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存文件，格式验证完成后才打开目标文件。  <br /></td></tr>
+<tr class="memdesc:a45d7c112507a7ab2bfc533d8cac72c14"><td class="mdescLeft">&#160;</td><td class="mdescRight">在内存中完成编码后，将文档保存到指定路径。  <br /></td></tr>
 <tr class="separator:a45d7c112507a7ab2bfc533d8cac72c14"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1c343445203159fdc4ec398db4cd2a13" id="r_a1c343445203159fdc4ec398db4cd2a13"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1mesh_1_1ElementType.html">mesh::ElementType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io.html#a1c343445203159fdc4ec398db4cd2a13">emberfield::io::mshElementType</a> (int code)</td></tr>
-<tr class="memdesc:a1c343445203159fdc4ec398db4cd2a13"><td class="mdescLeft">&#160;</td><td class="mdescRight">将Gmsh类型编号映射为中立参考单元描述。  <br /></td></tr>
+<tr class="memdesc:a1c343445203159fdc4ec398db4cd2a13"><td class="mdescLeft">&#160;</td><td class="mdescRight">将已登记的 Gmsh 单元编号转换为中立描述。  <br /></td></tr>
 <tr class="separator:a1c343445203159fdc4ec398db4cd2a13"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>定义与网格本体分离的MSH格式适配、限额和文件文档容器。 </p>
+<div class="textblock"><p>在 Gmsh MSH 文件和 EmberField 网格文档之间转换。 </p>
+<dl class="section author"><dt>Author</dt><dd>Mgepahmge (<a href="https://github.com/Mgepahmge">https://github.com/Mgepahmge</a>) </dd></dl>
+<p>读取入口识别 MSH 2.2 和 4.1 的 ASCII 与二进制编码。写出入口按目标协议检查可表示的网格信息。文档保留原版本、遗留元素标签和文本扩展，计算层可单独使用其中的网格。 </p>
 </div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

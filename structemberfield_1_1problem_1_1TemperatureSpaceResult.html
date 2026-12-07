@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>温度空间准备结果；成功仅证明编号完成，不代表算例可执行。  
+<p>保存全温度空间和构建诊断。  
  <a href="structemberfield_1_1problem_1_1TemperatureSpaceResult.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -101,9 +101,10 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a0e1097a56b47832790a3e9d0c824cdd1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>温度空间准备结果；成功仅证明编号完成，不代表算例可执行。 </p>
-<div class="fragment"><div class="line"><span class="keywordflow">if</span>(result.space_) inspect(result.space_-&gt;dofCount()); </div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>保存全温度空间和构建诊断。 </p>
+<p>空间为空时通过诊断定位原因。成功空间保留规定温度所在的自由度，条件准备随后生成约束表。</p>
+<p>诊断的单元标签来自绑定网格，可用它定位原始网格中的单元。成功后保留该指针，并与生成它的 <a class="el" href="classemberfield_1_1problem_1_1BoundCase.html" title="持有通过绑定检查的算例、活动网格和物理引用。">BoundCase</a> 一起传给准备入口，使材料、源和温度空间保持同一活动行布局。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a0e1097a56b47832790a3e9d0c824cdd1" name="a0e1097a56b47832790a3e9d0c824cdd1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0e1097a56b47832790a3e9d0c824cdd1">&#9670;&#160;</a></span>diagnostics_</h2>
 
@@ -137,7 +138,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="TemperatureSpace_8cuh_source.html">TemperatureSpace.cuh</a></li>
+<li>include/Backend/Case/<a class="el" href="TemperatureSpace_8cuh_source.html">TemperatureSpace.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

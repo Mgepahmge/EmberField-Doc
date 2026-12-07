@@ -88,16 +88,16 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>临时选择运算设备，并在退出时恢复调用方设备；禁止复制。  
+<p>在当前线程的词法作用域内选择 CUDA 设备。  
  <a href="classemberfield_1_1linalg_1_1detail_1_1OperationScope.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a200434385fc75e400be6dd42f2f242d8" id="r_a200434385fc75e400be6dd42f2f242d8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1detail_1_1OperationScope.html#a200434385fc75e400be6dd42f2f242d8">OperationScope</a> (int device)</td></tr>
-<tr class="memdesc:a200434385fc75e400be6dd42f2f242d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">激活运算设备。  <br /></td></tr>
+<tr class="memdesc:a200434385fc75e400be6dd42f2f242d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存调用线程的 CUDA 设备并选择目标设备。  <br /></td></tr>
 <tr class="separator:a200434385fc75e400be6dd42f2f242d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5a06c0b34350033152cdc32109f460aa" id="r_a5a06c0b34350033152cdc32109f460aa"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1detail_1_1OperationScope.html#a5a06c0b34350033152cdc32109f460aa">~OperationScope</a> () noexcept</td></tr>
-<tr class="memdesc:a5a06c0b34350033152cdc32109f460aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">尽力恢复原设备，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:a5a06c0b34350033152cdc32109f460aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">在析构线程上尝试恢复构造时记录的设备。  <br /></td></tr>
 <tr class="separator:a5a06c0b34350033152cdc32109f460aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8e2c488d8e633a210f3ce3852c169065" id="r_a8e2c488d8e633a210f3ce3852c169065"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1detail_1_1OperationScope.html#a8e2c488d8e633a210f3ce3852c169065">OperationScope</a> (const <a class="el" href="classemberfield_1_1linalg_1_1detail_1_1OperationScope.html">OperationScope</a> &amp;)=delete</td></tr>
 <tr class="memdesc:a8e2c488d8e633a210f3ce3852c169065"><td class="mdescLeft">&#160;</td><td class="mdescRight">禁止复制设备状态。  <br /></td></tr>
@@ -107,10 +107,18 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a1c661a0fc728f451feac43002cb84afa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>临时选择运算设备，并在退出时恢复调用方设备；禁止复制。 </p>
-<div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1linalg_1_1detail_1_1OperationScope.html">OperationScope</a> scope(vector.deviceId()); </div>
-<div class="ttc" id="aclassemberfield_1_1linalg_1_1detail_1_1OperationScope_html"><div class="ttname"><a href="classemberfield_1_1linalg_1_1detail_1_1OperationScope.html">emberfield::linalg::detail::OperationScope</a></div><div class="ttdoc">临时选择运算设备，并在退出时恢复调用方设备；禁止复制。</div><div class="ttdef"><b>Definition</b> Backend.cuh:18</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<div class="textblock"><p>在当前线程的词法作用域内选择 CUDA 设备。 </p>
+<p>非负设备编号使构造函数先保存线程原设备，再选择目标设备。 负编号直接构造空作用域。正常退出或异常展开时，析构尽力恢复记录的设备， 因此嵌套作用域依次恢复各自记录的进入设备。作用域在进入它的线程上使用， 并由该线程负责退出。流上的提交、等待和缓冲区寿命由具体运算管理。</p>
+<dl class="section user"><dt>使用示例</dt><dd><div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keywordtype">int</span> device = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a0c05107cd453212f0fb8c4a023f50e78">commonDevice</a>({x.deviceId(), y.deviceId()});</div>
+<div class="line">{</div>
+<div class="line">    <a class="code hl_class" href="classemberfield_1_1linalg_1_1detail_1_1OperationScope.html">OperationScope</a> scope(device);</div>
+<div class="line">    <span class="comment">// 这里提交需要当前设备与向量归属一致的运算。</span></div>
+<div class="line">}</div>
+<div class="line"><span class="comment">// 作用域退出时尝试恢复原设备。</span></div>
+<div class="ttc" id="aclassemberfield_1_1linalg_1_1detail_1_1OperationScope_html"><div class="ttname"><a href="classemberfield_1_1linalg_1_1detail_1_1OperationScope.html">emberfield::linalg::detail::OperationScope</a></div><div class="ttdoc">在当前线程的词法作用域内选择 CUDA 设备。</div><div class="ttdef"><b>Definition</b> DeviceScope.cuh:31</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a0c05107cd453212f0fb8c4a023f50e78"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a0c05107cd453212f0fb8c4a023f50e78">emberfield::linalg::detail::commonDevice</a></div><div class="ttdeci">int commonDevice(std::initializer_list&lt; int &gt; devices)</div><div class="ttdoc">从多个归属编号中确定唯一的有效设备。</div><div class="ttdef"><b>Definition</b> DeviceScope.cuh:75</div></div>
+</div><!-- fragment --> </dd></dl>
+</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a200434385fc75e400be6dd42f2f242d8" name="a200434385fc75e400be6dd42f2f242d8"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a200434385fc75e400be6dd42f2f242d8">&#9670;&#160;</a></span>OperationScope() <span class="overload">[1/2]</span></h2>
 
@@ -130,21 +138,24 @@ Public Member Functions</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">explicit</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>激活运算设备。 </p>
+<p>保存调用线程的 CUDA 设备并选择目标设备。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">device</td><td>设备编号，-1 表示不切换。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">device</td><td>目标设备编号，负值跳过设备查询和切换。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>编号有效。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1linalg_1_1detail_1_1OperationScope.html">OperationScope</a> scope(0); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>查询原设备或设置目标设备失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -166,14 +177,13 @@ Public Member Functions</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>尽力恢复原设备，无参数、无额外约束。 </p>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">{ <a class="code hl_class" href="classemberfield_1_1linalg_1_1detail_1_1OperationScope.html">OperationScope</a> scope(0); } </div>
-</div><!-- fragment --> </dd></dl>
+<p>在析构线程上尝试恢复构造时记录的设备。 </p>
+<p>记录值非负时调用 cudaSetDevice，返回状态由析构函数忽略。 </p>
 
 </div>
 </div>
@@ -234,9 +244,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following files:<ul>
-<li>include/Numerics/LinearAlgebra/<a class="el" href="Backend_8cuh_source.html">Backend.cuh</a></li>
-<li>src/Numerics/LinearAlgebra/<a class="el" href="Backend_8cu.html">Backend.cu</a></li>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>include/Core/DataStructure/Execution/<a class="el" href="DeviceScope_8cuh_source.html">DeviceScope.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

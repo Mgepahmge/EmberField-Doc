@@ -1,19 +1,13 @@
 var searchData=
 [
-  ['scalarfield_2ecu_0',['ScalarField.cu',['../ScalarField_8cu.html',1,'']]],
-  ['scalarfield_2ecuh_1',['ScalarField.cuh',['../ScalarField_8cuh.html',1,'']]],
-  ['smoother_2ecuh_2',['Smoother.cuh',['../Smoother_8cuh.html',1,'']]],
-  ['snapshot_2ecu_3',['Snapshot.cu',['../Snapshot_8cu.html',1,'']]],
-  ['snapshot_2ecuh_4',['Snapshot.cuh',['../Snapshot_8cuh.html',1,'']]],
-  ['solve_2dcase_2ecu_5',['solve-case.cu',['../solve-case_8cu.html',1,'']]],
-  ['solve_2dmatrix_2ecu_6',['solve-matrix.cu',['../solve-matrix_8cu.html',1,'']]],
-  ['solver_2ecuh_7',['Solver.cuh',['../Solver_8cuh.html',1,'']]],
-  ['solver_2emd_8',['solver.md',['../solver_8md.html',1,'']]],
-  ['solveresult_2ecuh_9',['SolveResult.cuh',['../SolveResult_8cuh.html',1,'']]],
-  ['space_2dinspect_2ecu_10',['space-inspect.cu',['../space-inspect_8cu.html',1,'']]],
-  ['space_2ecu_11',['Space.cu',['../Space_8cu.html',1,'']]],
-  ['space_2ecuh_12',['Space.cuh',['../Space_8cuh.html',1,'']]],
-  ['storage_2ecu_13',['storage.cu',['../storage_8cu.html',1,'']]],
-  ['system_2ecu_14',['System.cu',['../System_8cu.html',1,'']]],
-  ['system_2ecuh_15',['System.cuh',['../System_8cuh.html',1,'']]]
+  ['readme_2een_2emd_0',['README.en.md',['../README_8en_8md.html',1,'']]],
+  ['readme_2emd_1',['README.md',['../README_8md.html',1,'']]],
+  ['referenceelement_2ecuh_2',['referenceelement.cuh',['../Backend_2FEM_2Element_2ReferenceElement_8cuh.html',1,'(Global Namespace)'],['../Core_2Algorithms_2FEM_2ReferenceElement_8cuh.html',1,'(Global Namespace)'],['../Core_2DataStructure_2FEM_2ReferenceElement_8cuh.html',1,'(Global Namespace)']]],
+  ['region_2ecuh_3',['region.cuh',['../Backend_2Case_2Region_8cuh.html',1,'(Global Namespace)'],['../Core_2Algorithms_2Mesh_2Region_8cuh.html',1,'(Global Namespace)']]],
+  ['resourcelimits_2ecuh_4',['resourcelimits.cuh',['../IO_2Case_2ResourceLimits_8cuh.html',1,'(Global Namespace)'],['../ResourceLimits_8cuh.html',1,'(Global Namespace)']]],
+  ['result_2emd_5',['result.md',['../result_8md.html',1,'']]],
+  ['results_2ecuh_6',['Results.cuh',['../Results_8cuh.html',1,'']]],
+  ['richardson_2ecuh_7',['richardson.cuh',['../Backend_2Solver_2Iterative_2Richardson_8cuh.html',1,'(Global Namespace)'],['../Core_2Algorithms_2Solver_2Richardson_8cuh.html',1,'(Global Namespace)']]],
+  ['run_2ecuh_8',['Run.cuh',['../Run_8cuh.html',1,'']]],
+  ['runobserver_2ecuh_9',['RunObserver.cuh',['../RunObserver_8cuh.html',1,'']]]
 ];

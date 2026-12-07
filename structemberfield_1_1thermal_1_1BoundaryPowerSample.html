@@ -88,29 +88,29 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>已积分的侧面线性功率项。  
+<p>按常数项与节点温度权重表示单个自然边界侧的外向功率。  
  <a href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:aa9279fd29a231ec7f8c3f2b851f35089" id="r_aa9279fd29a231ec7f8c3f2b851f35089"><td class="memItemLeft" align="right" valign="top">std::uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html#aa9279fd29a231ec7f8c3f2b851f35089">dofs_</a> [3]</td></tr>
-<tr class="memdesc:aa9279fd29a231ec7f8c3f2b851f35089"><td class="mdescLeft">&#160;</td><td class="mdescRight">迹DOF。  <br /></td></tr>
+<tr class="memdesc:aa9279fd29a231ec7f8c3f2b851f35089"><td class="mdescLeft">&#160;</td><td class="mdescRight">边界迹的全局温度自由度索引。  <br /></td></tr>
 <tr class="separator:aa9279fd29a231ec7f8c3f2b851f35089"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a97ee8084a06a9cd8fb542b367b6e1753" id="r_a97ee8084a06a9cd8fb542b367b6e1753"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html#a97ee8084a06a9cd8fb542b367b6e1753">weights_</a> [3]</td></tr>
-<tr class="memdesc:a97ee8084a06a9cd8fb542b367b6e1753"><td class="mdescLeft">&#160;</td><td class="mdescRight">∫h Na，通量时为0。  <br /></td></tr>
+<tr class="memdesc:a97ee8084a06a9cd8fb542b367b6e1753"><td class="mdescLeft">&#160;</td><td class="mdescRight">各迹基函数的积分系数。已定对流系数时为 W/K，纯通量时为零。  <br /></td></tr>
 <tr class="separator:a97ee8084a06a9cd8fb542b367b6e1753"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3e1aef04a9cbcdab408f8007884e9c98" id="r_a3e1aef04a9cbcdab408f8007884e9c98"><td class="memItemLeft" align="right" valign="top">unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html#a3e1aef04a9cbcdab408f8007884e9c98">count_</a></td></tr>
-<tr class="memdesc:a3e1aef04a9cbcdab408f8007884e9c98"><td class="mdescLeft">&#160;</td><td class="mdescRight">二或三。  <br /></td></tr>
+<tr class="memdesc:a3e1aef04a9cbcdab408f8007884e9c98"><td class="mdescLeft">&#160;</td><td class="mdescRight">有效迹项数，线性边为 2，线性三角形侧为 3。  <br /></td></tr>
 <tr class="separator:a3e1aef04a9cbcdab408f8007884e9c98"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af6dbcf3d1f61baf20ca4a2f46342adc4" id="r_af6dbcf3d1f61baf20ca4a2f46342adc4"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html#af6dbcf3d1f61baf20ca4a2f46342adc4">constant_</a></td></tr>
-<tr class="memdesc:af6dbcf3d1f61baf20ca4a2f46342adc4"><td class="mdescLeft">&#160;</td><td class="mdescRight">∫q或-∫hT∞。  <br /></td></tr>
+<tr class="memdesc:af6dbcf3d1f61baf20ca4a2f46342adc4"><td class="mdescLeft">&#160;</td><td class="mdescRight">与节点温度无关的功率项，单位 W。  <br /></td></tr>
 <tr class="separator:af6dbcf3d1f61baf20ca4a2f46342adc4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>已积分的侧面线性功率项。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html">BoundaryPowerSample</a> s; </div>
-<div class="ttc" id="astructemberfield_1_1thermal_1_1BoundaryPowerSample_html"><div class="ttname"><a href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html">emberfield::thermal::BoundaryPowerSample</a></div><div class="ttdoc">已积分的侧面线性功率项。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cuh:41</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>按常数项与节点温度权重表示单个自然边界侧的外向功率。 </p>
+<p>已定系数样本的功率为 constant_ 加上前 count_ 个 weights_[a] 与对应全局温度 的乘积之和。规定外向通量只贡献常数项。对流项的节点权重是换热系数与迹基函数的积分， 常数项是对环境温度与换热系数的乘积作积分后取负。正功率表示热量离开活动域，负值表示流入。 二维侧使用乘过厚度的物理面积。</p>
+<dl class="section user"><dt>系数随时间变化时的复用</dt><dd>准备过程也可缓存单位换热系数下的迹基函数面积积分。该记录的权重单位为 m²， 在每个采样时刻乘实际换热系数，并用当前环境温度或外向通量更新常数项后，再用于功率求值。 </dd></dl>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="af6dbcf3d1f61baf20ca4a2f46342adc4" name="af6dbcf3d1f61baf20ca4a2f46342adc4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af6dbcf3d1f61baf20ca4a2f46342adc4">&#9670;&#160;</a></span>constant_</h2>
 
@@ -123,7 +123,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>∫q或-∫hT∞。 </p>
+<p>与节点温度无关的功率项，单位 W。 </p>
 
 </div>
 </div>
@@ -139,7 +139,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>二或三。 </p>
+<p>有效迹项数，线性边为 2，线性三角形侧为 3。 </p>
 
 </div>
 </div>
@@ -155,7 +155,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>迹DOF。 </p>
+<p>边界迹的全局温度自由度索引。 </p>
 
 </div>
 </div>
@@ -171,12 +171,12 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>∫h Na，通量时为0。 </p>
+<p>各迹基函数的积分系数。已定对流系数时为 W/K，纯通量时为零。 </p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Thermal/<a class="el" href="PostprocessOperations_8cuh_source.html">PostprocessOperations.cuh</a></li>
+<li>include/Core/DataStructure/Thermal/<a class="el" href="Samples_8cuh_source.html">Samples.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

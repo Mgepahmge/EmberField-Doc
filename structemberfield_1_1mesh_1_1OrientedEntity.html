@@ -89,7 +89,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>表示有向实体关联；允许仅载入局部网格时关联外部实体。  
+<p>记录实体关联及相对方向。引用可指向局部网格之外的实体。  
  <a href="structemberfield_1_1mesh_1_1OrientedEntity.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -104,14 +104,12 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:add64e02c935236911617afdd069f125e"><td class="mdescLeft">&#160;</td><td class="mdescRight">被引用实体。  <br /></td></tr>
 <tr class="separator:add64e02c935236911617afdd069f125e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0b00fd55cedbc576d1b208c4a0f4f4d2" id="r_a0b00fd55cedbc576d1b208c4a0f4f4d2"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1OrientedEntity.html#a0b00fd55cedbc576d1b208c4a0f4f4d2">orientation_</a> {1}</td></tr>
-<tr class="memdesc:a0b00fd55cedbc576d1b208c4a0f4f4d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">+1或-1，不擅自翻转单元节点次序。  <br /></td></tr>
+<tr class="memdesc:a0b00fd55cedbc576d1b208c4a0f4f4d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">+1 或 -1，默认 +1。  <br /></td></tr>
 <tr class="separator:a0b00fd55cedbc576d1b208c4a0f4f4d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>表示有向实体关联；允许仅载入局部网格时关联外部实体。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1mesh_1_1OrientedEntity.html">OrientedEntity</a> edge{{1,3},-1}; </div>
-<div class="ttc" id="astructemberfield_1_1mesh_1_1OrientedEntity_html"><div class="ttname"><a href="structemberfield_1_1mesh_1_1OrientedEntity.html">emberfield::mesh::OrientedEntity</a></div><div class="ttdoc">表示有向实体关联；允许仅载入局部网格时关联外部实体。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:29</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>记录实体关联及相对方向。引用可指向局部网格之外的实体。 </p>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="ae50c4ed71b2f58804214195616a5c374" name="ae50c4ed71b2f58804214195616a5c374"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae50c4ed71b2f58804214195616a5c374">&#9670;&#160;</a></span>operator==()</h2>
 
@@ -169,12 +167,12 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>+1或-1，不擅自翻转单元节点次序。 </p>
+<p>+1 或 -1，默认 +1。 </p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/DataStructure/Mesh/<a class="el" href="Mesh_8cuh_source.html">Mesh.cuh</a></li>
+<li>include/Core/DataStructure/Mesh/<a class="el" href="Mesh_8cuh_source.html">Mesh.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

@@ -88,28 +88,31 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>区域批归约结果。  
+<p>保存选定单元集合上的温度极值和可相加的体积积分。  
  <a href="structemberfield_1_1thermal_1_1RegionStatistics.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:adf5b92f2f9153ff4e3ce9b7af84af389" id="r_adf5b92f2f9153ff4e3ce9b7af84af389"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1RegionStatistics.html#adf5b92f2f9153ff4e3ce9b7af84af389">minimum_</a></td></tr>
+<tr class="memdesc:adf5b92f2f9153ff4e3ce9b7af84af389"><td class="mdescLeft">&#160;</td><td class="mdescRight">区域最低温度，单位 K。  <br /></td></tr>
 <tr class="separator:adf5b92f2f9153ff4e3ce9b7af84af389"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6346cc41e9af35d536ae2c320630e962" id="r_a6346cc41e9af35d536ae2c320630e962"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1RegionStatistics.html#a6346cc41e9af35d536ae2c320630e962">maximum_</a></td></tr>
+<tr class="memdesc:a6346cc41e9af35d536ae2c320630e962"><td class="mdescLeft">&#160;</td><td class="mdescRight">区域最高温度，单位 K。  <br /></td></tr>
 <tr class="separator:a6346cc41e9af35d536ae2c320630e962"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3be5ae936a20039094ab5c12e431313f" id="r_a3be5ae936a20039094ab5c12e431313f"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1RegionStatistics.html#a3be5ae936a20039094ab5c12e431313f">integral_</a></td></tr>
+<tr class="memdesc:a3be5ae936a20039094ab5c12e431313f"><td class="mdescLeft">&#160;</td><td class="mdescRight">区域温度体积分之和，单位 K·m³。  <br /></td></tr>
 <tr class="separator:a3be5ae936a20039094ab5c12e431313f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab9370665f59f0892a93deee286ba8d53" id="r_ab9370665f59f0892a93deee286ba8d53"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1RegionStatistics.html#ab9370665f59f0892a93deee286ba8d53">energy_</a></td></tr>
+<tr class="memdesc:ab9370665f59f0892a93deee286ba8d53"><td class="mdescLeft">&#160;</td><td class="mdescRight">区域储热量之和，单位 J。  <br /></td></tr>
 <tr class="separator:ab9370665f59f0892a93deee286ba8d53"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa2642fe2effe0fa3ceff42341c8ec34a" id="r_aa2642fe2effe0fa3ceff42341c8ec34a"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1RegionStatistics.html#aa2642fe2effe0fa3ceff42341c8ec34a">volume_</a></td></tr>
-<tr class="memdesc:aa2642fe2effe0fa3ceff42341c8ec34a"><td class="mdescLeft">&#160;</td><td class="mdescRight">极值、温度体积分、储能与体积。  <br /></td></tr>
+<tr class="memdesc:aa2642fe2effe0fa3ceff42341c8ec34a"><td class="mdescLeft">&#160;</td><td class="mdescRight">区域各单元物理体积之和，单位 m³。  <br /></td></tr>
 <tr class="separator:aa2642fe2effe0fa3ceff42341c8ec34a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>区域批归约结果。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1thermal_1_1RegionStatistics.html">RegionStatistics</a> s{}; </div>
-<div class="ttc" id="astructemberfield_1_1thermal_1_1RegionStatistics_html"><div class="ttname"><a href="structemberfield_1_1thermal_1_1RegionStatistics.html">emberfield::thermal::RegionStatistics</a></div><div class="ttdoc">区域批归约结果。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cuh:57</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>保存选定单元集合上的温度极值和可相加的体积积分。 </p>
+<p>最低、最高温度分别在各单元极值间取最小和最大。温度积分、储热量及物理体积逐单元相加。 体积平均温度由调用方用 integral_ 除以正的 volume_ 计算，因此不同体积的单元按各自体积加权。 二维的体积包含模型厚度。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="ab9370665f59f0892a93deee286ba8d53" name="ab9370665f59f0892a93deee286ba8d53"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab9370665f59f0892a93deee286ba8d53">&#9670;&#160;</a></span>energy_</h2>
 
@@ -121,6 +124,8 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>区域储热量之和，单位 J。 </p>
 
 </div>
 </div>
@@ -136,6 +141,8 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>区域温度体积分之和，单位 K·m³。 </p>
+
 </div>
 </div>
 <a id="a6346cc41e9af35d536ae2c320630e962" name="a6346cc41e9af35d536ae2c320630e962"></a>
@@ -149,6 +156,8 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>区域最高温度，单位 K。 </p>
 
 </div>
 </div>
@@ -164,6 +173,8 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>区域最低温度，单位 K。 </p>
+
 </div>
 </div>
 <a id="aa2642fe2effe0fa3ceff42341c8ec34a" name="aa2642fe2effe0fa3ceff42341c8ec34a"></a>
@@ -178,12 +189,12 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>极值、温度体积分、储能与体积。 </p>
+<p>区域各单元物理体积之和，单位 m³。 </p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Thermal/<a class="el" href="PostprocessOperations_8cuh_source.html">PostprocessOperations.cuh</a></li>
+<li>include/Core/DataStructure/Thermal/<a class="el" href="Samples_8cuh_source.html">Samples.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

@@ -89,44 +89,44 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>按母元侧序保存正测度和外法向，不携带物理厚度。  
+<p>保存母单元一侧的有序顶点、迹编号、测度和单位外法向。  
  <a href="classemberfield_1_1fem_1_1FacetGeometry.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a92bdbdcab5eb7a764ce60ab6d372d291" id="r_a92bdbdcab5eb7a764ce60ab6d372d291"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1mesh_1_1FacetUse.html">mesh::FacetUse</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FacetGeometry.html#a92bdbdcab5eb7a764ce60ab6d372d291">use</a> () const noexcept</td></tr>
-<tr class="memdesc:a92bdbdcab5eb7a764ce60ab6d372d291"><td class="mdescLeft">&#160;</td><td class="mdescRight">母元局部侧；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a92bdbdcab5eb7a764ce60ab6d372d291"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询母单元侧身份。  <br /></td></tr>
 <tr class="separator:a92bdbdcab5eb7a764ce60ab6d372d291"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8d12cb7de0254364a968876444ce143c" id="r_a8d12cb7de0254364a968876444ce143c"><td class="memItemLeft" align="right" valign="top">unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FacetGeometry.html#a8d12cb7de0254364a968876444ce143c">dimension</a> () const noexcept</td></tr>
-<tr class="memdesc:a8d12cb7de0254364a968876444ce143c"><td class="mdescLeft">&#160;</td><td class="mdescRight">母单元维数；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a8d12cb7de0254364a968876444ce143c"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询母单元维数。  <br /></td></tr>
 <tr class="separator:a8d12cb7de0254364a968876444ce143c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9b6ffd7fa1c83adf7aa999e2b57be1b1" id="r_a9b6ffd7fa1c83adf7aa999e2b57be1b1"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; std::size_t &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FacetGeometry.html#a9b6ffd7fa1c83adf7aa999e2b57be1b1">parentLocalDofs</a> () const noexcept</td></tr>
-<tr class="memdesc:a9b6ffd7fa1c83adf7aa999e2b57be1b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">迹到母局部映射；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a9b6ffd7fa1c83adf7aa999e2b57be1b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询侧迹编号到母单元编号的映射。  <br /></td></tr>
 <tr class="separator:a9b6ffd7fa1c83adf7aa999e2b57be1b1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2851e0fcd84c59886f0160c1aea670ad" id="r_a2851e0fcd84c59886f0160c1aea670ad"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; std::array&lt; double, 3 &gt; &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FacetGeometry.html#a2851e0fcd84c59886f0160c1aea670ad">vertices</a> () const noexcept</td></tr>
-<tr class="memdesc:a2851e0fcd84c59886f0160c1aea670ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">有序米制侧顶点；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a2851e0fcd84c59886f0160c1aea670ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询有序侧顶点。  <br /></td></tr>
 <tr class="separator:a2851e0fcd84c59886f0160c1aea670ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a83ce8833b82927c1b08929e8955b67fb" id="r_a83ce8833b82927c1b08929e8955b67fb"><td class="memItemLeft" align="right" valign="top">const std::array&lt; double, 3 &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FacetGeometry.html#a83ce8833b82927c1b08929e8955b67fb">normal</a> () const noexcept</td></tr>
-<tr class="memdesc:a83ce8833b82927c1b08929e8955b67fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">单位外法向；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a83ce8833b82927c1b08929e8955b67fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询相对于母单元的外法向。  <br /></td></tr>
 <tr class="separator:a83ce8833b82927c1b08929e8955b67fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a490c9e5e5d8ab6138173298032fbb8b7" id="r_a490c9e5e5d8ab6138173298032fbb8b7"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FacetGeometry.html#a490c9e5e5d8ab6138173298032fbb8b7">surfaceJacobian</a> () const noexcept</td></tr>
-<tr class="memdesc:a490c9e5e5d8ab6138173298032fbb8b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">侧Jacobian测度；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a490c9e5e5d8ab6138173298032fbb8b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询参考侧到物理侧的测度缩放。  <br /></td></tr>
 <tr class="separator:a490c9e5e5d8ab6138173298032fbb8b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa95f4d8ff7fee8d8cbd5f35819d3a69c" id="r_aa95f4d8ff7fee8d8cbd5f35819d3a69c"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FacetGeometry.html#aa95f4d8ff7fee8d8cbd5f35819d3a69c">measure</a> () const noexcept</td></tr>
-<tr class="memdesc:aa95f4d8ff7fee8d8cbd5f35819d3a69c"><td class="mdescLeft">&#160;</td><td class="mdescRight">长度或面积；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:aa95f4d8ff7fee8d8cbd5f35819d3a69c"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询物理侧测度。  <br /></td></tr>
 <tr class="separator:aa95f4d8ff7fee8d8cbd5f35819d3a69c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:a2886bc2e5852af313f73ac4e63422f5e" id="r_a2886bc2e5852af313f73ac4e63422f5e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1fem_1_1FacetGeometry.html">FacetGeometry</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FacetGeometry.html#a2886bc2e5852af313f73ac4e63422f5e">buildFacetGeometry</a> (const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">FiniteElementSpace</a> &amp;, const <a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html">AffineCellGeometry</a> &amp;, std::size_t, const <a class="el" href="structemberfield_1_1fem_1_1GeometryOptions.html">GeometryOptions</a> &amp;)</td></tr>
-<tr class="memdesc:a2886bc2e5852af313f73ac4e63422f5e"><td class="mdescLeft">&#160;</td><td class="mdescRight">构建母单元侧及外向。  <br /></td></tr>
-<tr class="separator:a2886bc2e5852af313f73ac4e63422f5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae3eb9da887401a43abef1b12afc652dd" id="r_ae3eb9da887401a43abef1b12afc652dd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1fem_1_1FacetGeometry.html">FacetGeometry</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FacetGeometry.html#ae3eb9da887401a43abef1b12afc652dd">buildFacetGeometry</a> (const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">FiniteElementSpace</a> &amp;space, const <a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html">AffineCellGeometry</a> &amp;cell, std::size_t localSide, const <a class="el" href="structemberfield_1_1fem_1_1GeometryOptions.html">GeometryOptions</a> &amp;options)</td></tr>
+<tr class="memdesc:ae3eb9da887401a43abef1b12afc652dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">按指定母单元局部侧求米制几何与单位外法向。  <br /></td></tr>
+<tr class="separator:ae3eb9da887401a43abef1b12afc652dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>按母元侧序保存正测度和外法向，不携带物理厚度。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> f=<a class="code hl_friend" href="classemberfield_1_1fem_1_1FacetGeometry.html#a2886bc2e5852af313f73ac4e63422f5e">buildFacetGeometry</a>(space,cell,0,o); </div>
-<div class="ttc" id="aclassemberfield_1_1fem_1_1FacetGeometry_html_a2886bc2e5852af313f73ac4e63422f5e"><div class="ttname"><a href="classemberfield_1_1fem_1_1FacetGeometry.html#a2886bc2e5852af313f73ac4e63422f5e">emberfield::fem::FacetGeometry::buildFacetGeometry</a></div><div class="ttdeci">friend FacetGeometry buildFacetGeometry(const FiniteElementSpace &amp;, const AffineCellGeometry &amp;, std::size_t, const GeometryOptions &amp;)</div><div class="ttdoc">构建母单元侧及外向。</div><div class="ttdef"><b>Definition</b> Geometry.cu:175</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>保存母单元一侧的有序顶点、迹编号、测度和单位外法向。 </p>
+<p><a class="el" href="classemberfield_1_1fem_1_1FacetGeometry.html#a9b6ffd7fa1c83adf7aa999e2b57be1b1" title="查询侧迹编号到母单元编号的映射。">parentLocalDofs()</a>[i] 给出第 i 个侧顶点在母单元中的局部编号。二维侧的 <a class="el" href="classemberfield_1_1fem_1_1FacetGeometry.html#a490c9e5e5d8ab6138173298032fbb8b7" title="查询参考侧到物理侧的测度缩放。">surfaceJacobian()</a> 为线段长度，三维侧为三角形面积的两倍，对应参考三角形的面积为 1/2。侧积分以这些测度缩放参考权重，二维模型的物理厚度由调用层另外应用。</p>
+<p>母元使用记录用于回查空间编号。两个相邻母单元会各有自己的局部侧次序和外向法向。 </p>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a8d12cb7de0254364a968876444ce143c" name="a8d12cb7de0254364a968876444ce143c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8d12cb7de0254364a968876444ce143c">&#9670;&#160;</a></span>dimension()</h2>
 
@@ -150,9 +150,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>母单元维数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.dimension(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询母单元维数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>边的母单元为 2，三角侧的母单元为 3。 </dd></dl>
 
 </div>
 </div>
@@ -179,9 +178,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>长度或面积；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.measure(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询物理侧测度。 </p>
+<dl class="section return"><dt>Returns</dt><dd>二维为长度，三维为面积。 </dd></dl>
 
 </div>
 </div>
@@ -208,9 +206,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>单位外法向；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.normal(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询相对于母单元的外法向。 </p>
+<dl class="section return"><dt>Returns</dt><dd>三个分量的单位向量引用，二维 z 分量为零。 </dd></dl>
 
 </div>
 </div>
@@ -237,9 +234,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>迹到母局部映射；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.parentLocalDofs();</div>
-</div><!-- fragment --> </dd></dl>
+<p>查询侧迹编号到母单元编号的映射。 </p>
+<dl class="section return"><dt>Returns</dt><dd>与侧顶点同序的局部编号引用。 </dd></dl>
 
 </div>
 </div>
@@ -266,9 +262,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>侧Jacobian测度；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.surfaceJacobian();</div>
-</div><!-- fragment --> </dd></dl>
+<p>查询参考侧到物理侧的测度缩放。 </p>
+<dl class="section return"><dt>Returns</dt><dd>二维为边长，三维为三角侧面积的两倍。 </dd></dl>
 
 </div>
 </div>
@@ -295,9 +290,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>母元局部侧；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.use(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询母单元侧身份。 </p>
+<dl class="section return"><dt>Returns</dt><dd>原网格母单元引用与局部侧号。 </dd></dl>
 
 </div>
 </div>
@@ -324,15 +318,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>有序米制侧顶点；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.vertices(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询有序侧顶点。 </p>
+<dl class="section return"><dt>Returns</dt><dd>沿母单元参考侧顺序保存的米制坐标引用。 </dd></dl>
 
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="a2886bc2e5852af313f73ac4e63422f5e" name="a2886bc2e5852af313f73ac4e63422f5e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2886bc2e5852af313f73ac4e63422f5e">&#9670;&#160;</a></span>buildFacetGeometry</h2>
+<a id="ae3eb9da887401a43abef1b12afc652dd" name="ae3eb9da887401a43abef1b12afc652dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3eb9da887401a43abef1b12afc652dd">&#9670;&#160;</a></span>buildFacetGeometry</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -377,24 +370,35 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>构建母单元侧及外向。 </p>
+<p>按指定母单元局部侧求米制几何与单位外法向。 </p>
+<p>使用母单元的参考侧映射提取局部顶点。二维构造线段的垂直方向，三维由侧边向量构造法向，再借助对侧母顶点的位置确定外向。保留参考侧顶点顺序，通过调整法向符号确定方向。构建过程中核对侧测度、法向的单位长度及切向正交性。</p>
+<p>单侧构建以给定母单元为参照。共享侧两边都可独立计算。是否为活动域外侧由整域拓扑的母单元使用数判定。</p>
+<dl class="section user"><dt>外向的判定</dt><dd></dd></dl>
+<p>取从首个侧顶点指向母单元对侧顶点的向量，并用母单元最长边缩放。候选单位法向与该向量点积为正时，法向朝向母单元内部，工厂将其反号。点积绝对值小于或等于 detTolerance_ 时报告方向无法稳定判定。最后检查法向的长度误差，以及它与各单位侧切向量的点积绝对值。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">space</td><td>空间。</td></tr>
-    <tr><td class="paramname">cell</td><td>母单元几何。 </td></tr>
-    <tr><td class="paramname">localSide</td><td>局部侧。</td></tr>
-    <tr><td class="paramname">options</td><td>原几何策略。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">space</td><td>包含该母单元的有限元空间。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">cell</td><td>由同一空间和选项构建的母单元几何。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">localSide</td><td>从零开始的母单元参考侧号。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">options</td><td>构建母单元几何时使用的选项。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>cell必须来自相同space与options。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>有序侧几何；非法参数/越界抛标准异常，数值失败抛EvaluationError。 <div class="fragment"><div class="line"><span class="keyword">auto</span> f=<a class="code hl_friend" href="classemberfield_1_1fem_1_1FacetGeometry.html#a2886bc2e5852af313f73ac4e63422f5e">buildFacetGeometry</a>(space,g,1,o); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>调用方保证 cell 与 space 共享来源及坐标策略。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>按参考侧顺序保存的几何及迹映射。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>选项非法、母单元缺失或维数不符。 </td></tr>
+    <tr><td class="paramname">std::out_of_range</td><td>母单元局部侧号越界。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">EvaluationError</a></td><td>侧退化、外向无法确定或几何量不可表示。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/FEM/Element/<a class="el" href="Geometry_8cuh_source.html">Geometry.cuh</a></li>
+<li>include/Backend/FEM/Element/<a class="el" href="Backend_2FEM_2Element_2Geometry_8cuh_source.html">Geometry.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

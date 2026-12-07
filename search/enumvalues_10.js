@@ -1,11 +1,19 @@
 var searchData=
 [
-  ['segment_0',['Segment',['../namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a4b77e2a9d8e9cfc299f504b32d6e3d2b',1,'emberfield::mesh']]],
-  ['skyblue_1',['SkyBlue',['../namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0beace0e27a9031d2062e7c3c99c9e691432',1,'emberfield']]],
-  ['solid3d_2',['Solid3d',['../namespaceemberfield_1_1problem.html#a7246779dcc68618f1c0fa1a8b143c4d7a5dc662937b70f46090146316e0a76770',1,'emberfield::problem']]],
-  ['solidxyz_3',['SolidXYZ',['../namespaceemberfield_1_1fem.html#a5ab5c4241f73a4d08551e2213fdfe14aa917495f678a3826c244998df91ae205b',1,'emberfield::fem']]],
-  ['solvability_4',['Solvability',['../namespaceemberfield_1_1problem.html#a82cdfeb65789a8d28692040370eecf3ea035fbab87ac360dd0fb83fcdd6177dc9',1,'emberfield::problem']]],
-  ['springgreen_5',['SpringGreen',['../namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bea15f6c548bb8353c5d3723be54cb331c0',1,'emberfield']]],
-  ['steady_6',['Steady',['../namespaceemberfield_1_1problem.html#a5a0594b6d7eb60dfe95beb83accddd28a9ede786e1e3175585aacb6d383a09aaf',1,'emberfield::problem']]],
-  ['storedenergy_7',['StoredEnergy',['../namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543ac8aea1ef471838e1b955669e3a5af5f7',1,'emberfield::problem']]]
+  ['saving_0',['Saving',['../namespaceemberfield_1_1problem.html#a8c8f3a0c1af47c38e95c3b585f23a569a4e11db406c6c9f234fe8579cc9bc5ef6',1,'emberfield::problem']]],
+  ['segment_1',['Segment',['../namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a4b77e2a9d8e9cfc299f504b32d6e3d2b',1,'emberfield::mesh']]],
+  ['settingup_2',['SettingUp',['../namespaceemberfield_1_1problem.html#a8c8f3a0c1af47c38e95c3b585f23a569a352bb2fddab3ec9177f284fb0853dab2',1,'emberfield::problem']]],
+  ['skyblue_3',['SkyBlue',['../namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0beace0e27a9031d2062e7c3c99c9e691432',1,'emberfield']]],
+  ['solid3d_4',['Solid3d',['../namespaceemberfield_1_1problem.html#a7246779dcc68618f1c0fa1a8b143c4d7a5dc662937b70f46090146316e0a76770',1,'emberfield::problem']]],
+  ['solidxyz_5',['SolidXYZ',['../namespaceemberfield_1_1fem.html#a5ab5c4241f73a4d08551e2213fdfe14aa917495f678a3826c244998df91ae205b',1,'emberfield::fem']]],
+  ['solvability_6',['Solvability',['../namespaceemberfield_1_1problem.html#a82cdfeb65789a8d28692040370eecf3ea035fbab87ac360dd0fb83fcdd6177dc9',1,'emberfield::problem']]],
+  ['solveaccepted_7',['SolveAccepted',['../namespaceemberfield_1_1problem.html#abcfac3f3e7a59f382370b9edfbf8ac2aa247008ae58d2f0eabdd5de807d3db105',1,'emberfield::problem']]],
+  ['solving_8',['Solving',['../namespaceemberfield_1_1problem.html#a8c8f3a0c1af47c38e95c3b585f23a569a3b6e51cc6847c35d1451962a7927bb8b',1,'emberfield::problem']]],
+  ['springgreen_9',['SpringGreen',['../namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bea15f6c548bb8353c5d3723be54cb331c0',1,'emberfield']]],
+  ['ssor_10',['ssor',['../namespaceemberfield.html#a01722e347f3e5b9d101daf2414c92b49a07e96aa4428e9ea3d0ce9314f13e248e',1,'emberfield::Ssor'],['../namespaceemberfield_1_1preconditioner_1_1detail.html#ab39be63f6d1606c7f013974402ac08d9a07e96aa4428e9ea3d0ce9314f13e248e',1,'emberfield::preconditioner::detail::Ssor']]],
+  ['stage_11',['Stage',['../namespaceemberfield_1_1problem.html#abcfac3f3e7a59f382370b9edfbf8ac2aa64c6da2436465d11573858d46056b95d',1,'emberfield::problem']]],
+  ['steady_12',['Steady',['../namespaceemberfield_1_1problem.html#a5a0594b6d7eb60dfe95beb83accddd28a9ede786e1e3175585aacb6d383a09aaf',1,'emberfield::problem']]],
+  ['stepcommitted_13',['StepCommitted',['../namespaceemberfield_1_1problem.html#abcfac3f3e7a59f382370b9edfbf8ac2aa198e6c3ee7dab10bb4e27e144830ed91',1,'emberfield::problem']]],
+  ['stepstarted_14',['StepStarted',['../namespaceemberfield_1_1problem.html#abcfac3f3e7a59f382370b9edfbf8ac2aa236c567dda3391704d88426d2210f522',1,'emberfield::problem']]],
+  ['storedenergy_15',['StoredEnergy',['../namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543ac8aea1ef471838e1b955669e3a5af5f7',1,'emberfield::problem']]]
 ];

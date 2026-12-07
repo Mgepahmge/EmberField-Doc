@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>控制读取和绑定的宿主资源消耗；不允许输入文件自行提高限额。  
+<p>配置读取与语义校验使用的输入预算。  
  <a href="structemberfield_1_1problem_1_1CaseLimits.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -113,11 +113,9 @@ Public Attributes</h2></td></tr>
 <tr class="separator:ae79f8ca3e625720bcbef5dd8e478e8ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>控制读取和绑定的宿主资源消耗；不允许输入文件自行提高限额。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1CaseLimits.html">CaseLimits</a> limits; limits.<a class="code hl_variable" href="structemberfield_1_1problem_1_1CaseLimits.html#a229614f94a1e6cee97be13734f76a8a3">maxBytes_</a>=1024*1024; </div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1CaseLimits_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseLimits.html">emberfield::problem::CaseLimits</a></div><div class="ttdoc">控制读取和绑定的宿主资源消耗；不允许输入文件自行提高限额。</div><div class="ttdef"><b>Definition</b> Diagnostics.cuh:31</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1CaseLimits_html_a229614f94a1e6cee97be13734f76a8a3"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseLimits.html#a229614f94a1e6cee97be13734f76a8a3">emberfield::problem::CaseLimits::maxBytes_</a></div><div class="ttdeci">std::size_t maxBytes_</div><div class="ttdoc">最大配置字节数。</div><div class="ttdef"><b>Definition</b> Diagnostics.cuh:32</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>配置读取与语义校验使用的输入预算。 </p>
+<p>文件读取使用字节、值数、字符串和嵌套上限。程序化输入也受记录规模、 字符串长度与选择器深度约束。maxDiagnostics_ 控制可保留的诊断数量， 超限后的错误结论仍由 <a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html" title="按限额收集诊断并独立记录错误结论。">Diagnostics</a> 跟踪。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a229614f94a1e6cee97be13734f76a8a3" name="a229614f94a1e6cee97be13734f76a8a3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a229614f94a1e6cee97be13734f76a8a3">&#9670;&#160;</a></span>maxBytes_</h2>
 
@@ -215,7 +213,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Diagnostics_8cuh_source.html">Diagnostics.cuh</a></li>
+<li>include/Core/DataStructure/Case/<a class="el" href="Diagnostics_8cuh_source.html">Diagnostics.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

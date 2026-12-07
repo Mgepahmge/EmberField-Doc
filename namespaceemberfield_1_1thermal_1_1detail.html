@@ -88,6 +88,9 @@ $(function() {
   <div class="headertitle"><div class="title">emberfield::thermal::detail Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>后处理专用的有界设备执行组件，不改变独立主机适配接口。  
+<a href="namespaceemberfield_1_1thermal_1_1detail.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
@@ -99,6 +102,9 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html">LocalResultAccess</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">校验局部结果后接管；主机积分和GPU回读共用。  <a href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1detail_1_1P1PostprocessWorkspace.html">P1PostprocessWorkspace</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">为固定 P1 样本序列复用设备输入、单元输出和区域规约空间。  <a href="classemberfield_1_1thermal_1_1detail_1_1P1PostprocessWorkspace.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="concepts" name="concepts"></a>
@@ -116,12 +122,17 @@ Functions</h2></td></tr>
 <tr class="memdesc:a69336b3e0e00ebe32a88bf3439253ab2"><td class="mdescLeft">&#160;</td><td class="mdescRight">数组大小受检乘法。  <br /></td></tr>
 <tr class="separator:a69336b3e0e00ebe32a88bf3439253ab2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Function Documentation</h2>
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>后处理专用的有界设备执行组件，不改变独立主机适配接口。 </p>
+</div><h2 class="groupheader">Function Documentation</h2>
 <a id="a71bd79833650b48081f61d7b82eb5b5c" name="a71bd79833650b48081f61d7b82eb5b5c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a71bd79833650b48081f61d7b82eb5b5c">&#9670;&#160;</a></span>cudaCheck()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void emberfield::thermal::detail::cudaCheck </td>
@@ -141,19 +152,24 @@ Functions</h2></td></tr>
           <td></td><td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>检查CUDA操作。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">status</td><td>返回码。</td></tr>
-    <tr><td class="paramname">operation</td><td>操作名。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">status</td><td>返回码。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">operation</td><td>操作名。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值，失败抛CudaError。<div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1thermal_1_1detail.html#a71bd79833650b48081f61d7b82eb5b5c">cudaCheck</a>(cudaGetLastError(),<span class="stringliteral">&quot;launch&quot;</span>); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_1_1detail_html_a71bd79833650b48081f61d7b82eb5b5c"><div class="ttname"><a href="namespaceemberfield_1_1thermal_1_1detail.html#a71bd79833650b48081f61d7b82eb5b5c">emberfield::thermal::detail::cudaCheck</a></div><div class="ttdeci">void cudaCheck(cudaError_t status, const char *operation)</div><div class="ttdoc">检查CUDA操作。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:21</div></div>
+<dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>无返回值，失败抛CudaError。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1thermal_1_1detail.html#a71bd79833650b48081f61d7b82eb5b5c">cudaCheck</a>(cudaGetLastError(), <span class="stringliteral">&quot;launch&quot;</span>);</div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_1_1detail_html_a71bd79833650b48081f61d7b82eb5b5c"><div class="ttname"><a href="namespaceemberfield_1_1thermal_1_1detail.html#a71bd79833650b48081f61d7b82eb5b5c">emberfield::thermal::detail::cudaCheck</a></div><div class="ttdeci">void cudaCheck(cudaError_t status, const char *operation)</div><div class="ttdoc">检查CUDA操作。</div><div class="ttdef"><b>Definition</b> GpuBatchAccess.cuh:35</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -163,6 +179,9 @@ Functions</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">std::size_t emberfield::thermal::detail::product </td>
@@ -188,20 +207,25 @@ Functions</h2></td></tr>
           <td></td><td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>数组大小受检乘法。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">a</td><td>大小。</td></tr>
-    <tr><td class="paramname">b</td><td>大小。</td></tr>
-    <tr><td class="paramname">limit</td><td>数组预算。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">a</td><td>大小。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">b</td><td>大小。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">limit</td><td>数组预算。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>乘积，否则length_error。<div class="fragment"><div class="line"><span class="keyword">auto</span> n=<a class="code hl_function" href="namespaceemberfield_1_1thermal_1_1detail.html#a69336b3e0e00ebe32a88bf3439253ab2">product</a>(e,q,limit); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_1_1detail_html_a69336b3e0e00ebe32a88bf3439253ab2"><div class="ttname"><a href="namespaceemberfield_1_1thermal_1_1detail.html#a69336b3e0e00ebe32a88bf3439253ab2">emberfield::thermal::detail::product</a></div><div class="ttdeci">std::size_t product(std::size_t a, std::size_t b, std::size_t limit)</div><div class="ttdoc">数组大小受检乘法。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:28</div></div>
+<dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>乘积，否则length_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> n = <a class="code hl_function" href="namespaceemberfield_1_1thermal_1_1detail.html#a69336b3e0e00ebe32a88bf3439253ab2">product</a>(e, q, limit);</div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_1_1detail_html_a69336b3e0e00ebe32a88bf3439253ab2"><div class="ttname"><a href="namespaceemberfield_1_1thermal_1_1detail.html#a69336b3e0e00ebe32a88bf3439253ab2">emberfield::thermal::detail::product</a></div><div class="ttdeci">std::size_t product(std::size_t a, std::size_t b, std::size_t limit)</div><div class="ttdoc">数组大小受检乘法。</div><div class="ttdef"><b>Definition</b> GpuBatchAccess.cuh:51</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

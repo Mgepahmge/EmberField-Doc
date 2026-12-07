@@ -1,20 +1,17 @@
 var searchData=
 [
-  ['last_5f_0',['last_',['../structemberfield_1_1problem_1_1ThermalEvolutionContext_1_1Impl.html#a73deb55a1a76e33d1157f265feab767e',1,'emberfield::problem::ThermalEvolutionContext::Impl']]],
-  ['left_5f_1',['left_',['../Postprocess_8cu.html#a389d4e77231361af8066fcd88041dd6a',1,'Postprocess.cu']]],
+  ['labels_5f_0',['labels_',['../structemberfield_1_1algorithms_1_1fem_1_1AssemblyOutput.html#aca9841e899ce0dcfef89bfdd56759ba7',1,'emberfield::algorithms::fem::AssemblyOutput']]],
+  ['left_5f_1',['left_',['../structemberfield_1_1algorithms_1_1fem_1_1SimplexBox.html#a0499eb3a159d45281d2d0fbf1d5675b1',1,'emberfield::algorithms::fem::SimplexBox']]],
   ['legacyelementtags_5f_2',['legacyElementTags_',['../structemberfield_1_1io_1_1MshDocument.html#a3e3cd337400d0c96e12fbfce1eee3f85',1,'emberfield::io::MshDocument']]],
-  ['levels_5f_3',['levels_',['../structemberfield_1_1Amg_1_1State.html#a37b3f756eb1ed6c6ccf207bcb9acab85',1,'emberfield::Amg::State']]],
-  ['limit_5f_4',['limit_',['../structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#aa515035795d9413e9c5adf841c287697',1,'emberfield::io::ResultArchive::Impl']]],
-  ['limits_5f_5',['limits_',['../Msh_8cu.html#aca00b75805b79be9f9bc17acdb674b40',1,'limits_:&#160;Msh.cu'],['../Case_8cu.html#aafcf3aba92078285a454c041b5c40a7a',1,'limits_:&#160;Case.cu'],['../Region_8cu.html#aafcf3aba92078285a454c041b5c40a7a',1,'limits_:&#160;Region.cu'],['../Validation_8cu.html#aafcf3aba92078285a454c041b5c40a7a',1,'limits_:&#160;Validation.cu'],['../structemberfield_1_1problem_1_1OutputOptions.html#afa6e02c7e820233671eb007d4cada0ac',1,'emberfield::problem::OutputOptions::limits_'],['../structemberfield_1_1problem_1_1ThermalAssemblyOptions.html#a80f3afb362ba8925b8da5507a65eb2a1',1,'emberfield::problem::ThermalAssemblyOptions::limits_']]],
-  ['line_5f_6',['line_',['../structemberfield_1_1problem_1_1Diagnostic.html#a92733da615140cb818e1c32c9098cb55',1,'emberfield::problem::Diagnostic::line_'],['../structemberfield_1_1io_1_1SourceLocation.html#ad6ae3b7ef0e0f70b6a2874c24137864a',1,'emberfield::io::SourceLocation::line_']]],
-  ['linearsolver_5f_7',['linearSolver_',['../structemberfield_1_1problem_1_1CaseDefinition.html#a70ff4a19f757383751f5d1245b656ef8',1,'emberfield::problem::CaseDefinition']]],
-  ['linestarts_5f_8',['lineStarts_',['../Case_8cu.html#ae900ff50947315385a15f72ba2db22a9',1,'Case.cu']]],
-  ['load_5f_9',['load_',['../structemberfield_1_1assembly_1_1AssemblyValues.html#a12f0a9344c3aa68015cbcbab83cc0737',1,'emberfield::assembly::AssemblyValues::load_'],['../structemberfield_1_1problem_1_1ThermalEvolutionContext_1_1Impl.html#a77c05835bd493c221074cc169b2bd4eb',1,'emberfield::problem::ThermalEvolutionContext::Impl::load_']]],
-  ['loadcompatible_5f_10',['loadCompatible_',['../structemberfield_1_1problem_1_1ComponentCheck.html#a2cc66384dfbb1b31820ed9a4982590e9',1,'emberfield::problem::ComponentCheck']]],
-  ['localdof_5f_11',['localDof_',['../structemberfield_1_1fem_1_1SpaceIssue.html#a0d1596b48e502e9f8078af7d395e7c35',1,'emberfield::fem::SpaceIssue']]],
-  ['localside_5f_12',['localSide_',['../structemberfield_1_1mesh_1_1FacetUse.html#a8e987dae1401e755f78ae8bd84c2fb96',1,'emberfield::mesh::FacetUse']]],
-  ['locations_5f_13',['locations_',['../structemberfield_1_1io_1_1CaseReadResult.html#a354d569252e1373503405910f172810d',1,'emberfield::io::CaseReadResult::locations_'],['../Case_8cu.html#aa14f129bbf9e872f7243b0f8114d746a',1,'locations_:&#160;Case.cu']]],
-  ['lock_5f_14',['lock_',['../structemberfield_1_1io_1_1ResultArchive_1_1Impl.html#a9289e52e9dfdd79493546ed59ebddcb9',1,'emberfield::io::ResultArchive::Impl']]],
-  ['low_5f_15',['low_',['../Postprocess_8cu.html#abf5f953c3087dda713b16189e0b95bbb',1,'Postprocess.cu']]],
-  ['lu_5f_16',['lu_',['../Amg_8cu.html#aaa67204171342db2fdaafbda593bb948',1,'Amg.cu']]]
+  ['limits_5f_3',['limits_',['../structemberfield_1_1problem_1_1ThermalAssemblyOptions.html#a80f3afb362ba8925b8da5507a65eb2a1',1,'emberfield::problem::ThermalAssemblyOptions::limits_'],['../structemberfield_1_1problem_1_1OutputOptions.html#afa6e02c7e820233671eb007d4cada0ac',1,'emberfield::problem::OutputOptions::limits_'],['../classemberfield_1_1io_1_1msh__detail_1_1Reader.html#a0c1501208d75afc8e93db72584a00359',1,'emberfield::io::msh_detail::Reader::limits_']]],
+  ['line_5f_4',['line_',['../structemberfield_1_1problem_1_1Diagnostic.html#a92733da615140cb818e1c32c9098cb55',1,'emberfield::problem::Diagnostic::line_'],['../structemberfield_1_1io_1_1SourceLocation.html#ad6ae3b7ef0e0f70b6a2874c24137864a',1,'emberfield::io::SourceLocation::line_']]],
+  ['linearsolver_5f_5',['linearSolver_',['../structemberfield_1_1problem_1_1CaseDefinition.html#a70ff4a19f757383751f5d1245b656ef8',1,'emberfield::problem::CaseDefinition']]],
+  ['load_5f_6',['load_',['../structemberfield_1_1assembly_1_1AssemblyValues.html#a12f0a9344c3aa68015cbcbab83cc0737',1,'emberfield::assembly::AssemblyValues']]],
+  ['loadcompatible_5f_7',['loadCompatible_',['../structemberfield_1_1problem_1_1ComponentCheck.html#a2cc66384dfbb1b31820ed9a4982590e9',1,'emberfield::problem::ComponentCheck']]],
+  ['localdof_5f_8',['localDof_',['../structemberfield_1_1fem_1_1SpaceIssue.html#a0d1596b48e502e9f8078af7d395e7c35',1,'emberfield::fem::SpaceIssue']]],
+  ['localside_5f_9',['localSide_',['../structemberfield_1_1mesh_1_1FacetUse.html#a8e987dae1401e755f78ae8bd84c2fb96',1,'emberfield::mesh::FacetUse']]],
+  ['localsweeps_5f_10',['localsweeps_',['../structemberfield_1_1BlockRelaxationPreOptions.html#a4e017b41776afce46133b7bf04321353',1,'emberfield::BlockRelaxationPreOptions::localSweeps_'],['../structemberfield_1_1iteration_1_1LocalRelaxationParameters.html#a4c1ebe27935a7c75e0b103176168598d',1,'emberfield::iteration::LocalRelaxationParameters::localSweeps_'],['../structemberfield_1_1BlockRelaxationSmrOptions.html#a3a89e11cb32262eb42c0d2d14642b937',1,'emberfield::BlockRelaxationSmrOptions::localSweeps_'],['../structemberfield_1_1problem_1_1PreconditionerOptions.html#a603b86a58b8bed0cf8deb9804ccd1915',1,'emberfield::problem::PreconditionerOptions::localSweeps_']]],
+  ['locations_5f_11',['locations_',['../structemberfield_1_1io_1_1CaseReadResult.html#a354d569252e1373503405910f172810d',1,'emberfield::io::CaseReadResult']]],
+  ['low_5f_12',['low_',['../structemberfield_1_1algorithms_1_1fem_1_1SimplexBox.html#af80a361d78ededd175d9b9e281d8f223',1,'emberfield::algorithms::fem::SimplexBox']]],
+  ['lu_5f_13',['lu_',['../structemberfield_1_1algorithms_1_1multigrid_1_1CoarseFactor.html#ab7b3de7a5fb67235f3f850cd6be6d418',1,'emberfield::algorithms::multigrid::CoarseFactor']]]
 ];

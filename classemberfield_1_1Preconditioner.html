@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>预条件接口，apply 覆盖输出，不依赖其原值。  
+<p>定义从输入残差或右端到预条件校正向量的多态接口。  
  <a href="classemberfield_1_1Preconditioner.html#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for emberfield::Preconditioner&lt; T, I &gt;:</div>
@@ -96,28 +96,67 @@ Inheritance diagram for emberfield::Preconditioner&lt; T, I &gt;:</div>
  <div class="center">
   <img src="classemberfield_1_1Preconditioner.png" usemap="#emberfield::Preconditioner_3C_20T_2C_20I_20_3E_map" alt=""/>
   <map id="emberfield::Preconditioner_3C_20T_2C_20I_20_3E_map" name="emberfield::Preconditioner_3C_20T_2C_20I_20_3E_map">
-<area href="classemberfield_1_1Amg.html" title="组合独立 GPU 运算的非平滑聚合 AMG 预条件子。" alt="emberfield::Amg&lt; T, I &gt;" shape="rect" coords="0,56,203,80"/>
-<area href="classemberfield_1_1Identity.html" title="恒等预条件子，以同一接口支持无预条件求解。" alt="emberfield::Identity&lt; T, I &gt;" shape="rect" coords="213,56,416,80"/>
+<area href="classemberfield_1_1Amg.html" title="构建并复用 GPU 聚合层次，为外层迭代提供多重网格校正。" alt="emberfield::Amg&lt; T, I &gt;" shape="rect" coords="0,56,253,80"/>
+<area href="classemberfield_1_1BlockRelaxation.html" title="用独立局部块的松弛或三角求解构造块 Jacobi 型校正。" alt="emberfield::BlockRelaxation&lt; T, I &gt;" shape="rect" coords="263,56,516,80"/>
+<area href="classemberfield_1_1DiagonalPreconditioner.html" title="以规范矩阵的正对角倒数构造固定的逐项预条件缩放。" alt="emberfield::DiagonalPreconditioner&lt; T, I &gt;" shape="rect" coords="526,56,779,80"/>
+<area href="classemberfield_1_1Identity.html" title="经统一预条件接口返回与输入相同的校正向量。" alt="emberfield::Identity&lt; T, I &gt;" shape="rect" coords="789,56,1042,80"/>
+<area href="classemberfield_1_1JacobiPreconditioner.html" title="复用同一个带权 Jacobi 平滑器生成固定扫描次数的校正。" alt="emberfield::JacobiPreconditioner&lt; T, I &gt;" shape="rect" coords="1052,56,1305,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a40a773efb94c664f09102e5ddf615056" id="r_a40a773efb94c664f09102e5ddf615056"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Preconditioner.html#a40a773efb94c664f09102e5ddf615056">~Preconditioner</a> ()=default</td></tr>
-<tr class="memdesc:a40a773efb94c664f09102e5ddf615056"><td class="mdescLeft">&#160;</td><td class="mdescRight">多态释放资源，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:a40a773efb94c664f09102e5ddf615056"><td class="mdescLeft">&#160;</td><td class="mdescRight">通过基类指针析构具体实现并释放其资源。  <br /></td></tr>
 <tr class="separator:a40a773efb94c664f09102e5ddf615056"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a15279e3c7808968a0f693cdb68cf02b3" id="r_a15279e3c7808968a0f693cdb68cf02b3"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Preconditioner.html#a15279e3c7808968a0f693cdb68cf02b3">setup</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix)=0</td></tr>
-<tr class="memdesc:a15279e3c7808968a0f693cdb68cf02b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">建立预条件状态。  <br /></td></tr>
+<tr class="memdesc:a15279e3c7808968a0f693cdb68cf02b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">准备与矩阵绑定的预条件资源。  <br /></td></tr>
 <tr class="separator:a15279e3c7808968a0f693cdb68cf02b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae33b9b9cc388340733d9a693f2714dda" id="r_ae33b9b9cc388340733d9a693f2714dda"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Preconditioner.html#ae33b9b9cc388340733d9a693f2714dda">apply</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x)=0</td></tr>
-<tr class="memdesc:ae33b9b9cc388340733d9a693f2714dda"><td class="mdescLeft">&#160;</td><td class="mdescRight">近似求解并覆盖输出。  <br /></td></tr>
+<tr class="memdesc:ae33b9b9cc388340733d9a693f2714dda"><td class="mdescLeft">&#160;</td><td class="mdescRight">用已准备的状态生成校正并覆盖输出。  <br /></td></tr>
 <tr class="separator:ae33b9b9cc388340733d9a693f2714dda"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;linalg::Scalar T, CsrIndex I = int&gt;<br />
-class emberfield::Preconditioner&lt; T, I &gt;</div><p>预条件接口，apply 覆盖输出，不依赖其原值。 </p>
-<p>表示 z=M^-1*rhs 的动作，不要求显式存储 M。预条件子可以组合平滑器、 多层矩阵和粗层求解器，外层求解器只依赖此接口。 BiCGStab 要求同一次求解内使用固定的线性预条件动作；自适应或非线性动作 不能仅因满足本接口就直接替换使用，需选择相容的外层算法。 </p><div class="fragment"><div class="line">std::unique_ptr&lt;Preconditioner&lt;double&gt;&gt; p = std::make_unique&lt;Amg&lt;double&gt;&gt;(); </div>
-</div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+class emberfield::Preconditioner&lt; T, I &gt;</div><p>定义从输入残差或右端到预条件校正向量的多态接口。 </p>
+<p>调用方可直接创建具体实现并调用 <a class="el" href="classemberfield_1_1Preconditioner.html#a15279e3c7808968a0f693cdb68cf02b3" title="准备与矩阵绑定的预条件资源。">setup()</a>，也可把独占实例交给外层求解器，在求解器 准备系数矩阵时由其调用 <a class="el" href="classemberfield_1_1Preconditioner.html#a15279e3c7808968a0f693cdb68cf02b3" title="准备与矩阵绑定的预条件资源。">setup()</a>。后续 <a class="el" href="classemberfield_1_1Preconditioner.html#ae33b9b9cc388340733d9a693f2714dda" title="用已准备的状态生成校正并覆盖输出。">apply()</a> 复用已准备状态，覆盖调用方提供的输出。 同一实例上的准备与应用须串行。矩阵系数或结构改变后，应为新矩阵重新准备。</p>
+<dl class="section user"><dt>选择实现</dt><dd><a class="el" href="classemberfield_1_1Identity.html" title="经统一预条件接口返回与输入相同的校正向量。">Identity</a> 提供恒等映射，适合建立未预条件的基线。DiagonalPreconditioner 用正对角缩放。 <a class="el" href="classemberfield_1_1JacobiPreconditioner.html" title="复用同一个带权 Jacobi 平滑器生成固定扫描次数的校正。">JacobiPreconditioner</a> 在零初值上执行固定次数带权扫描。BlockRelaxation 按连续行块执行局部求解。 这四个单层实现共用 PreconditionerSmootherFactories，可独立配置前后平滑。Amg 通过多个层次传播校正， 提供自己的分层平滑配置。实际矩阵约束、准备成本与缓存由具体实现规定。 选用 PCG 时，调用方须保证整个预条件动作固定、线性且对称正定。</dd></dl>
+<dl class="section user"><dt>调用方与实现的契约</dt><dd>调用方负责分配与矩阵阶数、设备匹配的向量并协调外部异步访问。校正覆盖输出元素， 与调用前的输出值无关。实现负责管理工作区、报告准备或执行失败，并各自说明 向量别名支持和失败后状态。异常应由外层调用方处理。</dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>矩阵与向量的实数精度，支持 float 和 double。 </td></tr>
+    <tr><td class="paramname">I</td><td>满足 CsrIndex 的 CSR 索引类型。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section user"><dt>使用示例</dt><dd>当前设备与输入矩阵及右端的设备一致，且矩阵满足所选实现的条件。示例选择恒等基线或正对角缩放， 经同一接口准备后返回可继续供外层迭代使用的设备校正。 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Backend_2Solver_2Preconditioner_2Diagonal_8cuh.html">Backend/Solver/Preconditioner/Diagonal.cuh</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Preconditioner_2Identity_8cuh.html">Backend/Solver/Preconditioner/Identity.cuh</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;memory&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><a class="code hl_class" href="classemberfield_1_1Vector.html">emberfield::Vector&lt;double&gt;</a> prepareCorrection(</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix&lt;double&gt;</a>&amp; matrix,</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1Vector.html">emberfield::Vector&lt;double&gt;</a>&amp; rhs,</div>
+<div class="line">    <span class="keywordtype">bool</span> useDiagonal) {</div>
+<div class="line">    std::unique_ptr&lt;emberfield::Preconditioner&lt;double&gt;&gt; action;</div>
+<div class="line">    <span class="keywordflow">if</span> (useDiagonal) {</div>
+<div class="line">        action = std::make_unique&lt;emberfield::DiagonalPreconditioner&lt;double&gt;&gt;();</div>
+<div class="line">    }</div>
+<div class="line">    <span class="keywordflow">else</span> {</div>
+<div class="line">        action = std::make_unique&lt;emberfield::Identity&lt;double&gt;&gt;();</div>
+<div class="line">    }</div>
+<div class="line">    action-&gt;setup(matrix);</div>
+<div class="line"> </div>
+<div class="line">    <a class="code hl_class" href="classemberfield_1_1Vector.html">emberfield::Vector&lt;double&gt;</a> correction(matrix.<a class="code hl_function" href="classemberfield_1_1CsrMatrix.html#a93ee078231c9ebcec7ce73199b741dcb">rowCount</a>());</div>
+<div class="line">    action-&gt;apply(rhs, correction);</div>
+<div class="line">    <span class="keywordflow">return</span> correction;</div>
+<div class="line">}</div>
+<div class="ttc" id="aBackend_2Solver_2Preconditioner_2Diagonal_8cuh_html"><div class="ttname"><a href="Backend_2Solver_2Preconditioner_2Diagonal_8cuh.html">Diagonal.cuh</a></div><div class="ttdoc">提供在 CUDA 设备上应用的正对角预条件子。</div></div>
+<div class="ttc" id="aPreconditioner_2Identity_8cuh_html"><div class="ttname"><a href="Preconditioner_2Identity_8cuh.html">Identity.cuh</a></div><div class="ttdoc">提供恒等预条件动作。</div></div>
+<div class="ttc" id="aclassemberfield_1_1CsrMatrix_html"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix</a></div><div class="ttdoc">拥有零基压缩稀疏行布局的形状、结构与数值。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:64</div></div>
+<div class="ttc" id="aclassemberfield_1_1CsrMatrix_html_a93ee078231c9ebcec7ce73199b741dcb"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html#a93ee078231c9ebcec7ce73199b741dcb">emberfield::CsrMatrix::rowCount</a></div><div class="ttdeci">std::size_t rowCount() const noexcept</div><div class="ttdoc">查询矩阵行数。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:194</div></div>
+<div class="ttc" id="aclassemberfield_1_1Vector_html"><div class="ttname"><a href="classemberfield_1_1Vector.html">emberfield::Vector</a></div><div class="ttdoc">拥有线性代数向量或工作向量所使用的连续一维存储。</div><div class="ttdef"><b>Definition</b> Vector.cuh:47</div></div>
+</div><!-- fragment --> </dd></dl>
+</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a40a773efb94c664f09102e5ddf615056" name="a40a773efb94c664f09102e5ddf615056"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a40a773efb94c664f09102e5ddf615056">&#9670;&#160;</a></span>~Preconditioner()</h2>
 
@@ -143,9 +182,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>多态释放资源，无参数、无额外约束。 </p>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">p.reset(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>通过基类指针析构具体实现并释放其资源。 </p>
 
 </div>
 </div>
@@ -186,19 +223,19 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>近似求解并覆盖输出。 </p>
+<p>用已准备的状态生成校正并覆盖输出。 </p>
+<p>输入可以是外层迭代的残差或独立系统的右端。校正的具体含义和计算成本由实现确定。 调用方在两次调用之间可复用同一输出分配。需要输入输出共用向量时，应查阅实现的别名契约。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">rhs</td><td>输入。</td></tr>
-    <tr><td class="paramname">x</td><td>输出。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rhs</td><td>输入残差或右端项。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">x</td><td>已分配的校正向量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>setup 成功，尺寸设备匹配。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line">p.apply(rhs, x); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>setup 已成功。输入和输出与准备矩阵的阶数和设备一致，外部冲突访问已经结束。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>准备状态、向量验证及执行错误的异常类型见具体实现。 </dd></dl>
 
-<p>Implemented in <a class="el" href="classemberfield_1_1Amg.html#ae780567072bc4c203c6e953295b26837">emberfield::Amg&lt; T, I &gt;</a>, and <a class="el" href="classemberfield_1_1Identity.html#a77345a69b864eae4b41419efd96a8844">emberfield::Identity&lt; T, I &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classemberfield_1_1Amg.html#ae780567072bc4c203c6e953295b26837">emberfield::Amg&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1BlockRelaxation.html#a704a61f6bf40e403edc9a1b1955f1ab4">emberfield::BlockRelaxation&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1DiagonalPreconditioner.html#ab3664de62ac714b34f0ff9fc6e7a684e">emberfield::DiagonalPreconditioner&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Identity.html#a77345a69b864eae4b41419efd96a8844">emberfield::Identity&lt; T, I &gt;</a>, and <a class="el" href="classemberfield_1_1JacobiPreconditioner.html#aaaa96e582cd79685ad82a85ca2d24955">emberfield::JacobiPreconditioner&lt; T, I &gt;</a>.</p>
 
 </div>
 </div>
@@ -228,23 +265,23 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>建立预条件状态。 </p>
+<p>准备与矩阵绑定的预条件资源。 </p>
+<p>具体实现检查矩阵形状、数值和方法要求，保存后续应用所需的状态。 外层求解器管理预条件子时，在其自身的矩阵准备阶段调用该接口。换用新矩阵后， 再次成功准备才可用于求取对应的校正。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">matrix</td><td>系数矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>非空 CSR 方阵，额外约束见具体实现。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>非空有限值方阵。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line">p.setup(matrix); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>已完成矩阵的外部写入，同一实例正处于空闲状态。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>准备失败与旧状态是否可以复用，由具体实现规定。 </dd></dl>
 
-<p>Implemented in <a class="el" href="classemberfield_1_1Amg.html#a72a7dd9433d716f4083804e0fd681455">emberfield::Amg&lt; T, I &gt;</a>, and <a class="el" href="classemberfield_1_1Identity.html#a44a3d77fa5985bfd94b30e2826471a32">emberfield::Identity&lt; T, I &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classemberfield_1_1Amg.html#a72a7dd9433d716f4083804e0fd681455">emberfield::Amg&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1BlockRelaxation.html#a99bba5829564319081d2014dedda01df">emberfield::BlockRelaxation&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1DiagonalPreconditioner.html#a888387187d9da2f32888b5817dbd6f39">emberfield::DiagonalPreconditioner&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Identity.html#a44a3d77fa5985bfd94b30e2826471a32">emberfield::Identity&lt; T, I &gt;</a>, and <a class="el" href="classemberfield_1_1JacobiPreconditioner.html#a6b3259d8f1301cefc79a0f5e344341e3">emberfield::JacobiPreconditioner&lt; T, I &gt;</a>.</p>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Solver/Preconditioner/<a class="el" href="Preconditioner_8cuh_source.html">Preconditioner.cuh</a></li>
+<li>include/Backend/Solver/Preconditioner/<a class="el" href="Preconditioner_8cuh_source.html">Preconditioner.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

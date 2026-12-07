@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>有界流式组装选项。  
+<p>配置符号组装规模和设备积分批规模。  
  <a href="structemberfield_1_1problem_1_1ThermalAssemblyOptions.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -104,11 +104,9 @@ Public Attributes</h2></td></tr>
 <tr class="separator:aa92e64ba884f89bc81f374d304582b6b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>有界流式组装选项。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1ThermalAssemblyOptions.html">ThermalAssemblyOptions</a> o; o.<a class="code hl_variable" href="structemberfield_1_1problem_1_1ThermalAssemblyOptions.html#aa92e64ba884f89bc81f374d304582b6b">batchElements_</a>=256; </div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1ThermalAssemblyOptions_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ThermalAssemblyOptions.html">emberfield::problem::ThermalAssemblyOptions</a></div><div class="ttdoc">有界流式组装选项。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:11</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1ThermalAssemblyOptions_html_aa92e64ba884f89bc81f374d304582b6b"><div class="ttname"><a href="structemberfield_1_1problem_1_1ThermalAssemblyOptions.html#aa92e64ba884f89bc81f374d304582b6b">emberfield::problem::ThermalAssemblyOptions::batchElements_</a></div><div class="ttdeci">std::size_t batchElements_</div><div class="ttdoc">批内实体上限，受GPU数组预算进一步限制。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:14</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>配置符号组装规模和设备积分批规模。 </p>
+<p>limits_ 供通用符号计划检查模板、自由度等全局规模。gpuLimits_ 约束设备积分的实体数及平坦数组长度。实际批长还受 batchElements_、剩余实体及自然项类型连续段限制。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="aa92e64ba884f89bc81f374d304582b6b" name="aa92e64ba884f89bc81f374d304582b6b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa92e64ba884f89bc81f374d304582b6b">&#9670;&#160;</a></span>batchElements_</h2>
 
@@ -158,7 +156,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Assembly_8cuh_source.html">Assembly.cuh</a></li>
+<li>include/Backend/Case/<a class="el" href="Backend_2Case_2Assembly_8cuh_source.html">Assembly.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

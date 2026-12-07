@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['安装_0',['安装',['../index.html#autotoc_md5',1,'']]]
+  ['结果文件_0',['结果文件',['../md_docs_2result.html',1,'']]]
 ];

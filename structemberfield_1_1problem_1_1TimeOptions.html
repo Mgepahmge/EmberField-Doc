@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>后向Euler时间区间；不实际执行推进。  
+<p>保存后向 Euler 的时间区间与时间步预算。  
  <a href="structemberfield_1_1problem_1_1TimeOptions.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -103,14 +103,13 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a2aaf2a3a44f1821f0c7cf41f5cd10b7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">正步长，最后一步允许截短。  <br /></td></tr>
 <tr class="separator:a2aaf2a3a44f1821f0c7cf41f5cd10b7f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac7598feb2667b9dfd6de4e12ba255989" id="r_ac7598feb2667b9dfd6de4e12ba255989"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1TimeOptions.html#ac7598feb2667b9dfd6de4e12ba255989">maxSteps_</a> {1000000}</td></tr>
-<tr class="memdesc:ac7598feb2667b9dfd6de4e12ba255989"><td class="mdescLeft">&#160;</td><td class="mdescRight">最大步数。  <br /></td></tr>
+<tr class="memdesc:ac7598feb2667b9dfd6de4e12ba255989"><td class="mdescLeft">&#160;</td><td class="mdescRight">允许推进的最大步数，须严格为正。  <br /></td></tr>
 <tr class="separator:ac7598feb2667b9dfd6de4e12ba255989"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>后向Euler时间区间；不实际执行推进。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1TimeOptions.html">TimeOptions</a> t{0,10,0.1,1000000}; </div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1TimeOptions_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1TimeOptions.html">emberfield::problem::TimeOptions</a></div><div class="ttdoc">后向Euler时间区间；不实际执行推进。</div><div class="ttdef"><b>Definition</b> Definition.cuh:114</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>保存后向 Euler 的时间区间与时间步预算。 </p>
+<p>起止时刻、名义步长均以秒计。初始值构成零长度区间，使用前须填写有效区间及正步长。 推进阶段可在末端截短，并在时变参数表节点插入分割。maxSteps_ 约束实际接受的步数， 事件分割可能使实际步数大于名义步数。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a9ff32f249bf743e595ff33c4cd5827a9" name="a9ff32f249bf743e595ff33c4cd5827a9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9ff32f249bf743e595ff33c4cd5827a9">&#9670;&#160;</a></span>end_</h2>
 
@@ -139,7 +138,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>最大步数。 </p>
+<p>允许推进的最大步数，须严格为正。 </p>
 
 </div>
 </div>
@@ -176,7 +175,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Definition_8cuh_source.html">Definition.cuh</a></li>
+<li>include/Core/DataStructure/Case/<a class="el" href="Definition_8cuh_source.html">Definition.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

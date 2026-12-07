@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>限制空间构建的工作量；所有上限必须为正。  
+<p>分别限制活动行、局部展开、全局编号和诊断条数。  
  <a href="structemberfield_1_1fem_1_1SpaceLimits.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -107,11 +107,9 @@ Public Attributes</h2></td></tr>
 <tr class="separator:adf56484d67e5ea973f325b37b0c9ff81"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>限制空间构建的工作量；所有上限必须为正。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1fem_1_1SpaceLimits.html">SpaceLimits</a> limits; limits.<a class="code hl_variable" href="structemberfield_1_1fem_1_1SpaceLimits.html#a02bf491de27ef1db686cda73270230bb">maxCells_</a>=100; </div>
-<div class="ttc" id="astructemberfield_1_1fem_1_1SpaceLimits_html"><div class="ttname"><a href="structemberfield_1_1fem_1_1SpaceLimits.html">emberfield::fem::SpaceLimits</a></div><div class="ttdoc">限制空间构建的工作量；所有上限必须为正。</div><div class="ttdef"><b>Definition</b> Space.cuh:46</div></div>
-<div class="ttc" id="astructemberfield_1_1fem_1_1SpaceLimits_html_a02bf491de27ef1db686cda73270230bb"><div class="ttname"><a href="structemberfield_1_1fem_1_1SpaceLimits.html#a02bf491de27ef1db686cda73270230bb">emberfield::fem::SpaceLimits::maxCells_</a></div><div class="ttdeci">std::size_t maxCells_</div><div class="ttdoc">活动单元上限。</div><div class="ttdef"><b>Definition</b> Space.cuh:47</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>分别限制活动行、局部展开、全局编号和诊断条数。 </p>
+<p>两个三角形共边时，共有六个局部顶点访问和四个唯一全局自由度，分别计入 maxLocalDofs_ 和 maxGlobalDofs_。诊断达到上限后保留错误和截断状态。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a02bf491de27ef1db686cda73270230bb" name="a02bf491de27ef1db686cda73270230bb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a02bf491de27ef1db686cda73270230bb">&#9670;&#160;</a></span>maxCells_</h2>
 
@@ -177,7 +175,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/FEM/Space/<a class="el" href="Space_8cuh_source.html">Space.cuh</a></li>
+<li>include/Backend/FEM/Space/<a class="el" href="Space_8cuh_source.html">Space.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

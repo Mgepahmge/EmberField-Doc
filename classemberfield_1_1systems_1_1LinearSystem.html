@@ -89,16 +89,16 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>组合拥有最终矩阵与右端项，不混入求解器或初猜。  
+<p>持有可交给线性求解器的系数矩阵及等阶右端。  
  <a href="classemberfield_1_1systems_1_1LinearSystem.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ab999e1b6a6ab4ebd2af868b1f4410be1" id="r_ab999e1b6a6ab4ebd2af868b1f4410be1"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="namespaceemberfield_1_1systems.html#a8e31db0884fbd70c801bbbda78389b37">Matrix</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1systems_1_1LinearSystem.html#ab999e1b6a6ab4ebd2af868b1f4410be1">matrix</a> () const noexcept</td></tr>
-<tr class="memdesc:ab999e1b6a6ab4ebd2af868b1f4410be1"><td class="mdescLeft">&#160;</td><td class="mdescRight">矩阵，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:ab999e1b6a6ab4ebd2af868b1f4410be1"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用系统的系数矩阵。  <br /></td></tr>
 <tr class="separator:ab999e1b6a6ab4ebd2af868b1f4410be1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a911dc11856bd4cfe4df283ca06582aa1" id="r_a911dc11856bd4cfe4df283ca06582aa1"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1systems_1_1LinearSystem.html#a911dc11856bd4cfe4df283ca06582aa1">rhs</a> () const noexcept</td></tr>
-<tr class="memdesc:a911dc11856bd4cfe4df283ca06582aa1"><td class="mdescLeft">&#160;</td><td class="mdescRight">右端项，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a911dc11856bd4cfe4df283ca06582aa1"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用求解右端。  <br /></td></tr>
 <tr class="separator:a911dc11856bd4cfe4df283ca06582aa1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
@@ -107,9 +107,25 @@ Friends</h2></td></tr>
 <tr class="separator:a4718efe97f7398bdce61e246cfb19e3f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>组合拥有最终矩阵与右端项，不混入求解器或初猜。 </p>
-<p>工厂验证有限性和规范结构，输出global存储；复制独立拥有设备数据。 </p><div class="fragment"><div class="line">solver.setup(system.matrix()); <span class="keyword">auto</span> result=solver.apply(system.rhs(),x); </div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>持有可交给线性求解器的系数矩阵及等阶右端。 </p>
+<p>系统工厂提交成对的矩阵和载荷。稳态入口保存空间系统的副本，时间步入口组合空间及容量项。 规定温度消元返回新的完整系统。矩阵的行列与右端沿用装配编号，结果可独立于源系统使用。</p>
+<dl class="section user"><dt>借用与求解</dt><dd><a class="el" href="classemberfield_1_1systems_1_1LinearSystem.html#ab999e1b6a6ab4ebd2af868b1f4410be1" title="借用系统的系数矩阵。">matrix()</a> 与 <a class="el" href="classemberfield_1_1systems_1_1LinearSystem.html#a911dc11856bd4cfe4df283ca06582aa1" title="借用求解右端。">rhs()</a> 借出的引用依赖系统对象存活。求解器在准备阶段接收矩阵， 调用方另行管理解向量与初值。系数变化时应重新准备求解器。</dd></dl>
+<dl class="section user"><dt>使用示例</dt><dd><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Thermal_2LinearSystem_2Operations_8cuh.html">Backend/Thermal/LinearSystem/Operations.cuh</a>&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><a class="code hl_class" href="classemberfield_1_1systems_1_1LinearSystem.html">emberfield::systems::LinearSystem</a> constrainSteadySystem(</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1CsrMatrix.html">emberfield::systems::Matrix</a>&amp; spatial, <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1Vector.html">emberfield::Vector&lt;double&gt;</a>&amp; load,</div>
+<div class="line">    std::span&lt;const std::uint64_t&gt; dofs, std::span&lt;const double&gt; values) {</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> original = <a class="code hl_function" href="namespaceemberfield_1_1systems.html#ac33bf15e2f494e82aa53be2773c31b01">emberfield::systems::buildSteadySystem</a>(spatial, load);</div>
+<div class="line">    <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1systems.html#adfd6794a51a208697d04997b95768dfe">emberfield::systems::applyDirichlet</a>(original, dofs, values);</div>
+<div class="line">}</div>
+<div class="ttc" id="aThermal_2LinearSystem_2Operations_8cuh_html"><div class="ttname"><a href="Thermal_2LinearSystem_2Operations_8cuh.html">Operations.cuh</a></div><div class="ttdoc">构造及检查热传导离散系统。</div></div>
+<div class="ttc" id="aclassemberfield_1_1CsrMatrix_html"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix&lt; double, Index &gt;</a></div></div>
+<div class="ttc" id="aclassemberfield_1_1Vector_html"><div class="ttname"><a href="classemberfield_1_1Vector.html">emberfield::Vector</a></div><div class="ttdoc">拥有线性代数向量或工作向量所使用的连续一维存储。</div><div class="ttdef"><b>Definition</b> Vector.cuh:47</div></div>
+<div class="ttc" id="aclassemberfield_1_1systems_1_1LinearSystem_html"><div class="ttname"><a href="classemberfield_1_1systems_1_1LinearSystem.html">emberfield::systems::LinearSystem</a></div><div class="ttdoc">持有可交给线性求解器的系数矩阵及等阶右端。</div><div class="ttdef"><b>Definition</b> Operations.cuh:102</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1systems_html_ac33bf15e2f494e82aa53be2773c31b01"><div class="ttname"><a href="namespaceemberfield_1_1systems.html#ac33bf15e2f494e82aa53be2773c31b01">emberfield::systems::buildSteadySystem</a></div><div class="ttdeci">LinearSystem buildSteadySystem(const Matrix &amp;spatial, const Vector&lt; double &gt; &amp;load)</div><div class="ttdoc">构造独立的稳态线性系统。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1systems_html_adfd6794a51a208697d04997b95768dfe"><div class="ttname"><a href="namespaceemberfield_1_1systems.html#adfd6794a51a208697d04997b95768dfe">emberfield::systems::applyDirichlet</a></div><div class="ttdeci">LinearSystem applyDirichlet(const LinearSystem &amp;system, std::span&lt; const std::uint64_t &gt; dofs, std::span&lt; const double &gt; values)</div><div class="ttdoc">保持 CSR 模式并施加规定温度。</div></div>
+</div><!-- fragment --> </dd></dl>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="ab999e1b6a6ab4ebd2af868b1f4410be1" name="ab999e1b6a6ab4ebd2af868b1f4410be1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab999e1b6a6ab4ebd2af868b1f4410be1">&#9670;&#160;</a></span>matrix()</h2>
 
@@ -133,9 +149,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>矩阵，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>生命周期内只读引用。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; a=s.matrix(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用系统的系数矩阵。 </p>
+<dl class="section return"><dt>Returns</dt><dd>系统对象持有的只读 CSR 引用。 </dd></dl>
 
 </div>
 </div>
@@ -162,9 +177,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>右端项，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>生命周期内只读引用。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; b=s.rhs(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用求解右端。 </p>
+<dl class="section return"><dt>Returns</dt><dd>系统对象持有的只读向量引用。 </dd></dl>
 
 </div>
 </div>
@@ -179,7 +193,7 @@ Friends</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">friend class <a class="el" href="classemberfield_1_1systems_1_1detail_1_1SystemAccess.html">detail::SystemAccess</a></td>
+          <td class="memname">friend class detail::SystemAccess</td>
         </tr>
       </table>
   </td>
@@ -192,7 +206,7 @@ Friends</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Numerics/LinearSystem/<a class="el" href="Numerics_2LinearSystem_2Operations_8cuh_source.html">Operations.cuh</a></li>
+<li>include/Backend/Thermal/LinearSystem/<a class="el" href="Thermal_2LinearSystem_2Operations_8cuh_source.html">Operations.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

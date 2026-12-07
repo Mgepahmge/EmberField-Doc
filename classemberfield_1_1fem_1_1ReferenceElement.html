@@ -89,42 +89,52 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>不可变的参考有限元布局；不包含实际坐标或积分点。  
+<p>保存参考有限元的插值节点和侧自由度布局。  
  <a href="classemberfield_1_1fem_1_1ReferenceElement.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:aff7870d0c7fee3700f24cb3d5caef417" id="r_aff7870d0c7fee3700f24cb3d5caef417"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1fem_1_1ElementKey.html">ElementKey</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1ReferenceElement.html#aff7870d0c7fee3700f24cb3d5caef417">key</a> () const noexcept</td></tr>
-<tr class="memdesc:aff7870d0c7fee3700f24cb3d5caef417"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取键；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:aff7870d0c7fee3700f24cb3d5caef417"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取完整参考有限元键。  <br /></td></tr>
 <tr class="separator:aff7870d0c7fee3700f24cb3d5caef417"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaffed09c1da76634f6cf5bc72eccc572" id="r_aaffed09c1da76634f6cf5bc72eccc572"><td class="memItemLeft" align="right" valign="top">unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1ReferenceElement.html#aaffed09c1da76634f6cf5bc72eccc572">dimension</a> () const noexcept</td></tr>
-<tr class="memdesc:aaffed09c1da76634f6cf5bc72eccc572"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取参考维数；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:aaffed09c1da76634f6cf5bc72eccc572"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取参考域维数。  <br /></td></tr>
 <tr class="separator:aaffed09c1da76634f6cf5bc72eccc572"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a34e97c8af6641cce16568863b4c4bfe4" id="r_a34e97c8af6641cce16568863b4c4bfe4"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1ReferenceElement.html#a34e97c8af6641cce16568863b4c4bfe4">dofCount</a> () const noexcept</td></tr>
-<tr class="memdesc:a34e97c8af6641cce16568863b4c4bfe4"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取局部DOF数；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a34e97c8af6641cce16568863b4c4bfe4"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取局部自由度数量。  <br /></td></tr>
 <tr class="separator:a34e97c8af6641cce16568863b4c4bfe4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a273be9de072ba5a9db41663489f6fd76" id="r_a273be9de072ba5a9db41663489f6fd76"><td class="memItemLeft" align="right" valign="top">std::span&lt; const std::array&lt; double, 3 &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1ReferenceElement.html#a273be9de072ba5a9db41663489f6fd76">interpolationPoints</a> () const noexcept</td></tr>
-<tr class="memdesc:a273be9de072ba5a9db41663489f6fd76"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用参考插值节点；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a273be9de072ba5a9db41663489f6fd76"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用按局部自由度编号排列的插值点。  <br /></td></tr>
 <tr class="separator:a273be9de072ba5a9db41663489f6fd76"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a684a2e6da17d38b37f2fea47d7e23332" id="r_a684a2e6da17d38b37f2fea47d7e23332"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1ReferenceElement.html#a684a2e6da17d38b37f2fea47d7e23332">facetCount</a> () const noexcept</td></tr>
-<tr class="memdesc:a684a2e6da17d38b37f2fea47d7e23332"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取局部侧数；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a684a2e6da17d38b37f2fea47d7e23332"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取局部侧数量。  <br /></td></tr>
 <tr class="separator:a684a2e6da17d38b37f2fea47d7e23332"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a16612655781ce9c7161f0d7758dced4b" id="r_a16612655781ce9c7161f0d7758dced4b"><td class="memItemLeft" align="right" valign="top">std::span&lt; const std::size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1ReferenceElement.html#a16612655781ce9c7161f0d7758dced4b">facetLocalDofs</a> (std::size_t localSide) const</td></tr>
-<tr class="memdesc:a16612655781ce9c7161f0d7758dced4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用侧上的有序母单元DOF。  <br /></td></tr>
+<tr class="memdesc:a16612655781ce9c7161f0d7758dced4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用指定侧的有序母单元局部自由度表。  <br /></td></tr>
 <tr class="separator:a16612655781ce9c7161f0d7758dced4b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:acda21702218e9939571c03494d4ad6e8" id="r_acda21702218e9939571c03494d4ad6e8"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1fem_1_1ReferenceElement.html">ReferenceElement</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1ReferenceElement.html#acda21702218e9939571c03494d4ad6e8">referenceElement</a> (const <a class="el" href="structemberfield_1_1fem_1_1ElementKey.html">ElementKey</a> &amp;)</td></tr>
-<tr class="memdesc:acda21702218e9939571c03494d4ad6e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询完整有限元键；不检查实际几何兼容性。  <br /></td></tr>
-<tr class="separator:acda21702218e9939571c03494d4ad6e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a671de9dc18dc98bfa683b5bd165051bc" id="r_a671de9dc18dc98bfa683b5bd165051bc"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1fem_1_1ReferenceElement.html">ReferenceElement</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1ReferenceElement.html#a671de9dc18dc98bfa683b5bd165051bc">referenceElement</a> (const <a class="el" href="structemberfield_1_1fem_1_1ElementKey.html">ElementKey</a> &amp;<a class="el" href="classemberfield_1_1fem_1_1ReferenceElement.html#aff7870d0c7fee3700f24cb3d5caef417">key</a>)</td></tr>
+<tr class="memdesc:a671de9dc18dc98bfa683b5bd165051bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">按完整键获取可复用的参考有限元目录项。  <br /></td></tr>
+<tr class="separator:a671de9dc18dc98bfa683b5bd165051bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>不可变的参考有限元布局；不包含实际坐标或积分点。 </p>
-<p>插值自由度顺序遵循网格complete布局的顶点顺序。侧顺序仅为参数化约定， 不代表实际外法向。目录对象具有进程寿命；不允许调用者构造无效目录项。 </p><div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>&amp; e=<a class="code hl_friend" href="classemberfield_1_1fem_1_1ReferenceElement.html#acda21702218e9939571c03494d4ad6e8">referenceElement</a>({<a class="code hl_enumvalue" href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b">mesh::CellFamily::Triangle</a>}); </div>
-<div class="ttc" id="aclassemberfield_1_1fem_1_1ReferenceElement_html_acda21702218e9939571c03494d4ad6e8"><div class="ttname"><a href="classemberfield_1_1fem_1_1ReferenceElement.html#acda21702218e9939571c03494d4ad6e8">emberfield::fem::ReferenceElement::referenceElement</a></div><div class="ttdeci">friend const ReferenceElement &amp; referenceElement(const ElementKey &amp;)</div><div class="ttdoc">查询完整有限元键；不检查实际几何兼容性。</div><div class="ttdef"><b>Definition</b> ReferenceElement.cu:23</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1mesh_html_a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b"><div class="ttname"><a href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b">emberfield::mesh::CellFamily::Triangle</a></div><div class="ttdeci">@ Triangle</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>保存参考有限元的插值节点和侧自由度布局。 </p>
+<p>目录提供连续节点型 Lagrange 的 P1 三角形和四面体。 参考插值节点是单位单纯形的顶点，依次为原点和各坐标轴上的单位点， 顶点顺序同时是局部自由度顺序。物理积分阶段用同一顺序关联单元实际顶点和基函数值。</p>
+<dl class="section user"><dt>侧布局与借用</dt><dd>每侧用一段有序母单元局部编号表示，侧偏移定位该段，编号可直接索引 <a class="el" href="classemberfield_1_1fem_1_1ReferenceElement.html#a273be9de072ba5a9db41663489f6fd76" title="借用按局部自由度编号排列的插值点。">interpolationPoints()</a>。 例如 P1 三角形第 2 侧含局部编号 2、0。该顺序用于迹参数化，实际外法向由物理几何计算。 通过 referenceElement 获得的目录引用及其只读视图在进程生命周期内有效。</dd></dl>
+<dl class="section user"><dt>使用示例</dt><dd><div class="fragment"><div class="line"><span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1fem_1_1ElementKey.html">ElementKey</a> <a class="code hl_function" href="classemberfield_1_1fem_1_1ReferenceElement.html#aff7870d0c7fee3700f24cb3d5caef417">key</a>{<a class="code hl_enumvalue" href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b">mesh::CellFamily::Triangle</a>};</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>&amp; element = <a class="code hl_friend" href="classemberfield_1_1fem_1_1ReferenceElement.html#a671de9dc18dc98bfa683b5bd165051bc">referenceElement</a>(<a class="code hl_function" href="classemberfield_1_1fem_1_1ReferenceElement.html#aff7870d0c7fee3700f24cb3d5caef417">key</a>);</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> nodes = element.interpolationPoints();</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> edge = element.facetLocalDofs(2);</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> firstPoint = nodes[edge.front()];</div>
+<div class="line"><span class="comment">// firstPoint 是第 2 侧首个参考节点，坐标为 (0, 1, 0)。</span></div>
+<div class="ttc" id="aclassemberfield_1_1fem_1_1ReferenceElement_html_a671de9dc18dc98bfa683b5bd165051bc"><div class="ttname"><a href="classemberfield_1_1fem_1_1ReferenceElement.html#a671de9dc18dc98bfa683b5bd165051bc">emberfield::fem::ReferenceElement::referenceElement</a></div><div class="ttdeci">friend const ReferenceElement &amp; referenceElement(const ElementKey &amp;key)</div><div class="ttdoc">按完整键获取可复用的参考有限元目录项。</div></div>
+<div class="ttc" id="aclassemberfield_1_1fem_1_1ReferenceElement_html_aff7870d0c7fee3700f24cb3d5caef417"><div class="ttname"><a href="classemberfield_1_1fem_1_1ReferenceElement.html#aff7870d0c7fee3700f24cb3d5caef417">emberfield::fem::ReferenceElement::key</a></div><div class="ttdeci">ElementKey key() const noexcept</div><div class="ttdoc">读取完整参考有限元键。</div><div class="ttdef"><b>Definition</b> ReferenceElement.cuh:65</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1mesh_html_a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b"><div class="ttname"><a href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b">emberfield::mesh::CellFamily::Triangle</a></div><div class="ttdeci">@ Triangle</div><div class="ttdoc">三角形。</div></div>
+<div class="ttc" id="astructemberfield_1_1fem_1_1ElementKey_html"><div class="ttname"><a href="structemberfield_1_1fem_1_1ElementKey.html">emberfield::fem::ElementKey</a></div><div class="ttdoc">标识参考拓扑、基函数族及场插值阶次的组合。</div><div class="ttdef"><b>Definition</b> ReferenceElement.cuh:30</div></div>
+</div><!-- fragment --> </dd></dl>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="aaffed09c1da76634f6cf5bc72eccc572" name="aaffed09c1da76634f6cf5bc72eccc572"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aaffed09c1da76634f6cf5bc72eccc572">&#9670;&#160;</a></span>dimension()</h2>
 
@@ -148,9 +158,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>获取参考维数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>2或3。 <div class="fragment"><div class="line"><span class="keyword">auto</span> d=e.dimension(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>读取参考域维数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>三角形为 2，四面体为 3。 </dd></dl>
 
 </div>
 </div>
@@ -177,9 +186,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>获取局部DOF数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>3或4。 <div class="fragment"><div class="line"><span class="keyword">auto</span> n=e.dofCount(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>读取局部自由度数量。 </p>
+<dl class="section return"><dt>Returns</dt><dd>三角形为 3，四面体为 4。 </dd></dl>
 
 </div>
 </div>
@@ -206,9 +214,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>获取局部侧数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>3或4。 <div class="fragment"><div class="line"><span class="keyword">auto</span> n=e.facetCount(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>读取局部侧数量。 </p>
+<dl class="section return"><dt>Returns</dt><dd>三角形为 3，四面体为 4。 </dd></dl>
 
 </div>
 </div>
@@ -228,16 +235,21 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>借用侧上的有序母单元DOF。 </p>
+<p>借用指定侧的有序母单元局部自由度表。 </p>
+<p>通过相邻两个侧偏移确定返回区间，三角形边含两个自由度， 四面体面含三个自由度。表中顺序用于参考迹参数化。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">localSide</td><td>局部侧号。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">localSide</td><td>零基局部侧号。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>localSide小于facetCount。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>目录寿命内有效的视图；越界抛out_of_range。 <div class="fragment"><div class="line"><span class="keyword">auto</span> edge=e.facetLocalDofs(2); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>指向本对象侧布局的只读视图。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::out_of_range</td><td>局部侧号达到或超过 <a class="el" href="classemberfield_1_1fem_1_1ReferenceElement.html#a684a2e6da17d38b37f2fea47d7e23332" title="读取局部侧数量。">facetCount()</a>。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -264,9 +276,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>借用参考插值节点；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>与DOF同序的只读视图。 <div class="fragment"><div class="line"><span class="keyword">auto</span> p=e.interpolationPoints(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用按局部自由度编号排列的插值点。 </p>
+<dl class="section return"><dt>Returns</dt><dd>参考坐标的只读视图，有效期受本对象约束。 </dd></dl>
 
 </div>
 </div>
@@ -293,15 +304,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>获取键；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>键值。 <div class="fragment"><div class="line"><span class="keyword">auto</span> k=e.key(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>读取完整参考有限元键。 </p>
+<dl class="section return"><dt>Returns</dt><dd>拓扑、基族与阶次的组合。 </dd></dl>
 
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="acda21702218e9939571c03494d4ad6e8" name="acda21702218e9939571c03494d4ad6e8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acda21702218e9939571c03494d4ad6e8">&#9670;&#160;</a></span>referenceElement</h2>
+<a id="a671de9dc18dc98bfa683b5bd165051bc" name="a671de9dc18dc98bfa683b5bd165051bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a671de9dc18dc98bfa683b5bd165051bc">&#9670;&#160;</a></span>referenceElement</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -324,23 +334,26 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询完整有限元键；不检查实际几何兼容性。 </p>
+<p>按完整键获取可复用的参考有限元目录项。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">key</td><td>已注册的Triangle-P1或Tet-P1键。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">key</td><td>支持连续 Lagrange 的 P1 三角形和四面体。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>进程寿命的常量目录引用；未知键抛invalid_argument，资源异常传播。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>&amp; e=<a class="code hl_friend" href="classemberfield_1_1fem_1_1ReferenceElement.html#acda21702218e9939571c03494d4ad6e8">referenceElement</a>(<a class="code hl_function" href="classemberfield_1_1fem_1_1ReferenceElement.html#aff7870d0c7fee3700f24cb3d5caef417">key</a>); </div>
-<div class="ttc" id="aclassemberfield_1_1fem_1_1ReferenceElement_html_aff7870d0c7fee3700f24cb3d5caef417"><div class="ttname"><a href="classemberfield_1_1fem_1_1ReferenceElement.html#aff7870d0c7fee3700f24cb3d5caef417">emberfield::fem::ReferenceElement::key</a></div><div class="ttdeci">ElementKey key() const noexcept</div><div class="ttdoc">获取键；无参数无额外前提。</div><div class="ttdef"><b>Definition</b> ReferenceElement.cuh:27</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>目录对象的常量引用，进程生命周期内有效。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>单元拓扑族、基族或阶次未注册。 </td></tr>
+    <tr><td class="paramname">std::bad_alloc</td><td>初始化目录项时分配失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following files:<ul>
-<li>include/FEM/Element/<a class="el" href="ReferenceElement_8cuh_source.html">ReferenceElement.cuh</a></li>
-<li>src/FEM/Element/<a class="el" href="ReferenceElement_8cu.html">ReferenceElement.cu</a></li>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>include/Core/DataStructure/FEM/<a class="el" href="Core_2DataStructure_2FEM_2ReferenceElement_8cuh_source.html">ReferenceElement.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

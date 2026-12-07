@@ -89,7 +89,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>一批同序对流矩阵与载荷的组合。  
+<p>一并持有同批同序的设备对流矩阵和环境载荷。  
  <a href="classemberfield_1_1thermal_1_1GpuConvectionBatch.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -107,10 +107,22 @@ Friends</h2></td></tr>
 <tr class="separator:a9bc25ff8c81dc026df98d765ef108528"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>一批同序对流矩阵与载荷的组合。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> c=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a6809153bab0dcbc1af3faa00847d40af">integrateConvectionBatch</a>(batch,h,ambient,scales); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a6809153bab0dcbc1af3faa00847d40af"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a6809153bab0dcbc1af3faa00847d40af">emberfield::thermal::integrateConvectionBatch</a></div><div class="ttdeci">GpuConvectionBatch integrateConvectionBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; coefficient, std::span&lt; const double &gt; ambientTemperature, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分对流矩阵和载荷。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:400</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>一并持有同批同序的设备对流矩阵和环境载荷。 </p>
+<p><a class="el" href="classemberfield_1_1thermal_1_1GpuConvectionBatch.html#aca43921d61b99dd607cc129e344c3d43" title="设备对流矩阵；无参数无额外前提。">matrix()</a> 对应空间矩阵中的换热项，load() 对应由环境温度产生的右端项。 二者以相同批行及迹自由度关联。可以分开借用或回读，借用引用须在本结果存活期间使用。</p>
+<dl class="section user"><dt>使用示例</dt><dd><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="GpuElementOperations_8cuh.html">Backend/Thermal/GpuElementOperations.cuh</a>&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype">double</span> firstAmbientLoad(<span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">emberfield::thermal::GpuElementBatch</a>&amp; facets,</div>
+<div class="line">    std::span&lt;const double&gt; h, std::span&lt;const double&gt; ambient,</div>
+<div class="line">    std::span&lt;const double&gt; sectionScales) {</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> terms = <a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a6809153bab0dcbc1af3faa00847d40af">emberfield::thermal::integrateConvectionBatch</a>(facets, h, ambient, sectionScales);</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> hostLoad = terms.load().copyToHost();</div>
+<div class="line">    <span class="keywordflow">return</span> hostLoad.front();</div>
+<div class="line">}</div>
+<div class="ttc" id="aGpuElementOperations_8cuh_html"><div class="ttname"><a href="GpuElementOperations_8cuh.html">GpuElementOperations.cuh</a></div><div class="ttdoc">提供设备求积表的上传、复用和批量局部热积分。</div></div>
+<div class="ttc" id="aclassemberfield_1_1thermal_1_1GpuElementBatch_html"><div class="ttname"><a href="classemberfield_1_1thermal_1_1GpuElementBatch.html">emberfield::thermal::GpuElementBatch</a></div><div class="ttdoc">持有可反复积分的同形状设备求积表。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cuh:106</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a6809153bab0dcbc1af3faa00847d40af"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a6809153bab0dcbc1af3faa00847d40af">emberfield::thermal::integrateConvectionBatch</a></div><div class="ttdeci">GpuConvectionBatch integrateConvectionBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; coefficient, std::span&lt; const double &gt; ambientTemperature, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">计算 GPU 批量对流贡献。</div></div>
+</div><!-- fragment --> </dd></dl>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a23da9f02540587b2c4819a7eb326e4b2" name="a23da9f02540587b2c4819a7eb326e4b2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a23da9f02540587b2c4819a7eb326e4b2">&#9670;&#160;</a></span>load()</h2>
 
@@ -135,8 +147,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 
 <p>设备环境载荷；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.load(); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。 </dd></dl>
 
 </div>
 </div>
@@ -164,8 +175,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 
 <p>设备对流矩阵；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.matrix(); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。 </dd></dl>
 
 </div>
 </div>
@@ -193,7 +203,7 @@ Friends</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Simulation/Thermal/<a class="el" href="GpuElementOperations_8cuh_source.html">GpuElementOperations.cuh</a></li>
+<li>include/Backend/Thermal/<a class="el" href="GpuElementOperations_8cuh_source.html">GpuElementOperations.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

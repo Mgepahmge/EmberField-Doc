@@ -87,15 +87,27 @@ $(function() {
   <div class="headertitle"><div class="title">emberfield::io::detail Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>IO模块内部的文本编码辅助函数。  
+<a href="namespaceemberfield_1_1io_1_1detail.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1io_1_1detail_1_1Emitter.html">Emitter</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">分块编码小端二进制，避免逐标量系统写入。  <a href="classemberfield_1_1io_1_1detail_1_1Emitter.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1io_1_1detail_1_1StreamFormat.html">StreamFormat</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">恢复借用流的格式状态。  <a href="classemberfield_1_1io_1_1detail_1_1StreamFormat.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:a5296a3cf4baa4c2d610b549bae89c3ac" id="r_a5296a3cf4baa4c2d610b549bae89c3ac"><td class="memItemLeft" align="right" valign="top">std::filesystem::path&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io_1_1detail.html#a5296a3cf4baa4c2d610b549bae89c3ac">pathFromUtf8</a> (std::string_view text)</td></tr>
+<tr class="memdesc:a5296a3cf4baa4c2d610b549bae89c3ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">将UTF-8协议或命令行文本解码为原生路径。  <br /></td></tr>
+<tr class="separator:a5296a3cf4baa4c2d610b549bae89c3ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac01dffb4120f9b99cd054caf96d1d1a1" id="r_ac01dffb4120f9b99cd054caf96d1d1a1"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io_1_1detail.html#ac01dffb4120f9b99cd054caf96d1d1a1">pathUtf8</a> (const std::filesystem::path &amp;path)</td></tr>
+<tr class="memdesc:ac01dffb4120f9b99cd054caf96d1d1a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">将原生路径编码为使用通用分隔符的UTF-8文本。  <br /></td></tr>
+<tr class="separator:ac01dffb4120f9b99cd054caf96d1d1a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a389ce9af19e32181c5993f10694ccf13" id="r_a389ce9af19e32181c5993f10694ccf13"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1io_1_1detail.html#a389ce9af19e32181c5993f10694ccf13">xml</a> (std::string_view value)</td></tr>
 <tr class="memdesc:a389ce9af19e32181c5993f10694ccf13"><td class="mdescLeft">&#160;</td><td class="mdescRight">XML属性转义。  <br /></td></tr>
 <tr class="separator:a389ce9af19e32181c5993f10694ccf13"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -103,7 +115,9 @@ Functions</h2></td></tr>
 <tr class="memdesc:aac4d33d97e2f68904bf44ed73d561e3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查流。  <br /></td></tr>
 <tr class="separator:aac4d33d97e2f68904bf44ed73d561e3c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Function Documentation</h2>
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>IO模块内部的文本编码辅助函数。 </p>
+</div><h2 class="groupheader">Function Documentation</h2>
 <a id="aac4d33d97e2f68904bf44ed73d561e3c" name="aac4d33d97e2f68904bf44ed73d561e3c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aac4d33d97e2f68904bf44ed73d561e3c">&#9670;&#160;</a></span>checked()</h2>
 
@@ -131,13 +145,89 @@ Functions</h2></td></tr>
 <p>检查流。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">stream</td><td>借用流。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">stream</td><td>借用流。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值，失败ios_base::failure。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1io_1_1detail.html#aac4d33d97e2f68904bf44ed73d561e3c">checked</a>(stream); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_1_1detail_html_aac4d33d97e2f68904bf44ed73d561e3c"><div class="ttname"><a href="namespaceemberfield_1_1io_1_1detail.html#aac4d33d97e2f68904bf44ed73d561e3c">emberfield::io::detail::checked</a></div><div class="ttdeci">void checked(const std::ostream &amp;stream)</div><div class="ttdoc">检查流。</div><div class="ttdef"><b>Definition</b> Encoding.cuh:84</div></div>
+<dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>无返回值，失败ios_base::failure。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1io_1_1detail.html#aac4d33d97e2f68904bf44ed73d561e3c">checked</a>(stream);</div>
+<div class="ttc" id="anamespaceemberfield_1_1io_1_1detail_html_aac4d33d97e2f68904bf44ed73d561e3c"><div class="ttname"><a href="namespaceemberfield_1_1io_1_1detail.html#aac4d33d97e2f68904bf44ed73d561e3c">emberfield::io::detail::checked</a></div><div class="ttdeci">void checked(const std::ostream &amp;stream)</div><div class="ttdoc">检查流。</div><div class="ttdef"><b>Definition</b> Encoding.cuh:121</div></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="a5296a3cf4baa4c2d610b549bae89c3ac" name="a5296a3cf4baa4c2d610b549bae89c3ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5296a3cf4baa4c2d610b549bae89c3ac">&#9670;&#160;</a></span>pathFromUtf8()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::filesystem::path emberfield::io::detail::pathFromUtf8 </td>
+          <td>(</td>
+          <td class="paramtype">std::string_view&#160;</td>
+          <td class="paramname"><em>text</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>将UTF-8协议或命令行文本解码为原生路径。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">text</td><td>UTF-8字节序列。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>文本已由调用者验证，不含NUL。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有原生路径字符的值；转换异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> path = <a class="code hl_function" href="namespaceemberfield_1_1io_1_1detail.html#a5296a3cf4baa4c2d610b549bae89c3ac">pathFromUtf8</a>(<span class="stringliteral">&quot;mesh.msh&quot;</span>);</div>
+<div class="ttc" id="anamespaceemberfield_1_1io_1_1detail_html_a5296a3cf4baa4c2d610b549bae89c3ac"><div class="ttname"><a href="namespaceemberfield_1_1io_1_1detail.html#a5296a3cf4baa4c2d610b549bae89c3ac">emberfield::io::detail::pathFromUtf8</a></div><div class="ttdeci">std::filesystem::path pathFromUtf8(std::string_view text)</div><div class="ttdoc">将UTF-8协议或命令行文本解码为原生路径。</div><div class="ttdef"><b>Definition</b> Utf8Path.cuh:30</div></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="ac01dffb4120f9b99cd054caf96d1d1a1" name="ac01dffb4120f9b99cd054caf96d1d1a1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac01dffb4120f9b99cd054caf96d1d1a1">&#9670;&#160;</a></span>pathUtf8()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string emberfield::io::detail::pathUtf8 </td>
+          <td>(</td>
+          <td class="paramtype">const std::filesystem::path &amp;&#160;</td>
+          <td class="paramname"><em>path</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>将原生路径编码为使用通用分隔符的UTF-8文本。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">path</td><td>原生路径。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有UTF-8字节的字符串；转换异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> text = <a class="code hl_function" href="namespaceemberfield_1_1io_1_1detail.html#ac01dffb4120f9b99cd054caf96d1d1a1">pathUtf8</a>(path);</div>
+<div class="ttc" id="anamespaceemberfield_1_1io_1_1detail_html_ac01dffb4120f9b99cd054caf96d1d1a1"><div class="ttname"><a href="namespaceemberfield_1_1io_1_1detail.html#ac01dffb4120f9b99cd054caf96d1d1a1">emberfield::io::detail::pathUtf8</a></div><div class="ttdeci">std::string pathUtf8(const std::filesystem::path &amp;path)</div><div class="ttdoc">将原生路径编码为使用通用分隔符的UTF-8文本。</div><div class="ttdef"><b>Definition</b> Utf8Path.cuh:42</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -169,13 +259,13 @@ Functions</h2></td></tr>
 <p>XML属性转义。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">value</td><td>UTF-8。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">value</td><td>UTF-8。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>转义文本，非法字符抛invalid_argument。 <div class="fragment"><div class="line"><span class="keyword">auto</span> x=<a class="code hl_function" href="namespaceemberfield_1_1io_1_1detail.html#a389ce9af19e32181c5993f10694ccf13">xml</a>(<span class="stringliteral">&quot;a&amp;b&quot;</span>); </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_1_1detail_html_a389ce9af19e32181c5993f10694ccf13"><div class="ttname"><a href="namespaceemberfield_1_1io_1_1detail.html#a389ce9af19e32181c5993f10694ccf13">emberfield::io::detail::xml</a></div><div class="ttdeci">std::string xml(std::string_view value)</div><div class="ttdoc">XML属性转义。</div><div class="ttdef"><b>Definition</b> Encoding.cuh:47</div></div>
+<dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>转义文本，非法字符抛invalid_argument。 <div class="fragment"><div class="line"><span class="keyword">auto</span> x=<a class="code hl_function" href="namespaceemberfield_1_1io_1_1detail.html#a389ce9af19e32181c5993f10694ccf13">xml</a>(<span class="stringliteral">&quot;a&amp;b&quot;</span>);</div>
+<div class="ttc" id="anamespaceemberfield_1_1io_1_1detail_html_a389ce9af19e32181c5993f10694ccf13"><div class="ttname"><a href="namespaceemberfield_1_1io_1_1detail.html#a389ce9af19e32181c5993f10694ccf13">emberfield::io::detail::xml</a></div><div class="ttdeci">std::string xml(std::string_view value)</div><div class="ttdoc">XML属性转义。</div><div class="ttdef"><b>Definition</b> Encoding.cuh:77</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

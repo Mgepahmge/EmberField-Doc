@@ -83,12 +83,13 @@ $(function() {
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="classemberfield_1_1Solver-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">emberfield::Solver&lt; T, I &gt; Class Template Reference<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>迭代求解接口，使用传入初值并返回明确的终止报告。  
+<p>通过统一接口准备一个稀疏系统并求解多组右端。  
  <a href="classemberfield_1_1Solver.html#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for emberfield::Solver&lt; T, I &gt;:</div>
@@ -96,28 +97,180 @@ Inheritance diagram for emberfield::Solver&lt; T, I &gt;:</div>
  <div class="center">
   <img src="classemberfield_1_1Solver.png" usemap="#emberfield::Solver_3C_20T_2C_20I_20_3E_map" alt=""/>
   <map id="emberfield::Solver_3C_20T_2C_20I_20_3E_map" name="emberfield::Solver_3C_20T_2C_20I_20_3E_map">
-<area href="classemberfield_1_1BiCgStab.html" title="实现右预条件 BiCGStab，默认组合 AMG，可注入任意 Preconditioner。" alt="emberfield::BiCgStab&lt; T, I &gt;" shape="rect" coords="0,56,172,80"/>
-<area href="classemberfield_1_1Cg.html" title="组合固定预条件动作的 CG 求解器，默认使用恒等预条件子。" alt="emberfield::Cg&lt; T, I &gt;" shape="rect" coords="182,56,354,80"/>
+<area href="classemberfield_1_1BiCgStab.html" title="用独占预条件组件及复用的设备资源执行BiCGStab。" alt="emberfield::BiCgStab&lt; T, I &gt;" shape="rect" coords="0,56,184,80"/>
+<area href="classemberfield_1_1Pcg.html" title="用独占预条件组件及复用的设备资源执行PCG。" alt="emberfield::Pcg&lt; T, I &gt;" shape="rect" coords="194,56,378,80"/>
+<area href="classemberfield_1_1Richardson.html" title="用独占预条件组件及复用的设备资源执行预条件 Richardson。" alt="emberfield::Richardson&lt; T, I &gt;" shape="rect" coords="388,56,572,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:a04c2e28db35b9be81a1f8ab1633c6708" id="r_a04c2e28db35b9be81a1f8ab1633c6708"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Solver.html#a04c2e28db35b9be81a1f8ab1633c6708">Solver</a> ()=default</td></tr>
+<tr class="memdesc:a04c2e28db35b9be81a1f8ab1633c6708"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造无观察者接口，无参数无前提无返回。  <br /></td></tr>
+<tr class="separator:a04c2e28db35b9be81a1f8ab1633c6708"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b269c856bc536bd28ba4061efbe8761" id="r_a1b269c856bc536bd28ba4061efbe8761"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Solver.html#a1b269c856bc536bd28ba4061efbe8761">Solver</a> (const <a class="el" href="classemberfield_1_1Solver.html">Solver</a> &amp;) noexcept</td></tr>
+<tr class="memdesc:a1b269c856bc536bd28ba4061efbe8761"><td class="mdescLeft">&#160;</td><td class="mdescRight">复制不传播借用观察者。  <br /></td></tr>
+<tr class="separator:a1b269c856bc536bd28ba4061efbe8761"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9303ce2eb33f27992e67d84e01224e8d" id="r_a9303ce2eb33f27992e67d84e01224e8d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Solver.html#a9303ce2eb33f27992e67d84e01224e8d">Solver</a> (<a class="el" href="classemberfield_1_1Solver.html">Solver</a> &amp;&amp;) noexcept</td></tr>
+<tr class="memdesc:a9303ce2eb33f27992e67d84e01224e8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">移动不传播借用观察者。  <br /></td></tr>
+<tr class="separator:a9303ce2eb33f27992e67d84e01224e8d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afaad2a9ff4c2abc57832d2a0b31a42db" id="r_afaad2a9ff4c2abc57832d2a0b31a42db"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1Solver.html">Solver</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Solver.html#afaad2a9ff4c2abc57832d2a0b31a42db">operator=</a> (const <a class="el" href="classemberfield_1_1Solver.html">Solver</a> &amp;) noexcept</td></tr>
+<tr class="memdesc:afaad2a9ff4c2abc57832d2a0b31a42db"><td class="mdescLeft">&#160;</td><td class="mdescRight">赋值保留本实例观察者。  <br /></td></tr>
+<tr class="separator:afaad2a9ff4c2abc57832d2a0b31a42db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa667d2973f2ad65db8c71cea66c94889" id="r_aa667d2973f2ad65db8c71cea66c94889"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1Solver.html">Solver</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Solver.html#aa667d2973f2ad65db8c71cea66c94889">operator=</a> (<a class="el" href="classemberfield_1_1Solver.html">Solver</a> &amp;&amp;) noexcept</td></tr>
+<tr class="memdesc:aa667d2973f2ad65db8c71cea66c94889"><td class="mdescLeft">&#160;</td><td class="mdescRight">移动赋值保留本实例观察者。  <br /></td></tr>
+<tr class="separator:aa667d2973f2ad65db8c71cea66c94889"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adee75981e4e9337e522bc9f8f4ad7945" id="r_adee75981e4e9337e522bc9f8f4ad7945"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1IterationObserver.html">IterationObserver</a>&lt; T &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Solver.html#adee75981e4e9337e522bc9f8f4ad7945">setObserver</a> (<a class="el" href="classemberfield_1_1IterationObserver.html">IterationObserver</a>&lt; T &gt; *observer) noexcept</td></tr>
+<tr class="memdesc:adee75981e4e9337e522bc9f8f4ad7945"><td class="mdescLeft">&#160;</td><td class="mdescRight">替换当前借用的迭代观察者。  <br /></td></tr>
+<tr class="separator:adee75981e4e9337e522bc9f8f4ad7945"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a94866568daa95e8911e78c75e3bbfc07" id="r_a94866568daa95e8911e78c75e3bbfc07"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Solver.html#a94866568daa95e8911e78c75e3bbfc07">~Solver</a> ()=default</td></tr>
-<tr class="memdesc:a94866568daa95e8911e78c75e3bbfc07"><td class="mdescLeft">&#160;</td><td class="mdescRight">多态释放资源，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:a94866568daa95e8911e78c75e3bbfc07"><td class="mdescLeft">&#160;</td><td class="mdescRight">通过基类指针释放具体求解器及其独占资源。  <br /></td></tr>
 <tr class="separator:a94866568daa95e8911e78c75e3bbfc07"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af13a04a8b63559e30d49100972ce03fa" id="r_af13a04a8b63559e30d49100972ce03fa"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Solver.html#af13a04a8b63559e30d49100972ce03fa">setup</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix)=0</td></tr>
-<tr class="memdesc:af13a04a8b63559e30d49100972ce03fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">建立矩阵及预条件状态。  <br /></td></tr>
+<tr class="memdesc:af13a04a8b63559e30d49100972ce03fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">建立与系数矩阵对应的求解状态。  <br /></td></tr>
 <tr class="separator:af13a04a8b63559e30d49100972ce03fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a72cff643d738e4a0d44b577f952381b6" id="r_a72cff643d738e4a0d44b577f952381b6"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="structemberfield_1_1SolveResult.html">SolveResult</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Solver.html#a72cff643d738e4a0d44b577f952381b6">apply</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x)=0</td></tr>
-<tr class="memdesc:a72cff643d738e4a0d44b577f952381b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">从初值求解 A*x=rhs。  <br /></td></tr>
+<tr class="memdesc:a72cff643d738e4a0d44b577f952381b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">从给定初值求解已准备的系统。  <br /></td></tr>
 <tr class="separator:a72cff643d738e4a0d44b577f952381b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:ad32958f32802a98d7277794a5e82c39e" id="r_ad32958f32802a98d7277794a5e82c39e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1Solver.html#ad32958f32802a98d7277794a5e82c39e">notifyIteration</a> (const <a class="el" href="structemberfield_1_1IterationInfo.html">IterationInfo</a>&lt; T &gt; &amp;info) noexcept</td></tr>
+<tr class="memdesc:ad32958f32802a98d7277794a5e82c39e"><td class="mdescLeft">&#160;</td><td class="mdescRight">将已有的迭代标量同步交给当前观察者。  <br /></td></tr>
+<tr class="separator:ad32958f32802a98d7277794a5e82c39e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;linalg::Scalar T, CsrIndex I = int&gt;<br />
-class emberfield::Solver&lt; T, I &gt;</div><p>迭代求解接口，使用传入初值并返回明确的终止报告。 </p>
-<p>setup 绑定系数矩阵及配置，apply 负责迭代控制与终止报告。 求解器通过组合持有预条件子，不从预条件子继承，也不依赖具体平滑器。 正常返回必须区分收敛、迭代上限和数值失败；调用契约错误通过异常报告。 </p><div class="fragment"><div class="line">std::unique_ptr&lt;Solver&lt;double&gt;&gt; solver = std::make_unique&lt;BiCgStab&lt;double&gt;&gt;(); </div>
-</div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+class emberfield::Solver&lt; T, I &gt;</div><p>通过统一接口准备一个稀疏系统并求解多组右端。 </p>
+<p>构造具体求解器时配置停止规则，并按需转移预条件子的独占所有权。 <a class="el" href="classemberfield_1_1Solver.html#af13a04a8b63559e30d49100972ce03fa" title="建立与系数矩阵对应的求解状态。">setup()</a> 准备矩阵派生资源并为同一系数矩阵建立预条件状态。apply() 从调用方给定的初值开始， 在原输出分配中写回终止时的近似解，并返回报告。系数相同的新右端可复用准备结果， 调用方可逐次选择零初值或使用上一解作为热启动。</p>
+<dl class="section user"><dt>选择实现与检查结果</dt><dd>PCG 适用对称正定系统，并要求固定、线性且对称正定的预条件动作。BiCGStab 可处理非对称方阵， 采用右预条件。Richardson 用预条件校正和外层权重更新近似解，其收敛性取决于矩阵与两者的组合。 每次正常返回后读取 <a class="el" href="structemberfield_1_1SolveResult.html#ab892872a75879d5161aec52c64973d99" title="求解终止状态，默认值为 MaxIterations。">SolveResult::status_</a> 判断收敛，报告还提供退出轮数和最终真实残差。 矩阵准备或执行失败也可通过异常传播。</dd></dl>
+<dl class="section user"><dt>所有权与观察</dt><dd>矩阵准备、求解及注册观察者应在同一实例上串行安排。通过 <a class="el" href="classemberfield_1_1Solver.html#adee75981e4e9337e522bc9f8f4ad7945" title="替换当前借用的迭代观察者。">setObserver()</a> 安装借用指针， 或用 <a class="el" href="classemberfield_1_1IterationSubscription.html" title="在指定作用域内替换求解器的观察者。">IterationSubscription</a> 在作用域退出时恢复原指针。观察者在注册期间保持有效， 同步回调只在调用期间借用事件，且应避免重入。基类复制或移动构造时从空订阅开始， 赋值保留目标原订阅。</dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>系数和向量的实数精度，支持 float 和 double。 </td></tr>
+    <tr><td class="paramname">I</td><td>满足 CsrIndex 的 CSR 索引类型。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section user"><dt>使用示例</dt><dd>调用方提供已知性质的矩阵，以及同设备、等长的右端和已初始化的解向量。两条路径均独占恒等预条件子。 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Backend_2Solver_2Iterative_2BiCgStab_8cuh.html">Backend/Solver/Iterative/BiCgStab.cuh</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Pcg_8cuh.html">Backend/Solver/Iterative/Pcg.cuh</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Preconditioner_2Identity_8cuh.html">Backend/Solver/Preconditioner/Identity.cuh</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;memory&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype">bool</span> solveSparseSystem(<span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix&lt;double&gt;</a>&amp; matrix,</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1Vector.html">emberfield::Vector&lt;double&gt;</a>&amp; rhs, <a class="code hl_class" href="classemberfield_1_1Vector.html">emberfield::Vector&lt;double&gt;</a>&amp; x, <span class="keywordtype">bool</span> symmetricPositiveDefinite) {</div>
+<div class="line">    std::unique_ptr&lt;emberfield::Solver&lt;double&gt;&gt; solver;</div>
+<div class="line">    <span class="keywordflow">if</span> (symmetricPositiveDefinite) {</div>
+<div class="line">        solver = std::make_unique&lt;emberfield::Pcg&lt;double&gt;&gt;(</div>
+<div class="line">            <a class="code hl_struct" href="structemberfield_1_1PcgSolverOptions.html">emberfield::PcgSolverOptions&lt;double&gt;</a>{}, std::make_unique&lt;emberfield::Identity&lt;double&gt;&gt;());</div>
+<div class="line">    }</div>
+<div class="line">    <span class="keywordflow">else</span> {</div>
+<div class="line">        solver = std::make_unique&lt;emberfield::BiCgStab&lt;double&gt;&gt;(</div>
+<div class="line">            <a class="code hl_struct" href="structemberfield_1_1BiCgStabSolverOptions.html">emberfield::BiCgStabSolverOptions&lt;double&gt;</a>{}, std::make_unique&lt;emberfield::Identity&lt;double&gt;&gt;());</div>
+<div class="line">    }</div>
+<div class="line">    solver-&gt;setup(matrix);</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> report = solver-&gt;apply(rhs, x);</div>
+<div class="line">    <span class="keywordflow">return</span> report.status_ == <a class="code hl_enumvalue" href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec">emberfield::SolveStatus::Converged</a>;</div>
+<div class="line">}</div>
+<div class="ttc" id="aBackend_2Solver_2Iterative_2BiCgStab_8cuh_html"><div class="ttname"><a href="Backend_2Solver_2Iterative_2BiCgStab_8cuh.html">BiCgStab.cuh</a></div><div class="ttdoc">提供BiCGStab的 Backend 求解入口。</div></div>
+<div class="ttc" id="aPcg_8cuh_html"><div class="ttname"><a href="Pcg_8cuh.html">Pcg.cuh</a></div><div class="ttdoc">提供PCG的 Backend 求解入口。</div></div>
+<div class="ttc" id="aPreconditioner_2Identity_8cuh_html"><div class="ttname"><a href="Preconditioner_2Identity_8cuh.html">Identity.cuh</a></div><div class="ttdoc">提供恒等预条件动作。</div></div>
+<div class="ttc" id="aclassemberfield_1_1CsrMatrix_html"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix</a></div><div class="ttdoc">拥有零基压缩稀疏行布局的形状、结构与数值。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:64</div></div>
+<div class="ttc" id="aclassemberfield_1_1Vector_html"><div class="ttname"><a href="classemberfield_1_1Vector.html">emberfield::Vector</a></div><div class="ttdoc">拥有线性代数向量或工作向量所使用的连续一维存储。</div><div class="ttdef"><b>Definition</b> Vector.cuh:47</div></div>
+<div class="ttc" id="anamespaceemberfield_html_ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec"><div class="ttname"><a href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec">emberfield::SolveStatus::Converged</a></div><div class="ttdeci">@ Converged</div><div class="ttdoc">真实残差在停止阈值内。</div></div>
+<div class="ttc" id="astructemberfield_1_1BiCgStabSolverOptions_html"><div class="ttname"><a href="structemberfield_1_1BiCgStabSolverOptions.html">emberfield::BiCgStabSolverOptions</a></div><div class="ttdoc">配置右预条件 BiCGStab 的预算、停止阈值与递推刷新。</div><div class="ttdef"><b>Definition</b> Options.cuh:43</div></div>
+<div class="ttc" id="astructemberfield_1_1PcgSolverOptions_html"><div class="ttname"><a href="structemberfield_1_1PcgSolverOptions.html">emberfield::PcgSolverOptions</a></div><div class="ttdoc">配置预条件共轭梯度的迭代预算、停止阈值与残差刷新。</div><div class="ttdef"><b>Definition</b> Options.cuh:24</div></div>
+</div><!-- fragment --> </dd></dl>
+</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="a04c2e28db35b9be81a1f8ab1633c6708" name="a04c2e28db35b9be81a1f8ab1633c6708"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a04c2e28db35b9be81a1f8ab1633c6708">&#9670;&#160;</a></span>Solver() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classemberfield_1_1Solver.html">emberfield::Solver</a>&lt; T, I &gt;::Solver </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>构造无观察者接口，无参数无前提无返回。 </p>
+
+</div>
+</div>
+<a id="a1b269c856bc536bd28ba4061efbe8761" name="a1b269c856bc536bd28ba4061efbe8761"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b269c856bc536bd28ba4061efbe8761">&#9670;&#160;</a></span>Solver() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classemberfield_1_1Solver.html">emberfield::Solver</a>&lt; T, I &gt;::Solver </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Solver.html">Solver</a>&lt; T, I &gt; &amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>复制不传播借用观察者。 </p>
+
+</div>
+</div>
+<a id="a9303ce2eb33f27992e67d84e01224e8d" name="a9303ce2eb33f27992e67d84e01224e8d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9303ce2eb33f27992e67d84e01224e8d">&#9670;&#160;</a></span>Solver() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classemberfield_1_1Solver.html">emberfield::Solver</a>&lt; T, I &gt;::Solver </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1Solver.html">Solver</a>&lt; T, I &gt; &amp;&amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>移动不传播借用观察者。 </p>
+
+</div>
+</div>
 <a id="a94866568daa95e8911e78c75e3bbfc07" name="a94866568daa95e8911e78c75e3bbfc07"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a94866568daa95e8911e78c75e3bbfc07">&#9670;&#160;</a></span>~Solver()</h2>
 
@@ -143,9 +296,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>多态释放资源，无参数、无额外约束。 </p>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">solver.reset(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>通过基类指针释放具体求解器及其独占资源。 </p>
 
 </div>
 </div>
@@ -186,19 +337,155 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>从初值求解 A*x=rhs。 </p>
+<p>从给定初值求解已准备的系统。 </p>
+<p>同一次调用从 x 的当前内容开始迭代。成功返回时，x 保存终止时的近似解， 包括预算耗尽或递推中断时得到的中间结果。调用方依据报告决定是否接受该结果。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">rhs</td><td>右端项。</td></tr>
-    <tr><td class="paramname">x</td><td>输入输出解。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rhs</td><td>与准备矩阵对应的右端。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">x</td><td>已初始化的近似解，求解完成后覆盖为当前结果。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>setup 成功，尺寸设备匹配。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>终止报告。<div class="fragment"><div class="line"><span class="keyword">auto</span> report = solver.apply(rhs, x); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>已成功 setup。向量与矩阵的阶数和设备一致，外部冲突访问已完成。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>含终止原因、轮数和最终真实残差的求解报告。 </dd></dl>
 
-<p>Implemented in <a class="el" href="classemberfield_1_1BiCgStab.html#a1cb48cdfeb096af7eb71b5f5a6de1cfd">emberfield::BiCgStab&lt; T, I &gt;</a>, and <a class="el" href="classemberfield_1_1Cg.html#a200399cf26076311b60c71a48a47a687">emberfield::Cg&lt; T, I &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classemberfield_1_1BiCgStab.html#a1cb48cdfeb096af7eb71b5f5a6de1cfd">emberfield::BiCgStab&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Pcg.html#a124e4c4de0a78bd1a82d90755b7e5328">emberfield::Pcg&lt; T, I &gt;</a>, and <a class="el" href="classemberfield_1_1Richardson.html#abed9c81c705efa2c1da370b8f98a4d96">emberfield::Richardson&lt; T, I &gt;</a>.</p>
+
+</div>
+</div>
+<a id="ad32958f32802a98d7277794a5e82c39e" name="ad32958f32802a98d7277794a5e82c39e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad32958f32802a98d7277794a5e82c39e">&#9670;&#160;</a></span>notifyIteration()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classemberfield_1_1Solver.html">emberfield::Solver</a>&lt; T, I &gt;::notifyIteration </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1IterationInfo.html">IterationInfo</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramname"><em>info</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>将已有的迭代标量同步交给当前观察者。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">info</td><td>本次回调有效的事件快照。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>观察者在调用期间存活，回调遵守无异常及禁止重入的约定。 </dd></dl>
+
+</div>
+</div>
+<a id="afaad2a9ff4c2abc57832d2a0b31a42db" name="afaad2a9ff4c2abc57832d2a0b31a42db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afaad2a9ff4c2abc57832d2a0b31a42db">&#9670;&#160;</a></span>operator=() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classemberfield_1_1Solver.html">Solver</a> &amp; <a class="el" href="classemberfield_1_1Solver.html">emberfield::Solver</a>&lt; T, I &gt;::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Solver.html">Solver</a>&lt; T, I &gt; &amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>赋值保留本实例观察者。 </p>
+
+</div>
+</div>
+<a id="aa667d2973f2ad65db8c71cea66c94889" name="aa667d2973f2ad65db8c71cea66c94889"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa667d2973f2ad65db8c71cea66c94889">&#9670;&#160;</a></span>operator=() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classemberfield_1_1Solver.html">Solver</a> &amp; <a class="el" href="classemberfield_1_1Solver.html">emberfield::Solver</a>&lt; T, I &gt;::operator= </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1Solver.html">Solver</a>&lt; T, I &gt; &amp;&amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>移动赋值保留本实例观察者。 </p>
+
+</div>
+</div>
+<a id="adee75981e4e9337e522bc9f8f4ad7945" name="adee75981e4e9337e522bc9f8f4ad7945"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adee75981e4e9337e522bc9f8f4ad7945">&#9670;&#160;</a></span>setObserver()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classemberfield_1_1IterationObserver.html">IterationObserver</a>&lt; T &gt; * <a class="el" href="classemberfield_1_1Solver.html">emberfield::Solver</a>&lt; T, I &gt;::setObserver </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1IterationObserver.html">IterationObserver</a>&lt; T &gt; *&#160;</td>
+          <td class="paramname"><em>observer</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>替换当前借用的迭代观察者。 </p>
+<p>新指针在后续事件中生效。传入 nullptr 解除订阅，可保存返回值供稍后恢复。 观察者对象由外部持有，注册关系覆盖其所有回调。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">observer</td><td>新观察者，可为空。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>求解器空闲，观察者生命期覆盖注册时间。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>替换前的借用指针，未安装时为空。 </dd></dl>
 
 </div>
 </div>
@@ -228,23 +515,23 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>建立矩阵及预条件状态。 </p>
+<p>建立与系数矩阵对应的求解状态。 </p>
+<p>各实现建立矩阵快照和算法工作区，并在同一矩阵上准备其预条件子。 矩阵结构或系数变化后，先成功准备新系统再调用 <a class="el" href="classemberfield_1_1Solver.html#a72cff643d738e4a0d44b577f952381b6" title="从给定初值求解已准备的系统。">apply()</a>。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">matrix</td><td>系数矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>待准备的 CSR 方阵，附加条件由实现和所选预条件子规定。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>非空有限值方阵。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line">solver.setup(matrix); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>外部矩阵写入已完成，求解器空闲。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>CG、BiCGStab 和 <a class="el" href="classemberfield_1_1Richardson.html" title="用独占预条件组件及复用的设备资源执行预条件 Richardson。">Richardson</a> 在重新准备开始时释放旧迭代状态。 </dd></dl>
 
-<p>Implemented in <a class="el" href="classemberfield_1_1BiCgStab.html#a3cec64a952e6dbc2b98f48960279fe9b">emberfield::BiCgStab&lt; T, I &gt;</a>, and <a class="el" href="classemberfield_1_1Cg.html#ae05de3c5b8b8b7ec9c3e0978884f2c70">emberfield::Cg&lt; T, I &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classemberfield_1_1BiCgStab.html#a3cec64a952e6dbc2b98f48960279fe9b">emberfield::BiCgStab&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Pcg.html#a2a1830ea96de6e452bce0e9dc8e2149f">emberfield::Pcg&lt; T, I &gt;</a>, and <a class="el" href="classemberfield_1_1Richardson.html#ae8ca0f83bd87713505f8d92f0aaae042">emberfield::Richardson&lt; T, I &gt;</a>.</p>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Solver/Iterative/<a class="el" href="Solver_8cuh_source.html">Solver.cuh</a></li>
+<li>include/Backend/Solver/Iterative/<a class="el" href="Solver_8cuh_source.html">Solver.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

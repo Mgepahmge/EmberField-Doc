@@ -89,7 +89,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>网格节点，位置与分类参数坐标分离。  
+<p>保存持久节点标签、三维位置及可选分类参数坐标。  
  <a href="structemberfield_1_1mesh_1_1Node.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -107,19 +107,15 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a0f15adc2ba9c6d8fdaaa12eec814c0c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">三维嵌入坐标，低维网格也完整保存。  <br /></td></tr>
 <tr class="separator:a0f15adc2ba9c6d8fdaaa12eec814c0c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afe96c6ca2f84c67604928c35e597e68a" id="r_afe96c6ca2f84c67604928c35e597e68a"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structemberfield_1_1mesh_1_1EntityKey.html">EntityKey</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1Node.html#afe96c6ca2f84c67604928c35e597e68a">classification_</a></td></tr>
-<tr class="memdesc:afe96c6ca2f84c67604928c35e597e68a"><td class="mdescLeft">&#160;</td><td class="mdescRight">可缺省；不凭坐标猜测分类。  <br /></td></tr>
+<tr class="memdesc:afe96c6ca2f84c67604928c35e597e68a"><td class="mdescLeft">&#160;</td><td class="mdescRight">可选分类实体键。  <br /></td></tr>
 <tr class="separator:afe96c6ca2f84c67604928c35e597e68a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae22765bb1954c6f2621a80d7144ab25f" id="r_ae22765bb1954c6f2621a80d7144ab25f"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1Node.html#ae22765bb1954c6f2621a80d7144ab25f">parameters_</a></td></tr>
 <tr class="memdesc:ae22765bb1954c6f2621a80d7144ab25f"><td class="mdescLeft">&#160;</td><td class="mdescRight">分类实体的参数坐标，长度0或实体维度。  <br /></td></tr>
 <tr class="separator:ae22765bb1954c6f2621a80d7144ab25f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>网格节点，位置与分类参数坐标分离。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1mesh_1_1Node.html">Node</a> n; n.<a class="code hl_variable" href="structemberfield_1_1mesh_1_1Node.html#ad4403c12c2bf1df89bfd69d5e6ea445f">tag_</a>=42; n.<a class="code hl_variable" href="structemberfield_1_1mesh_1_1Node.html#a0f15adc2ba9c6d8fdaaa12eec814c0c5">position_</a>={0,0,0}; </div>
-<div class="ttc" id="astructemberfield_1_1mesh_1_1Node_html"><div class="ttname"><a href="structemberfield_1_1mesh_1_1Node.html">emberfield::mesh::Node</a></div><div class="ttdoc">网格节点，位置与分类参数坐标分离。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:48</div></div>
-<div class="ttc" id="astructemberfield_1_1mesh_1_1Node_html_a0f15adc2ba9c6d8fdaaa12eec814c0c5"><div class="ttname"><a href="structemberfield_1_1mesh_1_1Node.html#a0f15adc2ba9c6d8fdaaa12eec814c0c5">emberfield::mesh::Node::position_</a></div><div class="ttdeci">std::array&lt; double, 3 &gt; position_</div><div class="ttdoc">三维嵌入坐标，低维网格也完整保存。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:50</div></div>
-<div class="ttc" id="astructemberfield_1_1mesh_1_1Node_html_ad4403c12c2bf1df89bfd69d5e6ea445f"><div class="ttname"><a href="structemberfield_1_1mesh_1_1Node.html#ad4403c12c2bf1df89bfd69d5e6ea445f">emberfield::mesh::Node::tag_</a></div><div class="ttdeci">Tag tag_</div><div class="ttdoc">正的持久标签，支持稀疏和大于32位的编号。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:49</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>保存持久节点标签、三维位置及可选分类参数坐标。 </p>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="afa393fc9dd20b1c5a537e99412fa5246" name="afa393fc9dd20b1c5a537e99412fa5246"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afa393fc9dd20b1c5a537e99412fa5246">&#9670;&#160;</a></span>operator==()</h2>
 
@@ -161,7 +157,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>可缺省；不凭坐标猜测分类。 </p>
+<p>可选分类实体键。 </p>
 
 </div>
 </div>
@@ -214,7 +210,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/DataStructure/Mesh/<a class="el" href="Mesh_8cuh_source.html">Mesh.cuh</a></li>
+<li>include/Core/DataStructure/Mesh/<a class="el" href="Mesh_8cuh_source.html">Mesh.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>条件到网格单元的去重映射，保持定义顺序。  
+<p>保存单条定义到网格成员的映射。  
  <a href="structemberfield_1_1problem_1_1BoundSelection.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -104,11 +104,9 @@ Public Attributes</h2></td></tr>
 <tr class="separator:ad73fc3466dd93e16ee250405e86838c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>条件到网格单元的去重映射，保持定义顺序。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1BoundSelection.html">BoundSelection</a> s; s.<a class="code hl_variable" href="structemberfield_1_1problem_1_1BoundSelection.html#a32f8e27767e4ae01b15fb70be523ba17">definitionIndex_</a>=0; </div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1BoundSelection_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1BoundSelection.html">emberfield::problem::BoundSelection</a></div><div class="ttdoc">条件到网格单元的去重映射，保持定义顺序。</div><div class="ttdef"><b>Definition</b> Binding.cuh:20</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1BoundSelection_html_a32f8e27767e4ae01b15fb70be523ba17"><div class="ttname"><a href="structemberfield_1_1problem_1_1BoundSelection.html#a32f8e27767e4ae01b15fb70be523ba17">emberfield::problem::BoundSelection::definitionIndex_</a></div><div class="ttdeci">std::size_t definitionIndex_</div><div class="ttdoc">所属定义数组索引。</div><div class="ttdef"><b>Definition</b> Binding.cuh:21</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>保存单条定义到网格成员的映射。 </p>
+<p>definitionIndex_ 指向映射所属的原定义数组。源和初温覆盖主要使用 cells_。边界在拓扑可用时还记录匹配的活动域侧，侧索引由同一 <a class="el" href="structemberfield_1_1problem_1_1BindingData.html" title="持有绑定所需的输入快照和按索引对应的活动域关系。">BindingData</a> 的 topology_ 解释。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a865dd0dc0aa6b4c0176f0dbb5f4dc887" name="a865dd0dc0aa6b4c0176f0dbb5f4dc887"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a865dd0dc0aa6b4c0176f0dbb5f4dc887">&#9670;&#160;</a></span>cells_</h2>
 
@@ -158,7 +156,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Binding_8cuh_source.html">Binding.cuh</a></li>
+<li>include/Backend/Case/<a class="el" href="Binding_8cuh_source.html">Binding.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

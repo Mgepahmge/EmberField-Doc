@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>区域积分和极值。  
+<p>在选中活动单元的区域上计算所请求的统计量。  
  <a href="structemberfield_1_1problem_1_1RegionMonitor.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -96,15 +96,13 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a42c6222107652dcb7ccb29050cb06090" id="r_a42c6222107652dcb7ccb29050cb06090"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1RegionSelector.html">RegionSelector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1RegionMonitor.html#a42c6222107652dcb7ccb29050cb06090">region_</a></td></tr>
 <tr class="memdesc:a42c6222107652dcb7ccb29050cb06090"><td class="mdescLeft">&#160;</td><td class="mdescRight">活动同维区域。  <br /></td></tr>
 <tr class="separator:a42c6222107652dcb7ccb29050cb06090"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aeac6f410f3d6ba1a97c2fcfa6edaf705" id="r_aeac6f410f3d6ba1a97c2fcfa6edaf705"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543">RegionStatistic</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1RegionMonitor.html#aeac6f410f3d6ba1a97c2fcfa6edaf705">statistics_</a> {<a class="el" href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543a7889ad32ee7d6efd041bcc73118d1ec0">RegionStatistic::TemperatureMean</a>}</td></tr>
-<tr class="memdesc:aeac6f410f3d6ba1a97c2fcfa6edaf705"><td class="mdescLeft">&#160;</td><td class="mdescRight">有序统计选择。  <br /></td></tr>
+<tr class="memitem:aeac6f410f3d6ba1a97c2fcfa6edaf705" id="r_aeac6f410f3d6ba1a97c2fcfa6edaf705"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543">RegionStatistic</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1RegionMonitor.html#aeac6f410f3d6ba1a97c2fcfa6edaf705">statistics_</a></td></tr>
+<tr class="memdesc:aeac6f410f3d6ba1a97c2fcfa6edaf705"><td class="mdescLeft">&#160;</td><td class="mdescRight">有序且唯一的统计项，储热量仅限瞬态。  <br /></td></tr>
 <tr class="separator:aeac6f410f3d6ba1a97c2fcfa6edaf705"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>区域积分和极值。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1RegionMonitor.html">RegionMonitor</a> m; </div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1RegionMonitor_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1RegionMonitor.html">emberfield::problem::RegionMonitor</a></div><div class="ttdoc">区域积分和极值。</div><div class="ttdef"><b>Definition</b> Definition.cuh:177</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>在选中活动单元的区域上计算所请求的统计量。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a42c6222107652dcb7ccb29050cb06090" name="a42c6222107652dcb7ccb29050cb06090"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a42c6222107652dcb7ccb29050cb06090">&#9670;&#160;</a></span>region_</h2>
 
@@ -128,17 +126,20 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt;<a class="el" href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543">RegionStatistic</a>&gt; emberfield::problem::RegionMonitor::statistics_ {<a class="el" href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543a7889ad32ee7d6efd041bcc73118d1ec0">RegionStatistic::TemperatureMean</a>}</td>
+          <td class="memname">std::vector&lt;<a class="el" href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543">RegionStatistic</a>&gt; emberfield::problem::RegionMonitor::statistics_</td>
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p>有序统计选择。 </p>
+<b>Initial value:</b><div class="fragment"><div class="line">{</div>
+<div class="line">            <a class="code hl_enumvalue" href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543a7889ad32ee7d6efd041bcc73118d1ec0">RegionStatistic::TemperatureMean</a>}</div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a98f2ad19d6448ba65d4c59f4b497d543a7889ad32ee7d6efd041bcc73118d1ec0"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543a7889ad32ee7d6efd041bcc73118d1ec0">emberfield::problem::RegionStatistic::TemperatureMean</a></div><div class="ttdeci">@ TemperatureMean</div><div class="ttdoc">区域平均温度。</div></div>
+</div><!-- fragment -->
+<p>有序且唯一的统计项，储热量仅限瞬态。 </p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Definition_8cuh_source.html">Definition.cuh</a></li>
+<li>include/Core/DataStructure/Case/<a class="el" href="Definition_8cuh_source.html">Definition.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

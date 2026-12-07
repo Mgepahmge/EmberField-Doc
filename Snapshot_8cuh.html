@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>EmberField: include/DataStructure/Field/Snapshot.cuh File Reference</title>
+<title>EmberField: include/Core/DataStructure/Field/Snapshot.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_27ca7d216fa2f4a202b50899c7897dde.html">DataStructure</a></li><li class="navelem"><a class="el" href="dir_57d6beb4e926aa869ba68e968210762f.html">Field</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_8213943ce0b792be39d34390845932ae.html">Core</a></li><li class="navelem"><a class="el" href="dir_f9014bbf93fec2ffefa9255269e22f1e.html">DataStructure</a></li><li class="navelem"><a class="el" href="dir_d63c66fd5c8a169165da61432f472358.html">Field</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -89,9 +89,9 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>定义独立于CUDA和文件编码的类型化数值数组与不可变场快照。  
+<p>定义结果帧及其共享网格与采样信息。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Grid_8cuh_source.html">DataStructure/Field/Grid.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Grid_8cuh_source.html">Core/DataStructure/Field/Grid.cuh</a>&gt;</code><br />
 <code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;optional&gt;</code><br />
 </div>
@@ -100,15 +100,16 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1FieldSnapshot.html">emberfield::field::FieldSnapshot</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">共享只读网格并拥有一帧物理场，不借用求解器缓存。  <a href="classemberfield_1_1field_1_1FieldSnapshot.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">在只读共享网格上持有一次采样的点场和单元场。  <a href="classemberfield_1_1field_1_1FieldSnapshot.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
-<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">跨模块的性能分析范围工具。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1field" id="r_namespaceemberfield_1_1field"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1field.html">emberfield::field</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1field"><td class="mdescLeft">&#160;</td><td class="mdescRight">表示结果发布所需的静态网格、数值数组与采样快照。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
@@ -116,11 +117,13 @@ Enumerations</h2></td></tr>
 <tr class="memitem:a40b072da925aee58610dc759ca6a3fcf" id="r_a40b072da925aee58610dc759ca6a3fcf"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1field.html#a40b072da925aee58610dc759ca6a3fcf">emberfield::field::SampleKind</a> { <a class="el" href="namespaceemberfield_1_1field.html#a40b072da925aee58610dc759ca6a3fcfa4f2a91e15af2631ff9424564b8a45fb2">emberfield::field::Initial</a>
 , <a class="el" href="namespaceemberfield_1_1field.html#a40b072da925aee58610dc759ca6a3fcfa382ab522931673c11e398ead1b7b1678">emberfield::field::Accepted</a>
  }</td></tr>
-<tr class="memdesc:a40b072da925aee58610dc759ca6a3fcf"><td class="mdescLeft">&#160;</td><td class="mdescRight">区分给定初态和通过数值接受检查的结果。  <a href="namespaceemberfield_1_1field.html#a40b072da925aee58610dc759ca6a3fcf">More...</a><br /></td></tr>
+<tr class="memdesc:a40b072da925aee58610dc759ca6a3fcf"><td class="mdescLeft">&#160;</td><td class="mdescRight">区分给定初态与求解流程接受的状态。  <a href="namespaceemberfield_1_1field.html#a40b072da925aee58610dc759ca6a3fcf">More...</a><br /></td></tr>
 <tr class="separator:a40b072da925aee58610dc759ca6a3fcf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>定义独立于CUDA和文件编码的类型化数值数组与不可变场快照。 </p>
+<div class="textblock"><p>定义结果帧及其共享网格与采样信息。 </p>
+<dl class="section author"><dt>Author</dt><dd>Mgepahmge (<a href="https://github.com/Mgepahmge">https://github.com/Mgepahmge</a>) </dd></dl>
+<p>每帧单独持有点场和单元场，共享静态输出网格。步号、可选物理时刻及采样类别随帧传递， 供结果发布端组织稳态输出或瞬态序列。 </p>
 </div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

@@ -82,25 +82,19 @@ $(function() {
 </div><!-- top -->
 <div class="header">
   <div class="summary">
-<a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="classemberfield_1_1problem_1_1ThermalPostprocessPlan-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">emberfield::problem::ThermalPostprocessPlan Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>共享准备对象并复用静态映射和定位结果；不持有求解器或文件流。  
+<p>持有可重复使用的热结果几何、监测映射和设备工作区。  
  <a href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#details">More...</a></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
-Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ThermalPostprocessPlan_1_1Impl.html">Impl</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ad3af60edf7eab38e2868b53e57b8d161" id="r_ad3af60edf7eab38e2868b53e57b8d161"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#ad3af60edf7eab38e2868b53e57b8d161">ThermalPostprocessPlan</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &gt; prepared)</td></tr>
-<tr class="memdesc:ad3af60edf7eab38e2868b53e57b8d161"><td class="mdescLeft">&#160;</td><td class="mdescRight">建立静态身份与监测定位。  <br /></td></tr>
+<tr class="memdesc:ad3af60edf7eab38e2868b53e57b8d161"><td class="mdescLeft">&#160;</td><td class="mdescRight">根据算例输出请求构建监测和场计算的长期资源。  <br /></td></tr>
 <tr class="separator:ad3af60edf7eab38e2868b53e57b8d161"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a248c9c47cfcda96b1bd5f4b11ce64e75" id="r_a248c9c47cfcda96b1bd5f4b11ce64e75"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#a248c9c47cfcda96b1bd5f4b11ce64e75">~ThermalPostprocessPlan</a> () noexcept</td></tr>
 <tr class="memdesc:a248c9c47cfcda96b1bd5f4b11ce64e75"><td class="mdescLeft">&#160;</td><td class="mdescRight">自动释放主机状态，不写文件。  <br /></td></tr>
@@ -118,31 +112,49 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:af63d71009fe90ed78b5f7c69fc1c1a8b"><td class="mdescLeft">&#160;</td><td class="mdescRight">禁止复制。  <br /></td></tr>
 <tr class="separator:af63d71009fe90ed78b5f7c69fc1c1a8b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a10bb2ec4f84975f111c0e5cadf9555e5" id="r_a10bb2ec4f84975f111c0e5cadf9555e5"><td class="memItemLeft" align="right" valign="top">const std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html">field::VisualizationGrid</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#a10bb2ec4f84975f111c0e5cadf9555e5">grid</a> () const noexcept</td></tr>
-<tr class="memdesc:a10bb2ec4f84975f111c0e5cadf9555e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询不可变网格，无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a10bb2ec4f84975f111c0e5cadf9555e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询本计划复用的可视化网格。  <br /></td></tr>
 <tr class="separator:a10bb2ec4f84975f111c0e5cadf9555e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a79c16876d985688e289cd0939b70f9c7" id="r_a79c16876d985688e289cd0939b70f9c7"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#a79c16876d985688e289cd0939b70f9c7">monitorDictionary</a> () const</td></tr>
-<tr class="memdesc:a79c16876d985688e289cd0939b70f9c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">输出已解析监测字典JSON，无参数无前提。  <br /></td></tr>
-<tr class="separator:a79c16876d985688e289cd0939b70f9c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a64bacb1f104dbfd8dd965eba318e45b4" id="r_a64bacb1f104dbfd8dd965eba318e45b4"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structemberfield_1_1problem_1_1MonitorLocation.html">MonitorLocation</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#a64bacb1f104dbfd8dd965eba318e45b4">monitorLocations</a> () const</td></tr>
+<tr class="memdesc:a64bacb1f104dbfd8dd965eba318e45b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">导出已解析的监测位置。  <br /></td></tr>
+<tr class="separator:a64bacb1f104dbfd8dd965eba318e45b4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aacbf051e69ebd7227d9aeab255841d19" id="r_aacbf051e69ebd7227d9aeab255841d19"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1field_1_1FieldSnapshot.html">field::FieldSnapshot</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#aacbf051e69ebd7227d9aeab255841d19">evaluateThermalFields</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;temperature, std::uint64_t step, std::optional&lt; double &gt; time, bool initial=false, const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *state=nullptr)</td></tr>
-<tr class="memdesc:aacbf051e69ebd7227d9aeab255841d19"><td class="mdescLeft">&#160;</td><td class="mdescRight">独立重建配置所选场，不计算能量或监测。  <br /></td></tr>
+<tr class="memdesc:aacbf051e69ebd7227d9aeab255841d19"><td class="mdescLeft">&#160;</td><td class="mdescRight">生成指定状态的节点温度和所请求的单元场。  <br /></td></tr>
 <tr class="separator:aacbf051e69ebd7227d9aeab255841d19"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad3bdc7c96206fafc80798aa108b697ba" id="r_ad3bdc7c96206fafc80798aa108b697ba"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structemberfield_1_1problem_1_1MonitorValue.html">MonitorValue</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#ad3bdc7c96206fafc80798aa108b697ba">evaluateMonitors</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;temperature, const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *state=nullptr)</td></tr>
-<tr class="memdesc:ad3bdc7c96206fafc80798aa108b697ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">独立评估静态监测计划。  <br /></td></tr>
+<tr class="memdesc:ad3bdc7c96206fafc80798aa108b697ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">在给定温度上计算算例定义的监测量。  <br /></td></tr>
 <tr class="separator:ad3bdc7c96206fafc80798aa108b697ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a36a02b8ab355a290be6a7f00963668be" id="r_a36a02b8ab355a290be6a7f00963668be"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1HeatBalanceReport.html">HeatBalanceReport</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#a36a02b8ab355a290be6a7f00963668be">evaluateHeatBalance</a> (const <a class="el" href="classemberfield_1_1problem_1_1AssembledThermalModel.html">AssembledThermalModel</a> &amp;model, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;temperature, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; *previous, std::optional&lt; double &gt; dt, bool initial=false, const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *state=nullptr, const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *previousState=nullptr)</td></tr>
-<tr class="memdesc:a36a02b8ab355a290be6a7f00963668be"><td class="mdescLeft">&#160;</td><td class="mdescRight">独立评估未消元离散热量平衡。  <br /></td></tr>
+<tr class="memdesc:a36a02b8ab355a290be6a7f00963668be"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算模型的离散功率、热收支及容差状态。  <br /></td></tr>
 <tr class="separator:a36a02b8ab355a290be6a7f00963668be"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad3dbb0874bdeb53eec9a019c9822d84c" id="r_ad3dbb0874bdeb53eec9a019c9822d84c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1ThermalFields.html">ThermalFields</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#ad3dbb0874bdeb53eec9a019c9822d84c">evaluate</a> (const <a class="el" href="classemberfield_1_1problem_1_1AssembledThermalModel.html">AssembledThermalModel</a> &amp;model, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;temperature, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; *previous, std::optional&lt; double &gt; dt, std::uint64_t step, std::optional&lt; double &gt; time, bool initial=false, bool includeFrame=true, const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *state=nullptr, const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *previousState=nullptr)</td></tr>
-<tr class="memdesc:ad3dbb0874bdeb53eec9a019c9822d84c"><td class="mdescLeft">&#160;</td><td class="mdescRight">评估完整一帧。  <br /></td></tr>
+<tr class="memdesc:ad3dbb0874bdeb53eec9a019c9822d84c"><td class="mdescLeft">&#160;</td><td class="mdescRight">汇总当前温度结果的场、极值、监测和热平衡。  <br /></td></tr>
 <tr class="separator:ad3dbb0874bdeb53eec9a019c9822d84c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a91e4872e492533b6ac1d4691785908bf" id="r_a91e4872e492533b6ac1d4691785908bf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1ThermalFields.html">ThermalFields</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#a91e4872e492533b6ac1d4691785908bf">evaluate</a> (const <a class="el" href="classemberfield_1_1problem_1_1ThermalNumericState.html">ThermalNumericState</a> &amp;numeric, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;temperature, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; *previous, const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *previousState, std::optional&lt; double &gt; dt, std::uint64_t step, bool initial=false, bool includeFrame=true)</td></tr>
-<tr class="memdesc:a91e4872e492533b6ac1d4691785908bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">评估时变数值状态。  <br /></td></tr>
+<tr class="memdesc:a91e4872e492533b6ac1d4691785908bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">从瞬态数值状态读取确切的末态模型与快照并汇总结果。  <br /></td></tr>
 <tr class="separator:a91e4872e492533b6ac1d4691785908bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>共享准备对象并复用静态映射和定位结果；不持有求解器或文件流。 </p>
-<p>构造在求解前验证全部监测；P1体积分与Fourier运算采用有界GPU批次。 独占实现禁止复制，移动后只允许赋值与析构；同实例不可并发evaluate。 </p><div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html">ThermalPostprocessPlan</a> plan(prepared); <span class="keyword">auto</span> g=plan.grid(); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1ThermalPostprocessPlan_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html">emberfield::problem::ThermalPostprocessPlan</a></div><div class="ttdoc">共享准备对象并复用静态映射和定位结果；不持有求解器或文件流。</div><div class="ttdef"><b>Definition</b> Postprocess.cuh:39</div></div>
+<div class="textblock"><p>持有可重复使用的热结果几何、监测映射和设备工作区。 </p>
+<p>构造时根据活动 P1 空间准备可视化网格、单元几何与自然边界积分关联，将节点标签、空间点和区域选择预解析为可复用的监测数据。点监测保留局部自由度与插值权重，区域监测保留活动行集合。主机与设备预算均由算例的输出限制给出。</p>
+<dl class="section user"><dt>输入身份和结果</dt><dd>每次计算接收按全局自由度排列的设备温度。时变结果须使用同源快照。热平衡还要求当前模型和参数快照具有相同身份，瞬态接受步提供前态和实际跨度。结果对象持有自身数据，场快照共享可视化网格，可以在计划释放后继续使用。工作区可移动并应串行使用。</dd></dl>
+<dl class="section user"><dt>场布局与诊断</dt><dd></dd></dl>
+<p>输出网格将活动 P1 顶点及单元整理为可视化点和单元。temperature 是节点场，派生的梯度和热通量是单元场。节点监测使用节点标签定位，坐标监测在母单元上插值，区域监测基于活动单元及其物理体积统计。瞬态储能及热量闭合报告使用原始热模型。</p>
+<dl class="section user"><dt>使用示例</dt><dd></dd></dl>
+<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1ThermalFields.html">emberfield::problem::ThermalFields</a> collectSteadyResults(</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1problem_1_1AssembledThermalModel.html">emberfield::problem::AssembledThermalModel</a>&amp; model,</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1Vector.html">emberfield::Vector&lt;double&gt;</a>&amp; acceptedTemperature) {</div>
+<div class="line">    <a class="code hl_class" href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html">emberfield::problem::ThermalPostprocessPlan</a> postprocess(model.<a class="code hl_function" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a40ada931c0e06da6d9251860b3b12b9d">plan</a>()-&gt;prepared());</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> locations = postprocess.monitorLocations();</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> result = postprocess.evaluate(model, acceptedTemperature, <span class="keyword">nullptr</span>, std::nullopt,</div>
+<div class="line">                                             0, std::nullopt);</div>
+<div class="line">    (void)locations;</div>
+<div class="line">    <span class="keywordflow">return</span> result;</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassemberfield_1_1Vector_html"><div class="ttname"><a href="classemberfield_1_1Vector.html">emberfield::Vector</a></div><div class="ttdoc">拥有线性代数向量或工作向量所使用的连续一维存储。</div><div class="ttdef"><b>Definition</b> Vector.cuh:47</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html">emberfield::problem::AssembledThermalModel</a></div><div class="ttdoc">持有施加规定温度前的设备矩阵和全局热载荷。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:115</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html_a40ada931c0e06da6d9251860b3b12b9d"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a40ada931c0e06da6d9251860b3b12b9d">emberfield::problem::AssembledThermalModel::plan</a></div><div class="ttdeci">const std::shared_ptr&lt; const ThermalAssemblyPlan &gt; &amp; plan() const noexcept</div><div class="ttdoc">查询模型的符号来源。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:121</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1ThermalPostprocessPlan_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html">emberfield::problem::ThermalPostprocessPlan</a></div><div class="ttdoc">持有可重复使用的热结果几何、监测映射和设备工作区。</div><div class="ttdef"><b>Definition</b> Postprocess.cuh:47</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1ThermalFields_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ThermalFields.html">emberfield::problem::ThermalFields</a></div><div class="ttdoc">汇总一次温度场后处理调用的结果。</div><div class="ttdef"><b>Definition</b> Results.cuh:68</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ad3af60edf7eab38e2868b53e57b8d161" name="ad3af60edf7eab38e2868b53e57b8d161"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad3af60edf7eab38e2868b53e57b8d161">&#9670;&#160;</a></span>ThermalPostprocessPlan() <span class="overload">[1/3]</span></h2>
@@ -168,16 +180,25 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>建立静态身份与监测定位。 </p>
+<p>根据算例输出请求构建监测和场计算的长期资源。 </p>
+<p>核对活动点数、单元数、几何、边界缓存和批工作区预算。建立米制可视化网格，准备活动单元及外侧数据。节点监测验证标签属于活动域，坐标监测定位到活动闭包，区域监测解析选择器并取活动域交集。定位成功后可针对同一算例复用这些映射。</p>
+<dl class="section user"><dt>建立位置与工作区</dt><dd></dd></dl>
+<p>点和节点监测在构造时确定关联和权重，区域监测预先保存活动行。预算检查覆盖主机数据、自然边界缓存和批工作区，避免在每帧重新查找网格成员。构造失败时通过异常报告预算、几何或监测位置问题。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">prepared</td><td>非空同源上下文。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">prepared</td><td>非空的联合准备对象，计划共享其所有权。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>当前CUDA设备有效。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。非法监测invalid_argument，超限length_error。 <div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html">ThermalPostprocessPlan</a> p(prepared); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>对象为空、监测无法定位或区域选择失败。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>输出预算不足或计数溢出。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>几何或积分准备失败。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>无法准备设备工作区。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -199,7 +220,7 @@ Public Member Functions</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">default</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -227,7 +248,7 @@ Public Member Functions</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">default</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -339,28 +360,30 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>评估完整一帧。 </p>
+<p>汇总当前温度结果的场、极值、监测和热平衡。 </p>
+<p>先核对结果时刻及快照。生成场时直接从节点温度数组读取极值。省略场时用设备工作区分批归约极值。随后计算监测和热平衡。所有结果使用同一温度和参数快照，调用者可将返回值交给结果发布层。</p>
+<p>includeFrame 为 false 时仍执行极值归约、监测和热平衡，可以用于只记录时序摘要的调用。启用场输出时，主机节点数组通过快照继续持有，结果网格由共享指针保留。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">model</td><td>未消元同源模型。</td></tr>
-    <tr><td class="paramname">temperature</td><td>接受的global温度。 </td></tr>
-    <tr><td class="paramname">previous</td><td>瞬态前态，初态/稳态为空。</td></tr>
-    <tr><td class="paramname">dt</td><td>实际步长，初态/稳态为空。 </td></tr>
-    <tr><td class="paramname">step</td><td>步号。</td></tr>
-    <tr><td class="paramname">time</td><td>瞬态物理时刻，稳态为空。</td></tr>
-    <tr><td class="paramname">initial</td><td>是否初态。 </td></tr>
-    <tr><td class="paramname">includeFrame</td><td>是否生成完整主机场快照；false时仅回读批次统计与监测。 </td></tr>
-    <tr><td class="paramname">state</td><td>同源当前参数或空。</td></tr>
-    <tr><td class="paramname">previousState</td><td>同源历史参数或空。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">model</td><td>同源未消元热模型。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">temperature</td><td>当前全空间设备温度，单位 K。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">previous</td><td>瞬态非初始步所需的历史温度。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dt</td><td>瞬态非初始步的实际跨度，单位 s。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">step</td><td>结果步号，初始状态用零。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">time</td><td>瞬态结果时刻，单位 s，稳态为空。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">initial</td><td>是否计算瞬态初始结果。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">includeFrame</td><td>是否创建完整场快照。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">state</td><td>由 model 持有的确切参数快照，常量模型可为空。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">previousState</td><td>与前态温度同源的参数快照。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>温度有限非负且满足规定值，当前设备一致。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>全部后处理成功的完整状态。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>可选场快照与本次计算的极值、监测和热平衡。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>不同源或非法状态；数值、资源、CUDA异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=p.evaluate(m,t,&amp;previous,dt,1,time); </div>
-</div><!-- fragment --> </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>温度、时间、模型或快照不相容。 </td></tr>
+    <tr><td class="paramname">std::overflow_error</td><td>后处理结果不可表示。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备计算或回读失败。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -429,23 +452,31 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>评估时变数值状态。 </p>
+<p>从瞬态数值状态读取确切的末态模型与快照并汇总结果。 </p>
+<p>使用 numeric 中的同一份快照取得结果时刻及规定温度，转交模型重载。候选步需提供已接受前态和正跨度，初始结果用步号零并省略前态和跨度。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">numeric</td><td>当前模型与参数。</td></tr>
-    <tr><td class="paramname">temperature</td><td>当前温度。 </td></tr>
-    <tr><td class="paramname">previous</td><td>历史温度或空。</td></tr>
-    <tr><td class="paramname">previousState</td><td>历史参数或空。</td></tr>
-    <tr><td class="paramname">dt</td><td>实际步长或空。 </td></tr>
-    <tr><td class="paramname">step</td><td>实际编号。</td></tr>
-    <tr><td class="paramname">initial</td><td>是否初态。</td></tr>
-    <tr><td class="paramname">includeFrame</td><td>是否生成完整场。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">numeric</td><td>已组装的瞬态数值状态。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">temperature</td><td>与其时刻对应的全空间设备温度。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">previous</td><td>历史设备温度，初始结果为空。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">previousState</td><td>与历史温度及演化计划匹配的快照。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dt</td><td>候选步实际跨度，初始结果为空。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">step</td><td>结果步号。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">initial</td><td>是否标记初始状态。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">includeFrame</td><td>是否生成完整场快照。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>同来源同设备。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>完整报告，错配invalid_argument，资源异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> f=p.evaluate(n,t,&amp;old,&amp;oldState,dt,1); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>可选场快照、极值、监测与热平衡。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>numeric 已被移出。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>模型、温度、步号或历史不相容。 </td></tr>
+    <tr><td class="paramname">std::overflow_error</td><td>后处理结果不可表示。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备计算或回读失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -505,22 +536,32 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>独立评估未消元离散热量平衡。 </p>
+<p>计算模型的离散功率、热收支及容差状态。 </p>
+<p>核对模型来自本计划共享的准备对象，且 state 指向模型确切持有的快照。瞬态非初始结果需要前态温度与正有限跨度，有时变快照时还检查前后计划及时间差。稳态和初始路径省略历史向量与跨度。</p>
+<p>启用热平衡时，从离散矩阵和载荷求功率，结合体源、自然边界和规定温度反力汇总。体源与自然边界使用同一时刻快照取样。按算例的绝对及相对容差记录闭合结果。禁用时返回默认报告。</p>
+<dl class="section user"><dt>功率符号及初始状态</dt><dd></dd></dl>
+<p>规定温度的外向功率取受约束行残差和的相反数。瞬态储热功率来自 M 乘前后温差，再除以实际跨度。闭合误差为储热功率、规定热流、对流和规定温度反力之和减去体源功率，报告以 W 表示。容差采用绝对项加相对项乘各功率绝对值的最大值，超出时返回 warning 状态。初始报告可以包含储能、热源与自然边界功率，闭合误差需在接受步上计算。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">model</td><td>同源模型。 </td></tr>
-    <tr><td class="paramname">temperature</td><td>当前温度。</td></tr>
-    <tr><td class="paramname">previous</td><td>紧邻前态或空。</td></tr>
-    <tr><td class="paramname">dt</td><td>实际步长或空。 </td></tr>
-    <tr><td class="paramname">initial</td><td>是否给定初态。</td></tr>
-    <tr><td class="paramname">state</td><td>当前物理参数或空。</td></tr>
-    <tr><td class="paramname">previousState</td><td>历史物理参数或空。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">model</td><td>同源未消元热模型。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">temperature</td><td>当前全空间设备温度，单位 K。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">previous</td><td>瞬态非初始步的历史温度，其余情形为空。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dt</td><td>瞬态非初始步的实际跨度，单位 s。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">initial</td><td>是否求初始状态的报告。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">state</td><td>模型持有的确切参数快照，可为空。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">previousState</td><td>历史温度对应的同源快照。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>瞬态接受态必须有前态和正dt，时间表算例必须提供匹配的快照。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>完整热量报告，超容差为warning；参数错误invalid_argument。 <div class="fragment"><div class="line"><span class="keyword">auto</span> e=p.evaluateHeatBalance(m,t,&amp;old,.1); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>各功率分量、可用的闭合误差及容差结论。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>模型、温度、约束、历史或快照不相容。 </td></tr>
+    <tr><td class="paramname">std::overflow_error</td><td>功率、误差或容差不可表示。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备计算或回读失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -550,17 +591,25 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>独立评估静态监测计划。 </p>
+<p>在给定温度上计算算例定义的监测量。 </p>
+<p>校验当前温度与规定值后，把预定位的节点和坐标监测组织成设备插值样本。区域监测沿选定活动单元分批归约，并按定义选择温度极值、平均值或储能。结果保持监测定义及各区域统计项的顺序，温度单位 K，储能单位 J。</p>
+<p>节点采样由一个全局自由度给出，坐标采样用预存局部插值权重。区域平均值按物理体积加权。单个区域定义若配置多个统计量，会按其配置顺序返回多条带同一 ID 的值。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">temperature</td><td>同源温度。 </td></tr>
-    <tr><td class="paramname">state</td><td>同源当前参数，时间表算例不可省略。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">temperature</td><td>按全局编号排列的设备温度。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">state</td><td>可选同源快照，时变算例必需。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>global有限非负。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>全部监测值；设备或数值错误传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> v=p.evaluateMonitors(t); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>按定义顺序组织的监测结果。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>温度、约束或来源不匹配。 </td></tr>
+    <tr><td class="paramname">std::overflow_error</td><td>监测值不可表示。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>插值、归约或回读失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -608,20 +657,29 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>独立重建配置所选场，不计算能量或监测。 </p>
+<p>生成指定状态的节点温度和所请求的单元场。 </p>
+<p>先核对温度的维度、物理约束及时间身份。温度回读为节点开尔文值。若请求温度梯度或热通量，则按输出批大小从同一温度求 P1 单元值，每项输出三个分量，单位分别为 K/m、W/m²。返回的快照持有主机场数据并共享可视化网格。</p>
+<dl class="section user"><dt>初始帧与采样顺序</dt><dd></dd></dl>
+<p>瞬态初始场使用步号 0 和有限时间，稳态传空时刻。节点温度与结果网格点一一对应，三分量单元数组按结果网格单元序排列。输入温度须满足当前参数所对应的精确规定值。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">temperature</td><td>全DOF温度。 </td></tr>
-    <tr><td class="paramname">step</td><td>步。</td></tr>
-    <tr><td class="paramname">time</td><td>瞬态时间。</td></tr>
-    <tr><td class="paramname">initial</td><td>初态。 </td></tr>
-    <tr><td class="paramname">state</td><td>同源当前参数，时间表算例不可省略。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">temperature</td><td>同源全空间设备温度，单位 K。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">step</td><td>结果步号，初始帧用零。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">time</td><td>瞬态有限时刻，单位 s，稳态为空。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">initial</td><td>是否标记为初始帧。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">state</td><td>同源参数快照。时变算例需要提供，且时刻与 time 一致。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>同源global有限非负状态。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>拥有场数组的快照，错误不发布部分结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> f=p.evaluateThermalFields(t,0,{},<span class="keyword">false</span>); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>带网格、步号、采样类别和场数组的快照。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>温度维度、约束、时间或快照身份不合法。 </td></tr>
+    <tr><td class="paramname">std::overflow_error</td><td>单元派生场不可表示。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备计算或回读失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -648,20 +706,19 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询不可变网格，无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>共享所有权。<div class="fragment"><div class="line"><span class="keyword">auto</span> g=p.grid(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询本计划复用的可视化网格。 </p>
+<dl class="section return"><dt>Returns</dt><dd>网格的共享指针引用。 </dd></dl>
 
 </div>
 </div>
-<a id="a79c16876d985688e289cd0939b70f9c7" name="a79c16876d985688e289cd0939b70f9c7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a79c16876d985688e289cd0939b70f9c7">&#9670;&#160;</a></span>monitorDictionary()</h2>
+<a id="a64bacb1f104dbfd8dd965eba318e45b4" name="a64bacb1f104dbfd8dd965eba318e45b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64bacb1f104dbfd8dd965eba318e45b4">&#9670;&#160;</a></span>monitorLocations()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::string emberfield::problem::ThermalPostprocessPlan::monitorDictionary </td>
+          <td class="memname">std::vector&lt; <a class="el" href="structemberfield_1_1problem_1_1MonitorLocation.html">MonitorLocation</a> &gt; emberfield::problem::ThermalPostprocessPlan::monitorLocations </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td> const</td>
@@ -669,9 +726,8 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>输出已解析监测字典JSON，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>JSON数组文本。<div class="fragment"><div class="line"><span class="keyword">auto</span> s=p.monitorDictionary();</div>
-</div><!-- fragment --> </dd></dl>
+<p>导出已解析的监测位置。 </p>
+<dl class="section return"><dt>Returns</dt><dd>按监测定义顺序复制的定位信息。 </dd></dl>
 
 </div>
 </div>
@@ -722,7 +778,7 @@ Public Member Functions</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">default</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -731,9 +787,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following files:<ul>
-<li>include/Simulation/Case/<a class="el" href="Postprocess_8cuh_source.html">Postprocess.cuh</a></li>
-<li>src/Simulation/Case/<a class="el" href="Postprocess_8cu.html">Postprocess.cu</a></li>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>include/Backend/Case/<a class="el" href="Backend_2Case_2Postprocess_8cuh_source.html">Postprocess.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

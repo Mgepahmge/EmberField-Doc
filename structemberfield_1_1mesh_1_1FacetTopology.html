@@ -88,23 +88,24 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>余维一拓扑的构建结果；未知布局不自动降阶。  
+<p>保存活动单元集合的余维一拓扑及其覆盖范围。  
  <a href="structemberfield_1_1mesh_1_1FacetTopology.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:aa435eb41cc503e798a4c232a15796430" id="r_aa435eb41cc503e798a4c232a15796430"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structemberfield_1_1mesh_1_1Facet.html">Facet</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1FacetTopology.html#aa435eb41cc503e798a4c232a15796430">facets_</a></td></tr>
-<tr class="memdesc:aa435eb41cc503e798a4c232a15796430"><td class="mdescLeft">&#160;</td><td class="mdescRight">已识别的侧，确定性排序。  <br /></td></tr>
+<tr class="memdesc:aa435eb41cc503e798a4c232a15796430"><td class="mdescLeft">&#160;</td><td class="mdescRight">按规范节点键排列的拓扑侧。  <br /></td></tr>
 <tr class="separator:aa435eb41cc503e798a4c232a15796430"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae9113b23b100b886be579ad64ad4e1f2" id="r_ae9113b23b100b886be579ad64ad4e1f2"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structemberfield_1_1mesh_1_1CellRef.html">CellRef</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1FacetTopology.html#ae9113b23b100b886be579ad64ad4e1f2">unsupported_</a></td></tr>
-<tr class="memdesc:ae9113b23b100b886be579ad64ad4e1f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">无可靠侧目录的单元；非空时不能判定全域外边界。  <br /></td></tr>
+<tr class="memdesc:ae9113b23b100b886be579ad64ad4e1f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">缺少受支持侧布局的活动单元位置。  <br /></td></tr>
 <tr class="separator:ae9113b23b100b886be579ad64ad4e1f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>余维一拓扑的构建结果；未知布局不自动降阶。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> topology=<a class="code hl_function" href="namespaceemberfield_1_1mesh.html#a501f4f203bfeb367948e59b3584e282a">buildFacetTopology</a>(mesh,active); </div>
-<div class="ttc" id="anamespaceemberfield_1_1mesh_html_a501f4f203bfeb367948e59b3584e282a"><div class="ttname"><a href="namespaceemberfield_1_1mesh.html#a501f4f203bfeb367948e59b3584e282a">emberfield::mesh::buildFacetTopology</a></div><div class="ttdeci">FacetTopology buildFacetTopology(const Mesh &amp;mesh, std::span&lt; const CellRef &gt; active, std::size_t maxFacets=10000000)</div><div class="ttdoc">为完整一阶常见单元建立活动域侧关联。</div><div class="ttdef"><b>Definition</b> FacetTopology.cu:40</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>保存活动单元集合的余维一拓扑及其覆盖范围。 </p>
+<p>枚举阶段仅为具有受支持侧布局的活动单元产生记录。归并按规范节点键产生侧条目， 每条使用记录保留母元和局部侧号。对拓扑完整的活动集合，一个使用表示外侧， 两个使用表示内部邻接，更多使用表示非流形邻接。这里的外侧相对于本次选取的活动集合。</p>
+<dl class="section user"><dt>完整性与生命周期</dt><dd>unsupported_ 非空时，结果描述受支持单元的局部拓扑，一个已知使用不足以确认活动集合的外侧。 该结构拥有结果数组，内部引用仍以构建时的网格和参考布局解释。网格中的节点或单元重新编号后应重建拓扑。</dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespaceemberfield_1_1algorithms_1_1mesh.html#a2ee4e660b051b79489d183e6a5217582" title="把排序后具有相同节点键的记录归并为一个拓扑侧。">emberfield::algorithms::mesh::groupFacets</a> </dd></dl>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="aa435eb41cc503e798a4c232a15796430" name="aa435eb41cc503e798a4c232a15796430"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa435eb41cc503e798a4c232a15796430">&#9670;&#160;</a></span>facets_</h2>
 
@@ -117,7 +118,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>已识别的侧，确定性排序。 </p>
+<p>按规范节点键排列的拓扑侧。 </p>
 
 </div>
 </div>
@@ -133,12 +134,12 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>无可靠侧目录的单元；非空时不能判定全域外边界。 </p>
+<p>缺少受支持侧布局的活动单元位置。 </p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/DataStructure/Mesh/<a class="el" href="FacetTopology_8cuh_source.html">FacetTopology.cuh</a></li>
+<li>include/Core/DataStructure/Mesh/<a class="el" href="Core_2DataStructure_2Mesh_2FacetTopology_8cuh_source.html">FacetTopology.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

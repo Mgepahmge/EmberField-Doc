@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['使用方法_0',['使用方法',['../md_docs_2case-conversion.html#autotoc_md30',1,'']]]
+  ['初态、时间与求解选项_0',['初态、时间与求解选项',['../md_docs_2case.html#autotoc_md26',1,'']]]
 ];

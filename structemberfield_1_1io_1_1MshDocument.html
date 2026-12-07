@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>文件文档组合拥有中立网格及兼容性信息。  
+<p>按值持有中立网格和重新写出时可用的文件信息。  
  <a href="structemberfield_1_1io_1_1MshDocument.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -107,9 +107,23 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a84eece90b7f6e4372b8853cf5ff5e88f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>文件文档组合拥有中立网格及兼容性信息。 </p>
-<p>Mesh可脱离本类单独构建使用。旧版逐单元标签保留在IO层， 结果场段明确拒绝而不是误认为拓扑。未知ASCII段可保留；未知二进制段拒绝， 因为没有类型信息时无法可靠发现二进制段边界。 </p><div class="fragment"><div class="line"><span class="keyword">auto</span> document=<a class="code hl_function" href="namespaceemberfield_1_1io.html#ab814ca6a05d6c9501214dfda1a19d465">readMsh</a>(stream); <span class="keyword">auto</span>&amp; mesh=document.mesh_; </div>
-<div class="ttc" id="anamespaceemberfield_1_1io_html_ab814ca6a05d6c9501214dfda1a19d465"><div class="ttname"><a href="namespaceemberfield_1_1io.html#ab814ca6a05d6c9501214dfda1a19d465">emberfield::io::readMsh</a></div><div class="ttdeci">MshDocument readMsh(std::istream &amp;input, MshLimits limits={})</div><div class="ttdoc">解析MSH4.1 ASCII/二进制或MSH2.2 ASCII/二进制。</div><div class="ttdef"><b>Definition</b> Msh.cu:611</div></div>
+<div class="textblock"><p>按值持有中立网格和重新写出时可用的文件信息。 </p>
+<p>Mesh 保留外部标签，连接关系使用连续节点索引。legacyElementTags_ 以元素原标签为键，保留 MSH 2.2 的原始标签序列。extensions_ 保存未解释的 ASCII 段。sourceVersion_ 记录来源，写出版本由调用时显式选择。</p>
+<dl class="section user"><dt>使用示例</dt><dd></dd></dl>
+<div class="fragment"><div class="line"><span class="keywordtype">void</span> copyMeshAsAscii(<span class="keyword">const</span> std::filesystem::path&amp; input,</div>
+<div class="line">                     <span class="keyword">const</span> std::filesystem::path&amp; output) {</div>
+<div class="line">    <span class="keyword">using namespace </span><a class="code hl_namespace" href="namespaceemberfield_1_1io.html">emberfield::io</a>;</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> document = <a class="code hl_function" href="namespaceemberfield_1_1io.html#ac8765008e232ea51aca188a262980522">loadMsh</a>(input);</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_function" href="namespaceemberfield.html#adc9ef7486d09c3170e31031ba22c1407">version</a> = document.sourceVersion_ == <span class="stringliteral">&quot;2.2&quot;</span> ? <a class="code hl_enumvalue" href="namespaceemberfield_1_1io.html#a644e315fee52c7673193c06964fb5ffca4e1785b25798a95e6dc2c14ea7a11d41">MshVersion::V22</a> : <a class="code hl_enumvalue" href="namespaceemberfield_1_1io.html#a644e315fee52c7673193c06964fb5ffca4d96868eccc243bcb7a56481c269c444">MshVersion::V41</a>;</div>
+<div class="line">    <a class="code hl_function" href="namespaceemberfield_1_1io.html#a45d7c112507a7ab2bfc533d8cac72c14">saveMsh</a>(output, document, <a class="code hl_enumvalue" href="namespaceemberfield_1_1io.html#a842ee5c4459ebdeb6367d50e5fd00ba2a76b8d0dcd02ccaf203c167ced6d7ef31">MshEncoding::Ascii</a>, <a class="code hl_function" href="namespaceemberfield.html#adc9ef7486d09c3170e31031ba22c1407">version</a>);</div>
+<div class="line">}</div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html"><div class="ttname"><a href="namespaceemberfield_1_1io.html">emberfield::io</a></div><div class="ttdoc">资源文件适配层，不向计算模块暴露JSON类型。</div><div class="ttdef"><b>Definition</b> CommandLine.cuh:12</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a45d7c112507a7ab2bfc533d8cac72c14"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a45d7c112507a7ab2bfc533d8cac72c14">emberfield::io::saveMsh</a></div><div class="ttdeci">void saveMsh(const std::filesystem::path &amp;path, const MshDocument &amp;document, MshEncoding encoding=MshEncoding::Ascii, MshVersion version=MshVersion::V41)</div><div class="ttdoc">在内存中完成编码后，将文档保存到指定路径。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a644e315fee52c7673193c06964fb5ffca4d96868eccc243bcb7a56481c269c444"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a644e315fee52c7673193c06964fb5ffca4d96868eccc243bcb7a56481c269c444">emberfield::io::MshVersion::V41</a></div><div class="ttdeci">@ V41</div><div class="ttdoc">Gmsh MSH 4.1。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a644e315fee52c7673193c06964fb5ffca4e1785b25798a95e6dc2c14ea7a11d41"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a644e315fee52c7673193c06964fb5ffca4e1785b25798a95e6dc2c14ea7a11d41">emberfield::io::MshVersion::V22</a></div><div class="ttdeci">@ V22</div><div class="ttdoc">Gmsh MSH 2.2。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_a842ee5c4459ebdeb6367d50e5fd00ba2a76b8d0dcd02ccaf203c167ced6d7ef31"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a842ee5c4459ebdeb6367d50e5fd00ba2a76b8d0dcd02ccaf203c167ced6d7ef31">emberfield::io::MshEncoding::Ascii</a></div><div class="ttdeci">@ Ascii</div><div class="ttdoc">ASCII 文本。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_html_ac8765008e232ea51aca188a262980522"><div class="ttname"><a href="namespaceemberfield_1_1io.html#ac8765008e232ea51aca188a262980522">emberfield::io::loadMsh</a></div><div class="ttdeci">MshDocument loadMsh(const std::filesystem::path &amp;path, MshLimits limits={})</div><div class="ttdoc">以二进制模式打开路径并委托流入口解析。</div></div>
+<div class="ttc" id="anamespaceemberfield_html_adc9ef7486d09c3170e31031ba22c1407"><div class="ttname"><a href="namespaceemberfield.html#adc9ef7486d09c3170e31031ba22c1407">emberfield::version</a></div><div class="ttdeci">Version version() noexcept</div><div class="ttdoc">查询当前链接的 EmberField 库版本。</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a84eece90b7f6e4372b8853cf5ff5e88f" name="a84eece90b7f6e4372b8853cf5ff5e88f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a84eece90b7f6e4372b8853cf5ff5e88f">&#9670;&#160;</a></span>extensions_</h2>
@@ -176,7 +190,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/IO/Mesh/<a class="el" href="Msh_8cuh_source.html">Msh.cuh</a></li>
+<li>include/Frontend/IO/Mesh/<a class="el" href="Msh_8cuh_source.html">Msh.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

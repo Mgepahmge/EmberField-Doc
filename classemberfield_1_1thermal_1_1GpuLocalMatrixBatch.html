@@ -89,22 +89,22 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>方阵批的设备所有权，结果不自动回读主机。  
+<p>独立持有一批按实体排列的设备局部矩阵。  
  <a href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:acf9552b4a3d1c290c83511e045bb4ef4" id="r_acf9552b4a3d1c290c83511e045bb4ef4"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html#acf9552b4a3d1c290c83511e045bb4ef4">size</a> () const noexcept</td></tr>
-<tr class="memdesc:acf9552b4a3d1c290c83511e045bb4ef4"><td class="mdescLeft">&#160;</td><td class="mdescRight">实体数；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:acf9552b4a3d1c290c83511e045bb4ef4"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询局部矩阵批包含的实体数。  <br /></td></tr>
 <tr class="separator:acf9552b4a3d1c290c83511e045bb4ef4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a26d151bb77b5938f13354a23c67f162f" id="r_a26d151bb77b5938f13354a23c67f162f"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html#a26d151bb77b5938f13354a23c67f162f">dofCount</a> () const noexcept</td></tr>
-<tr class="memdesc:a26d151bb77b5938f13354a23c67f162f"><td class="mdescLeft">&#160;</td><td class="mdescRight">每实体DOF数；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a26d151bb77b5938f13354a23c67f162f"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询每个局部方阵的阶数。  <br /></td></tr>
 <tr class="separator:a26d151bb77b5938f13354a23c67f162f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a07d134ebdefd526b53c21e0a62293eba" id="r_a07d134ebdefd526b53c21e0a62293eba"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; double &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html#a07d134ebdefd526b53c21e0a62293eba">values</a> () const noexcept</td></tr>
-<tr class="memdesc:a07d134ebdefd526b53c21e0a62293eba"><td class="mdescLeft">&#160;</td><td class="mdescRight">实体优先的设备结果；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a07d134ebdefd526b53c21e0a62293eba"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用按实体排列的设备方阵。  <br /></td></tr>
 <tr class="separator:a07d134ebdefd526b53c21e0a62293eba"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a72a4422789901f05008bc984a1baf56f" id="r_a72a4422789901f05008bc984a1baf56f"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html#a72a4422789901f05008bc984a1baf56f">copyToHost</a> () const</td></tr>
-<tr class="memdesc:a72a4422789901f05008bc984a1baf56f"><td class="mdescLeft">&#160;</td><td class="mdescRight">显式同步回读整个批次；无参数。  <br /></td></tr>
+<tr class="memdesc:a72a4422789901f05008bc984a1baf56f"><td class="mdescLeft">&#160;</td><td class="mdescRight">同步回读各实体的行主序方阵。  <br /></td></tr>
 <tr class="separator:a72a4422789901f05008bc984a1baf56f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
@@ -113,10 +113,9 @@ Friends</h2></td></tr>
 <tr class="separator:a9bc25ff8c81dc026df98d765ef108528"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>方阵批的设备所有权，结果不自动回读主机。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> v=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#aebbdff2a403505cbaebe14e3d4ece068">integrateConductivityBatch</a>(batch,samples,scales); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_aebbdff2a403505cbaebe14e3d4ece068"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#aebbdff2a403505cbaebe14e3d4ece068">emberfield::thermal::integrateConductivityBatch</a></div><div class="ttdeci">GpuLocalMatrixBatch integrateConductivityBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; conductivity, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分导热。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:368</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>独立持有一批按实体排列的设备局部矩阵。 </p>
+<p>每个实体连续存储 一个行主序方阵，包含 <a class="el" href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html#a26d151bb77b5938f13354a23c67f162f" title="查询每个局部方阵的阶数。">dofCount()</a> * <a class="el" href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html#a26d151bb77b5938f13354a23c67f162f" title="查询每个局部方阵的阶数。">dofCount()</a> 项。 对象共同拥有来源身份，原积分批离开作用域后仍可读取结果。values() 借用设备缓冲区， <a class="el" href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html#a72a4422789901f05008bc984a1baf56f" title="同步回读各实体的行主序方阵。">copyToHost()</a> 同步回读并返回独立的连续数组。外部使用借用缓冲区时须维持对象寿命。 </p>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a72a4422789901f05008bc984a1baf56f" name="a72a4422789901f05008bc984a1baf56f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a72a4422789901f05008bc984a1baf56f">&#9670;&#160;</a></span>copyToHost()</h2>
 
@@ -132,10 +131,9 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>显式同步回读整个批次；无参数。 </p>
+<p>同步回读各实体的行主序方阵。 </p>
 <dl class="section pre"><dt>Precondition</dt><dd>无外部异步写。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>拥有的主机数组；CUDA错误传播。<div class="fragment"><div class="line"><span class="keyword">auto</span> host=result.copyToHost(); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有的主机数组；CUDA错误传播。 </dd></dl>
 
 </div>
 </div>
@@ -162,9 +160,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>每实体DOF数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.dofCount(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询每个局部方阵的阶数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。 </dd></dl>
 
 </div>
 </div>
@@ -191,9 +188,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>实体数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.size(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询局部矩阵批包含的实体数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。 </dd></dl>
 
 </div>
 </div>
@@ -220,9 +216,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>实体优先的设备结果；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.values();</div>
-</div><!-- fragment --> </dd></dl>
+<p>借用按实体排列的设备方阵。 </p>
+<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。 </dd></dl>
 
 </div>
 </div>
@@ -249,9 +244,8 @@ Friends</h2></td></tr>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following files:<ul>
-<li>include/Simulation/Thermal/<a class="el" href="GpuElementOperations_8cuh_source.html">GpuElementOperations.cuh</a></li>
-<li>src/Simulation/Thermal/<a class="el" href="GpuElementOperations_8cu.html">GpuElementOperations.cu</a></li>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>include/Backend/Thermal/<a class="el" href="GpuElementOperations_8cuh_source.html">GpuElementOperations.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

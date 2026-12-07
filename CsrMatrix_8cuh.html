@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>EmberField: include/DataStructure/Storage/CsrMatrix.cuh File Reference</title>
+<title>EmberField: include/Core/DataStructure/Storage/CsrMatrix.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -77,23 +77,22 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_27ca7d216fa2f4a202b50899c7897dde.html">DataStructure</a></li><li class="navelem"><a class="el" href="dir_79ec779d22c8edb7f57c1868db26f7f4.html">Storage</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_8213943ce0b792be39d34390845932ae.html">Core</a></li><li class="navelem"><a class="el" href="dir_f9014bbf93fec2ffefa9255269e22f1e.html">DataStructure</a></li><li class="navelem"><a class="el" href="dir_2df8980068536b6274e1800708bb2291.html">Storage</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#namespaces">Namespaces</a> &#124;
-<a href="#concepts">Concepts</a> &#124;
-<a href="#func-members">Functions</a>  </div>
+<a href="#concepts">Concepts</a>  </div>
   <div class="headertitle"><div class="title">CsrMatrix.cuh File Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>定义按行压缩的 CUDA 稀疏矩阵及其结构校验。  
+<p>定义独占 CSR 结构与系数存储的稀疏矩阵。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="CudaBuffer_8cuh_source.html">DataStructure/Storage/CudaBuffer.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="NVTXProfiler_8cuh_source.html">NVTXProfiler.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="NVTXProfiler_8cuh_source.html">Core/DataStructure/Instrumentation/NVTXProfiler.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="CudaBuffer_8cuh_source.html">Core/DataStructure/Storage/CudaBuffer.cuh</a>&gt;</code><br />
 <code>#include &lt;cstdint&gt;</code><br />
 <code>#include &lt;limits&gt;</code><br />
 </div>
@@ -102,16 +101,13 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix&lt; T, Index &gt;</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用独立缓冲区保存行偏移、列索引与非零元素的 CSR 矩阵。  <a href="classemberfield_1_1CsrMatrix.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有零基压缩稀疏行布局的形状、结构与数值。  <a href="classemberfield_1_1CsrMatrix.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
-<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">跨模块的性能分析范围工具。 <br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespaceemberfield_1_1detail" id="r_namespaceemberfield_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1detail.html">emberfield::detail</a></td></tr>
-<tr class="memdesc:namespaceemberfield_1_1detail"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供数据结构内部使用的存储与尺寸检查设施。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="concepts" name="concepts"></a>
@@ -119,15 +115,11 @@ Concepts</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">concept &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="conceptemberfield_1_1CsrIndex.html">emberfield::CsrIndex</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">限定 CSR 索引为 32 位或 64 位有符号整数。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
-Functions</h2></td></tr>
-<tr class="memitem:a32ea8030618babf704b9723a61f86f8d" id="r_a32ea8030618babf704b9723a61f86f8d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1detail.html#a32ea8030618babf704b9723a61f86f8d">emberfield::detail::validateDeviceCsr</a> (std::size_t rows, std::size_t columns, std::size_t count, const void *offsets, const void *indices, bool wide, int device)</td></tr>
-<tr class="memdesc:a32ea8030618babf704b9723a61f86f8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">在设备端验证 CSR 结构，仅回传错误标志。  <br /></td></tr>
-<tr class="separator:a32ea8030618babf704b9723a61f86f8d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>定义按行压缩的 CUDA 稀疏矩阵及其结构校验。 </p>
+<div class="textblock"><p>定义独占 CSR 结构与系数存储的稀疏矩阵。 </p>
+<dl class="section author"><dt>Author</dt><dd>Mgepahmge (<a href="https://github.com/Mgepahmge">https://github.com/Mgepahmge</a>) </dd></dl>
+<p>CsrMatrix 将形状与三个缓冲区共同管理。主机构造逐项校验结构，设备工厂验证后接管已有缓冲区。 </p>
 </div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

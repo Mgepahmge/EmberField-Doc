@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['nvtx_20性能分析标签_0',['NVTX 性能分析标签',['../md_docs_2profiling.html',1,'']]]
+  ['算例配置_0',['算例配置',['../md_docs_2case.html',1,'']]]
 ];

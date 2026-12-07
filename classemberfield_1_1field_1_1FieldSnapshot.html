@@ -88,40 +88,54 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>共享只读网格并拥有一帧物理场，不借用求解器缓存。  
+<p>在只读共享网格上持有一次采样的点场和单元场。  
  <a href="classemberfield_1_1field_1_1FieldSnapshot.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a7f0498c391320c06c7936246fb151670" id="r_a7f0498c391320c06c7936246fb151670"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1FieldSnapshot.html#a7f0498c391320c06c7936246fb151670">FieldSnapshot</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html">VisualizationGrid</a> &gt; <a class="el" href="classemberfield_1_1field_1_1FieldSnapshot.html#a10388c4b8e4e642c5e3f82347daf0c51">grid</a>, std::uint64_t <a class="el" href="classemberfield_1_1field_1_1FieldSnapshot.html#aab747386c5ef8a57cf1210940617ba3e">step</a>, std::optional&lt; double &gt; <a class="el" href="classemberfield_1_1field_1_1FieldSnapshot.html#acb2581add434466812571ffb0b3bec1d">time</a>, <a class="el" href="namespaceemberfield_1_1field.html#a40b072da925aee58610dc759ca6a3fcf">SampleKind</a> <a class="el" href="classemberfield_1_1field_1_1FieldSnapshot.html#a16cad7f7b1653021773baa7ddbcda31b">kind</a>, std::vector&lt; <a class="el" href="structemberfield_1_1field_1_1NumericArray.html">NumericArray</a> &gt; points, std::vector&lt; <a class="el" href="structemberfield_1_1field_1_1NumericArray.html">NumericArray</a> &gt; cells)</td></tr>
-<tr class="memdesc:a7f0498c391320c06c7936246fb151670"><td class="mdescLeft">&#160;</td><td class="mdescRight">接管并校验场数据。  <br /></td></tr>
+<tr class="memdesc:a7f0498c391320c06c7936246fb151670"><td class="mdescLeft">&#160;</td><td class="mdescRight">接管采样数据并校验其与共享网格的对应关系。  <br /></td></tr>
 <tr class="separator:a7f0498c391320c06c7936246fb151670"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a10388c4b8e4e642c5e3f82347daf0c51" id="r_a10388c4b8e4e642c5e3f82347daf0c51"><td class="memItemLeft" align="right" valign="top">const std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1field_1_1VisualizationGrid.html">VisualizationGrid</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1FieldSnapshot.html#a10388c4b8e4e642c5e3f82347daf0c51">grid</a> () const noexcept</td></tr>
-<tr class="memdesc:a10388c4b8e4e642c5e3f82347daf0c51"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询共享网格，无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a10388c4b8e4e642c5e3f82347daf0c51"><td class="mdescLeft">&#160;</td><td class="mdescRight">访问网格共享指针。  <br /></td></tr>
 <tr class="separator:a10388c4b8e4e642c5e3f82347daf0c51"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aab747386c5ef8a57cf1210940617ba3e" id="r_aab747386c5ef8a57cf1210940617ba3e"><td class="memItemLeft" align="right" valign="top">std::uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1FieldSnapshot.html#aab747386c5ef8a57cf1210940617ba3e">step</a> () const noexcept</td></tr>
-<tr class="memdesc:aab747386c5ef8a57cf1210940617ba3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询物理步，无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:aab747386c5ef8a57cf1210940617ba3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询发布步号。  <br /></td></tr>
 <tr class="separator:aab747386c5ef8a57cf1210940617ba3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acb2581add434466812571ffb0b3bec1d" id="r_acb2581add434466812571ffb0b3bec1d"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1FieldSnapshot.html#acb2581add434466812571ffb0b3bec1d">time</a> () const noexcept</td></tr>
-<tr class="memdesc:acb2581add434466812571ffb0b3bec1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询时间，无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:acb2581add434466812571ffb0b3bec1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询采样时刻。  <br /></td></tr>
 <tr class="separator:acb2581add434466812571ffb0b3bec1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a16cad7f7b1653021773baa7ddbcda31b" id="r_a16cad7f7b1653021773baa7ddbcda31b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1field.html#a40b072da925aee58610dc759ca6a3fcf">SampleKind</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1FieldSnapshot.html#a16cad7f7b1653021773baa7ddbcda31b">kind</a> () const noexcept</td></tr>
-<tr class="memdesc:a16cad7f7b1653021773baa7ddbcda31b"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询状态，无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a16cad7f7b1653021773baa7ddbcda31b"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询采样类别。  <br /></td></tr>
 <tr class="separator:a16cad7f7b1653021773baa7ddbcda31b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aea0977f507cae0fe0715b26835557962" id="r_aea0977f507cae0fe0715b26835557962"><td class="memItemLeft" align="right" valign="top">std::span&lt; const <a class="el" href="structemberfield_1_1field_1_1NumericArray.html">NumericArray</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1FieldSnapshot.html#aea0977f507cae0fe0715b26835557962">pointFields</a> () const noexcept</td></tr>
-<tr class="memdesc:aea0977f507cae0fe0715b26835557962"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用节点场，无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:aea0977f507cae0fe0715b26835557962"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用点场。  <br /></td></tr>
 <tr class="separator:aea0977f507cae0fe0715b26835557962"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a38e6fc294765e6b0238ad5950098151e" id="r_a38e6fc294765e6b0238ad5950098151e"><td class="memItemLeft" align="right" valign="top">std::span&lt; const <a class="el" href="structemberfield_1_1field_1_1NumericArray.html">NumericArray</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1field_1_1FieldSnapshot.html#a38e6fc294765e6b0238ad5950098151e">cellFields</a> () const noexcept</td></tr>
-<tr class="memdesc:a38e6fc294765e6b0238ad5950098151e"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用单元场，无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a38e6fc294765e6b0238ad5950098151e"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用单元场。  <br /></td></tr>
 <tr class="separator:a38e6fc294765e6b0238ad5950098151e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>共享只读网格并拥有一帧物理场，不借用求解器缓存。 </p>
-<p>复制深复制场并共享网格；移动后仅允许析构或赋值。 </p><div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1field_1_1FieldSnapshot.html">FieldSnapshot</a> f(<a class="code hl_function" href="classemberfield_1_1field_1_1FieldSnapshot.html#a10388c4b8e4e642c5e3f82347daf0c51">grid</a>,0,std::nullopt,<a class="code hl_enumvalue" href="namespaceemberfield_1_1field.html#a40b072da925aee58610dc759ca6a3fcfa382ab522931673c11e398ead1b7b1678">SampleKind::Accepted</a>,points,cells); </div>
-<div class="ttc" id="aclassemberfield_1_1field_1_1FieldSnapshot_html"><div class="ttname"><a href="classemberfield_1_1field_1_1FieldSnapshot.html">emberfield::field::FieldSnapshot</a></div><div class="ttdoc">共享只读网格并拥有一帧物理场，不借用求解器缓存。</div><div class="ttdef"><b>Definition</b> Snapshot.cuh:17</div></div>
-<div class="ttc" id="aclassemberfield_1_1field_1_1FieldSnapshot_html_a10388c4b8e4e642c5e3f82347daf0c51"><div class="ttname"><a href="classemberfield_1_1field_1_1FieldSnapshot.html#a10388c4b8e4e642c5e3f82347daf0c51">emberfield::field::FieldSnapshot::grid</a></div><div class="ttdeci">const std::shared_ptr&lt; const VisualizationGrid &gt; &amp; grid() const noexcept</div><div class="ttdoc">查询共享网格，无参数无额外前提。</div><div class="ttdef"><b>Definition</b> Snapshot.cuh:28</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1field_html_a40b072da925aee58610dc759ca6a3fcfa382ab522931673c11e398ead1b7b1678"><div class="ttname"><a href="namespaceemberfield_1_1field.html#a40b072da925aee58610dc759ca6a3fcfa382ab522931673c11e398ead1b7b1678">emberfield::field::SampleKind::Accepted</a></div><div class="ttdeci">@ Accepted</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<div class="textblock"><p>在只读共享网格上持有一次采样的点场和单元场。 </p>
+<p>点场第 i 个元组对应网格第 i 个点，单元场按相同方式与输出单元对齐。 每种关联分别使用一套名称空间，包含该关联的网格身份数组及帧数据。因而同关联中 静态标识和动态场必须使用不同名称，点场与单元场可使用相同名称。</p>
+<p>快照由发布流程提供步号、物理时刻和采样类别。构造校验枚举值以及已提供时刻的有限性， 初态与接受态的采样顺序由发布流程确定。稳态发布可使用空时刻。</p>
+<dl class="section user"><dt>生命周期</dt><dd>快照复制时共享静态网格并深复制两组场数组。场访问器返回借用视图， 调用方须在对应快照的底层存储仍有效期间使用。复制 <a class="el" href="classemberfield_1_1field_1_1FieldSnapshot.html#a10388c4b8e4e642c5e3f82347daf0c51" title="访问网格共享指针。">grid()</a> 返回的共享指针可单独保留网格。</dd></dl>
+<dl class="section user"><dt>使用示例</dt><dd>示例接收已验证的网格，要求其点身份数组未占用名称 temperature。 <div class="fragment"><div class="line"><span class="keywordtype">void</span> prepareInitialSample(std::shared_ptr&lt;const emberfield::field::VisualizationGrid&gt; <a class="code hl_function" href="classemberfield_1_1field_1_1FieldSnapshot.html#a10388c4b8e4e642c5e3f82347daf0c51">grid</a>) {</div>
+<div class="line">    <span class="keyword">using namespace </span><a class="code hl_namespace" href="namespaceemberfield_1_1field.html">emberfield::field</a>;</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> points = <a class="code hl_function" href="classemberfield_1_1field_1_1FieldSnapshot.html#a10388c4b8e4e642c5e3f82347daf0c51">grid</a>-&gt;pointCount();</div>
+<div class="line">    <a class="code hl_struct" href="structemberfield_1_1field_1_1NumericArray.html">NumericArray</a> temperature{<span class="stringliteral">&quot;temperature&quot;</span>, 1, points, <span class="stringliteral">&quot;K&quot;</span>, std::vector&lt;double&gt;(points, 300.0)};</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1field_1_1FieldSnapshot.html">FieldSnapshot</a> initial(<a class="code hl_function" href="classemberfield_1_1field_1_1FieldSnapshot.html#a10388c4b8e4e642c5e3f82347daf0c51">grid</a>, 0, 0.0, <a class="code hl_enumvalue" href="namespaceemberfield_1_1field.html#a40b072da925aee58610dc759ca6a3fcfa4f2a91e15af2631ff9424564b8a45fb2">SampleKind::Initial</a>, {temperature}, {});</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1field_1_1FieldSnapshot.html#aea0977f507cae0fe0715b26835557962">pointFields</a> = initial.<a class="code hl_function" href="classemberfield_1_1field_1_1FieldSnapshot.html#aea0977f507cae0fe0715b26835557962">pointFields</a>();</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> retainedGrid = initial.grid();</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassemberfield_1_1field_1_1FieldSnapshot_html"><div class="ttname"><a href="classemberfield_1_1field_1_1FieldSnapshot.html">emberfield::field::FieldSnapshot</a></div><div class="ttdoc">在只读共享网格上持有一次采样的点场和单元场。</div><div class="ttdef"><b>Definition</b> Snapshot.cuh:53</div></div>
+<div class="ttc" id="aclassemberfield_1_1field_1_1FieldSnapshot_html_a10388c4b8e4e642c5e3f82347daf0c51"><div class="ttname"><a href="classemberfield_1_1field_1_1FieldSnapshot.html#a10388c4b8e4e642c5e3f82347daf0c51">emberfield::field::FieldSnapshot::grid</a></div><div class="ttdeci">const std::shared_ptr&lt; const VisualizationGrid &gt; &amp; grid() const noexcept</div><div class="ttdoc">访问网格共享指针。</div><div class="ttdef"><b>Definition</b> Snapshot.cuh:78</div></div>
+<div class="ttc" id="aclassemberfield_1_1field_1_1FieldSnapshot_html_aea0977f507cae0fe0715b26835557962"><div class="ttname"><a href="classemberfield_1_1field_1_1FieldSnapshot.html#aea0977f507cae0fe0715b26835557962">emberfield::field::FieldSnapshot::pointFields</a></div><div class="ttdeci">std::span&lt; const NumericArray &gt; pointFields() const noexcept</div><div class="ttdoc">借用点场。</div><div class="ttdef"><b>Definition</b> Snapshot.cuh:98</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1field_html"><div class="ttname"><a href="namespaceemberfield_1_1field.html">emberfield::field</a></div><div class="ttdoc">表示结果发布所需的静态网格、数值数组与采样快照。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1field_html_a40b072da925aee58610dc759ca6a3fcfa4f2a91e15af2631ff9424564b8a45fb2"><div class="ttname"><a href="namespaceemberfield_1_1field.html#a40b072da925aee58610dc759ca6a3fcfa4f2a91e15af2631ff9424564b8a45fb2">emberfield::field::SampleKind::Initial</a></div><div class="ttdeci">@ Initial</div><div class="ttdoc">初始状态采样。</div></div>
+<div class="ttc" id="astructemberfield_1_1field_1_1NumericArray_html"><div class="ttname"><a href="structemberfield_1_1field_1_1NumericArray.html">emberfield::field::NumericArray</a></div><div class="ttdoc">保存命名的多分量数组及其原始标量类型。</div><div class="ttdef"><b>Definition</b> Grid.cuh:37</div></div>
+</div><!-- fragment --> </dd></dl>
+</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a7f0498c391320c06c7936246fb151670" name="a7f0498c391320c06c7936246fb151670"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7f0498c391320c06c7936246fb151670">&#9670;&#160;</a></span>FieldSnapshot()</h2>
 
@@ -172,24 +186,24 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>接管并校验场数据。 </p>
+<p>接管采样数据并校验其与共享网格的对应关系。 </p>
+<p>先检查网格引用与采样信息，再按点和单元分别验证动态数组。 校验使用同关联静态身份数组的名称作为已占用名称，并将动态元组数与网格对应计数比较。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">grid</td><td>共享网格。</td></tr>
-    <tr><td class="paramname">step</td><td>物理步号。</td></tr>
-    <tr><td class="paramname">time</td><td>瞬态秒数或稳态空值。 </td></tr>
-    <tr><td class="paramname">kind</td><td>状态类别。</td></tr>
-    <tr><td class="paramname">points</td><td>节点场。</td></tr>
-    <tr><td class="paramname">cells</td><td>单元场。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">grid</td><td>已验证的只读网格，须持有有效对象。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">step</td><td>发布流程赋予的物理步号。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">time</td><td>可选物理时刻，单位为秒。提供时须为有限值。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">kind</td><td>初态或求解流程接受态。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">points</td><td>与输出点一一对应的场数组。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">cells</td><td>与输出单元一一对应的场数组。</td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>网格非空，数组形状/名称合法，浮点有限。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>形状或状态非法；资源异常传播。 <div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1field_1_1FieldSnapshot.html">FieldSnapshot</a> f(g,0,0.,<a class="code hl_enumvalue" href="namespaceemberfield_1_1field.html#a40b072da925aee58610dc759ca6a3fcfa4f2a91e15af2631ff9424564b8a45fb2">SampleKind::Initial</a>,p,c); </div>
-<div class="ttc" id="anamespaceemberfield_1_1field_html_a40b072da925aee58610dc759ca6a3fcfa4f2a91e15af2631ff9424564b8a45fb2"><div class="ttname"><a href="namespaceemberfield_1_1field.html#a40b072da925aee58610dc759ca6a3fcfa4f2a91e15af2631ff9424564b8a45fb2">emberfield::field::SampleKind::Initial</a></div><div class="ttdeci">@ Initial</div></div>
-</div><!-- fragment --> </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>网格为空、时刻非有限、类别非法或场数组内容、元组数、名称不合要求。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>数值数组的载荷字节数无法表示。 </td></tr>
+    <tr><td class="paramname">std::bad_alloc</td><td>校验期间分配临时存储失败。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -220,9 +234,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>借用单元场，无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>生命期内只读span。<div class="fragment"><div class="line"><span class="keyword">auto</span> a=f.cellFields(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用单元场。 </p>
+<dl class="section return"><dt>Returns</dt><dd>与网格单元编号对应的场数组视图。 </dd></dl>
 
 </div>
 </div>
@@ -249,9 +262,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询共享网格，无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读所有权。<div class="fragment"><div class="line"><span class="keyword">auto</span> g=f.grid(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>访问网格共享指针。 </p>
+<dl class="section return"><dt>Returns</dt><dd>快照持有的共享指针的常量引用。 </dd></dl>
 
 </div>
 </div>
@@ -278,9 +290,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询状态，无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>状态类别。<div class="fragment"><div class="line"><span class="keyword">auto</span> k=f.kind(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询采样类别。 </p>
+<dl class="section return"><dt>Returns</dt><dd>构造时提供的采样类别。 </dd></dl>
 
 </div>
 </div>
@@ -307,9 +318,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>借用节点场，无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>生命期内只读span。<div class="fragment"><div class="line"><span class="keyword">auto</span> a=f.pointFields(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用点场。 </p>
+<dl class="section return"><dt>Returns</dt><dd>与网格点编号对应的场数组视图。 </dd></dl>
 
 </div>
 </div>
@@ -336,9 +346,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询物理步，无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>步号。<div class="fragment"><div class="line"><span class="keyword">auto</span> k=f.step(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询发布步号。 </p>
+<dl class="section return"><dt>Returns</dt><dd>构造时提供的物理步号。 </dd></dl>
 
 </div>
 </div>
@@ -365,15 +374,13 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询时间，无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>瞬态秒数或空。<div class="fragment"><div class="line"><span class="keyword">auto</span> t=f.time(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询采样时刻。 </p>
+<dl class="section return"><dt>Returns</dt><dd>秒制物理时刻，未提供时返回 std::nullopt。 </dd></dl>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following files:<ul>
-<li>include/DataStructure/Field/<a class="el" href="Snapshot_8cuh_source.html">Snapshot.cuh</a></li>
-<li>src/DataStructure/Field/<a class="el" href="Snapshot_8cu.html">Snapshot.cu</a></li>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>include/Core/DataStructure/Field/<a class="el" href="Snapshot_8cuh_source.html">Snapshot.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

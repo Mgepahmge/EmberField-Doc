@@ -88,28 +88,45 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>保留名义网格并插入事件的串行时间游标。  
+<p>沿名义网格和时变事件提出瞬态候选区间。  
  <a href="classemberfield_1_1problem_1_1ThermalTimeCursor.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a647c7bfab9e61eb6e8020e798f25279c" id="r_a647c7bfab9e61eb6e8020e798f25279c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalTimeCursor.html#a647c7bfab9e61eb6e8020e798f25279c">ThermalTimeCursor</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1ThermalEvolutionPlan.html">ThermalEvolutionPlan</a> &gt; plan)</td></tr>
-<tr class="memdesc:a647c7bfab9e61eb6e8020e798f25279c"><td class="mdescLeft">&#160;</td><td class="mdescRight">校验并预检步数。  <br /></td></tr>
+<tr class="memdesc:a647c7bfab9e61eb6e8020e798f25279c"><td class="mdescLeft">&#160;</td><td class="mdescRight">初始化起始调度状态并计数全部切分后的计划步。  <br /></td></tr>
 <tr class="separator:a647c7bfab9e61eb6e8020e798f25279c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a930e1c0a8a7b30c8d188c52d7136bfe1" id="r_a930e1c0a8a7b30c8d188c52d7136bfe1"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structemberfield_1_1problem_1_1TimeStep.html">TimeStep</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalTimeCursor.html#a930e1c0a8a7b30c8d188c52d7136bfe1">peek</a> () const</td></tr>
-<tr class="memdesc:a930e1c0a8a7b30c8d188c52d7136bfe1"><td class="mdescLeft">&#160;</td><td class="mdescRight">查看下一步，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a930e1c0a8a7b30c8d188c52d7136bfe1"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询下一候选并保留当前位置。  <br /></td></tr>
 <tr class="separator:a930e1c0a8a7b30c8d188c52d7136bfe1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2616ccc5aa7062b31906bef194156d5b" id="r_a2616ccc5aa7062b31906bef194156d5b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalTimeCursor.html#a2616ccc5aa7062b31906bef194156d5b">accept</a> (const <a class="el" href="structemberfield_1_1problem_1_1TimeStep.html">TimeStep</a> &amp;step)</td></tr>
-<tr class="memdesc:a2616ccc5aa7062b31906bef194156d5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">接受精确候选。  <br /></td></tr>
+<tr class="memdesc:a2616ccc5aa7062b31906bef194156d5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">提交与当前位置匹配的候选步。  <br /></td></tr>
 <tr class="separator:a2616ccc5aa7062b31906bef194156d5b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6304477307d83a29c57817e7ab42070e" id="r_a6304477307d83a29c57817e7ab42070e"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalTimeCursor.html#a6304477307d83a29c57817e7ab42070e">plannedSteps</a> () const noexcept</td></tr>
-<tr class="memdesc:a6304477307d83a29c57817e7ab42070e"><td class="mdescLeft">&#160;</td><td class="mdescRight">预计实际步数，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a6304477307d83a29c57817e7ab42070e"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询事件切分后的计划步数。  <br /></td></tr>
 <tr class="separator:a6304477307d83a29c57817e7ab42070e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>保留名义网格并插入事件的串行时间游标。 </p>
-<p>名义编号与实际步号分开，避免事件插入后改变后续start+k*step网格。 构造在maxSteps范围内预演并统计实际步数，不展开完整时间数组；超限在运行前拒绝。 peek不推进，只有求解、接受及结果发布成功后才accept，实际duration可小于名义step。 所有参数采用步末右连续值，事件对齐不表示精确积分跳变载荷。 </p><div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1problem_1_1ThermalTimeCursor.html">ThermalTimeCursor</a> cursor(plan); <span class="keywordflow">while</span>(<span class="keyword">auto</span> s=cursor.peek()) cursor.accept(*s); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1ThermalTimeCursor_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1ThermalTimeCursor.html">emberfield::problem::ThermalTimeCursor</a></div><div class="ttdoc">保留名义网格并插入事件的串行时间游标。</div><div class="ttdef"><b>Definition</b> Temporal.cuh:136</div></div>
+<div class="textblock"><p>沿名义网格和时变事件提出瞬态候选区间。 </p>
+<p>构造时模拟调度，计算切分后的步数。peek() 从名义节点、下一事件及终点中选最早者作为步末。事件切分区间后保留原名义网格，只有 <a class="el" href="classemberfield_1_1problem_1_1ThermalTimeCursor.html#a2616ccc5aa7062b31906bef194156d5b" title="提交与当前位置匹配的候选步。">accept()</a> 更新已接受位置。每个游标持有共享计划和独立调度状态。</p>
+<dl class="section user"><dt>步号与事件</dt><dd></dd></dl>
+<p>首候选编号为 1。若名义节点为 1.0 s 和 2.0 s，中间存在 1.5 s 事件，调度依次生成 1.0、1.5、2.0 s 的步末。相同的名义时间与事件只产生一个候选终点。未接受时重复 <a class="el" href="classemberfield_1_1problem_1_1ThermalTimeCursor.html#a930e1c0a8a7b30c8d188c52d7136bfe1" title="查询下一候选并保留当前位置。">peek()</a> 会得到相同候选。</p>
+<dl class="section user"><dt>使用示例</dt><dd></dd></dl>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;functional&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype">void</span> visitAcceptedSteps(</div>
+<div class="line">    std::shared_ptr&lt;const emberfield::problem::ThermalEvolutionPlan&gt; plan,</div>
+<div class="line">    <span class="keyword">const</span> std::function&lt;<span class="keywordtype">bool</span>(<span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1problem_1_1TimeStep.html">emberfield::problem::TimeStep</a>&amp;)&gt;&amp; evaluateCandidate) {</div>
+<div class="line">    <a class="code hl_class" href="classemberfield_1_1problem_1_1ThermalTimeCursor.html">emberfield::problem::ThermalTimeCursor</a> cursor(plan);</div>
+<div class="line">    <span class="keywordflow">while</span> (<span class="keyword">const</span> <span class="keyword">auto</span> candidate = cursor.peek()) {</div>
+<div class="line">        <span class="keywordflow">if</span> (!evaluateCandidate(*candidate)) {</div>
+<div class="line">            <span class="keywordflow">break</span>;</div>
+<div class="line">        }</div>
+<div class="line">        cursor.accept(*candidate);</div>
+<div class="line">    }</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1ThermalTimeCursor_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1ThermalTimeCursor.html">emberfield::problem::ThermalTimeCursor</a></div><div class="ttdoc">沿名义网格和时变事件提出瞬态候选区间。</div><div class="ttdef"><b>Definition</b> Temporal.cuh:304</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1TimeStep_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1TimeStep.html">emberfield::problem::TimeStep</a></div><div class="ttdoc">表示从最近接受时刻出发的一次实际推进区间。</div><div class="ttdef"><b>Definition</b> Time.cuh:23</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a647c7bfab9e61eb6e8020e798f25279c" name="a647c7bfab9e61eb6e8020e798f25279c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a647c7bfab9e61eb6e8020e798f25279c">&#9670;&#160;</a></span>ThermalTimeCursor()</h2>
@@ -135,16 +152,21 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>校验并预检步数。 </p>
+<p>初始化起始调度状态并计数全部切分后的计划步。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">plan</td><td>来源。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">plan</td><td>含时间区间和事件的非空演化计划。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>非空瞬态。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回；超maxSteps抛length_error，停滞抛overflow_error。<div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1problem_1_1ThermalTimeCursor.html">ThermalTimeCursor</a> c(p); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>计划为空或调度输入非法。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>计划步数超过实际步预算。 </td></tr>
+    <tr><td class="paramname">std::overflow_error</td><td>时间节点或跨度不可表示。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -165,16 +187,22 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>接受精确候选。 </p>
+<p>提交与当前位置匹配的候选步。 </p>
+<p>核对步号、起止及实际跨度，再更新名义网格索引、事件索引和接受计数。调用方在数值接受后提交。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">step</td><td>peek返回步。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">step</td><td>当前候选步。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>未发生其他推进。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回；错配invalid_argument。<div class="fragment"><div class="line">cursor.accept(step); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>候选与当前位置不匹配。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>实际步数超限。 </td></tr>
+    <tr><td class="paramname">std::overflow_error</td><td>调度状态不可表示。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -193,9 +221,15 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>查看下一步，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>步或终点空值，不推进。 <div class="fragment"><div class="line"><span class="keyword">auto</span> s=cursor.peek(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询下一候选并保留当前位置。 </p>
+<dl class="section return"><dt>Returns</dt><dd>下一步编号与区间，到达终点时为空。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>剩余步数预算不足。 </td></tr>
+    <tr><td class="paramname">std::overflow_error</td><td>候选无法形成有限正跨度。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -222,15 +256,13 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>预计实际步数，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>预检步数。<div class="fragment"><div class="line"><span class="keyword">auto</span> n=c.plannedSteps(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询事件切分后的计划步数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>从起点至终点的计划步数。 </dd></dl>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following files:<ul>
-<li>include/Simulation/Case/<a class="el" href="Temporal_8cuh_source.html">Temporal.cuh</a></li>
-<li>src/Simulation/Case/<a class="el" href="Temporal_8cu.html">Temporal.cu</a></li>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>include/Backend/Case/<a class="el" href="Temporal_8cuh_source.html">Temporal.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

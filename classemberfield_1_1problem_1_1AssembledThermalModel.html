@@ -89,25 +89,25 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>组合拥有未消元S=K+H、可选一致容量M以及完整外载荷f。  
+<p>持有施加规定温度前的设备矩阵和全局热载荷。  
  <a href="classemberfield_1_1problem_1_1AssembledThermalModel.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a40ada931c0e06da6d9251860b3b12b9d" id="r_a40ada931c0e06da6d9251860b3b12b9d"><td class="memItemLeft" align="right" valign="top">const std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1ThermalAssemblyPlan.html">ThermalAssemblyPlan</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a40ada931c0e06da6d9251860b3b12b9d">plan</a> () const noexcept</td></tr>
-<tr class="memdesc:a40ada931c0e06da6d9251860b3b12b9d"><td class="mdescLeft">&#160;</td><td class="mdescRight">来源计划，无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a40ada931c0e06da6d9251860b3b12b9d"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询模型的符号来源。  <br /></td></tr>
 <tr class="separator:a40ada931c0e06da6d9251860b3b12b9d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5d88c05ffe4774c33b4256562472a6d9" id="r_a5d88c05ffe4774c33b4256562472a6d9"><td class="memItemLeft" align="right" valign="top">const std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a5d88c05ffe4774c33b4256562472a6d9">parameters</a> () const noexcept</td></tr>
-<tr class="memdesc:a5d88c05ffe4774c33b4256562472a6d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">数值来源快照；无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a5d88c05ffe4774c33b4256562472a6d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询数值组装携带的参数快照。  <br /></td></tr>
 <tr class="separator:a5d88c05ffe4774c33b4256562472a6d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a228984a6c34e8ddb046a63e40ef0a10e" id="r_a228984a6c34e8ddb046a63e40ef0a10e"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="namespaceemberfield_1_1assembly.html#afbd1421642514e9d3bd2cbb1826f024f">assembly::Matrix</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a228984a6c34e8ddb046a63e40ef0a10e">spatial</a> () const</td></tr>
-<tr class="memdesc:a228984a6c34e8ddb046a63e40ef0a10e"><td class="mdescLeft">&#160;</td><td class="mdescRight">空间矩阵，无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a228984a6c34e8ddb046a63e40ef0a10e"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询未消元的空间算子。  <br /></td></tr>
 <tr class="separator:a228984a6c34e8ddb046a63e40ef0a10e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aafa243b7f71689fe726016673770d9dd" id="r_aafa243b7f71689fe726016673770d9dd"><td class="memItemLeft" align="right" valign="top">const std::optional&lt; <a class="el" href="namespaceemberfield_1_1assembly.html#afbd1421642514e9d3bd2cbb1826f024f">assembly::Matrix</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#aafa243b7f71689fe726016673770d9dd">capacity</a> () const</td></tr>
-<tr class="memdesc:aafa243b7f71689fe726016673770d9dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">一致容量，无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:aafa243b7f71689fe726016673770d9dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询模型的容量项。  <br /></td></tr>
 <tr class="separator:aafa243b7f71689fe726016673770d9dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5a264dc4e4d9e20b67eaa75da4c0e047" id="r_a5a264dc4e4d9e20b67eaa75da4c0e047"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a5a264dc4e4d9e20b67eaa75da4c0e047">load</a> () const</td></tr>
-<tr class="memdesc:a5a264dc4e4d9e20b67eaa75da4c0e047"><td class="mdescLeft">&#160;</td><td class="mdescRight">完整载荷，无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a5a264dc4e4d9e20b67eaa75da4c0e047"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询未消元的全局载荷。  <br /></td></tr>
 <tr class="separator:a5a264dc4e4d9e20b67eaa75da4c0e047"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
@@ -118,10 +118,23 @@ Friends</h2></td></tr>
 <tr class="separator:a43c73fb3c13d514499d86e01d742756a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>组合拥有未消元S=K+H、可选一致容量M以及完整外载荷f。 </p>
-<p>全部数值保留于当前设备global存储，S与M共享相同CSR模式。 模型不保存求解器初猜或上一时刻温度，可用于多个时间步长。 </p><div class="fragment"><div class="line"><span class="keyword">auto</span> m=<a class="code hl_function" href="namespaceemberfield_1_1problem.html#aef64d607b021ab3642449bceb3e1d244">assembleThermalModel</a>(<a class="code hl_function" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a40ada931c0e06da6d9251860b3b12b9d">plan</a>); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html_a40ada931c0e06da6d9251860b3b12b9d"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a40ada931c0e06da6d9251860b3b12b9d">emberfield::problem::AssembledThermalModel::plan</a></div><div class="ttdeci">const std::shared_ptr&lt; const ThermalAssemblyPlan &gt; &amp; plan() const noexcept</div><div class="ttdoc">来源计划，无参数无额外前提。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:46</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_html_aef64d607b021ab3642449bceb3e1d244"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#aef64d607b021ab3642449bceb3e1d244">emberfield::problem::assembleThermalModel</a></div><div class="ttdeci">AssembledThermalModel assembleThermalModel(std::shared_ptr&lt; const ThermalAssemblyPlan &gt; plan)</div><div class="ttdoc">流式GPU积分并组装完整热模型。</div><div class="ttdef"><b>Definition</b> Assembly.cu:63</div></div>
+<div class="textblock"><p>持有施加规定温度前的设备矩阵和全局热载荷。 </p>
+<p><a class="el" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a228984a6c34e8ddb046a63e40ef0a10e" title="查询未消元的空间算子。">spatial()</a> 是导热与对流矩阵之和。load() 包含体源、外向热流和对流环境温度项。瞬态还携带与空间算子使用同一符号图的容量矩阵。系统构建器使用这些原始项形成稳态或时间离散系统，并另行施加约束。</p>
+<p>复制模型共享只读矩阵、向量和来源。时变组装发布带参数快照的模型，后处理使用同一快照解释载荷。旧模型仍持有其组装时的矩阵和载荷，即便演化上下文后来更新了缓存。</p>
+<dl class="section user"><dt>从组装到系统</dt><dd></dd></dl>
+<p>稳态工厂以空间项和载荷生成系统，瞬态工厂另外使用容量、实际步长及前一步温度。消元作用于派生系统，热平衡使用模型的原始矩阵与载荷计算规定温度反力。已有模型副本可通过各自的共享所有权跨组装保留。</p>
+<dl class="section user"><dt>使用示例</dt><dd></dd></dl>
+<div class="fragment"><div class="line">std::size_t assembledTemperatureRows(<span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1problem_1_1AssembledThermalModel.html">emberfield::problem::AssembledThermalModel</a>&amp; model) {</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; stiffness = model.<a class="code hl_function" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a228984a6c34e8ddb046a63e40ef0a10e">spatial</a>();</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; <a class="code hl_function" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#aafa243b7f71689fe726016673770d9dd">capacity</a> = model.<a class="code hl_function" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#aafa243b7f71689fe726016673770d9dd">capacity</a>();</div>
+<div class="line">    <span class="keywordflow">if</span> (<a class="code hl_function" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#aafa243b7f71689fe726016673770d9dd">capacity</a>) {</div>
+<div class="line">        <span class="keywordflow">return</span> <a class="code hl_function" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#aafa243b7f71689fe726016673770d9dd">capacity</a>-&gt;rowCount();</div>
+<div class="line">    }</div>
+<div class="line">    <span class="keywordflow">return</span> stiffness.rowCount();</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html">emberfield::problem::AssembledThermalModel</a></div><div class="ttdoc">持有施加规定温度前的设备矩阵和全局热载荷。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:115</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html_a228984a6c34e8ddb046a63e40ef0a10e"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a228984a6c34e8ddb046a63e40ef0a10e">emberfield::problem::AssembledThermalModel::spatial</a></div><div class="ttdeci">const assembly::Matrix &amp; spatial() const</div><div class="ttdoc">查询未消元的空间算子。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:132</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html_aafa243b7f71689fe726016673770d9dd"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html#aafa243b7f71689fe726016673770d9dd">emberfield::problem::AssembledThermalModel::capacity</a></div><div class="ttdeci">const std::optional&lt; assembly::Matrix &gt; &amp; capacity() const</div><div class="ttdoc">查询模型的容量项。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:143</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="aafa243b7f71689fe726016673770d9dd" name="aafa243b7f71689fe726016673770d9dd"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aafa243b7f71689fe726016673770d9dd">&#9670;&#160;</a></span>capacity()</h2>
@@ -146,9 +159,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>一致容量，无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>瞬态有值。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; c=m.capacity(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询模型的容量项。 </p>
+<dl class="section return"><dt>Returns</dt><dd>瞬态一致容量矩阵的只读引用，稳态为空。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>模型已经移出。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -175,9 +193,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>完整载荷，无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>f的只读引用。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; f=m.load(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询未消元的全局载荷。 </p>
+<dl class="section return"><dt>Returns</dt><dd>体源与自然边界合计载荷的只读设备引用。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>模型已经移出。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -204,9 +227,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>数值来源快照；无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>静态模型为空，动态模型持有精确参数身份。 <div class="fragment"><div class="line"><span class="keyword">auto</span> p=m.parameters(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询数值组装携带的参数快照。 </p>
+<dl class="section return"><dt>Returns</dt><dd>瞬态演化快照的共享指针引用，常量工厂的结果为空。 </dd></dl>
 
 </div>
 </div>
@@ -233,9 +255,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>来源计划，无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>共享只读对象。<div class="fragment"><div class="line"><span class="keyword">auto</span> p=m.plan(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询模型的符号来源。 </p>
+<dl class="section return"><dt>Returns</dt><dd>热组装计划的共享指针引用。 </dd></dl>
 
 </div>
 </div>
@@ -262,9 +283,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>空间矩阵，无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>S的只读引用。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; s=m.spatial(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询未消元的空间算子。 </p>
+<dl class="section return"><dt>Returns</dt><dd>导热与对流矩阵和的只读设备引用。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>模型已经移出。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -279,7 +305,7 @@ Friends</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">friend class <a class="el" href="classemberfield_1_1problem_1_1detail_1_1ThermalAssemblyAccess.html">detail::ThermalAssemblyAccess</a></td>
+          <td class="memname">friend class detail::ThermalAssemblyAccess</td>
         </tr>
       </table>
   </td>
@@ -314,7 +340,7 @@ Friends</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Assembly_8cuh_source.html">Assembly.cuh</a></li>
+<li>include/Backend/Case/<a class="el" href="Backend_2Case_2Assembly_8cuh_source.html">Assembly.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

@@ -89,7 +89,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>描述分布式网格的幽灵单元归属。  
+<p>保存幽灵单元的持久标签、拥有分区及副本分区。  
  <a href="structemberfield_1_1mesh_1_1GhostElement.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -104,17 +104,15 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a23be000352ae97a967013140d340e372"><td class="mdescLeft">&#160;</td><td class="mdescRight">持久单元标签，可指当前局部文件外的单元。  <br /></td></tr>
 <tr class="separator:a23be000352ae97a967013140d340e372"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a353d92c49bfe37413d9fd73fe7554895" id="r_a353d92c49bfe37413d9fd73fe7554895"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1GhostElement.html#a353d92c49bfe37413d9fd73fe7554895">owner_</a> {}</td></tr>
-<tr class="memdesc:a353d92c49bfe37413d9fd73fe7554895"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有分区。  <br /></td></tr>
+<tr class="memdesc:a353d92c49bfe37413d9fd73fe7554895"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有分区编号，范围为 1 到全局分区数。  <br /></td></tr>
 <tr class="separator:a353d92c49bfe37413d9fd73fe7554895"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a63edb60fc7af32bc11f5a0217f7a5406" id="r_a63edb60fc7af32bc11f5a0217f7a5406"><td class="memItemLeft" align="right" valign="top">std::vector&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1GhostElement.html#a63edb60fc7af32bc11f5a0217f7a5406">replicas_</a></td></tr>
-<tr class="memdesc:a63edb60fc7af32bc11f5a0217f7a5406"><td class="mdescLeft">&#160;</td><td class="mdescRight">具有幽灵副本的分区。  <br /></td></tr>
+<tr class="memdesc:a63edb60fc7af32bc11f5a0217f7a5406"><td class="mdescLeft">&#160;</td><td class="mdescRight">具有幽灵副本的分区编号，范围为 1 到全局分区数。  <br /></td></tr>
 <tr class="separator:a63edb60fc7af32bc11f5a0217f7a5406"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>描述分布式网格的幽灵单元归属。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1mesh_1_1GhostElement.html">GhostElement</a> ghost{12,1,{2}}; </div>
-<div class="ttc" id="astructemberfield_1_1mesh_1_1GhostElement_html"><div class="ttname"><a href="structemberfield_1_1mesh_1_1GhostElement.html">emberfield::mesh::GhostElement</a></div><div class="ttdoc">描述分布式网格的幽灵单元归属。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:121</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>保存幽灵单元的持久标签、拥有分区及副本分区。 </p>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a4cc84e573b03c10a43bbaf9a84b63b9f" name="a4cc84e573b03c10a43bbaf9a84b63b9f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4cc84e573b03c10a43bbaf9a84b63b9f">&#9670;&#160;</a></span>operator==()</h2>
 
@@ -172,7 +170,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>拥有分区。 </p>
+<p>拥有分区编号，范围为 1 到全局分区数。 </p>
 
 </div>
 </div>
@@ -188,12 +186,12 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>具有幽灵副本的分区。 </p>
+<p>具有幽灵副本的分区编号，范围为 1 到全局分区数。 </p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/DataStructure/Mesh/<a class="el" href="Mesh_8cuh_source.html">Mesh.cuh</a></li>
+<li>include/Core/DataStructure/Mesh/<a class="el" href="Mesh_8cuh_source.html">Mesh.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

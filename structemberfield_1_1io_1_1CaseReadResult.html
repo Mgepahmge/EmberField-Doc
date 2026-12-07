@@ -88,14 +88,14 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>加载结果；非法输入不返回部分定义。  
+<p>保存算例文档、诊断和 JSON Pointer 来源映射。  
  <a href="structemberfield_1_1io_1_1CaseReadResult.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a7625c7e72a296fbc953c983b8c3075d3" id="r_a7625c7e72a296fbc953c983b8c3075d3"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structemberfield_1_1problem_1_1CaseDefinition.html">problem::CaseDefinition</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1io_1_1CaseReadResult.html#a7625c7e72a296fbc953c983b8c3075d3">definition_</a></td></tr>
-<tr class="memdesc:a7625c7e72a296fbc953c983b8c3075d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">完整合法定义。  <br /></td></tr>
-<tr class="separator:a7625c7e72a296fbc953c983b8c3075d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a53a38c334d2cc58348adb08080f15a2b" id="r_a53a38c334d2cc58348adb08080f15a2b"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structemberfield_1_1io_1_1CaseDocument.html">CaseDocument</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1io_1_1CaseReadResult.html#a53a38c334d2cc58348adb08080f15a2b">definition_</a></td></tr>
+<tr class="memdesc:a53a38c334d2cc58348adb08080f15a2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">完整合法定义。  <br /></td></tr>
+<tr class="separator:a53a38c334d2cc58348adb08080f15a2b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a435643c0c8f39c85b47cbb415871b84a" id="r_a435643c0c8f39c85b47cbb415871b84a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html">problem::Diagnostics</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1io_1_1CaseReadResult.html#a435643c0c8f39c85b47cbb415871b84a">diagnostics_</a></td></tr>
 <tr class="memdesc:a435643c0c8f39c85b47cbb415871b84a"><td class="mdescLeft">&#160;</td><td class="mdescRight">输入诊断。  <br /></td></tr>
 <tr class="separator:a435643c0c8f39c85b47cbb415871b84a"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -104,17 +104,18 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a354d569252e1373503405910f172810d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>加载结果；非法输入不返回部分定义。 </p>
-<div class="fragment"><div class="line"><span class="keywordflow">if</span>(result.definition_) use(*result.definition_); </div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
-<a id="a7625c7e72a296fbc953c983b8c3075d3" name="a7625c7e72a296fbc953c983b8c3075d3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7625c7e72a296fbc953c983b8c3075d3">&#9670;&#160;</a></span>definition_</h2>
+<div class="textblock"><p>保存算例文档、诊断和 JSON Pointer 来源映射。 </p>
+<p>definition_ 有值时可用其中的网格路径进入加载和绑定流程。诊断中可含警告，错误会阻止文档发布。locations_ 在解析过程中逐步填写，失败时可保留已经记录的位置。类型化校验的字段路径若没有精确匹配位置，会向父路径查找。</p>
+<p>诊断条数受限，达到容量后仍可通过 hasErrors() 取得总体错误状态。调用方可以按 diagnostic.path_ 定位字段，按附带来源、行和列显示对应文本位置。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
+<a id="a53a38c334d2cc58348adb08080f15a2b" name="a53a38c334d2cc58348adb08080f15a2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53a38c334d2cc58348adb08080f15a2b">&#9670;&#160;</a></span>definition_</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::optional&lt;<a class="el" href="structemberfield_1_1problem_1_1CaseDefinition.html">problem::CaseDefinition</a>&gt; emberfield::io::CaseReadResult::definition_</td>
+          <td class="memname">std::optional&lt;<a class="el" href="structemberfield_1_1io_1_1CaseDocument.html">CaseDocument</a>&gt; emberfield::io::CaseReadResult::definition_</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -156,7 +157,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/IO/Case/<a class="el" href="Case_8cuh_source.html">Case.cuh</a></li>
+<li>include/Frontend/IO/Case/<a class="el" href="Case_8cuh.html">Case.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

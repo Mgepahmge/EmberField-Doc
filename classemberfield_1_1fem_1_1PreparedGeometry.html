@@ -89,38 +89,56 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>组合共享空间、单元仿射记录和外侧几何；不保存全部积分点。  
+<p>共享有限元空间并持有可复用的活动域几何。  
  <a href="classemberfield_1_1fem_1_1PreparedGeometry.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:af6b616adaf852842dcf7bfaf8dfe6ae7" id="r_af6b616adaf852842dcf7bfaf8dfe6ae7"><td class="memItemLeft" align="right" valign="top">const std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">FiniteElementSpace</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1PreparedGeometry.html#af6b616adaf852842dcf7bfaf8dfe6ae7">space</a> () const noexcept</td></tr>
-<tr class="memdesc:af6b616adaf852842dcf7bfaf8dfe6ae7"><td class="mdescLeft">&#160;</td><td class="mdescRight">共享空间；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:af6b616adaf852842dcf7bfaf8dfe6ae7"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询几何所用的有限元空间。  <br /></td></tr>
 <tr class="separator:af6b616adaf852842dcf7bfaf8dfe6ae7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae56c9394d2f8effab110aedb1d0a75ef" id="r_ae56c9394d2f8effab110aedb1d0a75ef"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structemberfield_1_1fem_1_1GeometryOptions.html">GeometryOptions</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1PreparedGeometry.html#ae56c9394d2f8effab110aedb1d0a75ef">options</a> () const noexcept</td></tr>
-<tr class="memdesc:ae56c9394d2f8effab110aedb1d0a75ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">几何策略快照；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:ae56c9394d2f8effab110aedb1d0a75ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询构建时采用的几何策略。  <br /></td></tr>
 <tr class="separator:ae56c9394d2f8effab110aedb1d0a75ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6d37ffd3d31afbb675b56d006eebfd6c" id="r_a6d37ffd3d31afbb675b56d006eebfd6c"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="classemberfield_1_1fem_1_1AffineCellGeometry.html">AffineCellGeometry</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1PreparedGeometry.html#a6d37ffd3d31afbb675b56d006eebfd6c">cells</a> () const noexcept</td></tr>
-<tr class="memdesc:a6d37ffd3d31afbb675b56d006eebfd6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">按空间行的单元记录；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a6d37ffd3d31afbb675b56d006eebfd6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询活动行对应的单元几何。  <br /></td></tr>
 <tr class="separator:a6d37ffd3d31afbb675b56d006eebfd6c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1ca37d93eb3e538f53bdd9e565d03129" id="r_a1ca37d93eb3e538f53bdd9e565d03129"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structemberfield_1_1mesh_1_1FacetTopology.html">mesh::FacetTopology</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1PreparedGeometry.html#a1ca37d93eb3e538f53bdd9e565d03129">topology</a> () const noexcept</td></tr>
-<tr class="memdesc:a1ca37d93eb3e538f53bdd9e565d03129"><td class="mdescLeft">&#160;</td><td class="mdescRight">独立侧拓扑；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a1ca37d93eb3e538f53bdd9e565d03129"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询几何所用的活动侧拓扑。  <br /></td></tr>
 <tr class="separator:a1ca37d93eb3e538f53bdd9e565d03129"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac71e6b82dec848932f7b33d163ae8363" id="r_ac71e6b82dec848932f7b33d163ae8363"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1fem_1_1FacetGeometry.html">FacetGeometry</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1PreparedGeometry.html#ac71e6b82dec848932f7b33d163ae8363">exteriorFacet</a> (std::size_t index) const</td></tr>
-<tr class="memdesc:ac71e6b82dec848932f7b33d163ae8363"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询一个外侧。  <br /></td></tr>
+<tr class="memdesc:ac71e6b82dec848932f7b33d163ae8363"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用拓扑指定位置的外侧几何。  <br /></td></tr>
 <tr class="separator:ac71e6b82dec848932f7b33d163ae8363"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:ab0539c6df7a0e03f75558b927a6244a1" id="r_ab0539c6df7a0e03f75558b927a6244a1"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1PreparedGeometry.html">PreparedGeometry</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1PreparedGeometry.html#ab0539c6df7a0e03f75558b927a6244a1">buildPreparedGeometry</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">FiniteElementSpace</a> &gt;, const <a class="el" href="structemberfield_1_1fem_1_1GeometryOptions.html">GeometryOptions</a> &amp;, std::size_t, std::size_t)</td></tr>
-<tr class="memdesc:ab0539c6df7a0e03f75558b927a6244a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">事务性准备活动域几何。  <br /></td></tr>
-<tr class="separator:ab0539c6df7a0e03f75558b927a6244a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a027819828136eb07ed27ca770da4359f" id="r_a027819828136eb07ed27ca770da4359f"><td class="memItemLeft" align="right" valign="top">class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1PreparedGeometry.html#a027819828136eb07ed27ca770da4359f">detail::GeometryAccess</a></td></tr>
+<tr class="memdesc:a027819828136eb07ed27ca770da4359f"><td class="mdescLeft">&#160;</td><td class="mdescRight">内部工厂可共享经同源核查的拓扑。  <br /></td></tr>
+<tr class="separator:a027819828136eb07ed27ca770da4359f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>组合共享空间、单元仿射记录和外侧几何；不保存全部积分点。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> p=<a class="code hl_friend" href="classemberfield_1_1fem_1_1PreparedGeometry.html#ab0539c6df7a0e03f75558b927a6244a1">buildPreparedGeometry</a>(<a class="code hl_function" href="classemberfield_1_1fem_1_1PreparedGeometry.html#af6b616adaf852842dcf7bfaf8dfe6ae7">space</a>,o); </div>
-<div class="ttc" id="aclassemberfield_1_1fem_1_1PreparedGeometry_html_ab0539c6df7a0e03f75558b927a6244a1"><div class="ttname"><a href="classemberfield_1_1fem_1_1PreparedGeometry.html#ab0539c6df7a0e03f75558b927a6244a1">emberfield::fem::PreparedGeometry::buildPreparedGeometry</a></div><div class="ttdeci">friend std::shared_ptr&lt; const PreparedGeometry &gt; buildPreparedGeometry(std::shared_ptr&lt; const FiniteElementSpace &gt;, const GeometryOptions &amp;, std::size_t, std::size_t)</div><div class="ttdoc">事务性准备活动域几何。</div><div class="ttdef"><b>Definition</b> Geometry.cu:263</div></div>
-<div class="ttc" id="aclassemberfield_1_1fem_1_1PreparedGeometry_html_af6b616adaf852842dcf7bfaf8dfe6ae7"><div class="ttname"><a href="classemberfield_1_1fem_1_1PreparedGeometry.html#af6b616adaf852842dcf7bfaf8dfe6ae7">emberfield::fem::PreparedGeometry::space</a></div><div class="ttdeci">const std::shared_ptr&lt; const FiniteElementSpace &gt; &amp; space() const noexcept</div><div class="ttdoc">共享空间；无参数无额外前提。</div><div class="ttdef"><b>Definition</b> Geometry.cuh:150</div></div>
+<div class="textblock"><p>共享有限元空间并持有可复用的活动域几何。 </p>
+<p><a class="el" href="classemberfield_1_1fem_1_1PreparedGeometry.html#a6d37ffd3d31afbb675b56d006eebfd6c" title="查询活动行对应的单元几何。">cells()</a> 沿活动行排列，topology() 以规范节点键确定侧索引。两种索引各有用途，积分入口按活动行查询体单元，按拓扑侧索引查询外侧。内部侧用于邻接验证，外侧表仅在单个母单元使用的侧位置存储数值几何。</p>
+<p>对象拥有几何及选项并共享原空间。只读引用随对象有效。积分结果各自拥有数值数组并保留空间来源，可在几何对象释放后继续读取。坐标比例、空间或活动域改变后应重新准备。</p>
+<dl class="section user"><dt>几何与积分的复用边界</dt><dd></dd></dl>
+<p>准备对象缓存每个母单元的常量仿射变换和外侧数据。使用不同求积精度时可共享此对象，积分入口会按所选规则分别生成自己的点、权重及基函数表。借用的侧几何引用适合立即取测度或法向，需要跨对象生命周期使用时可保存数值副本。</p>
+<dl class="section user"><dt>使用示例</dt><dd></dd></dl>
+<div class="fragment"><div class="line"><span class="keywordtype">double</span> totalExteriorMeasure(std::shared_ptr&lt;const emberfield::fem::FiniteElementSpace&gt; <a class="code hl_function" href="classemberfield_1_1fem_1_1PreparedGeometry.html#af6b616adaf852842dcf7bfaf8dfe6ae7">space</a>,</div>
+<div class="line">                            <span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1fem_1_1GeometryOptions.html">emberfield::fem::GeometryOptions</a>&amp; <a class="code hl_function" href="classemberfield_1_1fem_1_1PreparedGeometry.html#ae56c9394d2f8effab110aedb1d0a75ef">options</a>) {</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> geometry = <a class="code hl_function" href="namespaceemberfield_1_1fem.html#a5737ac7d24dfebd2dcaa76b780d828c8">emberfield::fem::buildPreparedGeometry</a>(<a class="code hl_function" href="classemberfield_1_1fem_1_1PreparedGeometry.html#af6b616adaf852842dcf7bfaf8dfe6ae7">space</a>, <a class="code hl_function" href="classemberfield_1_1fem_1_1PreparedGeometry.html#ae56c9394d2f8effab110aedb1d0a75ef">options</a>);</div>
+<div class="line">    <span class="keywordtype">double</span> measure = 0.0;</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; facets = geometry-&gt;topology().facets_;</div>
+<div class="line">    <span class="keywordflow">for</span> (std::size_t index = 0; index &lt; facets.size(); ++index) {</div>
+<div class="line">        <span class="keywordflow">if</span> (facets[index].uses_.size() == 1) {</div>
+<div class="line">            measure += geometry-&gt;exteriorFacet(index).measure();</div>
+<div class="line">        }</div>
+<div class="line">    }</div>
+<div class="line">    <span class="keywordflow">return</span> measure;</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassemberfield_1_1fem_1_1PreparedGeometry_html_ae56c9394d2f8effab110aedb1d0a75ef"><div class="ttname"><a href="classemberfield_1_1fem_1_1PreparedGeometry.html#ae56c9394d2f8effab110aedb1d0a75ef">emberfield::fem::PreparedGeometry::options</a></div><div class="ttdeci">const GeometryOptions &amp; options() const noexcept</div><div class="ttdoc">查询构建时采用的几何策略。</div><div class="ttdef"><b>Definition</b> Geometry.cuh:340</div></div>
+<div class="ttc" id="aclassemberfield_1_1fem_1_1PreparedGeometry_html_af6b616adaf852842dcf7bfaf8dfe6ae7"><div class="ttname"><a href="classemberfield_1_1fem_1_1PreparedGeometry.html#af6b616adaf852842dcf7bfaf8dfe6ae7">emberfield::fem::PreparedGeometry::space</a></div><div class="ttdeci">const std::shared_ptr&lt; const FiniteElementSpace &gt; &amp; space() const noexcept</div><div class="ttdoc">查询几何所用的有限元空间。</div><div class="ttdef"><b>Definition</b> Geometry.cuh:334</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1fem_html_a5737ac7d24dfebd2dcaa76b780d828c8"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#a5737ac7d24dfebd2dcaa76b780d828c8">emberfield::fem::buildPreparedGeometry</a></div><div class="ttdeci">std::shared_ptr&lt; const PreparedGeometry &gt; buildPreparedGeometry(std::shared_ptr&lt; const FiniteElementSpace &gt; space, const GeometryOptions &amp;options, std::size_t maxCells=10000000, std::size_t maxFacetUses=40000000)</div><div class="ttdoc">一次性构建和验证活动域的体单元与外侧几何。</div></div>
+<div class="ttc" id="astructemberfield_1_1fem_1_1GeometryOptions_html"><div class="ttname"><a href="structemberfield_1_1fem_1_1GeometryOptions.html">emberfield::fem::GeometryOptions</a></div><div class="ttdoc">设置仿射几何准备使用的坐标解释和数值门槛。</div><div class="ttdef"><b>Definition</b> Geometry.cuh:30</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a6d37ffd3d31afbb675b56d006eebfd6c" name="a6d37ffd3d31afbb675b56d006eebfd6c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6d37ffd3d31afbb675b56d006eebfd6c">&#9670;&#160;</a></span>cells()</h2>
@@ -145,9 +163,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>按空间行的单元记录；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.cells();</div>
-</div><!-- fragment --> </dd></dl>
+<p>查询活动行对应的单元几何。 </p>
+<dl class="section return"><dt>Returns</dt><dd>与 <a class="el" href="classemberfield_1_1fem_1_1PreparedGeometry.html#af6b616adaf852842dcf7bfaf8dfe6ae7" title="查询几何所用的有限元空间。">space()</a>-&gt;<a class="el" href="classemberfield_1_1fem_1_1PreparedGeometry.html#a6d37ffd3d31afbb675b56d006eebfd6c" title="查询活动行对应的单元几何。">cells()</a> 同序的只读数组引用。 </dd></dl>
 
 </div>
 </div>
@@ -167,16 +184,21 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>查询一个外侧。 </p>
+<p>借用拓扑指定位置的外侧几何。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">index</td><td>拓扑侧行。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">index</td><td>从零开始的拓扑侧索引。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>只读侧记录；越界out_of_range，内部侧invalid_argument。 <div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; side=p.exteriorFacet(i); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>随准备对象有效的只读几何引用。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::out_of_range</td><td>拓扑侧索引越界。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>该索引对应内部侧。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -203,9 +225,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>几何策略快照；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.options(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询构建时采用的几何策略。 </p>
+<dl class="section return"><dt>Returns</dt><dd>当前对象持有的选项副本的引用。 </dd></dl>
 
 </div>
 </div>
@@ -232,9 +253,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>共享空间；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.space(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询几何所用的有限元空间。 </p>
+<dl class="section return"><dt>Returns</dt><dd>共享只读空间的指针引用。 </dd></dl>
 
 </div>
 </div>
@@ -261,15 +281,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>独立侧拓扑；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.topology(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询几何所用的活动侧拓扑。 </p>
+<dl class="section return"><dt>Returns</dt><dd>为 <a class="el" href="classemberfield_1_1fem_1_1PreparedGeometry.html#ac71e6b82dec848932f7b33d163ae8363" title="借用拓扑指定位置的外侧几何。">exteriorFacet()</a> 提供侧编号的只读引用。 </dd></dl>
 
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="ab0539c6df7a0e03f75558b927a6244a1" name="ab0539c6df7a0e03f75558b927a6244a1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab0539c6df7a0e03f75558b927a6244a1">&#9670;&#160;</a></span>buildPreparedGeometry</h2>
+<a id="a027819828136eb07ed27ca770da4359f" name="a027819828136eb07ed27ca770da4359f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a027819828136eb07ed27ca770da4359f">&#9670;&#160;</a></span>detail::GeometryAccess</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -278,33 +297,7 @@ Friends</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1PreparedGeometry.html">PreparedGeometry</a> &gt; buildPreparedGeometry </td>
-          <td>(</td>
-          <td class="paramtype">std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">FiniteElementSpace</a> &gt;&#160;</td>
-          <td class="paramname"><em>space</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="structemberfield_1_1fem_1_1GeometryOptions.html">GeometryOptions</a> &amp;&#160;</td>
-          <td class="paramname"><em>options</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">std::size_t&#160;</td>
-          <td class="paramname"><em>maxCells</em> = <code>10000000</code>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">std::size_t&#160;</td>
-          <td class="paramname"><em>maxFacetUses</em> = <code>40000000</code>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="memname">friend class <a class="el" href="classemberfield_1_1fem_1_1detail_1_1GeometryAccess.html">detail::GeometryAccess</a></td>
         </tr>
       </table>
   </td>
@@ -314,25 +307,12 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>事务性准备活动域几何。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">space</td><td>共享空间。</td></tr>
-    <tr><td class="paramname">options</td><td>坐标策略。 </td></tr>
-    <tr><td class="paramname">maxCells</td><td>单元上限。</td></tr>
-    <tr><td class="paramname">maxFacetUses</td><td>侧use上限。</td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section pre"><dt>Precondition</dt><dd>正限额且空间不变。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>完整不可变几何；首个几何失败抛EvaluationError，无半成功对象。 <div class="fragment"><div class="line"><span class="keyword">auto</span> g=<a class="code hl_friend" href="classemberfield_1_1fem_1_1PreparedGeometry.html#ab0539c6df7a0e03f75558b927a6244a1">buildPreparedGeometry</a>(<a class="code hl_function" href="classemberfield_1_1fem_1_1PreparedGeometry.html#af6b616adaf852842dcf7bfaf8dfe6ae7">space</a>,o); </div>
-</div><!-- fragment --> </dd></dl>
+<p>内部工厂可共享经同源核查的拓扑。 </p>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following files:<ul>
-<li>include/FEM/Element/<a class="el" href="Geometry_8cuh_source.html">Geometry.cuh</a></li>
-<li>src/FEM/Element/<a class="el" href="Geometry_8cu.html">Geometry.cu</a></li>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>include/Backend/FEM/Element/<a class="el" href="Backend_2FEM_2Element_2Geometry_8cuh_source.html">Geometry.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

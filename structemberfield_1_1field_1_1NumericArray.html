@@ -89,16 +89,16 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>保持标量类型的主机数值数组，64位标签不经过浮点转换。  
+<p>保存命名的多分量数组及其原始标量类型。  
  <a href="structemberfield_1_1field_1_1NumericArray.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a8e55f65986cf0fd61cbca133e07b0a8d" id="r_a8e55f65986cf0fd61cbca133e07b0a8d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1field_1_1NumericArray.html#a8e55f65986cf0fd61cbca133e07b0a8d">validate</a> () const</td></tr>
-<tr class="memdesc:a8e55f65986cf0fd61cbca133e07b0a8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查形状、字符及浮点有限性，无参数。  <br /></td></tr>
+<tr class="memdesc:a8e55f65986cf0fd61cbca133e07b0a8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">校验名称、单位、数组形状及双精度载荷。  <br /></td></tr>
 <tr class="separator:a8e55f65986cf0fd61cbca133e07b0a8d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab866c0128b8bb7bb850654409782096f" id="r_ab866c0128b8bb7bb850654409782096f"><td class="memItemLeft" align="right" valign="top">std::uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1field_1_1NumericArray.html#ab866c0128b8bb7bb850654409782096f">sizeBytes</a> () const</td></tr>
-<tr class="memdesc:ab866c0128b8bb7bb850654409782096f"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询受检字节数，无参数。  <br /></td></tr>
+<tr class="memdesc:ab866c0128b8bb7bb850654409782096f"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算当前变体持有的数值载荷字节数。  <br /></td></tr>
 <tr class="separator:ab866c0128b8bb7bb850654409782096f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -120,10 +120,16 @@ Public Attributes</h2></td></tr>
 <tr class="separator:af7f70ecb607f42a925844f58c067e916"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>保持标量类型的主机数值数组，64位标签不经过浮点转换。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1field_1_1NumericArray.html">NumericArray</a> a{<span class="stringliteral">&quot;temperature&quot;</span>,1,3,<span class="stringliteral">&quot;K&quot;</span>,std::vector&lt;double&gt;{300,310,320}}; </div>
-<div class="ttc" id="astructemberfield_1_1field_1_1NumericArray_html"><div class="ttname"><a href="structemberfield_1_1field_1_1NumericArray.html">emberfield::field::NumericArray</a></div><div class="ttdoc">保持标量类型的主机数值数组，64位标签不经过浮点转换。</div><div class="ttdef"><b>Definition</b> Grid.cuh:12</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>保存命名的多分量数组及其原始标量类型。 </p>
+<p>形状由元组数和每元组分量数共同描述。数据按元组连续排列，第 i 个元组的第 j 个分量 位于 i * components_ + j。数组变体保留有符号整数、无符号整数和双精度标量， 可用 64 位整数精确传递持久标签。unit_ 是随结果发布的文本，默认值 "1" 表示无量纲。</p>
+<p>该结构允许调用方逐项填充。发布前调用 <a class="el" href="structemberfield_1_1field_1_1NumericArray.html#a8e55f65986cf0fd61cbca133e07b0a8d" title="校验名称、单位、数组形状及双精度载荷。">validate()</a> 检查名称、单位、形状与浮点值。 点数组与单元数组各自的元组数和名称唯一性由承载它们的网格或快照检查。</p>
+<dl class="section user"><dt>使用示例</dt><dd><div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1field_1_1NumericArray.html">emberfield::field::NumericArray</a> temperature{</div>
+<div class="line">    <span class="stringliteral">&quot;temperature&quot;</span>, 1, 3, <span class="stringliteral">&quot;K&quot;</span>, std::vector&lt;double&gt;{300.0, 310.0, 320.0}};</div>
+<div class="line">temperature.validate();</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> bytes = temperature.sizeBytes();</div>
+<div class="ttc" id="astructemberfield_1_1field_1_1NumericArray_html"><div class="ttname"><a href="structemberfield_1_1field_1_1NumericArray.html">emberfield::field::NumericArray</a></div><div class="ttdoc">保存命名的多分量数组及其原始标量类型。</div><div class="ttdef"><b>Definition</b> Grid.cuh:37</div></div>
+</div><!-- fragment --> </dd></dl>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="ab866c0128b8bb7bb850654409782096f" name="ab866c0128b8bb7bb850654409782096f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab866c0128b8bb7bb850654409782096f">&#9670;&#160;</a></span>sizeBytes()</h2>
 
@@ -139,10 +145,14 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>查询受检字节数，无参数。 </p>
-<dl class="section pre"><dt>Precondition</dt><dd>形状合法。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>数值载荷字节数；溢出length_error。<div class="fragment"><div class="line"><span class="keyword">auto</span> n=a.sizeBytes(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>计算当前变体持有的数值载荷字节数。 </p>
+<p>按实际元素个数乘以变体标量类型的 sizeof 计算，适用于已经填充载荷但尚未校验形状的数组。 </p><dl class="section return"><dt>Returns</dt><dd>数值载荷的字节数。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>字节数超出 std::uint64_t 的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -161,10 +171,15 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>检查形状、字符及浮点有限性，无参数。 </p>
-<dl class="section pre"><dt>Precondition</dt><dd>无。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值；非法抛invalid_argument，溢出抛length_error。 <div class="fragment"><div class="line">a.validate(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>校验名称、单位、数组形状及双精度载荷。 </p>
+<p>先检查名称非空，并验证名称与单位的文本编码。随后使用受检乘法计算 期望元素数 tuples_ * components_，要求分量数为正，且实际变体长度与期望值一致。 当变体为 double 时逐项检查有限性。零元组对应空数组，仍须提供正分量数。 末尾调用 <a class="el" href="structemberfield_1_1field_1_1NumericArray.html#ab866c0128b8bb7bb850654409782096f" title="计算当前变体持有的数值载荷字节数。">sizeBytes()</a> 确认实际载荷字节数可表示。</p>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>名称为空、文本非法、分量数为零、形状积溢出、长度不匹配或双精度值非有限。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>实际载荷字节数超出 std::uint64_t 的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -249,9 +264,8 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<hr/>The documentation for this struct was generated from the following files:<ul>
-<li>include/DataStructure/Field/<a class="el" href="Grid_8cuh_source.html">Grid.cuh</a></li>
-<li>src/DataStructure/Field/<a class="el" href="Snapshot_8cu.html">Snapshot.cu</a></li>
+<hr/>The documentation for this struct was generated from the following file:<ul>
+<li>include/Core/DataStructure/Field/<a class="el" href="Grid_8cuh_source.html">Grid.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

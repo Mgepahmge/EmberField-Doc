@@ -99,7 +99,7 @@ Project Layout</h1>
 <div class="line">├── example/          # Example programs and cases</div>
 <div class="line">├── third-party/      # Vendored dependencies and licenses</div>
 <div class="line">├── scripts/          # Project scripts</div>
-<div class="line">├── docs/             # Design documents, user guide, and Doxygen configuration</div>
+<div class="line">├── docs/             # User guide, file format references, and Doxygen configuration</div>
 <div class="line">├── cmake/            # CMake package configuration template</div>
 <div class="line">├── CMakeLists.txt</div>
 <div class="line">├── README.md</div>
@@ -144,7 +144,7 @@ Build and Run</h1>
 </div><!-- fragment --><p>Tests and examples are enabled by default. Disable them with -DBUILD_TESTING=OFF and -DEMBERFIELD_BUILD_EXAMPLES=OFF, respectively. The first automatic GoogleTest download needs Git and access to GitHub. For an offline build, provide a local source tree:</p>
 <div class="fragment"><div class="line">cmake -S . -B build \</div>
 <div class="line">  -DFETCHCONTENT_SOURCE_DIR_GOOGLETEST=/path/to/googletest</div>
-</div><!-- fragment --><p>The command <code>emberfield &lt;case.json&gt; [--output-root path] [--output folder]</code> loads and solves a case, then creates a result directory. By default, <code>output-root</code> is the executable's directory and <code>output</code> is the case file's stem. Together, these options override <code>output.directory</code> in the case configuration. See the <a class="el" href="md_docs_2user-guide.html">Chinese User Guide</a> for the complete input and output contract.</p>
+</div><!-- fragment --><p>The command <code>emberfield &lt;case.json&gt; [--output-root path] [--output folder]</code> loads and solves a case, then creates a result directory. By default, <code>output-root</code> is the executable's directory and <code>output</code> is the case file's stem. Together, these options override <code>output.directory</code> in the case configuration. See the <a class="el" href="md_docs_2user__guide.html">Chinese User Guide</a> for the complete input and output contract.</p>
 <h1><a class="anchor" id="autotoc_md15"></a>
 Install</h1>
 <div class="fragment"><div class="line">cmake --install build --prefix &quot;$PWD/install&quot;</div>
@@ -154,7 +154,7 @@ Install</h1>
 </div><!-- fragment --><p>Pass -DCMAKE_PREFIX_PATH=/path/to/EmberField/install when configuring a consumer.</p>
 <h1><a class="anchor" id="autotoc_md16"></a>
 Documentation</h1>
-<p>Read the <a href="https://mgepahmge.github.io/EmberField-Doc/">published EmberField documentation</a> or start from the <a class="el" href="md_docs_2index.html">documentation index</a> in this repository.</p>
+<p>Read the <a href="https://mgepahmge.github.io/EmberField-Doc/">published EmberField documentation</a> or start from the <a class="el" href="md_docs_2user__guide.html">Chinese User Guide</a> in this repository.</p>
 <p>After installing Doxygen, run from the project root:</p>
 <div class="fragment"><div class="line">bash scripts/build-docs.sh</div>
 </div><!-- fragment --><p>The generated HTML entry point is build/docs/html/index.html. If Doxygen was found when configuring CMake, you can also run:</p>

@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>EmberField: src/Numerics/LinearAlgebra/DeviceChecks.cuh File Reference</title>
+<title>EmberField: include/Core/DataStructure/Execution/DeviceChecks.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_9de0b4c2349c2b1d177c3f93e6d70123.html">Numerics</a></li><li class="navelem"><a class="el" href="dir_5eb7b34642201640c193bef0f9cba55e.html">LinearAlgebra</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_8213943ce0b792be39d34390845932ae.html">Core</a></li><li class="navelem"><a class="el" href="dir_f9014bbf93fec2ffefa9255269e22f1e.html">DataStructure</a></li><li class="navelem"><a class="el" href="dir_10b233cd7c3aecf5f59ed2921e539f04.html">Execution</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -89,9 +89,9 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>共享组装与系统运算的设备前提和候选数值状态检查。  
+<p>检查 CUDA 设备缓冲和设备侧错误标志。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="CudaBuffer_8cuh_source.html">DataStructure/Storage/CudaBuffer.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="CudaBuffer_8cuh_source.html">Core/DataStructure/Storage/CudaBuffer.cuh</a>&gt;</code><br />
 <code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;array&gt;</code><br />
 <code>#include &lt;stdexcept&gt;</code><br />
@@ -101,33 +101,35 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1device_1_1ErrorFlag.html">emberfield::device::ErrorFlag</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">同步检查候选运算状态；状态非零时拒绝发布。  <a href="classemberfield_1_1device_1_1ErrorFlag.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有一个可供设备算子累计失败状态的整数。  <a href="classemberfield_1_1device_1_1ErrorFlag.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
-<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
-<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">跨模块的性能分析范围工具。 <br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1device" id="r_namespaceemberfield_1_1device"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1device.html">emberfield::device</a></td></tr>
 <tr class="memdesc:namespaceemberfield_1_1device"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供内部CUDA错误和设备契约辅助。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:acaee41d639c1cd7c8de0555a2e8c2c1e" id="r_acaee41d639c1cd7c8de0555a2e8c2c1e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1device.html#acaee41d639c1cd7c8de0555a2e8c2c1e">emberfield::device::check</a> (cudaError_t status)</td></tr>
-<tr class="memdesc:acaee41d639c1cd7c8de0555a2e8c2c1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查CUDA调用。  <br /></td></tr>
+<tr class="memdesc:acaee41d639c1cd7c8de0555a2e8c2c1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">将组装或线性系统路径的 CUDA 失败状态转为异常。  <br /></td></tr>
 <tr class="separator:acaee41d639c1cd7c8de0555a2e8c2c1e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a66898c47b1f7fba4e5286c238c79e0be" id="r_a66898c47b1f7fba4e5286c238c79e0be"><td class="memTemplParams" colspan="2">template&lt;BufferElement T&gt; </td></tr>
 <tr class="memitem:a66898c47b1f7fba4e5286c238c79e0be"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1device.html#a66898c47b1f7fba4e5286c238c79e0be">emberfield::device::require</a> (const <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;b, int expected)</td></tr>
-<tr class="memdesc:a66898c47b1f7fba4e5286c238c79e0be"><td class="mdescLeft">&#160;</td><td class="mdescRight">验证global缓冲区设备。  <br /></td></tr>
+<tr class="memdesc:a66898c47b1f7fba4e5286c238c79e0be"><td class="mdescLeft">&#160;</td><td class="mdescRight">校验当前设备及 Global 缓冲区的归属。  <br /></td></tr>
 <tr class="separator:a66898c47b1f7fba4e5286c238c79e0be"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6caa12e7fc03499826932052ac452a9e" id="r_a6caa12e7fc03499826932052ac452a9e"><td class="memItemLeft" align="right" valign="top">unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1device.html#a6caa12e7fc03499826932052ac452a9e">emberfield::device::grid</a> (std::size_t n)</td></tr>
-<tr class="memdesc:a6caa12e7fc03499826932052ac452a9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算有界网格。  <br /></td></tr>
+<tr class="memdesc:a6caa12e7fc03499826932052ac452a9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算每块 128 线程的有界启动网格。  <br /></td></tr>
 <tr class="separator:a6caa12e7fc03499826932052ac452a9e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>共享组装与系统运算的设备前提和候选数值状态检查。 </p>
+<div class="textblock"><p>检查 CUDA 设备缓冲和设备侧错误标志。 </p>
+<dl class="section author"><dt>Author</dt><dd>Mgepahmge (<a href="https://github.com/Mgepahmge">https://github.com/Mgepahmge</a>) </dd></dl>
+<p>工具将 CUDA 状态转为可定位的异常，验证缓冲区所属设备及策略，并支持把设备数值失败标志同步作为宿主错误报告。 </p>
 </div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

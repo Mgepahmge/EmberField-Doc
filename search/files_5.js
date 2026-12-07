@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['facettopology_2ecu_0',['FacetTopology.cu',['../FacetTopology_8cu.html',1,'']]],
-  ['facettopology_2ecuh_1',['FacetTopology.cuh',['../FacetTopology_8cuh.html',1,'']]],
-  ['finite_2delement_2dspace_2emd_2',['finite-element-space.md',['../finite-element-space_8md.html',1,'']]]
+  ['facettopology_2ecuh_0',['facettopology.cuh',['../Backend_2Mesh_2FacetTopology_8cuh.html',1,'(Global Namespace)'],['../Core_2Algorithms_2Mesh_2FacetTopology_8cuh.html',1,'(Global Namespace)'],['../Core_2DataStructure_2Mesh_2FacetTopology_8cuh.html',1,'(Global Namespace)']]],
+  ['functors_2ecuh_1',['Functors.cuh',['../Functors_8cuh.html',1,'']]]
 ];

@@ -89,16 +89,16 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>局部方阵拥有值，不携带全局索引或设备资源。  
+<p>拥有一个单元或边界侧的主机局部矩阵。  
  <a href="classemberfield_1_1thermal_1_1LocalMatrix.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:aed35e976e33289839a7e6ca782c6fdf1" id="r_aed35e976e33289839a7e6ca782c6fdf1"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1LocalMatrix.html#aed35e976e33289839a7e6ca782c6fdf1">size</a> () const noexcept</td></tr>
-<tr class="memdesc:aed35e976e33289839a7e6ca782c6fdf1"><td class="mdescLeft">&#160;</td><td class="mdescRight">局部DOF数；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:aed35e976e33289839a7e6ca782c6fdf1"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询局部矩阵阶数。  <br /></td></tr>
 <tr class="separator:aed35e976e33289839a7e6ca782c6fdf1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af3f2f6c153807e39188c709b03acb757" id="r_af3f2f6c153807e39188c709b03acb757"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; double &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1LocalMatrix.html#af3f2f6c153807e39188c709b03acb757">entries</a> () const noexcept</td></tr>
-<tr class="memdesc:af3f2f6c153807e39188c709b03acb757"><td class="mdescLeft">&#160;</td><td class="mdescRight">局部行主序数组；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:af3f2f6c153807e39188c709b03acb757"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用行主序矩阵条目。  <br /></td></tr>
 <tr class="separator:af3f2f6c153807e39188c709b03acb757"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a06856035d72bc62b3bf31d7079d71fdc" id="r_a06856035d72bc62b3bf31d7079d71fdc"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1LocalMatrix.html#a06856035d72bc62b3bf31d7079d71fdc">operator()</a> (std::size_t a, std::size_t b) const</td></tr>
 <tr class="memdesc:a06856035d72bc62b3bf31d7079d71fdc"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询局部矩阵条目。  <br /></td></tr>
@@ -110,10 +110,9 @@ Friends</h2></td></tr>
 <tr class="separator:a0c5040eb0e3fe62d891755a651bee093"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>局部方阵拥有值，不携带全局索引或设备资源。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> result=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#aee4ef634118308eadf789bacdebf4aa7">integrateConductivity</a>(data,samples,scale); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_aee4ef634118308eadf789bacdebf4aa7"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#aee4ef634118308eadf789bacdebf4aa7">emberfield::thermal::integrateConductivity</a></div><div class="ttdeci">LocalMatrix integrateConductivity(const fem::CellIntegrationData &amp;data, std::span&lt; const double &gt; conductivity, double sectionScale)</div><div class="ttdoc">积分导热刚度。</div><div class="ttdef"><b>Definition</b> ElementOperations.cu:52</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>拥有一个单元或边界侧的主机局部矩阵。 </p>
+<p>方阵按行主序存储，条目 (a, b) 位于 a * <a class="el" href="classemberfield_1_1thermal_1_1LocalMatrix.html#aed35e976e33289839a7e6ca782c6fdf1" title="查询局部矩阵阶数。">size()</a> + b。 结果由积分入口构造，可在积分表销毁后继续使用。 外层装配使用产生该结果时对应的局部到全局映射。通过 <a class="el" href="classemberfield_1_1thermal_1_1LocalMatrix.html#af3f2f6c153807e39188c709b03acb757" title="借用行主序矩阵条目。">entries()</a> 借出的引用依赖结果对象存活，跨作用域时可显式复制数据。 </p>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="af3f2f6c153807e39188c709b03acb757" name="af3f2f6c153807e39188c709b03acb757"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af3f2f6c153807e39188c709b03acb757">&#9670;&#160;</a></span>entries()</h2>
 
@@ -137,9 +136,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>局部行主序数组；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.entries(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用行主序矩阵条目。 </p>
+<dl class="section return"><dt>Returns</dt><dd>结果内部数组的只读引用。 </dd></dl>
 
 </div>
 </div>
@@ -180,14 +178,13 @@ Friends</h2></td></tr>
 <p>查询局部矩阵条目。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">a</td><td>行。</td></tr>
-    <tr><td class="paramname">b</td><td>列。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">a</td><td>行。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">b</td><td>列。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>数值；越界out_of_range。<div class="fragment"><div class="line"><span class="keyword">auto</span> x=m(0,1); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>数值；越界out_of_range。 </dd></dl>
 
 </div>
 </div>
@@ -214,9 +211,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>局部DOF数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.size(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询局部矩阵阶数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>行数及列数。 </dd></dl>
 
 </div>
 </div>
@@ -244,7 +240,7 @@ Friends</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Simulation/Thermal/<a class="el" href="ElementOperations_8cuh_source.html">ElementOperations.cuh</a></li>
+<li>include/Backend/Thermal/<a class="el" href="ElementOperations_8cuh_source.html">ElementOperations.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

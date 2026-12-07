@@ -88,104 +88,119 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。  
+<p>在一个 CUDA 设备上下文中管理连续平凡元素的独占存储。  
  <a href="classemberfield_1_1CudaBuffer.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a05d18c273bdb54d8c5be2319e6bf5ed4" id="r_a05d18c273bdb54d8c5be2319e6bf5ed4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a05d18c273bdb54d8c5be2319e6bf5ed4">CudaBuffer</a> (<a class="el" href="namespaceemberfield.html#a952a9e9dd883d2b7a065250aa614ee91">MemoryStrategy</a> strategy=<a class="el" href="structemberfield_1_1GlobalMemory.html">GlobalMemory</a>{}) noexcept</td></tr>
-<tr class="memdesc:a05d18c273bdb54d8c5be2319e6bf5ed4"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建空缓冲区。  <br /></td></tr>
+<tr class="memdesc:a05d18c273bdb54d8c5be2319e6bf5ed4"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建只记录策略的空缓冲区。  <br /></td></tr>
 <tr class="separator:a05d18c273bdb54d8c5be2319e6bf5ed4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad46240064a017c7c6dc3a467407f5102" id="r_ad46240064a017c7c6dc3a467407f5102"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#ad46240064a017c7c6dc3a467407f5102">CudaBuffer</a> (std::size_t count, <a class="el" href="namespaceemberfield.html#a952a9e9dd883d2b7a065250aa614ee91">MemoryStrategy</a> strategy=<a class="el" href="structemberfield_1_1GlobalMemory.html">GlobalMemory</a>{})</td></tr>
 <tr class="memdesc:ad46240064a017c7c6dc3a467407f5102"><td class="mdescLeft">&#160;</td><td class="mdescRight">分配指定数量的未初始化元素。  <br /></td></tr>
 <tr class="separator:ad46240064a017c7c6dc3a467407f5102"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a330e3217ee9c3187c6984e4a89914bc6" id="r_a330e3217ee9c3187c6984e4a89914bc6"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a330e3217ee9c3187c6984e4a89914bc6">CudaBuffer</a> (std::span&lt; const T &gt; values, <a class="el" href="namespaceemberfield.html#a952a9e9dd883d2b7a065250aa614ee91">MemoryStrategy</a> strategy=<a class="el" href="structemberfield_1_1GlobalMemory.html">GlobalMemory</a>{})</td></tr>
-<tr class="memdesc:a330e3217ee9c3187c6984e4a89914bc6"><td class="mdescLeft">&#160;</td><td class="mdescRight">从主机数组构造缓冲区。  <br /></td></tr>
+<tr class="memdesc:a330e3217ee9c3187c6984e4a89914bc6"><td class="mdescLeft">&#160;</td><td class="mdescRight">用主机数据初始化独立的缓冲区。  <br /></td></tr>
 <tr class="separator:a330e3217ee9c3187c6984e4a89914bc6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3c177f7c47174c6a667480ba2fcc10cd" id="r_a3c177f7c47174c6a667480ba2fcc10cd"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a3c177f7c47174c6a667480ba2fcc10cd">CudaBuffer</a> (const <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a> &amp;other)=default</td></tr>
-<tr class="memdesc:a3c177f7c47174c6a667480ba2fcc10cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">深拷贝数据及策略。  <br /></td></tr>
+<tr class="memdesc:a3c177f7c47174c6a667480ba2fcc10cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">在来源设备上深复制存储与策略。  <br /></td></tr>
 <tr class="separator:a3c177f7c47174c6a667480ba2fcc10cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a44eb914ac1548859e3585602e041df6c" id="r_a44eb914ac1548859e3585602e041df6c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a44eb914ac1548859e3585602e041df6c">CudaBuffer</a> (<a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a> &amp;&amp;other) noexcept=default</td></tr>
-<tr class="memdesc:a44eb914ac1548859e3585602e041df6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">接管数据及策略。  <br /></td></tr>
+<tr class="memdesc:a44eb914ac1548859e3585602e041df6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">接管来源存储的所有权。  <br /></td></tr>
 <tr class="separator:a44eb914ac1548859e3585602e041df6c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5a2c8a24c457b4efbdf56ca645e6331d" id="r_a5a2c8a24c457b4efbdf56ca645e6331d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a5a2c8a24c457b4efbdf56ca645e6331d">operator=</a> (const <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a> &amp;other)=default</td></tr>
-<tr class="memdesc:a5a2c8a24c457b4efbdf56ca645e6331d"><td class="mdescLeft">&#160;</td><td class="mdescRight">深拷贝并覆盖原内存类型。  <br /></td></tr>
+<tr class="memdesc:a5a2c8a24c457b4efbdf56ca645e6331d"><td class="mdescLeft">&#160;</td><td class="mdescRight">以来源副本替换当前存储。  <br /></td></tr>
 <tr class="separator:a5a2c8a24c457b4efbdf56ca645e6331d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aede441f91fcab738bbb9efeb966e086d" id="r_aede441f91fcab738bbb9efeb966e086d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#aede441f91fcab738bbb9efeb966e086d">operator=</a> (<a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a> &amp;&amp;other) noexcept=default</td></tr>
-<tr class="memdesc:aede441f91fcab738bbb9efeb966e086d"><td class="mdescLeft">&#160;</td><td class="mdescRight">移动并覆盖原内存类型。  <br /></td></tr>
+<tr class="memdesc:aede441f91fcab738bbb9efeb966e086d"><td class="mdescLeft">&#160;</td><td class="mdescRight">接管来源并释放当前存储。  <br /></td></tr>
 <tr class="separator:aede441f91fcab738bbb9efeb966e086d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a139e300a8be223237c0bac7e6fabd64c" id="r_a139e300a8be223237c0bac7e6fabd64c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a139e300a8be223237c0bac7e6fabd64c">~CudaBuffer</a> ()=default</td></tr>
-<tr class="memdesc:a139e300a8be223237c0bac7e6fabd64c"><td class="mdescLeft">&#160;</td><td class="mdescRight">自动释放资源，无参数。  <br /></td></tr>
+<tr class="memdesc:a139e300a8be223237c0bac7e6fabd64c"><td class="mdescLeft">&#160;</td><td class="mdescRight">析构时释放当前 CUDA 分配。  <br /></td></tr>
 <tr class="separator:a139e300a8be223237c0bac7e6fabd64c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a579cf464f150d4046b8b964b8ef51ae7" id="r_a579cf464f150d4046b8b964b8ef51ae7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a579cf464f150d4046b8b964b8ef51ae7">copyDataFrom</a> (const <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a> &amp;other)</td></tr>
-<tr class="memdesc:a579cf464f150d4046b8b964b8ef51ae7"><td class="mdescLeft">&#160;</td><td class="mdescRight">同步复制全部数据而保留目标类型及地址。  <br /></td></tr>
+<tr class="memdesc:a579cf464f150d4046b8b964b8ef51ae7"><td class="mdescLeft">&#160;</td><td class="mdescRight">覆盖当前缓冲区的全部元素。  <br /></td></tr>
 <tr class="separator:a579cf464f150d4046b8b964b8ef51ae7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a608b128b51f99a65471bccb62ff30814" id="r_a608b128b51f99a65471bccb62ff30814"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a608b128b51f99a65471bccb62ff30814">changeMemoryType</a> (<a class="el" href="namespaceemberfield.html#a952a9e9dd883d2b7a065250aa614ee91">MemoryStrategy</a> strategy)</td></tr>
-<tr class="memdesc:a608b128b51f99a65471bccb62ff30814"><td class="mdescLeft">&#160;</td><td class="mdescRight">保留数据并转换内存类型，失败不改变对象。  <br /></td></tr>
+<tr class="memdesc:a608b128b51f99a65471bccb62ff30814"><td class="mdescLeft">&#160;</td><td class="mdescRight">迁移缓冲区至指定内存策略。  <br /></td></tr>
 <tr class="separator:a608b128b51f99a65471bccb62ff30814"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5eed888dd4b48fec6695352e9dbd8a50" id="r_a5eed888dd4b48fec6695352e9dbd8a50"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a5eed888dd4b48fec6695352e9dbd8a50">copyFromHost</a> (std::span&lt; const T &gt; values)</td></tr>
-<tr class="memdesc:a5eed888dd4b48fec6695352e9dbd8a50"><td class="mdescLeft">&#160;</td><td class="mdescRight">从主机同步导入全部元素。  <br /></td></tr>
+<tr class="memdesc:a5eed888dd4b48fec6695352e9dbd8a50"><td class="mdescLeft">&#160;</td><td class="mdescRight">导入缓冲区的全部元素。  <br /></td></tr>
 <tr class="separator:a5eed888dd4b48fec6695352e9dbd8a50"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab5ed652043a75bc66e15c652b9bef2cf" id="r_ab5ed652043a75bc66e15c652b9bef2cf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#ab5ed652043a75bc66e15c652b9bef2cf">copyToHost</a> (std::span&lt; T &gt; values) const</td></tr>
-<tr class="memdesc:ab5ed652043a75bc66e15c652b9bef2cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">同步导出全部元素至主机。  <br /></td></tr>
+<tr class="memdesc:ab5ed652043a75bc66e15c652b9bef2cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">导出缓冲区的全部元素。  <br /></td></tr>
 <tr class="separator:ab5ed652043a75bc66e15c652b9bef2cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af3ef84a74e3c7f0914fe7c93c0182d5b" id="r_af3ef84a74e3c7f0914fe7c93c0182d5b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#af3ef84a74e3c7f0914fe7c93c0182d5b">swap</a> (<a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a> &amp;other) noexcept</td></tr>
-<tr class="memdesc:af3ef84a74e3c7f0914fe7c93c0182d5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">交换所有权及策略。  <br /></td></tr>
+<tr class="memdesc:af3ef84a74e3c7f0914fe7c93c0182d5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">交换完整存储状态和所有权。  <br /></td></tr>
 <tr class="separator:af3ef84a74e3c7f0914fe7c93c0182d5b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3763fe7599f768e4b838d841cad89b98" id="r_a3763fe7599f768e4b838d841cad89b98"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a3763fe7599f768e4b838d841cad89b98">size</a> () const noexcept</td></tr>
-<tr class="memdesc:a3763fe7599f768e4b838d841cad89b98"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询元素数，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:a3763fe7599f768e4b838d841cad89b98"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询逻辑元素数。  <br /></td></tr>
 <tr class="separator:a3763fe7599f768e4b838d841cad89b98"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a411e0afa69bada65377974c438048e65" id="r_a411e0afa69bada65377974c438048e65"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a411e0afa69bada65377974c438048e65">empty</a> () const noexcept</td></tr>
-<tr class="memdesc:a411e0afa69bada65377974c438048e65"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询是否为空，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:a411e0afa69bada65377974c438048e65"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断是否没有元素。  <br /></td></tr>
 <tr class="separator:a411e0afa69bada65377974c438048e65"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1a7df52e39a1b2c55997452d4ae8965d" id="r_a1a7df52e39a1b2c55997452d4ae8965d"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a1a7df52e39a1b2c55997452d4ae8965d">sizeBytes</a> () const noexcept</td></tr>
-<tr class="memdesc:a1a7df52e39a1b2c55997452d4ae8965d"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询字节数，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:a1a7df52e39a1b2c55997452d4ae8965d"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询元素存储的字节数。  <br /></td></tr>
 <tr class="separator:a1a7df52e39a1b2c55997452d4ae8965d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abb7f3050240a2c24cf767f40749b1d1c" id="r_abb7f3050240a2c24cf767f40749b1d1c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#abb7f3050240a2c24cf767f40749b1d1c">deviceId</a> () const noexcept</td></tr>
-<tr class="memdesc:abb7f3050240a2c24cf767f40749b1d1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询分配所属设备，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:abb7f3050240a2c24cf767f40749b1d1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询分配所属的 CUDA 设备。  <br /></td></tr>
 <tr class="separator:abb7f3050240a2c24cf767f40749b1d1c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8f7520a57478d5918c8bce510abd8857" id="r_a8f7520a57478d5918c8bce510abd8857"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield.html#a285ad61bfda9b0767f730d0cb98b75ce">MemoryType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a8f7520a57478d5918c8bce510abd8857">memoryType</a> () const noexcept</td></tr>
-<tr class="memdesc:a8f7520a57478d5918c8bce510abd8857"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询类型，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:a8f7520a57478d5918c8bce510abd8857"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询分配策略的类别。  <br /></td></tr>
 <tr class="separator:a8f7520a57478d5918c8bce510abd8857"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad466da150f3269bf749f63675c3aa117" id="r_ad466da150f3269bf749f63675c3aa117"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="namespaceemberfield.html#a952a9e9dd883d2b7a065250aa614ee91">MemoryStrategy</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#ad466da150f3269bf749f63675c3aa117">memoryStrategy</a> () const noexcept</td></tr>
-<tr class="memdesc:ad466da150f3269bf749f63675c3aa117"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询策略，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:ad466da150f3269bf749f63675c3aa117"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用当前内存策略。  <br /></td></tr>
 <tr class="separator:ad466da150f3269bf749f63675c3aa117"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7070b3d632d3107744cb474d5f439b05" id="r_a7070b3d632d3107744cb474d5f439b05"><td class="memItemLeft" align="right" valign="top">T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a7070b3d632d3107744cb474d5f439b05">data</a> () noexcept</td></tr>
-<tr class="memdesc:a7070b3d632d3107744cb474d5f439b05"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取原始指针，无参数。  <br /></td></tr>
+<tr class="memdesc:a7070b3d632d3107744cb474d5f439b05"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用分配返回的原始地址。  <br /></td></tr>
 <tr class="separator:a7070b3d632d3107744cb474d5f439b05"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a828793b41d5cefc01b935c52fcb3df12" id="r_a828793b41d5cefc01b935c52fcb3df12"><td class="memItemLeft" align="right" valign="top">const T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a828793b41d5cefc01b935c52fcb3df12">data</a> () const noexcept</td></tr>
-<tr class="memdesc:a828793b41d5cefc01b935c52fcb3df12"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取只读原始指针，无参数。  <br /></td></tr>
+<tr class="memdesc:a828793b41d5cefc01b935c52fcb3df12"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用分配返回的原始地址。  <br /></td></tr>
 <tr class="separator:a828793b41d5cefc01b935c52fcb3df12"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3539afeb41200052244276c1a987e003" id="r_a3539afeb41200052244276c1a987e003"><td class="memItemLeft" align="right" valign="top">T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a3539afeb41200052244276c1a987e003">hostData</a> ()</td></tr>
-<tr class="memdesc:a3539afeb41200052244276c1a987e003"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取主机地址，无参数。  <br /></td></tr>
+<tr class="memdesc:a3539afeb41200052244276c1a987e003"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用主机可访问的地址。  <br /></td></tr>
 <tr class="separator:a3539afeb41200052244276c1a987e003"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8d4628e4bfdfae3a18eeb9d35e62a830" id="r_a8d4628e4bfdfae3a18eeb9d35e62a830"><td class="memItemLeft" align="right" valign="top">const T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a8d4628e4bfdfae3a18eeb9d35e62a830">hostData</a> () const</td></tr>
-<tr class="memdesc:a8d4628e4bfdfae3a18eeb9d35e62a830"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取只读主机地址，无参数。  <br /></td></tr>
+<tr class="memdesc:a8d4628e4bfdfae3a18eeb9d35e62a830"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用主机可访问的地址。  <br /></td></tr>
 <tr class="separator:a8d4628e4bfdfae3a18eeb9d35e62a830"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3c7a19c56eea7372ec24c69d66ba3f2e" id="r_a3c7a19c56eea7372ec24c69d66ba3f2e"><td class="memItemLeft" align="right" valign="top">T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a3c7a19c56eea7372ec24c69d66ba3f2e">deviceData</a> ()</td></tr>
-<tr class="memdesc:a3c7a19c56eea7372ec24c69d66ba3f2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取设备地址，无参数。  <br /></td></tr>
+<tr class="memdesc:a3c7a19c56eea7372ec24c69d66ba3f2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用分配所属设备可访问的地址。  <br /></td></tr>
 <tr class="separator:a3c7a19c56eea7372ec24c69d66ba3f2e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a701cdef832451e201e8623e0e735e3f3" id="r_a701cdef832451e201e8623e0e735e3f3"><td class="memItemLeft" align="right" valign="top">const T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CudaBuffer.html#a701cdef832451e201e8623e0e735e3f3">deviceData</a> () const</td></tr>
-<tr class="memdesc:a701cdef832451e201e8623e0e735e3f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取只读设备地址，无参数。  <br /></td></tr>
+<tr class="memdesc:a701cdef832451e201e8623e0e735e3f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用分配所属设备可访问的地址。  <br /></td></tr>
 <tr class="separator:a701cdef832451e201e8623e0e735e3f3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;BufferElement T&gt;<br />
-class emberfield::CudaBuffer&lt; T &gt;</div><p>管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。 </p>
+class emberfield::CudaBuffer&lt; T &gt;</div><p>在一个 CUDA 设备上下文中管理连续平凡元素的独占存储。 </p>
+<p>缓冲区把元素数换算为字节数后分配，逻辑长度由底层分配的字节数推导。 指定长度构造得到未初始化元素，从主机范围构造会填满全部元素。空缓冲区保留内存策略， 设备编号为 -1，可用于延迟分配。非空缓冲区记录创建分配时当前设备，包括页锁定主机存储。</p>
+<dl class="section user"><dt>访问地址与同步</dt><dd>Global 通过设备地址供 CUDA 操作使用，主机通过复制接口访问。Pinned 提供页锁定的主机暂存。 Mapped 分别用 <a class="el" href="classemberfield_1_1CudaBuffer.html#a3539afeb41200052244276c1a987e003" title="借用主机可访问的地址。">hostData()</a> 和 <a class="el" href="classemberfield_1_1CudaBuffer.html#a3c7a19c56eea7372ec24c69d66ba3f2e" title="借用分配所属设备可访问的地址。">deviceData()</a> 获取主机地址和设备映射地址。 Managed 从两个接口返回同一统一内存地址。主机读写前，应完成与之冲突的 GPU 操作。 这些地址借用当前分配，调用方负责让底层存储覆盖外部流的使用期。</dd></dl>
+<dl class="section user"><dt>复制、复用和迁移</dt><dd>深复制继承来源的设备和分配策略。反复载入同尺寸数据可用 <a class="el" href="classemberfield_1_1CudaBuffer.html#a579cf464f150d4046b8b964b8ef51ae7" title="覆盖当前缓冲区的全部元素。">copyDataFrom()</a> 或 <a class="el" href="classemberfield_1_1CudaBuffer.html#a5eed888dd4b48fec6695352e9dbd8a50" title="导入缓冲区的全部元素。">copyFromHost()</a> 覆盖现有分配。换策略时在原设备准备新存储并复制后提交，成功后须重取借用地址。 复制赋值与策略切换通过临时资源提交，分配或传输失败时保留原存储。</dd></dl>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>满足 BufferElement 的元素类型，元素初值未定义。</td></tr>
+    <tr><td class="paramname">T</td><td>满足 BufferElement 的元素类型，可按字节复制，分配时无需构造元素。</td></tr>
   </table>
   </dd>
 </dl>
-<p>同步复制接口要求调用方先完成外部异步读写。数据指针遵循当前内存类型的 可访问性，传入内核时使用 <a class="el" href="classemberfield_1_1CudaBuffer.html#a3c7a19c56eea7372ec24c69d66ba3f2e" title="获取设备地址，无参数。">deviceData()</a>；类型转换会使已有指针失效。 </p><div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1CudaBuffer.html">emberfield::CudaBuffer&lt;double&gt;</a> values(3, <a class="code hl_struct" href="structemberfield_1_1PinnedMemory.html">emberfield::PinnedMemory</a>{});</div>
-<div class="line">values.<a class="code hl_function" href="classemberfield_1_1CudaBuffer.html#a3539afeb41200052244276c1a987e003">hostData</a>()[0] = 1.0;</div>
-<div class="line">values.changeMemoryType(<a class="code hl_struct" href="structemberfield_1_1GlobalMemory.html">emberfield::GlobalMemory</a>{});</div>
-<div class="ttc" id="aclassemberfield_1_1CudaBuffer_html"><div class="ttname"><a href="classemberfield_1_1CudaBuffer.html">emberfield::CudaBuffer</a></div><div class="ttdoc">管理连续 CUDA 存储，深拷贝和移动均采用来源内存策略。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:30</div></div>
-<div class="ttc" id="aclassemberfield_1_1CudaBuffer_html_a3539afeb41200052244276c1a987e003"><div class="ttname"><a href="classemberfield_1_1CudaBuffer.html#a3539afeb41200052244276c1a987e003">emberfield::CudaBuffer::hostData</a></div><div class="ttdeci">T * hostData()</div><div class="ttdoc">获取主机地址，无参数。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:133</div></div>
-<div class="ttc" id="astructemberfield_1_1GlobalMemory_html"><div class="ttname"><a href="structemberfield_1_1GlobalMemory.html">emberfield::GlobalMemory</a></div><div class="ttdoc">使用 cudaMalloc 分配设备全局内存的策略。</div><div class="ttdef"><b>Definition</b> Memory.cuh:22</div></div>
-<div class="ttc" id="astructemberfield_1_1PinnedMemory_html"><div class="ttname"><a href="structemberfield_1_1PinnedMemory.html">emberfield::PinnedMemory</a></div><div class="ttdoc">使用 cudaMallocHost 分配页锁定主机内存的策略。</div><div class="ttdef"><b>Definition</b> Memory.cuh:26</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<dl class="section user"><dt>使用示例</dt><dd>先在主机暂存区填充全部元素，再迁移至设备并读取结果。调用线程已选择目标 CUDA 设备。 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="CudaBuffer_8cuh.html">Core/DataStructure/Storage/CudaBuffer.cuh</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;array&gt;</span></div>
+<div class="line"> </div>
+<div class="line">std::array&lt;double, 3&gt; transferThroughDevice() {</div>
+<div class="line">    <a class="code hl_class" href="classemberfield_1_1CudaBuffer.html">emberfield::CudaBuffer&lt;double&gt;</a> buffer(3, <a class="code hl_struct" href="structemberfield_1_1PinnedMemory.html">emberfield::PinnedMemory</a>{});</div>
+<div class="line">    <span class="keyword">const</span> std::array input{1.0, 2.0, 3.0};</div>
+<div class="line">    buffer.<a class="code hl_function" href="classemberfield_1_1CudaBuffer.html#a5eed888dd4b48fec6695352e9dbd8a50">copyFromHost</a>(input);</div>
+<div class="line">    buffer.changeMemoryType(<a class="code hl_struct" href="structemberfield_1_1GlobalMemory.html">emberfield::GlobalMemory</a>{});</div>
+<div class="line"> </div>
+<div class="line">    std::array&lt;double, 3&gt; output{};</div>
+<div class="line">    buffer.copyToHost(output);</div>
+<div class="line">    <span class="keywordflow">return</span> output;</div>
+<div class="line">}</div>
+<div class="ttc" id="aCudaBuffer_8cuh_html"><div class="ttname"><a href="CudaBuffer_8cuh.html">CudaBuffer.cuh</a></div><div class="ttdoc">定义拥有连续 CUDA 元素存储的类型化缓冲区。</div></div>
+<div class="ttc" id="aclassemberfield_1_1CudaBuffer_html"><div class="ttname"><a href="classemberfield_1_1CudaBuffer.html">emberfield::CudaBuffer</a></div><div class="ttdoc">在一个 CUDA 设备上下文中管理连续平凡元素的独占存储。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:63</div></div>
+<div class="ttc" id="aclassemberfield_1_1CudaBuffer_html_a5eed888dd4b48fec6695352e9dbd8a50"><div class="ttname"><a href="classemberfield_1_1CudaBuffer.html#a5eed888dd4b48fec6695352e9dbd8a50">emberfield::CudaBuffer::copyFromHost</a></div><div class="ttdeci">void copyFromHost(std::span&lt; const T &gt; values)</div><div class="ttdoc">导入缓冲区的全部元素。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:175</div></div>
+<div class="ttc" id="astructemberfield_1_1GlobalMemory_html"><div class="ttname"><a href="structemberfield_1_1GlobalMemory.html">emberfield::GlobalMemory</a></div><div class="ttdoc">使用 cudaMalloc 分配设备全局存储。主机通过传输入口读写。</div><div class="ttdef"><b>Definition</b> Memory.cuh:39</div></div>
+<div class="ttc" id="astructemberfield_1_1PinnedMemory_html"><div class="ttname"><a href="structemberfield_1_1PinnedMemory.html">emberfield::PinnedMemory</a></div><div class="ttdoc">使用 cudaMallocHost 分配页锁定的主机暂存区。包装层仅提供主机访问。</div><div class="ttdef"><b>Definition</b> Memory.cuh:44</div></div>
+</div><!-- fragment --> </dd></dl>
+</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a05d18c273bdb54d8c5be2319e6bf5ed4" name="a05d18c273bdb54d8c5be2319e6bf5ed4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a05d18c273bdb54d8c5be2319e6bf5ed4">&#9670;&#160;</a></span>CudaBuffer() <span class="overload">[1/5]</span></h2>
 
@@ -212,16 +227,13 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>创建空缓冲区。 </p>
+<p>创建只记录策略的空缓冲区。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">strategy</td><td>内存策略。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">strategy</td><td>未来分配使用的内存策略，默认 Global。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无额外约束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1CudaBuffer.html">emberfield::CudaBuffer&lt;double&gt;</a> buffer; </div>
-</div><!-- fragment --> </dd></dl>
 
 </div>
 </div>
@@ -262,16 +274,22 @@ template&lt;BufferElement T&gt; </div>
 </div><div class="memdoc">
 
 <p>分配指定数量的未初始化元素。 </p>
+<p>先检查 count * sizeof(T)，再交给字节存储所有者分配。 零元素请求只记录策略。非空分配绑定调用时的当前 CUDA 设备。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">count</td><td>元素数。</td></tr>
-    <tr><td class="paramname">strategy</td><td>内存策略。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">count</td><td>元素数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">strategy</td><td>内存策略，默认 Global。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>字节数不溢出，非零分配需要 CUDA。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1CudaBuffer.html">emberfield::CudaBuffer&lt;double&gt;</a> buffer(10); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或总字节数超出 std::size_t 范围。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备查询、分配或复制失败。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>选择 Mapped 且当前设备不支持映射。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -311,17 +329,23 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>从主机数组构造缓冲区。 </p>
+<p>用主机数据初始化独立的缓冲区。 </p>
+<p>按输入元素数分配后复制整个主机范围，成功后可释放输入。 传输失败时由成员析构释放本次已获得的存储。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">values</td><td>主机元素。</td></tr>
-    <tr><td class="paramname">strategy</td><td>内存策略。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">values</td><td>有效的主机元素范围。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">strategy</td><td>内存策略，默认 Global。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>values 有效，非零分配需要 CUDA。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1CudaBuffer.html">emberfield::CudaBuffer&lt;double&gt;</a> buffer(std::span&lt;const double&gt;(values)); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或总字节数超出 std::size_t 范围。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备查询、分配或复制失败。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>选择 Mapped 且当前设备不支持映射。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -351,16 +375,21 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>深拷贝数据及策略。 </p>
+<p>在来源设备上深复制存储与策略。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>来源。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>来源对象。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>异步访问已结束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><span class="keyword">auto</span> copy = buffer; </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>调用方已完成可能与本操作冲突的外部异步访问。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备切换、分配或复制失败。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>复制 Mapped 分配时所属设备不支持映射。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -390,16 +419,13 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>接管数据及策略。 </p>
+<p>接管来源存储的所有权。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>来源，随后为空。</td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">other</td><td>来源对象，转移后为空并保留其内存策略。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无额外约束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><span class="keyword">auto</span> moved = std::move(buffer); </div>
-</div><!-- fragment --> </dd></dl>
 
 </div>
 </div>
@@ -428,10 +454,8 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>自动释放资源，无参数。 </p>
-<dl class="section pre"><dt>Precondition</dt><dd>外部异步访问已结束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">{ <a class="code hl_class" href="classemberfield_1_1CudaBuffer.html">emberfield::CudaBuffer&lt;double&gt;</a> buffer; } </div>
-</div><!-- fragment --> </dd></dl>
+<p>析构时释放当前 CUDA 分配。 </p>
+<dl class="section pre"><dt>Precondition</dt><dd>外部对该分配的异步使用已结束。 </dd></dl>
 
 </div>
 </div>
@@ -462,17 +486,22 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>保留数据并转换内存类型，失败不改变对象。 </p>
+<p>迁移缓冲区至指定内存策略。 </p>
+<p>同类别请求直接返回。非空时在原设备创建新存储并复制，完成后提交。 出现分配或复制错误时原存储仍可用。成功迁移后应重新获取借用地址。 空存储切换后仍为空。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">strategy</td><td>新策略。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">strategy</td><td>目标内存策略。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>异步访问已结束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">buffer.changeMemoryType(<a class="code hl_struct" href="structemberfield_1_1MappedMemory.html">emberfield::MappedMemory</a>{}); </div>
-<div class="ttc" id="astructemberfield_1_1MappedMemory_html"><div class="ttname"><a href="structemberfield_1_1MappedMemory.html">emberfield::MappedMemory</a></div><div class="ttdoc">使用 cudaHostAllocMapped 分配设备可映射主机内存的策略。</div><div class="ttdef"><b>Definition</b> Memory.cuh:30</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>调用方已完成可能与本操作冲突的外部异步访问。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备切换或 CUDA 复制失败。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>需要建立 Mapped 分配且目标设备不支持映射。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -502,16 +531,22 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>同步复制全部数据而保留目标类型及地址。 </p>
+<p>覆盖当前缓冲区的全部元素。 </p>
+<p>目标沿用原有设备、策略及地址。两个地址均可主机访问时执行主机复制， 任一端为 Global 时通过 CUDA 复制。空缓冲区及自复制直接返回。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>来源。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>持有待复制元素的缓冲区。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>元素数相同且非空存储属于同一设备，异步访问已结束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">target.copyDataFrom(source); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>调用方已完成可能与本操作冲突的外部异步访问。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>元素数不相同，或两个非空缓冲区分属不同设备。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备切换或 CUDA 复制失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -541,16 +576,23 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>从主机同步导入全部元素。 </p>
+<p>导入缓冲区的全部元素。 </p>
+<p>全局内存使用主机到设备的 CUDA 复制。 其余策略通过主机地址复制。传输要求输入长度与当前存储相等，零长度直接返回。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">values</td><td>主机数组。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">values</td><td>包含全部输入的主机范围。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>元素数相同，异步访问已结束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">buffer.copyFromHost(values); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>调用方已完成可能与本操作冲突的外部异步访问。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>主机范围长度不匹配，或非空范围的地址为空。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备切换或 CUDA 复制失败。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>主机范围换算为字节时溢出。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -580,16 +622,23 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>同步导出全部元素至主机。 </p>
+<p>导出缓冲区的全部元素。 </p>
+<p>全局内存使用设备到主机的 CUDA 复制。 其余策略通过主机地址复制。传输要求输出长度与当前存储相等，零长度直接返回。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">values</td><td>主机数组。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">values</td><td>用于接收全部输出的主机范围。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>元素数相同，异步访问已结束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">buffer.copyToHost(values); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>调用方已完成可能与本操作冲突的外部异步访问。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>主机范围长度不匹配，或非空范围的地址为空。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备切换或 CUDA 复制失败。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>主机范围换算为字节时溢出。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -618,10 +667,8 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>获取只读原始指针，无参数。 </p>
-<dl class="section pre"><dt>Precondition</dt><dd>按类型使用。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>只读原始地址。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>* pointer = std::as_const(buffer).data(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用分配返回的原始地址。 </p>
+<dl class="section return"><dt>Returns</dt><dd>只读原始地址，空存储返回 nullptr。按当前策略解释地址。 </dd></dl>
 
 </div>
 </div>
@@ -650,10 +697,8 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>获取原始指针，无参数。 </p>
-<dl class="section pre"><dt>Precondition</dt><dd>按内存类型在合适一端使用。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>原始地址。 <div class="fragment"><div class="line"><span class="keyword">auto</span>* pointer = buffer.data(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用分配返回的原始地址。 </p>
+<dl class="section return"><dt>Returns</dt><dd>可写原始地址，空存储返回 nullptr。按当前策略解释地址。 </dd></dl>
 
 </div>
 </div>
@@ -682,10 +727,15 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>获取设备地址，无参数。 </p>
-<dl class="section pre"><dt>Precondition</dt><dd>非空 pinned 不可调用，内核使用分配所属设备。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>设备地址。<div class="fragment"><div class="line"><span class="keyword">auto</span>* pointer = buffer.deviceData(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用分配所属设备可访问的地址。 </p>
+<dl class="section return"><dt>Returns</dt><dd>可写设备地址，空存储返回 nullptr。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>非空 Pinned 存储。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>Mapped 地址查询或设备切换失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -714,10 +764,15 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>获取只读设备地址，无参数。 </p>
-<dl class="section pre"><dt>Precondition</dt><dd>同 <a class="el" href="classemberfield_1_1CudaBuffer.html#a3c7a19c56eea7372ec24c69d66ba3f2e" title="获取设备地址，无参数。">deviceData()</a>。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>只读设备地址。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>* pointer = std::as_const(buffer).deviceData(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用分配所属设备可访问的地址。 </p>
+<dl class="section return"><dt>Returns</dt><dd>只读设备地址，空存储返回 nullptr。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>非空 Pinned 存储。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>Mapped 地址查询或设备切换失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -746,9 +801,8 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>查询分配所属设备，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>设备编号，空缓冲区为 -1。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keywordtype">int</span> device = buffer.deviceId(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询分配所属的 CUDA 设备。 </p>
+<dl class="section return"><dt>Returns</dt><dd>CUDA 设备编号，空存储为 -1。 </dd></dl>
 
 </div>
 </div>
@@ -777,9 +831,8 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>查询是否为空，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>空时为真。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keywordtype">bool</span> isEmpty = buffer.empty(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>判断是否没有元素。 </p>
+<dl class="section return"><dt>Returns</dt><dd>元素数为零时返回 true。 </dd></dl>
 
 </div>
 </div>
@@ -808,10 +861,15 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>获取主机地址，无参数。 </p>
-<dl class="section pre"><dt>Precondition</dt><dd>非空 global 不可调用，异步访问已结束。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>主机地址。<div class="fragment"><div class="line"><span class="keyword">auto</span>* pointer = buffer.hostData(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用主机可访问的地址。 </p>
+<dl class="section return"><dt>Returns</dt><dd>可写主机地址，空存储返回 nullptr。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>主机解引用前须完成外部异步访问。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>非空 Global 存储。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -840,10 +898,15 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>获取只读主机地址，无参数。 </p>
-<dl class="section pre"><dt>Precondition</dt><dd>同 <a class="el" href="classemberfield_1_1CudaBuffer.html#a3539afeb41200052244276c1a987e003" title="获取主机地址，无参数。">hostData()</a>。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>只读主机地址。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>* pointer = std::as_const(buffer).hostData(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用主机可访问的地址。 </p>
+<dl class="section return"><dt>Returns</dt><dd>只读主机地址，空存储返回 nullptr。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>主机解引用前须完成外部异步访问。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>非空 Global 存储。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -872,9 +935,8 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>查询策略，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>策略常量引用。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>&amp; strategy = buffer.memoryStrategy(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用当前内存策略。 </p>
+<dl class="section return"><dt>Returns</dt><dd>对象内部的策略常量引用。 </dd></dl>
 
 </div>
 </div>
@@ -903,9 +965,8 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>查询类型，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>内存类别。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> type = buffer.memoryType(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询分配策略的类别。 </p>
+<dl class="section return"><dt>Returns</dt><dd>当前 MemoryType，空存储也保留类别。 </dd></dl>
 
 </div>
 </div>
@@ -935,16 +996,23 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>深拷贝并覆盖原内存类型。 </p>
+<p>以来源副本替换当前存储。 </p>
+<p>先完整复制，再通过交换提交。分配或复制临时对象失败时，原内容仍可用。 成功替换后应重新获取目标的地址或视图。自赋值直接返回。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>来源。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>来源对象。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>异步访问已结束。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>当前对象。<div class="fragment"><div class="line">target = source; </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>当前对象。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>调用方已完成可能与本操作冲突的外部异步访问。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备切换或 CUDA 复制失败。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>需要建立 Mapped 分配且目标设备不支持映射。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -974,16 +1042,15 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>移动并覆盖原内存类型。 </p>
+<p>接管来源并释放当前存储。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>来源，随后为空。</td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">other</td><td>所有权来源，自移动时保留当前内容。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>异步访问已结束。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>当前对象。<div class="fragment"><div class="line">target = std::move(source); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>当前对象。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>释放目标旧存储前，其外部异步访问已结束。 </dd></dl>
 
 </div>
 </div>
@@ -1012,9 +1079,8 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>查询元素数，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>元素数。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> count = buffer.size(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询逻辑元素数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>当前元素数，单位为个。 </dd></dl>
 
 </div>
 </div>
@@ -1043,9 +1109,8 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>查询字节数，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>字节数。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> bytes = buffer.sizeBytes(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询元素存储的字节数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>当前载荷大小，单位为字节。 </dd></dl>
 
 </div>
 </div>
@@ -1075,21 +1140,19 @@ template&lt;BufferElement T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>交换所有权及策略。 </p>
+<p>交换完整存储状态和所有权。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>交换对象。</td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">other</td><td>参与交换的对象。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无额外约束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">target.swap(source); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>已借出的地址随原分配转移到另一个所有者。 </dd></dl>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/DataStructure/Storage/<a class="el" href="CudaBuffer_8cuh_source.html">CudaBuffer.cuh</a></li>
+<li>include/Core/DataStructure/Storage/<a class="el" href="CudaBuffer_8cuh_source.html">CudaBuffer.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>事务构建结果；错误时不发布空间，截断后仍保留错误标志。  
+<p>保存最终空间和限长构建诊断。  
  <a href="structemberfield_1_1fem_1_1SpaceBuildResult.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -107,9 +107,9 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a643ed71ee9504687978dd50985282253"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>事务构建结果；错误时不发布空间，截断后仍保留错误标志。 </p>
-<div class="fragment"><div class="line"><span class="keywordflow">if</span>(result.space_) use(*result.space_); </div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>保存最终空间和限长构建诊断。 </p>
+<p>只有无错误时发布只读空间。周期或分区关系未被应用时，可以同时返回局部空间与警告。hasErrors_ 汇总本次收到的所有错误，truncated_ 表示有诊断未保存。调用方可以独立检查报告，对于必须处理周期或分布式关系的场景应由上层决定是否采用结果。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a0311c066a8f4c2911b34813f368d1e00" name="a0311c066a8f4c2911b34813f368d1e00"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0311c066a8f4c2911b34813f368d1e00">&#9670;&#160;</a></span>hasErrors_</h2>
 
@@ -175,7 +175,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/FEM/Space/<a class="el" href="Space_8cuh_source.html">Space.cuh</a></li>
+<li>include/Backend/FEM/Space/<a class="el" href="Space_8cuh_source.html">Space.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

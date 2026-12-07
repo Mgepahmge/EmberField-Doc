@@ -89,7 +89,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>同类单元的CSR式连接表，支持混合维度、任意阶和变长单元。  
+<p>保存共享布局和分类的一组单元及其压缩连接表。  
  <a href="structemberfield_1_1mesh_1_1ElementBlock.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -113,19 +113,18 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a604984ccb9e77799f1ff9844de867de6"><td class="mdescLeft">&#160;</td><td class="mdescRight">长度为单元数+1。  <br /></td></tr>
 <tr class="separator:a604984ccb9e77799f1ff9844de867de6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a34047a838fb49c188463253a41a7966b" id="r_a34047a838fb49c188463253a41a7966b"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="namespaceemberfield_1_1mesh.html#a2756e80362636963939bd21799e85aef">Index</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1ElementBlock.html#a34047a838fb49c188463253a41a7966b">nodes_</a></td></tr>
-<tr class="memdesc:a34047a838fb49c188463253a41a7966b"><td class="mdescLeft">&#160;</td><td class="mdescRight">连续节点索引，绝不是文件节点标签。  <br /></td></tr>
+<tr class="memdesc:a34047a838fb49c188463253a41a7966b"><td class="mdescLeft">&#160;</td><td class="mdescRight">与各行局部节点顺序一致的零基节点索引。  <br /></td></tr>
 <tr class="separator:a34047a838fb49c188463253a41a7966b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af08050b2066b1026c4f18337a2bb2106" id="r_af08050b2066b1026c4f18337a2bb2106"><td class="memItemLeft" align="right" valign="top">std::optional&lt; std::vector&lt; std::int64_t &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1mesh_1_1ElementBlock.html#af08050b2066b1026c4f18337a2bb2106">physicalTags_</a></td></tr>
-<tr class="memdesc:af08050b2066b1026c4f18337a2bb2106"><td class="mdescLeft">&#160;</td><td class="mdescRight">可选块级分组覆盖；缺省继承实体分组。  <br /></td></tr>
+<tr class="memdesc:af08050b2066b1026c4f18337a2bb2106"><td class="mdescLeft">&#160;</td><td class="mdescRight">可选块级物理标签列表，允许显式设为空列表。  <br /></td></tr>
 <tr class="separator:af08050b2066b1026c4f18337a2bb2106"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>同类单元的CSR式连接表，支持混合维度、任意阶和变长单元。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1mesh_1_1ElementBlock.html">ElementBlock</a> b; b.<a class="code hl_variable" href="structemberfield_1_1mesh_1_1ElementBlock.html#a604984ccb9e77799f1ff9844de867de6">offsets_</a>={0,3}; b.<a class="code hl_variable" href="structemberfield_1_1mesh_1_1ElementBlock.html#a34047a838fb49c188463253a41a7966b">nodes_</a>={0,1,2}; </div>
-<div class="ttc" id="astructemberfield_1_1mesh_1_1ElementBlock_html"><div class="ttname"><a href="structemberfield_1_1mesh_1_1ElementBlock.html">emberfield::mesh::ElementBlock</a></div><div class="ttdoc">同类单元的CSR式连接表，支持混合维度、任意阶和变长单元。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:86</div></div>
-<div class="ttc" id="astructemberfield_1_1mesh_1_1ElementBlock_html_a34047a838fb49c188463253a41a7966b"><div class="ttname"><a href="structemberfield_1_1mesh_1_1ElementBlock.html#a34047a838fb49c188463253a41a7966b">emberfield::mesh::ElementBlock::nodes_</a></div><div class="ttdeci">std::vector&lt; Index &gt; nodes_</div><div class="ttdoc">连续节点索引，绝不是文件节点标签。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:91</div></div>
-<div class="ttc" id="astructemberfield_1_1mesh_1_1ElementBlock_html_a604984ccb9e77799f1ff9844de867de6"><div class="ttname"><a href="structemberfield_1_1mesh_1_1ElementBlock.html#a604984ccb9e77799f1ff9844de867de6">emberfield::mesh::ElementBlock::offsets_</a></div><div class="ttdeci">std::vector&lt; Index &gt; offsets_</div><div class="ttdoc">长度为单元数+1。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:90</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>保存共享布局和分类的一组单元及其压缩连接表。 </p>
+<p>tags_[i] 标识块内第 i 个单元，offsets_ 中相邻两项界定该单元在 nodes_ 中的半开区间。 首项为零，末项等于 nodes_ 的长度。nodes_ 的各项对应 <a class="el" href="structemberfield_1_1mesh_1_1MeshData.html#ad1d516c4c409e363dd55d9478b01daa1" title="节点顺序定义连续索引。">MeshData::nodes_</a> 的零基索引， 区间内次序由 type_ 指定。固定节点数布局要求每行等长，变长布局通过相邻偏移确定长度。 空块使用单项偏移 {0}。构造 <a class="el" href="classemberfield_1_1mesh_1_1Mesh.html" title="接管宿主网格并提供经结构校验的节点标签和单元连接查询。">Mesh</a> 时逐行检查非空连接与节点索引，并在所有块间检查单元标签的唯一性。</p>
+<p>classification_ 存在时适用于整个块，其维度与单元维度一致。物理组索引优先采用 physicalTags_ 中显式提供的列表，包括空列表。缺省时才从可解析的分类实体继承分组。</p>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="classemberfield_1_1mesh_1_1Mesh.html" title="接管宿主网格并提供经结构校验的节点标签和单元连接查询。">emberfield::mesh::Mesh</a> </dd></dl>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a2260297023c0ebfe3c31c7fe53359691" name="a2260297023c0ebfe3c31c7fe53359691"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2260297023c0ebfe3c31c7fe53359691">&#9670;&#160;</a></span>operator==()</h2>
 
@@ -183,7 +182,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>连续节点索引，绝不是文件节点标签。 </p>
+<p>与各行局部节点顺序一致的零基节点索引。 </p>
 
 </div>
 </div>
@@ -215,7 +214,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>可选块级分组覆盖；缺省继承实体分组。 </p>
+<p>可选块级物理标签列表，允许显式设为空列表。 </p>
 
 </div>
 </div>
@@ -252,7 +251,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/DataStructure/Mesh/<a class="el" href="Mesh_8cuh_source.html">Mesh.cuh</a></li>
+<li>include/Core/DataStructure/Mesh/<a class="el" href="Mesh_8cuh_source.html">Mesh.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

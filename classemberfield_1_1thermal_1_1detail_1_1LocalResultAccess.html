@@ -105,9 +105,9 @@ Static Public Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>校验局部结果后接管；主机积分和GPU回读共用。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">m</a>=<a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a1a3b7359b11dd3806dd4824542e614da">LocalResultAccess::matrix</a>(<a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">n</a>,std::move(values)); </div>
-<div class="ttc" id="aclassemberfield_1_1thermal_1_1detail_1_1LocalResultAccess_html_a09a4e217091f8e1d36365ebb1bf1e55c"><div class="ttname"><a href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">emberfield::thermal::detail::LocalResultAccess::vector</a></div><div class="ttdeci">static LocalVector vector(std::size_t n, std::vector&lt; double &gt; v)</div><div class="ttdoc">创建局部载荷。</div><div class="ttdef"><b>Definition</b> LocalResultAccess.cuh:24</div></div>
-<div class="ttc" id="aclassemberfield_1_1thermal_1_1detail_1_1LocalResultAccess_html_a1a3b7359b11dd3806dd4824542e614da"><div class="ttname"><a href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a1a3b7359b11dd3806dd4824542e614da">emberfield::thermal::detail::LocalResultAccess::matrix</a></div><div class="ttdeci">static LocalMatrix matrix(std::size_t n, std::vector&lt; double &gt; v)</div><div class="ttdoc">创建局部方阵。</div><div class="ttdef"><b>Definition</b> LocalResultAccess.cuh:15</div></div>
+<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">m</a> = <a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a1a3b7359b11dd3806dd4824542e614da">LocalResultAccess::matrix</a>(<a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">n</a>, std::move(values));</div>
+<div class="ttc" id="aclassemberfield_1_1thermal_1_1detail_1_1LocalResultAccess_html_a09a4e217091f8e1d36365ebb1bf1e55c"><div class="ttname"><a href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">emberfield::thermal::detail::LocalResultAccess::vector</a></div><div class="ttdeci">static LocalVector vector(std::size_t n, std::vector&lt; double &gt; v)</div><div class="ttdoc">创建局部载荷。</div><div class="ttdef"><b>Definition</b> LocalResultAccess.cuh:49</div></div>
+<div class="ttc" id="aclassemberfield_1_1thermal_1_1detail_1_1LocalResultAccess_html_a1a3b7359b11dd3806dd4824542e614da"><div class="ttname"><a href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a1a3b7359b11dd3806dd4824542e614da">emberfield::thermal::detail::LocalResultAccess::matrix</a></div><div class="ttdeci">static LocalMatrix matrix(std::size_t n, std::vector&lt; double &gt; v)</div><div class="ttdoc">创建局部方阵。</div><div class="ttdef"><b>Definition</b> LocalResultAccess.cuh:32</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a8a6ad008c727f8ecaa316ff6aa5285ce" name="a8a6ad008c727f8ecaa316ff6aa5285ce"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8a6ad008c727f8ecaa316ff6aa5285ce">&#9670;&#160;</a></span>convection()</h2>
@@ -146,14 +146,14 @@ Static Public Member Functions</h2></td></tr>
 <p>组合对流结果。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">m</td><td>矩阵。</td></tr>
-    <tr><td class="paramname">v</td><td>向量。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m</td><td>矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>向量。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>同序同尺寸。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>成对贡献。<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">c</a>=<a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a8a6ad008c727f8ecaa316ff6aa5285ce">convection</a>(<a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">m</a>,<a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">v</a>); </div>
-<div class="ttc" id="aclassemberfield_1_1thermal_1_1detail_1_1LocalResultAccess_html_a8a6ad008c727f8ecaa316ff6aa5285ce"><div class="ttname"><a href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a8a6ad008c727f8ecaa316ff6aa5285ce">emberfield::thermal::detail::LocalResultAccess::convection</a></div><div class="ttdeci">static ConvectionContribution convection(LocalMatrix m, LocalVector v)</div><div class="ttdoc">组合对流结果。</div><div class="ttdef"><b>Definition</b> LocalResultAccess.cuh:32</div></div>
+<dl class="section return"><dt>Returns</dt><dd>成对贡献。 <div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">c</a> = <a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a8a6ad008c727f8ecaa316ff6aa5285ce">convection</a>(<a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">m</a>, <a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">v</a>);</div>
+<div class="ttc" id="aclassemberfield_1_1thermal_1_1detail_1_1LocalResultAccess_html_a8a6ad008c727f8ecaa316ff6aa5285ce"><div class="ttname"><a href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a8a6ad008c727f8ecaa316ff6aa5285ce">emberfield::thermal::detail::LocalResultAccess::convection</a></div><div class="ttdeci">static ConvectionContribution convection(LocalMatrix m, LocalVector v)</div><div class="ttdoc">组合对流结果。</div><div class="ttdef"><b>Definition</b> LocalResultAccess.cuh:65</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -195,13 +195,13 @@ Static Public Member Functions</h2></td></tr>
 <p>创建局部方阵。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">n</td><td>维数。</td></tr>
-    <tr><td class="paramname">v</td><td>有限数组。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>维数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>有限数组。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>n&gt;0。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>成功值；非法形状或数值抛logic_error。<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">m</a>=<a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a1a3b7359b11dd3806dd4824542e614da">matrix</a>(3,<a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">v</a>); </div>
+<dl class="section return"><dt>Returns</dt><dd>成功值；非法形状或数值抛logic_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">m</a> = <a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a1a3b7359b11dd3806dd4824542e614da">matrix</a>(3, <a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">v</a>);</div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -243,19 +243,19 @@ Static Public Member Functions</h2></td></tr>
 <p>创建局部载荷。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">n</td><td>维数。</td></tr>
-    <tr><td class="paramname">v</td><td>有限数组。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>维数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>有限数组。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>n&gt;0。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>成功值；非法形状或数值抛logic_error。<div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">f</a>=<a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">vector</a>(3,<a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">v</a>); </div>
+<dl class="section return"><dt>Returns</dt><dd>成功值；非法形状或数值抛logic_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">f</a> = <a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">vector</a>(3, <a class="code hl_function" href="classemberfield_1_1thermal_1_1detail_1_1LocalResultAccess.html#a09a4e217091f8e1d36365ebb1bf1e55c">v</a>);</div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>src/Simulation/Thermal/<a class="el" href="LocalResultAccess_8cuh_source.html">LocalResultAccess.cuh</a></li>
+<li>src/Backend/Thermal/<a class="el" href="LocalResultAccess_8cuh.html">LocalResultAccess.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

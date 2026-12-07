@@ -89,19 +89,19 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>数值模型与对应物理快照的不可分割组合。  
+<p>持有瞬态组装模型、确切参数快照和矩阵修订。  
  <a href="classemberfield_1_1problem_1_1ThermalNumericState.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a9655b51b13d2f317de08ec20fc9cf114" id="r_a9655b51b13d2f317de08ec20fc9cf114"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1problem_1_1AssembledThermalModel.html">AssembledThermalModel</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalNumericState.html#a9655b51b13d2f317de08ec20fc9cf114">model</a> () const</td></tr>
-<tr class="memdesc:a9655b51b13d2f317de08ec20fc9cf114"><td class="mdescLeft">&#160;</td><td class="mdescRight">同时刻模型，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a9655b51b13d2f317de08ec20fc9cf114"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询已组装的同快照模型。  <br /></td></tr>
 <tr class="separator:a9655b51b13d2f317de08ec20fc9cf114"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac733ba5e488b5ccbcd0aa64212665c15" id="r_ac733ba5e488b5ccbcd0aa64212665c15"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalNumericState.html#ac733ba5e488b5ccbcd0aa64212665c15">parameters</a> () const</td></tr>
-<tr class="memdesc:ac733ba5e488b5ccbcd0aa64212665c15"><td class="mdescLeft">&#160;</td><td class="mdescRight">对应快照，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:ac733ba5e488b5ccbcd0aa64212665c15"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询组装使用的确切快照。  <br /></td></tr>
 <tr class="separator:ac733ba5e488b5ccbcd0aa64212665c15"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6ac51aea359daf9897bbcf33499e1352" id="r_a6ac51aea359daf9897bbcf33499e1352"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalNumericState.html#a6ac51aea359daf9897bbcf33499e1352">matrixRevision</a> () const noexcept</td></tr>
-<tr class="memdesc:a6ac51aea359daf9897bbcf33499e1352"><td class="mdescLeft">&#160;</td><td class="mdescRight">空间矩阵版本，无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a6ac51aea359daf9897bbcf33499e1352"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询空间矩阵在当前上下文中的修订。  <br /></td></tr>
 <tr class="separator:a6ac51aea359daf9897bbcf33499e1352"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
@@ -110,10 +110,9 @@ Friends</h2></td></tr>
 <tr class="separator:a43c73fb3c13d514499d86e01d742756a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>数值模型与对应物理快照的不可分割组合。 </p>
-<p>共享不可变S/M/f与精确参数身份，生命周期可超过创建它的上下文。 后续组装不会改变旧状态；保留多个旧状态可能额外保留设备数值资源。 matrixRevision只在同一上下文内标识S版本，不能跨实例比较；dt不属于该版本。 </p><div class="fragment"><div class="line"><span class="keyword">auto</span> n=<a class="code hl_function" href="namespaceemberfield_1_1problem.html#a3a0be3199ed2a349dd55fdd7b75726d1">assembleThermalState</a>(context,state); </div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_html_a3a0be3199ed2a349dd55fdd7b75726d1"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a3a0be3199ed2a349dd55fdd7b75726d1">emberfield::problem::assembleThermalState</a></div><div class="ttdeci">ThermalNumericState assembleThermalState(ThermalEvolutionContext &amp;context, const EvaluatedThermalState &amp;state)</div><div class="ttdoc">独立数值更新入口。</div><div class="ttdef"><b>Definition</b> Temporal.cuh:126</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>持有瞬态组装模型、确切参数快照和矩阵修订。 </p>
+<p>模型和快照共享只读所有权，旧结果可与后续组装并存。矩阵修订在同一上下文内解释，载荷或规定温度改变时可以保持原修订。系统资源复用还需核对实际步长及来源。 </p>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a6ac51aea359daf9897bbcf33499e1352" name="a6ac51aea359daf9897bbcf33499e1352"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6ac51aea359daf9897bbcf33499e1352">&#9670;&#160;</a></span>matrixRevision()</h2>
 
@@ -137,9 +136,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>空间矩阵版本，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>同上下文内可比版本。<div class="fragment"><div class="line"><span class="keyword">auto</span> r=n.matrixRevision(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询空间矩阵在当前上下文中的修订。 </p>
+<dl class="section return"><dt>Returns</dt><dd>本次组装对应的修订号。 </dd></dl>
 
 </div>
 </div>
@@ -166,9 +164,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>同时刻模型，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>借用不可变模型。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; m=n.model(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询已组装的同快照模型。 </p>
+<dl class="section return"><dt>Returns</dt><dd>模型的只读引用。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>状态已经移出。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -195,9 +198,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>对应快照，无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>借用不可变参数。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; s=n.parameters(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询组装使用的确切快照。 </p>
+<dl class="section return"><dt>Returns</dt><dd>与 <a class="el" href="classemberfield_1_1problem_1_1ThermalNumericState.html#a9655b51b13d2f317de08ec20fc9cf114" title="查询已组装的同快照模型。">model()</a> 共用的参数快照引用。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>状态已经移出。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -225,7 +233,7 @@ Friends</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Temporal_8cuh_source.html">Temporal.cuh</a></li>
+<li>include/Backend/Case/<a class="el" href="Temporal_8cuh_source.html">Temporal.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

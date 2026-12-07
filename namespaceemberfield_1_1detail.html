@@ -94,7 +94,7 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a32ea8030618babf704b9723a61f86f8d" id="r_a32ea8030618babf704b9723a61f86f8d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1detail.html#a32ea8030618babf704b9723a61f86f8d">validateDeviceCsr</a> (std::size_t rows, std::size_t columns, std::size_t count, const void *offsets, const void *indices, bool wide, int device)</td></tr>
-<tr class="memdesc:a32ea8030618babf704b9723a61f86f8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">在设备端验证 CSR 结构，仅回传错误标志。  <br /></td></tr>
+<tr class="memdesc:a32ea8030618babf704b9723a61f86f8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">在缓冲区所属设备同步验证 CSR 索引。  <br /></td></tr>
 <tr class="separator:a32ea8030618babf704b9723a61f86f8d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
@@ -156,23 +156,28 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>在设备端验证 CSR 结构，仅回传错误标志。 </p>
+<p>在缓冲区所属设备同步验证 CSR 索引。 </p>
+<p>进入指定设备作用域，分配并清零一个临时状态字。按索引宽度派发检查， 核对首尾偏移、逐行区间及列索引范围。检查启动后只回读一个整数。 退出时由设备作用域负责恢复原设备。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">rows</td><td>行数。</td></tr>
-    <tr><td class="paramname">columns</td><td>列数。</td></tr>
-    <tr><td class="paramname">count</td><td>非零数。</td></tr>
-    <tr><td class="paramname">offsets</td><td>行偏移。 </td></tr>
-    <tr><td class="paramname">indices</td><td>列索引。</td></tr>
-    <tr><td class="paramname">wide</td><td>是否使用 64 位索引。</td></tr>
-    <tr><td class="paramname">device</td><td>所属设备。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rows</td><td>矩阵行数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">columns</td><td>矩阵列数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">count</td><td>存储条目数，可由实际索引类型表示。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">offsets</td><td>至少包含 rows+1 项的设备偏移。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">indices</td><td>至少包含 count 项的设备列号。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">wide</td><td>为真时使用 64 位索引，否则使用 32 位索引。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">device</td><td>输入所属 CUDA 设备。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>地址有效。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值，非法结构抛异常。<div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1detail.html#a32ea8030618babf704b9723a61f86f8d">validateDeviceCsr</a>(n,n,nz,rp,ci,<span class="keyword">false</span>,device); </div>
-<div class="ttc" id="anamespaceemberfield_1_1detail_html_a32ea8030618babf704b9723a61f86f8d"><div class="ttname"><a href="namespaceemberfield_1_1detail.html#a32ea8030618babf704b9723a61f86f8d">emberfield::detail::validateDeviceCsr</a></div><div class="ttdeci">void validateDeviceCsr(std::size_t rows, std::size_t columns, std::size_t count, const void *offsets, const void *indices, bool wide, int device)</div><div class="ttdoc">在设备端验证 CSR 结构，仅回传错误标志。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cu:34</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>已验证输入缓冲区的容量、布局和设备归属。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>首尾偏移、行区间或列索引无效。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备选择、分配、启动或状态回读失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

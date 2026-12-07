@@ -89,35 +89,34 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>条件准备结果，截断诊断也不能变为成功。  
+<p>返回条件准备候选与限额内保存的诊断。  
  <a href="classemberfield_1_1problem_1_1ConditionPreparationResult.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a7a0bf89c9eb2697e051ffb982195f510" id="r_a7a0bf89c9eb2697e051ffb982195f510"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ConditionPreparationResult.html#a7a0bf89c9eb2697e051ffb982195f510">ConditionPreparationResult</a> (std::size_t limit)</td></tr>
-<tr class="memdesc:a7a0bf89c9eb2697e051ffb982195f510"><td class="mdescLeft">&#160;</td><td class="mdescRight">初始化诊断预算。  <br /></td></tr>
+<tr class="memdesc:a7a0bf89c9eb2697e051ffb982195f510"><td class="mdescLeft">&#160;</td><td class="mdescRight">初始化未发布结果与限长诊断。  <br /></td></tr>
 <tr class="separator:a7a0bf89c9eb2697e051ffb982195f510"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0a70b6e26a00c4c5779b0bcb1828c471" id="r_a0a70b6e26a00c4c5779b0bcb1828c471"><td class="memItemLeft" align="right" valign="top">const std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1PreparedConditions.html">PreparedConditions</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ConditionPreparationResult.html#a0a70b6e26a00c4c5779b0bcb1828c471">conditions</a> () const noexcept</td></tr>
-<tr class="memdesc:a0a70b6e26a00c4c5779b0bcb1828c471"><td class="mdescLeft">&#160;</td><td class="mdescRight">完整条件对象；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a0a70b6e26a00c4c5779b0bcb1828c471"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询条件对象的共享指针，准备失败时为空。  <br /></td></tr>
 <tr class="separator:a0a70b6e26a00c4c5779b0bcb1828c471"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a535cfc350feba5a413ee3fc2c201b38e" id="r_a535cfc350feba5a413ee3fc2c201b38e"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html">Diagnostics</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ConditionPreparationResult.html#a535cfc350feba5a413ee3fc2c201b38e">diagnostics</a> () const noexcept</td></tr>
-<tr class="memdesc:a535cfc350feba5a413ee3fc2c201b38e"><td class="mdescLeft">&#160;</td><td class="mdescRight">本次诊断；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a535cfc350feba5a413ee3fc2c201b38e"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询本次准备诊断。  <br /></td></tr>
 <tr class="separator:a535cfc350feba5a413ee3fc2c201b38e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a12f13a1736f1409358eed5aba8f05687" id="r_a12f13a1736f1409358eed5aba8f05687"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ConditionPreparationResult.html#a12f13a1736f1409358eed5aba8f05687">ok</a> () const noexcept</td></tr>
-<tr class="memdesc:a12f13a1736f1409358eed5aba8f05687"><td class="mdescLeft">&#160;</td><td class="mdescRight">条件是否成功；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a12f13a1736f1409358eed5aba8f05687"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断是否已发布条件对象且没有错误诊断。  <br /></td></tr>
 <tr class="separator:a12f13a1736f1409358eed5aba8f05687"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:a728b787175002c37f2a386678512bd24" id="r_a728b787175002c37f2a386678512bd24"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1ConditionPreparationResult.html">ConditionPreparationResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ConditionPreparationResult.html#a728b787175002c37f2a386678512bd24">prepareConditions</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1BoundCase.html">BoundCase</a> &gt;, std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">fem::FiniteElementSpace</a> &gt;, const <a class="el" href="structemberfield_1_1problem_1_1PreparationOptions.html">PreparationOptions</a> &amp;)</td></tr>
-<tr class="memdesc:a728b787175002c37f2a386678512bd24"><td class="mdescLeft">&#160;</td><td class="mdescRight">准备完整离散条件。  <br /></td></tr>
-<tr class="separator:a728b787175002c37f2a386678512bd24"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5855849b6e326a9daf78ccb3cef9a757" id="r_a5855849b6e326a9daf78ccb3cef9a757"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1ConditionPreparationResult.html">ConditionPreparationResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ConditionPreparationResult.html#a5855849b6e326a9daf78ccb3cef9a757">prepareConditions</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1BoundCase.html">BoundCase</a> &gt; bound, std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">fem::FiniteElementSpace</a> &gt; space, const <a class="el" href="structemberfield_1_1problem_1_1PreparationOptions.html">PreparationOptions</a> &amp;options)</td></tr>
+<tr class="memdesc:a5855849b6e326a9daf78ccb3cef9a757"><td class="mdescLeft">&#160;</td><td class="mdescRight">在已绑定活动域上准备材料、体源、自然边界、规定温度及初温。  <br /></td></tr>
+<tr class="separator:a5855849b6e326a9daf78ccb3cef9a757"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>条件准备结果，截断诊断也不能变为成功。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_friend" href="classemberfield_1_1problem_1_1ConditionPreparationResult.html#a728b787175002c37f2a386678512bd24">prepareConditions</a>(b,s); <span class="keywordflow">if</span>(r.ok()) use(r.conditions()); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1ConditionPreparationResult_html_a728b787175002c37f2a386678512bd24"><div class="ttname"><a href="classemberfield_1_1problem_1_1ConditionPreparationResult.html#a728b787175002c37f2a386678512bd24">emberfield::problem::ConditionPreparationResult::prepareConditions</a></div><div class="ttdeci">friend ConditionPreparationResult prepareConditions(std::shared_ptr&lt; const BoundCase &gt;, std::shared_ptr&lt; const fem::FiniteElementSpace &gt;, const PreparationOptions &amp;)</div><div class="ttdoc">准备完整离散条件。</div><div class="ttdef"><b>Definition</b> Conditions.cu:223</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<div class="textblock"><p>返回条件准备候选与限额内保存的诊断。 </p>
+<p>先调用 <a class="el" href="classemberfield_1_1problem_1_1ConditionPreparationResult.html#a12f13a1736f1409358eed5aba8f05687" title="判断是否已发布条件对象且没有错误诊断。">ok()</a> 再读取条件对象。发生数据或预算错误时可读取诊断定位问题。警告允许与成功条件对象共存，截断报告仍记录错误状态。 </p>
+</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a7a0bf89c9eb2697e051ffb982195f510" name="a7a0bf89c9eb2697e051ffb982195f510"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7a0bf89c9eb2697e051ffb982195f510">&#9670;&#160;</a></span>ConditionPreparationResult()</h2>
 
@@ -142,17 +141,13 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>初始化诊断预算。 </p>
+<p>初始化未发布结果与限长诊断。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">limit</td><td>正上限。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">limit</td><td>大于零的诊断容量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>limit&gt;0。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1problem_1_1ConditionPreparationResult.html">ConditionPreparationResult</a> r(100); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1ConditionPreparationResult_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1ConditionPreparationResult.html">emberfield::problem::ConditionPreparationResult</a></div><div class="ttdoc">条件准备结果，截断诊断也不能变为成功。</div><div class="ttdef"><b>Definition</b> Conditions.cuh:148</div></div>
-</div><!-- fragment --> </dd></dl>
 
 </div>
 </div>
@@ -180,9 +175,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>完整条件对象；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.conditions(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询条件对象的共享指针，准备失败时为空。 </p>
+<dl class="section return"><dt>Returns</dt><dd>条件对象的共享指针，准备失败时为空。 </dd></dl>
 
 </div>
 </div>
@@ -209,9 +203,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>本次诊断；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.diagnostics(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询本次准备诊断。 </p>
+<dl class="section return"><dt>Returns</dt><dd>本次准备诊断。 </dd></dl>
 
 </div>
 </div>
@@ -238,15 +231,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>条件是否成功；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.ok(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>判断是否已发布条件对象且没有错误诊断。 </p>
+<dl class="section return"><dt>Returns</dt><dd>成功时为 true。 </dd></dl>
 
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="a728b787175002c37f2a386678512bd24" name="a728b787175002c37f2a386678512bd24"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a728b787175002c37f2a386678512bd24">&#9670;&#160;</a></span>prepareConditions</h2>
+<a id="a5855849b6e326a9daf78ccb3cef9a757" name="a5855849b6e326a9daf78ccb3cef9a757"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5855849b6e326a9daf78ccb3cef9a757">&#9670;&#160;</a></span>prepareConditions</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -270,7 +262,7 @@ Friends</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="structemberfield_1_1problem_1_1PreparationOptions.html">PreparationOptions</a> &amp;&#160;</td>
-          <td class="paramname"><em>options</em> = <code>{}</code>&#160;</td>
+          <td class="paramname"><em>options</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -285,23 +277,36 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>准备完整离散条件。 </p>
+<p>在已绑定活动域上准备材料、体源、自然边界、规定温度及初温。 </p>
+<p>先检查几何阈值和资源上限，再检查指针、原网格身份、活动行顺序和元型。支持二维 Triangle3 与三维 Tet4 的连续 P1 空间。工厂复用绑定侧拓扑，在展开前核对单元数、全局自由度数、母侧使用数和各类关联访问数。</p>
+<dl class="section user"><dt>体条件与自然边界</dt><dd>材料保持与活动行一一对应。体源按活动行收集，行内的原定义下标排序去重，再写入偏移数组和索引数组。自然边界保留侧索引、母单元局部侧和同序局部及全局迹自由度，按侧下标、定义下标排序。规定温度与自然条件共用同一侧时报告冲突，多个自然条件只在 Add 策略下允许叠加。</dd></dl>
+<dl class="section user"><dt>约束、初值与结果发布</dt><dd>将规定温度归并到唯一自由度。瞬态条件还要求共享自由度的初值一致，并与起点规定温度相符。仅当所有检查通过且没有错误诊断时发布只读对象。调用者可查看失败报告后用修正的数据重新准备。</dd></dl>
+<dl class="section user"><dt>编号与预算</dt><dd></dd></dl>
+<p>材料、源和自然项分别使用活动行、定义下标和拓扑侧编号。比如第 i 个活动行的源索引区间为 [sourceOffsets()[i], sourceOffsets()[i + 1])，各索引回查绑定定义中的 sources_。自然项使用局部迹序作积分输入，以全局迹序作散入位置。</p>
+<p>准备先用关联总访问数限制候选规模，再调用规定温度及初温的独立构建接口。这两个接口各用传入的关联上限检查本次访问。诊断截断后仍会阻止失败候选发布。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">bound</td><td>绑定所有权。</td></tr>
-    <tr><td class="paramname">space</td><td>空间所有权。 </td></tr>
-    <tr><td class="paramname">options</td><td>正限额与合法策略。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">bound</td><td>已绑定算例的共享所有权。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">space</td><td>同源温度空间的共享所有权。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">options</td><td>几何阈值、规模预算和诊断容量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>原网格不经可变别名修改。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>不可变条件或限长诊断；非法策略invalid_argument，资源异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> c=<a class="code hl_friend" href="classemberfield_1_1problem_1_1ConditionPreparationResult.html#a728b787175002c37f2a386678512bd24">prepareConditions</a>(bound,space); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>使用期间保持原网格不变。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>本次诊断和成功时的完整条件对象。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>配置维数、阈值或计数不合法。 </td></tr>
+    <tr><td class="paramname">std::logic_error</td><td>已绑定的材料行或定义索引违反内部不变量。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="classemberfield_1_1problem_1_1PreparedConditions.html" title="持有同一活动温度空间上的全部热物理关联。">PreparedConditions</a> </dd></dl>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Conditions_8cuh_source.html">Conditions.cuh</a></li>
+<li>include/Backend/Case/<a class="el" href="Backend_2Case_2Conditions_8cuh_source.html">Conditions.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

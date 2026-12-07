@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>体积热源，多条源在交叠区域相加。  
+<p>将有符号体功率密度施加到同维活动区域。  
  <a href="structemberfield_1_1problem_1_1VolumeSource.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -100,16 +100,13 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a5babf39caab7cf47a293bdc8f130a0f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">作用域。  <br /></td></tr>
 <tr class="separator:a5babf39caab7cf47a293bdc8f130a0f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa25e43446e5728a70511b00b436bde5d" id="r_aa25e43446e5728a70511b00b436bde5d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1VolumeSource.html#aa25e43446e5728a70511b00b436bde5d">value_</a> {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td></tr>
-<tr class="memdesc:aa25e43446e5728a70511b00b436bde5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">发热率W/m³，可正可负。  <br /></td></tr>
+<tr class="memdesc:aa25e43446e5728a70511b00b436bde5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">体功率密度，单位 W/m³，允许正值、零和负值。  <br /></td></tr>
 <tr class="separator:aa25e43446e5728a70511b00b436bde5d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>体积热源，多条源在交叠区域相加。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1VolumeSource.html">VolumeSource</a> s; s.<a class="code hl_variable" href="structemberfield_1_1problem_1_1VolumeSource.html#aa25e43446e5728a70511b00b436bde5d">value_</a>=<a class="code hl_struct" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{100}; </div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1ConstantScalar_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ConstantScalar.html">emberfield::problem::ConstantScalar</a></div><div class="ttdoc">有限常量，单位由使用位置决定。</div><div class="ttdef"><b>Definition</b> ScalarField.cuh:10</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1VolumeSource_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1VolumeSource.html">emberfield::problem::VolumeSource</a></div><div class="ttdoc">体积热源，多条源在交叠区域相加。</div><div class="ttdef"><b>Definition</b> Definition.cuh:68</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1VolumeSource_html_aa25e43446e5728a70511b00b436bde5d"><div class="ttname"><a href="structemberfield_1_1problem_1_1VolumeSource.html#aa25e43446e5728a70511b00b436bde5d">emberfield::problem::VolumeSource::value_</a></div><div class="ttdeci">ScalarField value_</div><div class="ttdoc">发热率W/m³，可正可负。</div><div class="ttdef"><b>Definition</b> Definition.cuh:71</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>将有符号体功率密度施加到同维活动区域。 </p>
+<p>正值向模型输入热量。多个源覆盖同一单元时累加，瞬态允许时间表。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a59d5428712b4ab7b6b7c705782d0815a" name="a59d5428712b4ab7b6b7c705782d0815a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a59d5428712b4ab7b6b7c705782d0815a">&#9670;&#160;</a></span>id_</h2>
 
@@ -154,12 +151,12 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>发热率W/m³，可正可负。 </p>
+<p>体功率密度，单位 W/m³，允许正值、零和负值。 </p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Definition_8cuh_source.html">Definition.cuh</a></li>
+<li>include/Core/DataStructure/Case/<a class="el" href="Definition_8cuh_source.html">Definition.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

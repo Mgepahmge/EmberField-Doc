@@ -89,28 +89,49 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>拥有已绑定的不可变网格与定义快照，使用组合保护索引生命周期。  
+<p>持有通过绑定检查的算例、活动网格和物理引用。  
  <a href="classemberfield_1_1problem_1_1BoundCase.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:aaa50607e6f0c565593940ab3fcee5146" id="r_aaa50607e6f0c565593940ab3fcee5146"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structemberfield_1_1problem_1_1BindingData.html">BindingData</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1BoundCase.html#aaa50607e6f0c565593940ab3fcee5146">data</a> () const noexcept</td></tr>
-<tr class="memdesc:aaa50607e6f0c565593940ab3fcee5146"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询只读绑定数据；无参数无前提。  <br /></td></tr>
+<tr class="memdesc:aaa50607e6f0c565593940ab3fcee5146"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用定义快照、网格和已解析关联。  <br /></td></tr>
 <tr class="separator:aaa50607e6f0c565593940ab3fcee5146"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa6df5c9591a5fe88361c7374b16df46d" id="r_aa6df5c9591a5fe88361c7374b16df46d"><td class="memItemLeft" align="right" valign="top">std::array&lt; double, 3 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1BoundCase.html#aa6df5c9591a5fe88361c7374b16df46d">position</a> (<a class="el" href="namespaceemberfield_1_1mesh.html#a2756e80362636963939bd21799e85aef">mesh::Index</a> node) const</td></tr>
-<tr class="memdesc:aa6df5c9591a5fe88361c7374b16df46d"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取已缩放的米制坐标。  <br /></td></tr>
+<tr class="memdesc:aa6df5c9591a5fe88361c7374b16df46d"><td class="mdescLeft">&#160;</td><td class="mdescRight">按连续网格节点索引读取米制坐标。  <br /></td></tr>
 <tr class="separator:aa6df5c9591a5fe88361c7374b16df46d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:aff6030e72add36db084fa7bcca905de6" id="r_aff6030e72add36db084fa7bcca905de6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1BindResult.html">BindResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1BoundCase.html#aff6030e72add36db084fa7bcca905de6">bindCase</a> (const <a class="el" href="structemberfield_1_1problem_1_1CaseDefinition.html">CaseDefinition</a> &amp;, std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1mesh_1_1Mesh.html">mesh::Mesh</a> &gt;, <a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">CaseLimits</a>)</td></tr>
-<tr class="memdesc:aff6030e72add36db084fa7bcca905de6"><td class="mdescLeft">&#160;</td><td class="mdescRight">静态校验后绑定活动域、材料和条件；不读取文件、不上传GPU。  <br /></td></tr>
-<tr class="separator:aff6030e72add36db084fa7bcca905de6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aadad346766fa66dc6c070792f58d0bbf" id="r_aadad346766fa66dc6c070792f58d0bbf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1BindResult.html">BindResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1BoundCase.html#aadad346766fa66dc6c070792f58d0bbf">bindCase</a> (const <a class="el" href="structemberfield_1_1problem_1_1CaseDefinition.html">CaseDefinition</a> &amp;definition, std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1mesh_1_1Mesh.html">mesh::Mesh</a> &gt; mesh, <a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">CaseLimits</a> limits)</td></tr>
+<tr class="memdesc:aadad346766fa66dc6c070792f58d0bbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">将内存算例的活动域、材料和热条件解析到共享网格。  <br /></td></tr>
+<tr class="separator:aadad346766fa66dc6c070792f58d0bbf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>拥有已绑定的不可变网格与定义快照，使用组合保护索引生命周期。 </p>
-<p>无公有构造器绕过校验；不包含时间状态、矩阵或GPU缓存。 </p><div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_friend" href="classemberfield_1_1problem_1_1BoundCase.html#aff6030e72add36db084fa7bcca905de6">bindCase</a>(definition,mesh); <span class="keywordflow">if</span>(r.bound_) use(r.bound_-&gt;data()); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1BoundCase_html_aff6030e72add36db084fa7bcca905de6"><div class="ttname"><a href="classemberfield_1_1problem_1_1BoundCase.html#aff6030e72add36db084fa7bcca905de6">emberfield::problem::BoundCase::bindCase</a></div><div class="ttdeci">friend BindResult bindCase(const CaseDefinition &amp;, std::shared_ptr&lt; const mesh::Mesh &gt;, CaseLimits)</div><div class="ttdoc">静态校验后绑定活动域、材料和条件；不读取文件、不上传GPU。</div><div class="ttdef"><b>Definition</b> Binding.cu:48</div></div>
+<div class="textblock"><p>持有通过绑定检查的算例、活动网格和物理引用。 </p>
+<p>工厂复制定义并共享原网格，使用原网格的块索引、块内行和节点索引记录关系。输入定义离开作用域后仍可使用结果。position() 按需读取坐标并乘以比例，网格保留原始单位。</p>
+<p>空间构建沿 active_ 的顺序建立温度自由度。后续准备会验证原网格对象及活动行顺序，因此应从本对象构建空间，并在网格或物理定义变更后重新绑定。data() 返回值的借用期受对象生命周期限制，复制工厂返回的共享指针可延长其生命周期。</p>
+<dl class="section user"><dt>绑定结果的有效范围</dt><dd></dd></dl>
+<p>绑定成功确认已解析输入关系，capability_ 另外保留后续热计算的支持范围和待检项。调用方可携带同一绑定对象进入 <a class="el" href="namespaceemberfield_1_1problem.html#aab6c8632cc8eed9cc52d40ba87794962" title="按绑定活动行生成连续 Lagrange 元型并构建温度自由度编号。">buildTemperatureSpace()</a> 和 <a class="el" href="namespaceemberfield_1_1problem.html#a7515933aecedd35354013711b17645f6" title="联合准备同一温度空间上的仿射几何和热物理条件。">prepareThermalCase()</a>，使用各阶段返回值判断编号或热准备是否成功。能力报告为绑定时取得的快照，重新准备会产生自己的阶段诊断。</p>
+<dl class="section user"><dt>使用示例</dt><dd></dd></dl>
+<div class="fragment"><div class="line">std::optional&lt;std::array&lt;double, 3&gt;&gt; firstActivePosition(</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1problem_1_1CaseDefinition.html">emberfield::problem::CaseDefinition</a>&amp; definition,</div>
+<div class="line">    <span class="keyword">const</span> std::shared_ptr&lt;const emberfield::mesh::Mesh&gt;&amp; mesh) {</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#a58f7268ec53ed602f9c9aa6db21f396b">emberfield::problem::bindCase</a>(definition, mesh);</div>
+<div class="line">    <span class="keywordflow">if</span> (!result.bound_) {</div>
+<div class="line">        <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line">    }</div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; <a class="code hl_function" href="classemberfield_1_1problem_1_1BoundCase.html#aaa50607e6f0c565593940ab3fcee5146">data</a> = result.bound_-&gt;data();</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> cell = <a class="code hl_function" href="classemberfield_1_1problem_1_1BoundCase.html#aaa50607e6f0c565593940ab3fcee5146">data</a>.<a class="code hl_variable" href="structemberfield_1_1problem_1_1BindingData.html#aebe380590e4237fa957bc424b73ea3bf">active_</a>.front();</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> nodes = <a class="code hl_function" href="classemberfield_1_1problem_1_1BoundCase.html#aaa50607e6f0c565593940ab3fcee5146">data</a>.<a class="code hl_variable" href="structemberfield_1_1problem_1_1BindingData.html#a1ef89e473975f095fb42e97126d5b172">mesh_</a>-&gt;connectivity(cell.block_, cell.element_);</div>
+<div class="line">    <span class="keywordflow">return</span> result.bound_-&gt;position(nodes.front());</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1BoundCase_html_aaa50607e6f0c565593940ab3fcee5146"><div class="ttname"><a href="classemberfield_1_1problem_1_1BoundCase.html#aaa50607e6f0c565593940ab3fcee5146">emberfield::problem::BoundCase::data</a></div><div class="ttdeci">const BindingData &amp; data() const noexcept</div><div class="ttdoc">借用定义快照、网格和已解析关联。</div><div class="ttdef"><b>Definition</b> Binding.cuh:131</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a58f7268ec53ed602f9c9aa6db21f396b"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a58f7268ec53ed602f9c9aa6db21f396b">emberfield::problem::bindCase</a></div><div class="ttdeci">BindResult bindCase(const CaseDefinition &amp;definition, std::shared_ptr&lt; const mesh::Mesh &gt; mesh, CaseLimits limits={})</div><div class="ttdoc">将内存算例的活动域、材料和热条件解析到共享网格。</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1BindingData_html_a1ef89e473975f095fb42e97126d5b172"><div class="ttname"><a href="structemberfield_1_1problem_1_1BindingData.html#a1ef89e473975f095fb42e97126d5b172">emberfield::problem::BindingData::mesh_</a></div><div class="ttdeci">std::shared_ptr&lt; const mesh::Mesh &gt; mesh_</div><div class="ttdoc">不可变网格所有权。</div><div class="ttdef"><b>Definition</b> Binding.cuh:77</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1BindingData_html_aebe380590e4237fa957bc424b73ea3bf"><div class="ttname"><a href="structemberfield_1_1problem_1_1BindingData.html#aebe380590e4237fa957bc424b73ea3bf">emberfield::problem::BindingData::active_</a></div><div class="ttdeci">std::vector&lt; mesh::CellRef &gt; active_</div><div class="ttdoc">活动单元稳定顺序。</div><div class="ttdef"><b>Definition</b> Binding.cuh:79</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html">emberfield::problem::CaseDefinition</a></div><div class="ttdoc">持有热传导算例的完整内存定义。</div><div class="ttdef"><b>Definition</b> Definition.cuh:428</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="aaa50607e6f0c565593940ab3fcee5146" name="aaa50607e6f0c565593940ab3fcee5146"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aaa50607e6f0c565593940ab3fcee5146">&#9670;&#160;</a></span>data()</h2>
@@ -135,9 +156,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询只读绑定数据；无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>受当前对象生命周期限制的引用。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; d=bound.data(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用定义快照、网格和已解析关联。 </p>
+<dl class="section return"><dt>Returns</dt><dd>当前绑定对象持有的只读数据引用。 </dd></dl>
 
 </div>
 </div>
@@ -157,22 +177,26 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>获取已缩放的米制坐标。 </p>
+<p>按连续网格节点索引读取米制坐标。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">node</td><td>网格连续节点索引。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">node</td><td>零基节点数组索引。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>索引有效。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>新坐标值；越界抛out_of_range。<div class="fragment"><div class="line"><span class="keyword">auto</span> x=bound.position(0); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>各坐标分量乘以算例坐标比例后的值。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::out_of_range</td><td>node 超出节点数组范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="aff6030e72add36db084fa7bcca905de6" name="aff6030e72add36db084fa7bcca905de6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aff6030e72add36db084fa7bcca905de6">&#9670;&#160;</a></span>bindCase</h2>
+<a id="aadad346766fa66dc6c070792f58d0bbf" name="aadad346766fa66dc6c070792f58d0bbf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aadad346766fa66dc6c070792f58d0bbf">&#9670;&#160;</a></span>bindCase</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -196,7 +220,7 @@ Friends</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype"><a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">CaseLimits</a>&#160;</td>
-          <td class="paramname"><em>limits</em> = <code>{}</code>&#160;</td>
+          <td class="paramname"><em>limits</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -211,31 +235,35 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>静态校验后绑定活动域、材料和条件；不读取文件、不上传GPU。 </p>
+<p>将内存算例的活动域、材料和热条件解析到共享网格。 </p>
+<p>先校验定义和限额，再检查网格及其分区所有权。不能证明单元完整且唯一归属的多分区或幽灵输入会被拒绝。建立物理组索引后，解析活动域并检查活动单元节点重复、米制坐标范围和二维平面容差。</p>
+<dl class="section user"><dt>材料和体条件</dt><dd>每个活动单元须被恰好一条材料分配覆盖。源和初温覆盖须引用活动单元，体源可在同一单元上累加，多个初温覆盖选中同一单元会报告错误。结果保留各定义的原始数组下标。</dd></dl>
+<dl class="section user"><dt>活动外侧</dt><dd>边界元素按规范节点键匹配活动域唯一外侧。检查非流形拓扑、规定温度与自然项覆盖，以及自然项叠加策略。侧拓扑和关联完整时收集未覆盖外侧并发出缺省绝热警告。</dd></dl>
+<dl class="section user"><dt>预算与诊断顺序</dt><dd></dd></dl>
+<p>物理组索引、各次选择器解析、所有选区返回成员的累计数以及活动拓扑构建，均各自使用 maxValues_。同一条物理组选择重复用于不同定义时，每次返回的成员都计入累计。索引或拓扑超限转换为 /mesh 下的 RESOURCE_LIMIT。</p>
+<p>低维单元按排序后的节点索引匹配母侧，输入低维单元的节点排列可以不同。同侧多个规定温度需在整个分析区间等价，活动域不同侧共享自由度时的约束一致性随后在温度空间上核对。无法匹配的外侧属于绑定错误，不受支持的元型和边界布局另有能力诊断。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">definition</td><td>定义，成功后保存独立快照。</td></tr>
-    <tr><td class="paramname">mesh</td><td>不可变网格共享所有权。 </td></tr>
-    <tr><td class="paramname">limits</td><td>记录/选择器/诊断限额。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">definition</td><td>算例定义，绑定候选保存其副本。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">mesh</td><td>共享网格。空指针通过诊断报告。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">limits</td><td>定义、索引、选择器和诊断等预算。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>限额为正；mesh不得通过其他可变别名被并发修改。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>绑定与诊断；输入错误无绑定值，能力不足留在绑定的capability中。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>使用期间保持网格对象及索引不变。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>只读绑定和诊断。能力检查记录位于成功对象内部。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>非法限额；标准资源异常向上传递。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_friend" href="classemberfield_1_1problem_1_1BoundCase.html#aff6030e72add36db084fa7bcca905de6">bindCase</a>(definition,std::make_shared&lt;const mesh::Mesh&gt;(<a class="code hl_function" href="classemberfield_1_1problem_1_1BoundCase.html#aaa50607e6f0c565593940ab3fcee5146">data</a>)); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1BoundCase_html_aaa50607e6f0c565593940ab3fcee5146"><div class="ttname"><a href="classemberfield_1_1problem_1_1BoundCase.html#aaa50607e6f0c565593940ab3fcee5146">emberfield::problem::BoundCase::data</a></div><div class="ttdeci">const BindingData &amp; data() const noexcept</div><div class="ttdoc">查询只读绑定数据；无参数无前提。</div><div class="ttdef"><b>Definition</b> Binding.cuh:56</div></div>
-</div><!-- fragment --> </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>任一限额为零。 </td></tr>
   </table>
   </dd>
 </dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="classemberfield_1_1problem_1_1BoundCase.html" title="持有通过绑定检查的算例、活动网格和物理引用。">BoundCase</a> </dd></dl>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following files:<ul>
-<li>include/Simulation/Case/<a class="el" href="Binding_8cuh_source.html">Binding.cuh</a></li>
-<li>src/Simulation/Case/<a class="el" href="Binding_8cu.html">Binding.cu</a></li>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>include/Backend/Case/<a class="el" href="Binding_8cuh_source.html">Binding.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

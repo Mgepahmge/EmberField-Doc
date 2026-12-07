@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>拥有严格有序时间节点的分段函数。  
+<p>持有按绝对物理时间排列的分段标量场。  
  <a href="structemberfield_1_1problem_1_1TimeTableScalar.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -104,10 +104,18 @@ Public Attributes</h2></td></tr>
 <tr class="separator:ae0cba63aa23827b40838df5637ebe381"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>拥有严格有序时间节点的分段函数。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1TimeTableScalar.html">TimeTableScalar</a> t{{{0,300},{1,400}},<a class="code hl_enumvalue" href="namespaceemberfield_1_1problem.html#aa1bfbb1c2e1ac68331b6aeb5f01162dea32a843da6ea40ab3b17a3421ccdf671b">TimeInterpolation::Linear</a>}; </div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_html_aa1bfbb1c2e1ac68331b6aeb5f01162dea32a843da6ea40ab3b17a3421ccdf671b"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#aa1bfbb1c2e1ac68331b6aeb5f01162dea32a843da6ea40ab3b17a3421ccdf671b">emberfield::problem::TimeInterpolation::Linear</a></div><div class="ttdeci">@ Linear</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1TimeTableScalar_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1TimeTableScalar.html">emberfield::problem::TimeTableScalar</a></div><div class="ttdoc">拥有严格有序时间节点的分段函数。</div><div class="ttdef"><b>Definition</b> ScalarField.cuh:19</div></div>
+<div class="textblock"><p>持有按绝对物理时间排列的分段标量场。 </p>
+<p>每个节点保存秒数和相应物理值。节点均须有限，时间严格递增。 默认线性插值至少需要两个点。Previous 只要求至少一个点， 在表节点处立即采用该节点值，因此内部跳变具有右连续语义。 域外默认报告错误，Hold 使用距离求值时间最近的端点值。 节点数组由值对象持有，可在多个求值时刻复用。</p>
+<div class="fragment"><div class="line"><a class="code hl_typedef" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> field = <a class="code hl_struct" href="structemberfield_1_1problem_1_1TimeTableScalar.html">TimeTableScalar</a>{{{0.0, 300.0}, {2.0, 340.0}}, <a class="code hl_enumvalue" href="namespaceemberfield_1_1problem.html#aa1bfbb1c2e1ac68331b6aeb5f01162dea32a843da6ea40ab3b17a3421ccdf671b">TimeInterpolation::Linear</a>};</div>
+<div class="line"><a class="code hl_function" href="namespaceemberfield_1_1problem.html#a3b608b11b5ade3a29441eddb0b81385e">validateScalarField</a>(field);</div>
+<div class="line"><span class="keyword">const</span> <span class="keywordtype">double</span> <a class="code hl_function" href="namespaceemberfield_1_1kernels_1_1system.html#a8aeeec066e5ab8c2ee2bfb0405ff8b3f">temperature</a> = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#ac43da449087971209cb95a7e09a04cf3">evaluate</a>(field, 0.5);</div>
+<div class="line"><span class="comment">// temperature 为 310 K。</span></div>
+<div class="ttc" id="anamespaceemberfield_1_1kernels_1_1system_html_a8aeeec066e5ab8c2ee2bfb0405ff8b3f"><div class="ttname"><a href="namespaceemberfield_1_1kernels_1_1system.html#a8aeeec066e5ab8c2ee2bfb0405ff8b3f">emberfield::kernels::system::temperature</a></div><div class="ttdeci">__global__ void temperature(std::size_t n, const double *x, std::size_t count, const std::uint64_t *dofs, const double *values, int *flag)</div><div class="ttdoc">并行检查全场绝对温度及稀疏规定值的一致性。</div><div class="ttdef"><b>Definition</b> System.cuh:58</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a0dadb14096f232d489a89a41fc7e7e2d"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">emberfield::problem::ScalarField</a></div><div class="ttdeci">std::variant&lt; ConstantScalar, TimeTableScalar &gt; ScalarField</div><div class="ttdoc">封闭场变体。</div><div class="ttdef"><b>Definition</b> ScalarField.cuh:63</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a3b608b11b5ade3a29441eddb0b81385e"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a3b608b11b5ade3a29441eddb0b81385e">emberfield::problem::validateScalarField</a></div><div class="ttdeci">void validateScalarField(const ScalarField &amp;field)</div><div class="ttdoc">校验常量值或时间表的结构及有限性。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_aa1bfbb1c2e1ac68331b6aeb5f01162dea32a843da6ea40ab3b17a3421ccdf671b"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#aa1bfbb1c2e1ac68331b6aeb5f01162dea32a843da6ea40ab3b17a3421ccdf671b">emberfield::problem::TimeInterpolation::Linear</a></div><div class="ttdeci">@ Linear</div><div class="ttdoc">相邻节点间线性插值。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_ac43da449087971209cb95a7e09a04cf3"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#ac43da449087971209cb95a7e09a04cf3">emberfield::problem::evaluate</a></div><div class="ttdeci">double evaluate(const ScalarField &amp;field)</div><div class="ttdoc">读取有限常量场的物理值。</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1TimeTableScalar_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1TimeTableScalar.html">emberfield::problem::TimeTableScalar</a></div><div class="ttdoc">持有按绝对物理时间排列的分段标量场。</div><div class="ttdef"><b>Definition</b> ScalarField.cuh:58</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a2c3b53ebadb8b00b1baf01d51c8786e5" name="a2c3b53ebadb8b00b1baf01d51c8786e5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2c3b53ebadb8b00b1baf01d51c8786e5">&#9670;&#160;</a></span>interpolation_</h2>
@@ -158,7 +166,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="ScalarField_8cuh_source.html">ScalarField.cuh</a></li>
+<li>include/Core/DataStructure/Case/<a class="el" href="ScalarField_8cuh_source.html">ScalarField.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

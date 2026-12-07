@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>EmberField: include/Solver/Preconditioner/Preconditioner.cuh Source File</title>
+<title>EmberField: include/Backend/Solver/Preconditioner/Preconditioner.cuh Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -82,7 +82,7 @@ $(document).ready(function() { init_codefold(0); });
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_ef11210537b5f1289ae5ae29cef9f07c.html">Solver</a></li><li class="navelem"><a class="el" href="dir_a6af8e384c2a377c0eaaa84752445857.html">Preconditioner</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_f4013d3eae64c9c1fb1596877551a6ac.html">Backend</a></li><li class="navelem"><a class="el" href="dir_7b8ad9b28073e0d7699cc8a5f331122b.html">Solver</a></li><li class="navelem"><a class="el" href="dir_10581845250b3aae72a09855ba3e09a0.html">Preconditioner</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -90,27 +90,27 @@ $(document).ready(function() { init_codefold(0); });
 </div><!--header-->
 <div class="contents">
 <a href="Preconditioner_8cuh.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#pragma once</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;<a class="code" href="IterationContext_8cuh.html">Numerics/LinearAlgebra/IterationContext.cuh</a>&gt;</span></div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceemberfield.html">emberfield</a> {</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    <span class="keyword">template</span> &lt;linalg::Scalar T, CsrIndex I = <span class="keywordtype">int</span>&gt;</div>
-<div class="foldopen" id="foldopen00015" data-start="{" data-end="};">
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="classemberfield_1_1Preconditioner.html">   15</a></span>    <span class="keyword">class </span><a class="code hl_class" href="classemberfield_1_1Preconditioner.html">Preconditioner</a> {</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keyword">public</span>:</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="classemberfield_1_1Preconditioner.html#a40a773efb94c664f09102e5ddf615056">   20</a></span>        <span class="keyword">virtual</span> <a class="code hl_function" href="classemberfield_1_1Preconditioner.html#a40a773efb94c664f09102e5ddf615056">~Preconditioner</a>() = <span class="keywordflow">default</span>;</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="classemberfield_1_1Preconditioner.html#a15279e3c7808968a0f693cdb68cf02b3">   24</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classemberfield_1_1Preconditioner.html#a15279e3c7808968a0f693cdb68cf02b3">setup</a>(<span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1CsrMatrix.html">CsrMatrix&lt;T, I&gt;</a>&amp; matrix) = 0;</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="classemberfield_1_1Preconditioner.html#ae33b9b9cc388340733d9a693f2714dda">   28</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classemberfield_1_1Preconditioner.html#ae33b9b9cc388340733d9a693f2714dda">apply</a>(<span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1Vector.html">Vector&lt;T&gt;</a>&amp; rhs, <a class="code hl_class" href="classemberfield_1_1Vector.html">Vector&lt;T&gt;</a>&amp; x) = 0;</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    };</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;<a class="code" href="IterationContext_8cuh.html">Backend/Solver/LinearAlgebra/IterationContext.cuh</a>&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceemberfield.html">emberfield</a> {</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="keyword">template</span> &lt;linalg::Scalar T, CsrIndex I = <span class="keywordtype">int</span>&gt;</div>
+<div class="foldopen" id="foldopen00063" data-start="{" data-end="};">
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="classemberfield_1_1Preconditioner.html">   63</a></span>    <span class="keyword">class </span><a class="code hl_class" href="classemberfield_1_1Preconditioner.html">Preconditioner</a> {</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="classemberfield_1_1Preconditioner.html#a40a773efb94c664f09102e5ddf615056">   68</a></span>        <span class="keyword">virtual</span> <a class="code hl_function" href="classemberfield_1_1Preconditioner.html#a40a773efb94c664f09102e5ddf615056">~Preconditioner</a>() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno"><a class="line" href="classemberfield_1_1Preconditioner.html#a15279e3c7808968a0f693cdb68cf02b3">   80</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classemberfield_1_1Preconditioner.html#a15279e3c7808968a0f693cdb68cf02b3">setup</a>(<span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1CsrMatrix.html">CsrMatrix&lt;T, I&gt;</a>&amp; matrix) = 0;</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno"><a class="line" href="classemberfield_1_1Preconditioner.html#ae33b9b9cc388340733d9a693f2714dda">   92</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classemberfield_1_1Preconditioner.html#ae33b9b9cc388340733d9a693f2714dda">apply</a>(<span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1Vector.html">Vector&lt;T&gt;</a>&amp; rhs, <a class="code hl_class" href="classemberfield_1_1Vector.html">Vector&lt;T&gt;</a>&amp; x) = 0;</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    };</div>
 </div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>} <span class="comment">// namespace emberfield</span></div>
-<div class="ttc" id="aIterationContext_8cuh_html"><div class="ttname"><a href="IterationContext_8cuh.html">IterationContext.cuh</a></div><div class="ttdoc">定义迭代计算使用的持久化 CUDA 库句柄、稀疏描述符和工作区。</div></div>
-<div class="ttc" id="aclassemberfield_1_1CsrMatrix_html"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix</a></div><div class="ttdoc">使用独立缓冲区保存行偏移、列索引与非零元素的 CSR 矩阵。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:38</div></div>
-<div class="ttc" id="aclassemberfield_1_1Preconditioner_html"><div class="ttname"><a href="classemberfield_1_1Preconditioner.html">emberfield::Preconditioner</a></div><div class="ttdoc">预条件接口，apply 覆盖输出，不依赖其原值。</div><div class="ttdef"><b>Definition</b> Preconditioner.cuh:15</div></div>
-<div class="ttc" id="aclassemberfield_1_1Preconditioner_html_a15279e3c7808968a0f693cdb68cf02b3"><div class="ttname"><a href="classemberfield_1_1Preconditioner.html#a15279e3c7808968a0f693cdb68cf02b3">emberfield::Preconditioner::setup</a></div><div class="ttdeci">virtual void setup(const CsrMatrix&lt; T, I &gt; &amp;matrix)=0</div><div class="ttdoc">建立预条件状态。</div></div>
-<div class="ttc" id="aclassemberfield_1_1Preconditioner_html_a40a773efb94c664f09102e5ddf615056"><div class="ttname"><a href="classemberfield_1_1Preconditioner.html#a40a773efb94c664f09102e5ddf615056">emberfield::Preconditioner::~Preconditioner</a></div><div class="ttdeci">virtual ~Preconditioner()=default</div><div class="ttdoc">多态释放资源，无参数、无额外约束。</div></div>
-<div class="ttc" id="aclassemberfield_1_1Preconditioner_html_ae33b9b9cc388340733d9a693f2714dda"><div class="ttname"><a href="classemberfield_1_1Preconditioner.html#ae33b9b9cc388340733d9a693f2714dda">emberfield::Preconditioner::apply</a></div><div class="ttdeci">virtual void apply(const Vector&lt; T &gt; &amp;rhs, Vector&lt; T &gt; &amp;x)=0</div><div class="ttdoc">近似求解并覆盖输出。</div></div>
-<div class="ttc" id="aclassemberfield_1_1Vector_html"><div class="ttname"><a href="classemberfield_1_1Vector.html">emberfield::Vector</a></div><div class="ttdoc">以连续存储表示一维向量，通过组合管理 CUDA Buffer。</div><div class="ttdef"><b>Definition</b> Vector.cuh:23</div></div>
-<div class="ttc" id="anamespaceemberfield_html"><div class="ttname"><a href="namespaceemberfield.html">emberfield</a></div><div class="ttdoc">跨模块的性能分析范围工具。</div><div class="ttdef"><b>Definition</b> Grid.cuh:9</div></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>} <span class="comment">// namespace emberfield</span></div>
+<div class="ttc" id="aIterationContext_8cuh_html"><div class="ttname"><a href="IterationContext_8cuh.html">IterationContext.cuh</a></div><div class="ttdoc">管理迭代算法借用的矩阵及向量执行资源。</div></div>
+<div class="ttc" id="aclassemberfield_1_1CsrMatrix_html"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix</a></div><div class="ttdoc">拥有零基压缩稀疏行布局的形状、结构与数值。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:64</div></div>
+<div class="ttc" id="aclassemberfield_1_1Preconditioner_html"><div class="ttname"><a href="classemberfield_1_1Preconditioner.html">emberfield::Preconditioner</a></div><div class="ttdoc">定义从输入残差或右端到预条件校正向量的多态接口。</div><div class="ttdef"><b>Definition</b> Preconditioner.cuh:63</div></div>
+<div class="ttc" id="aclassemberfield_1_1Preconditioner_html_a15279e3c7808968a0f693cdb68cf02b3"><div class="ttname"><a href="classemberfield_1_1Preconditioner.html#a15279e3c7808968a0f693cdb68cf02b3">emberfield::Preconditioner::setup</a></div><div class="ttdeci">virtual void setup(const CsrMatrix&lt; T, I &gt; &amp;matrix)=0</div><div class="ttdoc">准备与矩阵绑定的预条件资源。</div></div>
+<div class="ttc" id="aclassemberfield_1_1Preconditioner_html_a40a773efb94c664f09102e5ddf615056"><div class="ttname"><a href="classemberfield_1_1Preconditioner.html#a40a773efb94c664f09102e5ddf615056">emberfield::Preconditioner::~Preconditioner</a></div><div class="ttdeci">virtual ~Preconditioner()=default</div><div class="ttdoc">通过基类指针析构具体实现并释放其资源。</div></div>
+<div class="ttc" id="aclassemberfield_1_1Preconditioner_html_ae33b9b9cc388340733d9a693f2714dda"><div class="ttname"><a href="classemberfield_1_1Preconditioner.html#ae33b9b9cc388340733d9a693f2714dda">emberfield::Preconditioner::apply</a></div><div class="ttdeci">virtual void apply(const Vector&lt; T &gt; &amp;rhs, Vector&lt; T &gt; &amp;x)=0</div><div class="ttdoc">用已准备的状态生成校正并覆盖输出。</div></div>
+<div class="ttc" id="aclassemberfield_1_1Vector_html"><div class="ttname"><a href="classemberfield_1_1Vector.html">emberfield::Vector</a></div><div class="ttdoc">拥有线性代数向量或工作向量所使用的连续一维存储。</div><div class="ttdef"><b>Definition</b> Vector.cuh:47</div></div>
+<div class="ttc" id="anamespaceemberfield_html"><div class="ttname"><a href="namespaceemberfield.html">emberfield</a></div><div class="ttdoc">提供热传导有限元求解器的公共接口及其基础数据类型。</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

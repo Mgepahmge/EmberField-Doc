@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>EmberField: include/FEM/Element/EvaluationError.cuh File Reference</title>
+<title>EmberField: include/Core/DataStructure/FEM/EvaluationError.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_7eb4ac807cc754d18b1586ab73c0097d.html">FEM</a></li><li class="navelem"><a class="el" href="dir_228c3c4d216e739040be4c4b0404d090.html">Element</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_8213943ce0b792be39d34390845932ae.html">Core</a></li><li class="navelem"><a class="el" href="dir_f9014bbf93fec2ffefa9255269e22f1e.html">DataStructure</a></li><li class="navelem"><a class="el" href="dir_42ebc2f8db2076700eae802d21273d4f.html">FEM</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -90,9 +90,9 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>定义几何与积分的稳定数值错误，不依赖物理算例。  
+<p>定义有限元准备和计算错误的定位信息。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="FacetTopology_8cuh_source.html">DataStructure/Mesh/FacetTopology.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Core_2DataStructure_2Mesh_2FacetTopology_8cuh_source.html">Core/DataStructure/Mesh/FacetTopology.cuh</a>&gt;</code><br />
 <code>#include &lt;stdexcept&gt;</code><br />
 </div>
 <p><a href="EvaluationError_8cuh_source.html">Go to the source code of this file.</a></p>
@@ -100,16 +100,16 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html">emberfield::fem::EvaluationError</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有数值失败信息，调用者不得用零贡献掩盖失败。  <a href="classemberfield_1_1fem_1_1EvaluationError.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存有限元计算失败的类别、阶段和可选定位信息。  <a href="classemberfield_1_1fem_1_1EvaluationError.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
-<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">跨模块的性能分析范围工具。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1fem" id="r_namespaceemberfield_1_1fem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1fem.html">emberfield::fem</a></td></tr>
-<tr class="memdesc:namespaceemberfield_1_1fem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供参考有限元、形函数和不施加物理约束的自由度空间。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1fem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供参考有限元、求积规则和数值诊断类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
@@ -142,11 +142,13 @@ Enumerations</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a3399263c8f238a97003b804df69655a3" id="r_a3399263c8f238a97003b804df69655a3"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1fem.html#a3399263c8f238a97003b804df69655a3">emberfield::fem::evaluationCodeName</a> (<a class="el" href="namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959">EvaluationCode</a> code) noexcept</td></tr>
-<tr class="memdesc:a3399263c8f238a97003b804df69655a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取稳定错误码。  <br /></td></tr>
+<tr class="memdesc:a3399263c8f238a97003b804df69655a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">将有限元求值错误类别映射为稳定诊断标识。  <br /></td></tr>
 <tr class="separator:a3399263c8f238a97003b804df69655a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>定义几何与积分的稳定数值错误，不依赖物理算例。 </p>
+<div class="textblock"><p>定义有限元准备和计算错误的定位信息。 </p>
+<dl class="section author"><dt>Author</dt><dd>Mgepahmge (<a href="https://github.com/Mgepahmge">https://github.com/Mgepahmge</a>) </dd></dl>
+<p>错误携带阶段与分类，并可附网格单元、局部侧、求积点和条目位置。调用方可据此将数值失败归到相应模型输入。 </p>
 </div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

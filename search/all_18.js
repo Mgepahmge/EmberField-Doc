@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['x_5f_0',['x_',['../structemberfield_1_1linalg_1_1IterationContext_1_1Impl.html#a8642de28e1c0db3ff79d05f9bc208031',1,'emberfield::linalg::IterationContext::Impl::x_'],['../structemberfield_1_1Amg_1_1Level.html#a46fc7d68d1157fff7bbf09c96d014c2c',1,'emberfield::Amg::Level::x_']]],
+  ['x_5f_0',['x_',['../structemberfield_1_1iteration_1_1CgResources.html#ab367647f3f611bad41b01aa8598a0677',1,'emberfield::iteration::CgResources::x_'],['../structemberfield_1_1iteration_1_1BiCgStabResources.html#a29c8f76b02f71b74c47809c9c4bc0414',1,'emberfield::iteration::BiCgStabResources::x_'],['../structemberfield_1_1algorithms_1_1BiCgStabWorkspace.html#a5bf7194bae1c7765dac9abfff4c5eec9',1,'emberfield::algorithms::BiCgStabWorkspace::x_'],['../structemberfield_1_1algorithms_1_1CgWorkspace.html#a3a3f8ff016fcfa30ae487db0227fec20',1,'emberfield::algorithms::CgWorkspace::x_']]],
   ['xml_1',['xml',['../namespaceemberfield_1_1io_1_1detail.html#a389ce9af19e32181c5993f10694ccf13',1,'emberfield::io::detail']]]
 ];

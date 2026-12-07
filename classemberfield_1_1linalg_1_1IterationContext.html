@@ -89,23 +89,20 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>持有规范化矩阵快照，复用 cuBLAS/cuSPARSE 资源；不可复制。  
+<p>持有与一份规范 CSR 绑定的迭代执行上下文。  
  <a href="classemberfield_1_1linalg_1_1IterationContext.html#details">More...</a></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
-Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1linalg_1_1IterationContext_1_1Impl.html">Impl</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">独占库资源及矩阵快照，释放时恢复调用方设备。  <a href="structemberfield_1_1linalg_1_1IterationContext_1_1Impl.html#details">More...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a531fa697fddf3420e5bfc91aec019e27" id="r_a531fa697fddf3420e5bfc91aec019e27"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#a531fa697fddf3420e5bfc91aec019e27">IterationContext</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;<a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#a9225fc4476bc2883ca1a15c87db42b4b">matrix</a>)</td></tr>
-<tr class="memdesc:a531fa697fddf3420e5bfc91aec019e27"><td class="mdescLeft">&#160;</td><td class="mdescRight">建立矩阵快照及库资源。  <br /></td></tr>
+<tr class="memdesc:a531fa697fddf3420e5bfc91aec019e27"><td class="mdescLeft">&#160;</td><td class="mdescRight">从普通 CSR 准备独立规范快照和执行资源。  <br /></td></tr>
 <tr class="separator:a531fa697fddf3420e5bfc91aec019e27"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5d20190614cd6d41b5205d7da6fc31c0" id="r_a5d20190614cd6d41b5205d7da6fc31c0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#a5d20190614cd6d41b5205d7da6fc31c0">~IterationContext</a> () noexcept</td></tr>
-<tr class="memdesc:a5d20190614cd6d41b5205d7da6fc31c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">释放所属设备上的资源，无参数、无额外约束。  <br /></td></tr>
-<tr class="separator:a5d20190614cd6d41b5205d7da6fc31c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af7e5622373bab7298f212e38b8a3c613" id="r_af7e5622373bab7298f212e38b8a3c613"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#af7e5622373bab7298f212e38b8a3c613">IterationContext</a> (<a class="el" href="classemberfield_1_1linalg_1_1detail_1_1CanonicalCsrSnapshot.html">detail::CanonicalCsrSnapshot</a>&lt; T, I &gt; snapshot)</td></tr>
+<tr class="memdesc:af7e5622373bab7298f212e38b8a3c613"><td class="mdescLeft">&#160;</td><td class="mdescRight">共享已有规范快照并建立独立执行资源。  <br /></td></tr>
+<tr class="separator:af7e5622373bab7298f212e38b8a3c613"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4cfa02eb8f5008a97ec78e878c3ecdd8" id="r_a4cfa02eb8f5008a97ec78e878c3ecdd8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#a4cfa02eb8f5008a97ec78e878c3ecdd8">~IterationContext</a> () noexcept=default</td></tr>
+<tr class="memdesc:a4cfa02eb8f5008a97ec78e878c3ecdd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">释放迭代上下文所持的计划和库资源。  <br /></td></tr>
+<tr class="separator:a4cfa02eb8f5008a97ec78e878c3ecdd8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a50c5deda3149e2ede425fc8d57783ba0" id="r_a50c5deda3149e2ede425fc8d57783ba0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#a50c5deda3149e2ede425fc8d57783ba0">IterationContext</a> (const <a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html">IterationContext</a> &amp;)=delete</td></tr>
 <tr class="memdesc:a50c5deda3149e2ede425fc8d57783ba0"><td class="mdescLeft">&#160;</td><td class="mdescRight">禁止复制库资源。  <br /></td></tr>
 <tr class="separator:a50c5deda3149e2ede425fc8d57783ba0"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -113,57 +110,78 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a49b2cc0abe39201563025ffc2bcbaa83"><td class="mdescLeft">&#160;</td><td class="mdescRight">禁止复制库资源。  <br /></td></tr>
 <tr class="separator:a49b2cc0abe39201563025ffc2bcbaa83"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9225fc4476bc2883ca1a15c87db42b4b" id="r_a9225fc4476bc2883ca1a15c87db42b4b"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#a9225fc4476bc2883ca1a15c87db42b4b">matrix</a> () const noexcept</td></tr>
-<tr class="memdesc:a9225fc4476bc2883ca1a15c87db42b4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取矩阵快照，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:a9225fc4476bc2883ca1a15c87db42b4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用绑定的规范矩阵。  <br /></td></tr>
 <tr class="separator:a9225fc4476bc2883ca1a15c87db42b4b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad6b8980dda54db7a9fbbd8ea646636e1" id="r_ad6b8980dda54db7a9fbbd8ea646636e1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1operators_1_1IterationOperations.html">operators::IterationOperations</a>&lt; T, I &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#ad6b8980dda54db7a9fbbd8ea646636e1">operations</a> () const noexcept</td></tr>
+<tr class="memdesc:ad6b8980dda54db7a9fbbd8ea646636e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">借出矩阵与 BLAS 运算接口。  <br /></td></tr>
+<tr class="separator:ad6b8980dda54db7a9fbbd8ea646636e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a603a5d2ffb6e79e4db70d4bf563dcbaf" id="r_a603a5d2ffb6e79e4db70d4bf563dcbaf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#a603a5d2ffb6e79e4db70d4bf563dcbaf">multiply</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;y)</td></tr>
-<tr class="memdesc:a603a5d2ffb6e79e4db70d4bf563dcbaf"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算 y=A*x。  <br /></td></tr>
+<tr class="memdesc:a603a5d2ffb6e79e4db70d4bf563dcbaf"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用已准备的稀疏计划计算 A*x。  <br /></td></tr>
 <tr class="separator:a603a5d2ffb6e79e4db70d4bf563dcbaf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a48a1839ff482ace3e3170e21e03a4190" id="r_a48a1839ff482ace3e3170e21e03a4190"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#a48a1839ff482ace3e3170e21e03a4190">residual</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;out)</td></tr>
-<tr class="memdesc:a48a1839ff482ace3e3170e21e03a4190"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算真实残差 out=rhs-A*x。  <br /></td></tr>
+<tr class="memdesc:a48a1839ff482ace3e3170e21e03a4190"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算并覆盖输出为 rhs - A*x。  <br /></td></tr>
 <tr class="separator:a48a1839ff482ace3e3170e21e03a4190"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9662ac0c4961741d68f25099707e8e05" id="r_a9662ac0c4961741d68f25099707e8e05"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#a9662ac0c4961741d68f25099707e8e05">clear</a> (<a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x)</td></tr>
-<tr class="memdesc:a9662ac0c4961741d68f25099707e8e05"><td class="mdescLeft">&#160;</td><td class="mdescRight">将工作向量清零。  <br /></td></tr>
+<tr class="memdesc:a9662ac0c4961741d68f25099707e8e05"><td class="mdescLeft">&#160;</td><td class="mdescRight">同步清零已分配的全局存储向量。  <br /></td></tr>
 <tr class="separator:a9662ac0c4961741d68f25099707e8e05"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1592081605444de3b79e14f18aa34e6e" id="r_a1592081605444de3b79e14f18aa34e6e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#a1592081605444de3b79e14f18aa34e6e">copy</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;source, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;target)</td></tr>
+<tr class="memdesc:a1592081605444de3b79e14f18aa34e6e"><td class="mdescLeft">&#160;</td><td class="mdescRight">将源向量复制到目标已有分配。  <br /></td></tr>
+<tr class="separator:a1592081605444de3b79e14f18aa34e6e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adc3bfe504dbc71bcb710a562f468d047" id="r_adc3bfe504dbc71bcb710a562f468d047"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#adc3bfe504dbc71bcb710a562f468d047">axpy</a> (T alpha, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;y)</td></tr>
-<tr class="memdesc:adc3bfe504dbc71bcb710a562f468d047"><td class="mdescLeft">&#160;</td><td class="mdescRight">执行 y+=alpha*x。  <br /></td></tr>
+<tr class="memdesc:adc3bfe504dbc71bcb710a562f468d047"><td class="mdescLeft">&#160;</td><td class="mdescRight">同步累加 y += alpha*x。  <br /></td></tr>
 <tr class="separator:adc3bfe504dbc71bcb710a562f468d047"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2754c21609d76368e91e72a669f44127" id="r_a2754c21609d76368e91e72a669f44127"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#a2754c21609d76368e91e72a669f44127">scale</a> (T alpha, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x)</td></tr>
-<tr class="memdesc:a2754c21609d76368e91e72a669f44127"><td class="mdescLeft">&#160;</td><td class="mdescRight">执行 x*=alpha。  <br /></td></tr>
+<tr class="memdesc:a2754c21609d76368e91e72a669f44127"><td class="mdescLeft">&#160;</td><td class="mdescRight">同步将 x 原位乘以 alpha。  <br /></td></tr>
 <tr class="separator:a2754c21609d76368e91e72a669f44127"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac80aec7f6d96b6b924b69bfdfa8f712d" id="r_ac80aec7f6d96b6b924b69bfdfa8f712d"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#ac80aec7f6d96b6b924b69bfdfa8f712d">dot</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;y)</td></tr>
-<tr class="memdesc:ac80aec7f6d96b6b924b69bfdfa8f712d"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算点积。  <br /></td></tr>
+<tr class="memdesc:ac80aec7f6d96b6b924b69bfdfa8f712d"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算两个实数向量的内积。  <br /></td></tr>
 <tr class="separator:ac80aec7f6d96b6b924b69bfdfa8f712d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a469cbe689677fe854ef99169936ba5c7" id="r_a469cbe689677fe854ef99169936ba5c7"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#a469cbe689677fe854ef99169936ba5c7">norm</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x)</td></tr>
-<tr class="memdesc:a469cbe689677fe854ef99169936ba5c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算二范数。  <br /></td></tr>
+<tr class="memdesc:a469cbe689677fe854ef99169936ba5c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算向量的二范数。  <br /></td></tr>
 <tr class="separator:a469cbe689677fe854ef99169936ba5c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a04fb8215ea2e88b4bca6fcdd85dbc89d" id="r_a04fb8215ea2e88b4bca6fcdd85dbc89d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#a04fb8215ea2e88b4bca6fcdd85dbc89d">jacobi</a> (T weight, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;inverse, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;product, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x)</td></tr>
-<tr class="memdesc:a04fb8215ea2e88b4bca6fcdd85dbc89d"><td class="mdescLeft">&#160;</td><td class="mdescRight">执行 <a class="el" href="classemberfield_1_1Jacobi.html" title="复用逆对角线和向量缓存执行加权 Jacobi；实例不可并发调用。">Jacobi</a> 更新 x+=weight*inverse*(rhs-product)。  <br /></td></tr>
+<tr class="memdesc:a04fb8215ea2e88b4bca6fcdd85dbc89d"><td class="mdescLeft">&#160;</td><td class="mdescRight">用已有矩阵乘积执行一次带权 <a class="el" href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。">Jacobi</a> 更新。  <br /></td></tr>
 <tr class="separator:a04fb8215ea2e88b4bca6fcdd85dbc89d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;Scalar T, CsrIndex I = int&gt;<br />
-class emberfield::linalg::IterationContext&lt; T, I &gt;</div><p>持有规范化矩阵快照，复用 cuBLAS/cuSPARSE 资源；不可复制。 </p>
+class emberfield::linalg::IterationContext&lt; T, I &gt;</div><p>持有与一份规范 CSR 绑定的迭代执行上下文。 </p>
+<p>可以从普通 CSR 创建独立的规范快照，或按值接收现有快照，与其他组件共享矩阵存储。 两条构造路径均为本实例建立 SpMV 计划与 BLAS 资源。数据在矩阵所属设备上准备。 构造完成后，普通 CSR 来源可释放。矩阵变更后需要新上下文。</p>
+<dl class="section user"><dt>借用与复用</dt><dd><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#ad6b8980dda54db7a9fbbd8ea646636e1" title="借出矩阵与 BLAS 运算接口。">operations()</a> 返回轻量借用对象，算法可在同一上下文反复计算矩阵向量积、残差及向量更新。 这些原语使用调用方提供的输出和工作向量。通常要求全局存储，非空向量与矩阵同设备。 <a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html#a1592081605444de3b79e14f18aa34e6e" title="将源向量复制到目标已有分配。">copy()</a> 直接使用向量传输接口，遵循其尺寸和设备约束。描述符和工作区可变，因此使用同一上下文须串行。</dd></dl>
+<dl class="section user"><dt>生命周期与失败边界</dt><dd>上下文独占执行状态。借用对象须在上下文及其资源有效期间使用。 构造异常会清理候选资源，计算异常可在写入一部分数据后传播。 调用方应在提交运算前建立与外部流的依赖。</dd></dl>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>浮点类型。</td></tr>
-    <tr><td class="paramname">I</td><td>CSR 索引。</td></tr>
+    <tr><td class="paramname">T</td><td>系数及向量的实数精度。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 索引类型。</td></tr>
   </table>
   </dd>
 </dl>
-<p>输入工作向量必须为相同设备上的 global 向量。方法为同步操作。 </p><dl class="section user"><dt>资源与复用</dt><dd>构造时规范化并深拷贝矩阵，分配 cuBLAS/cuSPARSE 句柄、SpMV 描述符、占位向量和工作区。 后续 multiply 仅重新绑定输入输出地址，不重新分配描述符或工作区。 本类通过组合拥有这些资源，不继承矩阵；调用者可在构造完成后销毁原矩阵。 </dd></dl>
-<dl class="section user"><dt>契约与同步</dt><dd>这是面向迭代缓存的低层接口，主动要求 global 向量；高层组件负责其他策略的暂存。 默认流执行并同步返回，自动选择所属设备并恢复调用方设备。描述符绑定可变， 因而同一实例不可并发调用。multiply/residual 输出不允许与输入别名。 </dd></dl>
-<dl class="section user"><dt>适用范围</dt><dd>支持矩形 SpMV，向量长度受 cuBLAS 的 int 接口限制。零非零数矩阵走清零路径。 不包含收敛判断、平滑次数或多层递归，所有算法控制属于调用组件。 <div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1linalg_1_1IterationContext.html">IterationContext&lt;double&gt;</a> context(<a class="code hl_function" href="classemberfield_1_1linalg_1_1IterationContext.html#a9225fc4476bc2883ca1a15c87db42b4b">matrix</a>); context.multiply(x, y); </div>
-<div class="ttc" id="aclassemberfield_1_1linalg_1_1IterationContext_html"><div class="ttname"><a href="classemberfield_1_1linalg_1_1IterationContext.html">emberfield::linalg::IterationContext</a></div><div class="ttdoc">持有规范化矩阵快照，复用 cuBLAS/cuSPARSE 资源；不可复制。</div><div class="ttdef"><b>Definition</b> IterationContext.cuh:26</div></div>
-<div class="ttc" id="aclassemberfield_1_1linalg_1_1IterationContext_html_a9225fc4476bc2883ca1a15c87db42b4b"><div class="ttname"><a href="classemberfield_1_1linalg_1_1IterationContext.html#a9225fc4476bc2883ca1a15c87db42b4b">emberfield::linalg::IterationContext::matrix</a></div><div class="ttdeci">const CsrMatrix&lt; T, I &gt; &amp; matrix() const noexcept</div><div class="ttdoc">获取矩阵快照，无参数、无额外约束。</div><div class="ttdef"><b>Definition</b> IterationContext.cu:141</div></div>
+<dl class="section user"><dt>使用示例</dt><dd><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="IterationContext_8cuh.html">Backend/Solver/LinearAlgebra/IterationContext.cuh</a>&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype">double</span> measureResidual(<span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix&lt;double&gt;</a>&amp; <a class="code hl_function" href="classemberfield_1_1linalg_1_1IterationContext.html#a9225fc4476bc2883ca1a15c87db42b4b">matrix</a>,</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1Vector.html">emberfield::Vector&lt;double&gt;</a>&amp; rhs, <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1Vector.html">emberfield::Vector&lt;double&gt;</a>&amp; x,</div>
+<div class="line">    <a class="code hl_class" href="classemberfield_1_1Vector.html">emberfield::Vector&lt;double&gt;</a>&amp; <a class="code hl_function" href="classemberfield_1_1linalg_1_1IterationContext.html#a48a1839ff482ace3e3170e21e03a4190">residual</a>) {</div>
+<div class="line">    <a class="code hl_class" href="classemberfield_1_1linalg_1_1IterationContext.html">emberfield::linalg::IterationContext&lt;double&gt;</a> context(<a class="code hl_function" href="classemberfield_1_1linalg_1_1IterationContext.html#a9225fc4476bc2883ca1a15c87db42b4b">matrix</a>);</div>
+<div class="line">    <span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1linalg_1_1IterationContext.html#ad6b8980dda54db7a9fbbd8ea646636e1">operations</a> = context.operations();</div>
+<div class="line">    <a class="code hl_function" href="classemberfield_1_1linalg_1_1IterationContext.html#ad6b8980dda54db7a9fbbd8ea646636e1">operations</a>.residual(rhs, x, <a class="code hl_function" href="classemberfield_1_1linalg_1_1IterationContext.html#a48a1839ff482ace3e3170e21e03a4190">residual</a>);</div>
+<div class="line">    <span class="keywordflow">return</span> <a class="code hl_function" href="classemberfield_1_1linalg_1_1IterationContext.html#ad6b8980dda54db7a9fbbd8ea646636e1">operations</a>.norm(<a class="code hl_function" href="classemberfield_1_1linalg_1_1IterationContext.html#a48a1839ff482ace3e3170e21e03a4190">residual</a>);</div>
+<div class="line">}</div>
+<div class="ttc" id="aIterationContext_8cuh_html"><div class="ttname"><a href="IterationContext_8cuh.html">IterationContext.cuh</a></div><div class="ttdoc">管理迭代算法借用的矩阵及向量执行资源。</div></div>
+<div class="ttc" id="aclassemberfield_1_1CsrMatrix_html"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix</a></div><div class="ttdoc">拥有零基压缩稀疏行布局的形状、结构与数值。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:64</div></div>
+<div class="ttc" id="aclassemberfield_1_1Vector_html"><div class="ttname"><a href="classemberfield_1_1Vector.html">emberfield::Vector</a></div><div class="ttdoc">拥有线性代数向量或工作向量所使用的连续一维存储。</div><div class="ttdef"><b>Definition</b> Vector.cuh:47</div></div>
+<div class="ttc" id="aclassemberfield_1_1linalg_1_1IterationContext_html"><div class="ttname"><a href="classemberfield_1_1linalg_1_1IterationContext.html">emberfield::linalg::IterationContext</a></div><div class="ttdoc">持有与一份规范 CSR 绑定的迭代执行上下文。</div><div class="ttdef"><b>Definition</b> IterationContext.cuh:51</div></div>
+<div class="ttc" id="aclassemberfield_1_1linalg_1_1IterationContext_html_a48a1839ff482ace3e3170e21e03a4190"><div class="ttname"><a href="classemberfield_1_1linalg_1_1IterationContext.html#a48a1839ff482ace3e3170e21e03a4190">emberfield::linalg::IterationContext::residual</a></div><div class="ttdeci">void residual(const Vector&lt; T &gt; &amp;rhs, const Vector&lt; T &gt; &amp;x, Vector&lt; T &gt; &amp;out)</div><div class="ttdoc">计算并覆盖输出为 rhs - A*x。</div><div class="ttdef"><b>Definition</b> IterationContext.cuh:120</div></div>
+<div class="ttc" id="aclassemberfield_1_1linalg_1_1IterationContext_html_a9225fc4476bc2883ca1a15c87db42b4b"><div class="ttname"><a href="classemberfield_1_1linalg_1_1IterationContext.html#a9225fc4476bc2883ca1a15c87db42b4b">emberfield::linalg::IterationContext::matrix</a></div><div class="ttdeci">const CsrMatrix&lt; T, I &gt; &amp; matrix() const noexcept</div><div class="ttdoc">借用绑定的规范矩阵。</div><div class="ttdef"><b>Definition</b> IterationContext.cuh:92</div></div>
+<div class="ttc" id="aclassemberfield_1_1linalg_1_1IterationContext_html_ad6b8980dda54db7a9fbbd8ea646636e1"><div class="ttname"><a href="classemberfield_1_1linalg_1_1IterationContext.html#ad6b8980dda54db7a9fbbd8ea646636e1">emberfield::linalg::IterationContext::operations</a></div><div class="ttdeci">operators::IterationOperations&lt; T, I &gt; operations() const noexcept</div><div class="ttdoc">借出矩阵与 BLAS 运算接口。</div><div class="ttdef"><b>Definition</b> IterationContext.cuh:97</div></div>
 </div><!-- fragment --> </dd></dl>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a531fa697fddf3420e5bfc91aec019e27" name="a531fa697fddf3420e5bfc91aec019e27"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a531fa697fddf3420e5bfc91aec019e27">&#9670;&#160;</a></span>IterationContext() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a531fa697fddf3420e5bfc91aec019e27">&#9670;&#160;</a></span>IterationContext() <span class="overload">[1/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;Scalar T, CsrIndex I&gt; </div>
+template&lt;Scalar T, CsrIndex I = int&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -178,31 +196,80 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">explicit</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>建立矩阵快照及库资源。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
+<p>从普通 CSR 准备独立规范快照和执行资源。 </p>
+<p>校验库尺寸，在矩阵设备规范化 CSR 并验证系数有限性，然后创建 SpMV 和 BLAS 资源。 准备失败时清理候选资源。 </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">matrix</td><td>有限值 CSR。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>来源矩阵，借用到构造返回。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>CUDA 设备可用，维度不超过 INT_MAX。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1linalg_1_1IterationContext.html">IterationContext&lt;double&gt;</a> context(<a class="code hl_function" href="classemberfield_1_1linalg_1_1IterationContext.html#a9225fc4476bc2883ca1a15c87db42b4b">matrix</a>); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>外部矩阵写入已完成。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>行列数或输入规模超出相关运算范围。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>无法规范化或结果出现非有限系数。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>设备、数学库及内存分配异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
-<a id="a5d20190614cd6d41b5205d7da6fc31c0" name="a5d20190614cd6d41b5205d7da6fc31c0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5d20190614cd6d41b5205d7da6fc31c0">&#9670;&#160;</a></span>~IterationContext()</h2>
+<a id="af7e5622373bab7298f212e38b8a3c613" name="af7e5622373bab7298f212e38b8a3c613"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7e5622373bab7298f212e38b8a3c613">&#9670;&#160;</a></span>IterationContext() <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;Scalar T, CsrIndex I&gt; </div>
+template&lt;Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html">emberfield::linalg::IterationContext</a>&lt; T, I &gt;::IterationContext </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1linalg_1_1detail_1_1CanonicalCsrSnapshot.html">detail::CanonicalCsrSnapshot</a>&lt; T, I &gt;&#160;</td>
+          <td class="paramname"><em>snapshot</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>共享已有规范快照并建立独立执行资源。 </p>
+<p>进入快照设备，为本上下文创建描述符、乘法暂存和 BLAS 资源。 </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">snapshot</td><td>按值接收的有效规范快照。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>行列数超出计算库尺寸范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>设备、数学库及内存分配异常向调用方传播。 </dd></dl>
+
+</div>
+</div>
+<a id="a4cfa02eb8f5008a97ec78e878c3ecdd8" name="a4cfa02eb8f5008a97ec78e878c3ecdd8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4cfa02eb8f5008a97ec78e878c3ecdd8">&#9670;&#160;</a></span>~IterationContext()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Scalar T, CsrIndex I = int&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -221,14 +288,12 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>释放所属设备上的资源，无参数、无额外约束。 </p>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">{ <a class="code hl_class" href="classemberfield_1_1linalg_1_1IterationContext.html">IterationContext&lt;double&gt;</a> context(<a class="code hl_function" href="classemberfield_1_1linalg_1_1IterationContext.html#a9225fc4476bc2883ca1a15c87db42b4b">matrix</a>); } </div>
-</div><!-- fragment --> </dd></dl>
+<p>释放迭代上下文所持的计划和库资源。 </p>
 
 </div>
 </div>
 <a id="a50c5deda3149e2ede425fc8d57783ba0" name="a50c5deda3149e2ede425fc8d57783ba0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a50c5deda3149e2ede425fc8d57783ba0">&#9670;&#160;</a></span>IterationContext() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a50c5deda3149e2ede425fc8d57783ba0">&#9670;&#160;</a></span>IterationContext() <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -264,7 +329,10 @@ template&lt;Scalar T, CsrIndex I = int&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;Scalar T, CsrIndex I&gt; </div>
+template&lt;Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void <a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html">emberfield::linalg::IterationContext</a>&lt; T, I &gt;::axpy </td>
@@ -290,20 +358,24 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
           <td></td><td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>执行 y+=alpha*x。 </p>
+<p>同步累加 y += alpha*x。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">alpha</td><td>系数。</td></tr>
-    <tr><td class="paramname">x</td><td>输入。</td></tr>
-    <tr><td class="paramname">y</td><td>输出。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">alpha</td><td>缩放系数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>源向量。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">y</td><td>等长累加目标。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>等长 global 向量，同设备。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line">context.axpy(1, x, y); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>向量满足底层全局存储、设备和别名要求。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>库、形状及执行异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -313,7 +385,10 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;Scalar T, CsrIndex I&gt; </div>
+template&lt;Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void <a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html">emberfield::linalg::IterationContext</a>&lt; T, I &gt;::clear </td>
@@ -323,18 +398,76 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>将工作向量清零。 </p>
+<p>同步清零已分配的全局存储向量。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">x</td><td>输入输出。</td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">x</td><td>待清零的向量，非空时须属于计划设备。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>同设备 global 向量。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line">context.clear(x); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>设备或清零错误向调用方传播。 </dd></dl>
+
+</div>
+</div>
+<a id="a1592081605444de3b79e14f18aa34e6e" name="a1592081605444de3b79e14f18aa34e6e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1592081605444de3b79e14f18aa34e6e">&#9670;&#160;</a></span>copy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html">emberfield::linalg::IterationContext</a>&lt; T, I &gt;::copy </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramname"><em>source</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramname"><em>target</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>将源向量复制到目标已有分配。 </p>
+<p>直接使用向量传输接口，目标保留自身策略及地址。自复制由存储层处理。 </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">source</td><td>输入向量。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">target</td><td>等长目标，非空时须与源同设备。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>外部冲突访问已完成。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>两向量长度或设备不匹配。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>传输失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -344,7 +477,10 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;Scalar T, CsrIndex I&gt; </div>
+template&lt;Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">T <a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html">emberfield::linalg::IterationContext</a>&lt; T, I &gt;::dot </td>
@@ -364,19 +500,23 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
           <td></td><td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>计算点积。 </p>
+<p>计算两个实数向量的内积。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">x</td><td>输入。</td></tr>
-    <tr><td class="paramname">y</td><td>输入。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>左向量。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">y</td><td>等长右向量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>等长 global 向量，同设备。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>点积。<div class="fragment"><div class="line"><span class="keyword">auto</span> d = context.dot(x, y); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>已同步的主机内积，空向量时为零。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>非空向量使用计划设备上的全局存储。 </dd></dl>
 
 </div>
 </div>
@@ -386,7 +526,10 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;Scalar T, CsrIndex I&gt; </div>
+template&lt;Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void <a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html">emberfield::linalg::IterationContext</a>&lt; T, I &gt;::jacobi </td>
@@ -424,22 +567,26 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
           <td></td><td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>执行 <a class="el" href="classemberfield_1_1Jacobi.html" title="复用逆对角线和向量缓存执行加权 Jacobi；实例不可并发调用。">Jacobi</a> 更新 x+=weight*inverse*(rhs-product)。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
+<p>用已有矩阵乘积执行一次带权 <a class="el" href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。">Jacobi</a> 更新。 </p>
+<p>将 weight 乘以 inverse 与 rhs - product 的逐点乘积，再累加至 x。 </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">weight</td><td>松弛系数。</td></tr>
-    <tr><td class="paramname">inverse</td><td>逆对角线。</td></tr>
-    <tr><td class="paramname">rhs</td><td>右端项。 </td></tr>
-    <tr><td class="paramname">product</td><td>已计算的 A*x。</td></tr>
-    <tr><td class="paramname">x</td><td>输入输出。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">weight</td><td>本轮校正权重。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">inverse</td><td>逆对角。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rhs</td><td>原系统右端。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">product</td><td>与当前 x 对应的已有矩阵乘积。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">x</td><td>当前近似解及更新目标。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>等长 global 向量且同设备。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">context.jacobi(0.7, inverse, rhs, product, x); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>向量等长并使用计划设备上的全局存储。x 与只读输入独立。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>CUDA 或输入检查异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -449,7 +596,7 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;Scalar T, CsrIndex I&gt; </div>
+template&lt;Scalar T, CsrIndex I = int&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -463,14 +610,13 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>获取矩阵快照，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读矩阵。 <div class="fragment"><div class="line"><span class="keyword">auto</span> n = context.matrix().rowCount(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用绑定的规范矩阵。 </p>
+<dl class="section return"><dt>Returns</dt><dd>当前快照中的只读矩阵引用。 </dd></dl>
 
 </div>
 </div>
@@ -480,7 +626,10 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;Scalar T, CsrIndex I&gt; </div>
+template&lt;Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void <a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html">emberfield::linalg::IterationContext</a>&lt; T, I &gt;::multiply </td>
@@ -500,19 +649,29 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
           <td></td><td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>计算 y=A*x。 </p>
+<p>使用已准备的稀疏计划计算 A*x。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">x</td><td>输入。</td></tr>
-    <tr><td class="paramname">y</td><td>输出。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>全局存储的输入向量，长度等于矩阵列数。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">y</td><td>全局存储的输出向量，长度等于矩阵行数。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>维度匹配，不别名，global 存储且同设备。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">context.multiply(x, y); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>非空向量属于计划设备，输入输出独立，外部冲突访问已完成。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>形状、设备、存储或别名检查失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>CUDA 或库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -522,7 +681,10 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;Scalar T, CsrIndex I&gt; </div>
+template&lt;Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">T <a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html">emberfield::linalg::IterationContext</a>&lt; T, I &gt;::norm </td>
@@ -532,18 +694,51 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>计算二范数。 </p>
+<p>计算向量的二范数。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">x</td><td>输入。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>全局存储向量，非空时属于计划设备。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>global 向量，同设备。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>二范数。<div class="fragment"><div class="line"><span class="keyword">auto</span> n = context.norm(x); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>已同步的主机二范数，空向量时为零。 </dd></dl>
+
+</div>
+</div>
+<a id="ad6b8980dda54db7a9fbbd8ea646636e1" name="ad6b8980dda54db7a9fbbd8ea646636e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6b8980dda54db7a9fbbd8ea646636e1">&#9670;&#160;</a></span>operations()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classemberfield_1_1operators_1_1IterationOperations.html">operators::IterationOperations</a>&lt; T, I &gt; <a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html">emberfield::linalg::IterationContext</a>&lt; T, I &gt;::operations </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>借出矩阵与 BLAS 运算接口。 </p>
+<dl class="section return"><dt>Returns</dt><dd>借用当前计划和句柄的原语对象，其使用期受上下文约束。 </dd></dl>
 
 </div>
 </div>
@@ -583,7 +778,10 @@ template&lt;Scalar T, CsrIndex I = int&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;Scalar T, CsrIndex I&gt; </div>
+template&lt;Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void <a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html">emberfield::linalg::IterationContext</a>&lt; T, I &gt;::residual </td>
@@ -609,20 +807,31 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
           <td></td><td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>计算真实残差 out=rhs-A*x。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
+<p>计算并覆盖输出为 rhs - A*x。 </p>
+<p>先写入矩阵乘积，再取负并累加右端。中途计算失败时，out 可能保存部分结果。 </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">rhs</td><td>右端项。</td></tr>
-    <tr><td class="paramname">x</td><td>当前解。</td></tr>
-    <tr><td class="paramname">out</td><td>输出。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rhs</td><td>原系统右端，长度等于行数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>当前近似解，长度等于列数。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">out</td><td>已分配的残差向量，长度等于行数。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>维度匹配，同设备 global 向量，输出不与任一输入别名。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">context.residual(rhs, x, out); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>向量使用全局存储，非空向量在计划设备上。out 与两个输入独立，外部冲突访问已完成。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>形状、设备、存储或别名检查失败。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>所需运算超出库计数范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>CUDA 或库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -632,7 +841,10 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;Scalar T, CsrIndex I&gt; </div>
+template&lt;Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void <a class="el" href="classemberfield_1_1linalg_1_1IterationContext.html">emberfield::linalg::IterationContext</a>&lt; T, I &gt;::scale </td>
@@ -652,25 +864,27 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
           <td></td><td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>执行 x*=alpha。 </p>
+<p>同步将 x 原位乘以 alpha。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">alpha</td><td>系数。</td></tr>
-    <tr><td class="paramname">x</td><td>输入输出。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">alpha</td><td>缩放系数。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">x</td><td>计划设备上的全局存储向量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>global 向量，同设备。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line">context.scale(2, x); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>底层执行异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following files:<ul>
-<li>include/Numerics/LinearAlgebra/<a class="el" href="IterationContext_8cuh_source.html">IterationContext.cuh</a></li>
-<li>src/Numerics/LinearAlgebra/<a class="el" href="IterationContext_8cu.html">IterationContext.cu</a></li>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>include/Backend/Solver/LinearAlgebra/<a class="el" href="IterationContext_8cuh_source.html">IterationContext.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

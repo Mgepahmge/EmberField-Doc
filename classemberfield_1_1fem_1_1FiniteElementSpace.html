@@ -89,51 +89,75 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>组合拥有映射并共享只读Mesh的未约束标量空间。  
+<p>共享活动网格并拥有连续 P1 标量空间的映射表。  
  <a href="classemberfield_1_1fem_1_1FiniteElementSpace.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a3e157b23e1601df347bb323ff028c219" id="r_a3e157b23e1601df347bb323ff028c219"><td class="memItemLeft" align="right" valign="top">unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#a3e157b23e1601df347bb323ff028c219">dimension</a> () const noexcept</td></tr>
-<tr class="memdesc:a3e157b23e1601df347bb323ff028c219"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取维数；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a3e157b23e1601df347bb323ff028c219"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询活动参考单元的共同拓扑维数。  <br /></td></tr>
 <tr class="separator:a3e157b23e1601df347bb323ff028c219"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1c93fe4785b8e95a4f45a0eca505cf13" id="r_a1c93fe4785b8e95a4f45a0eca505cf13"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#a1c93fe4785b8e95a4f45a0eca505cf13">cellCount</a> () const noexcept</td></tr>
-<tr class="memdesc:a1c93fe4785b8e95a4f45a0eca505cf13"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取单元数；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a1c93fe4785b8e95a4f45a0eca505cf13"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询空间纳入的活动单元数。  <br /></td></tr>
 <tr class="separator:a1c93fe4785b8e95a4f45a0eca505cf13"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a359c039487e92e0a370daa720b8dc802" id="r_a359c039487e92e0a370daa720b8dc802"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#a359c039487e92e0a370daa720b8dc802">dofCount</a> () const noexcept</td></tr>
-<tr class="memdesc:a359c039487e92e0a370daa720b8dc802"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取DOF数；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a359c039487e92e0a370daa720b8dc802"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询全局连续标量自由度总数。  <br /></td></tr>
 <tr class="separator:a359c039487e92e0a370daa720b8dc802"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abcd6e56e1dbe30e6691a483c0f4cf376" id="r_abcd6e56e1dbe30e6691a483c0f4cf376"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1mesh_1_1Mesh.html">mesh::Mesh</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#abcd6e56e1dbe30e6691a483c0f4cf376">mesh</a> () const noexcept</td></tr>
-<tr class="memdesc:abcd6e56e1dbe30e6691a483c0f4cf376"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用Mesh；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:abcd6e56e1dbe30e6691a483c0f4cf376"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用构建空间所用的网格。  <br /></td></tr>
 <tr class="separator:abcd6e56e1dbe30e6691a483c0f4cf376"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2746af62e4fe413f7c84bacdbbc2b795" id="r_a2746af62e4fe413f7c84bacdbbc2b795"><td class="memItemLeft" align="right" valign="top">std::span&lt; const <a class="el" href="structemberfield_1_1mesh_1_1CellRef.html">mesh::CellRef</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#a2746af62e4fe413f7c84bacdbbc2b795">cells</a> () const noexcept</td></tr>
-<tr class="memdesc:a2746af62e4fe413f7c84bacdbbc2b795"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用活动顺序；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a2746af62e4fe413f7c84bacdbbc2b795"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用原网格单元引用序列。  <br /></td></tr>
 <tr class="separator:a2746af62e4fe413f7c84bacdbbc2b795"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aad3b80e6d619a5e98628842a9b634104" id="r_aad3b80e6d619a5e98628842a9b634104"><td class="memItemLeft" align="right" valign="top">std::span&lt; const <a class="el" href="namespaceemberfield_1_1fem.html#a31646bfb18bdf92a35a04b2ccf318c18">DofIndex</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#aad3b80e6d619a5e98628842a9b634104">cellDofs</a> (std::size_t cell) const</td></tr>
-<tr class="memdesc:aad3b80e6d619a5e98628842a9b634104"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取一行局部到全局映射。  <br /></td></tr>
+<tr class="memdesc:aad3b80e6d619a5e98628842a9b634104"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询活动行的局部到全局编号。  <br /></td></tr>
 <tr class="separator:aad3b80e6d619a5e98628842a9b634104"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3c99e6888420ef867aff23ea280a5090" id="r_a3c99e6888420ef867aff23ea280a5090"><td class="memItemLeft" align="right" valign="top">std::optional&lt; std::size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#a3c99e6888420ef867aff23ea280a5090">cellPosition</a> (<a class="el" href="structemberfield_1_1mesh_1_1CellRef.html">mesh::CellRef</a> cell) const noexcept</td></tr>
-<tr class="memdesc:a3c99e6888420ef867aff23ea280a5090"><td class="mdescLeft">&#160;</td><td class="mdescRight">二分定位活动单元。  <br /></td></tr>
+<tr class="memdesc:a3c99e6888420ef867aff23ea280a5090"><td class="mdescLeft">&#160;</td><td class="mdescRight">按网格单元身份二分定位活动行。  <br /></td></tr>
 <tr class="separator:a3c99e6888420ef867aff23ea280a5090"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abaa8bc59158901fab60f0d0846ef72e8" id="r_abaa8bc59158901fab60f0d0846ef72e8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1fem_1_1ElementKey.html">ElementKey</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#abaa8bc59158901fab60f0d0846ef72e8">elementKey</a> (std::size_t cell) const</td></tr>
-<tr class="memdesc:abaa8bc59158901fab60f0d0846ef72e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询单元有限元键。  <br /></td></tr>
+<tr class="memdesc:abaa8bc59158901fab60f0d0846ef72e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询活动单元的元型、基函数族和阶次。  <br /></td></tr>
 <tr class="separator:abaa8bc59158901fab60f0d0846ef72e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac09617290c3c58d5d3902a1f443ba39d" id="r_ac09617290c3c58d5d3902a1f443ba39d"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structemberfield_1_1fem_1_1DofInfo.html">DofInfo</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#ac09617290c3c58d5d3902a1f443ba39d">dofInfo</a> (<a class="el" href="namespaceemberfield_1_1fem.html#a31646bfb18bdf92a35a04b2ccf318c18">DofIndex</a> dof) const</td></tr>
-<tr class="memdesc:ac09617290c3c58d5d3902a1f443ba39d"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用DOF来源。  <br /></td></tr>
+<tr class="memdesc:ac09617290c3c58d5d3902a1f443ba39d"><td class="mdescLeft">&#160;</td><td class="mdescRight">按全局编号查询自由度来源。  <br /></td></tr>
 <tr class="separator:ac09617290c3c58d5d3902a1f443ba39d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa663c6a942e968c696561b474fb2abf1" id="r_aa663c6a942e968c696561b474fb2abf1"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="namespaceemberfield_1_1fem.html#a31646bfb18bdf92a35a04b2ccf318c18">DofIndex</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#aa663c6a942e968c696561b474fb2abf1">nodeDof</a> (<a class="el" href="namespaceemberfield_1_1mesh.html#a2756e80362636963939bd21799e85aef">mesh::Index</a> node) const</td></tr>
-<tr class="memdesc:aa663c6a942e968c696561b474fb2abf1"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询活动顶点的DOF。  <br /></td></tr>
+<tr class="memdesc:aa663c6a942e968c696561b474fb2abf1"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询网格节点在空间中的全局自由度。  <br /></td></tr>
 <tr class="separator:aa663c6a942e968c696561b474fb2abf1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:acf3637fb6c2cd156386e014f8f7ac35e" id="r_acf3637fb6c2cd156386e014f8f7ac35e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1fem_1_1SpaceBuildResult.html">SpaceBuildResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#acf3637fb6c2cd156386e014f8f7ac35e">buildFiniteElementSpace</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1mesh_1_1Mesh.html">mesh::Mesh</a> &gt;, std::span&lt; const <a class="el" href="structemberfield_1_1mesh_1_1CellRef.html">mesh::CellRef</a> &gt;, std::span&lt; const <a class="el" href="structemberfield_1_1fem_1_1ElementKey.html">ElementKey</a> &gt;, <a class="el" href="structemberfield_1_1fem_1_1SpaceLimits.html">SpaceLimits</a>)</td></tr>
-<tr class="memdesc:acf3637fb6c2cd156386e014f8f7ac35e"><td class="mdescLeft">&#160;</td><td class="mdescRight">构建连续P1空间；不依赖Case/JSON/CUDA。  <br /></td></tr>
-<tr class="separator:acf3637fb6c2cd156386e014f8f7ac35e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab36339eb39e57c800e258866cf3090f9" id="r_ab36339eb39e57c800e258866cf3090f9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1fem_1_1SpaceBuildResult.html">SpaceBuildResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#ab36339eb39e57c800e258866cf3090f9">buildFiniteElementSpace</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1mesh_1_1Mesh.html">mesh::Mesh</a> &gt; <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#abcd6e56e1dbe30e6691a483c0f4cf376">mesh</a>, std::span&lt; const <a class="el" href="structemberfield_1_1mesh_1_1CellRef.html">mesh::CellRef</a> &gt; active, std::span&lt; const <a class="el" href="structemberfield_1_1fem_1_1ElementKey.html">ElementKey</a> &gt; elements, <a class="el" href="structemberfield_1_1fem_1_1SpaceLimits.html">SpaceLimits</a> limits)</td></tr>
+<tr class="memdesc:ab36339eb39e57c800e258866cf3090f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">为活动单元构造连续一阶标量有限元空间。  <br /></td></tr>
+<tr class="separator:ab36339eb39e57c800e258866cf3090f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>组合拥有映射并共享只读Mesh的未约束标量空间。 </p>
-<p>不删除Dirichlet节点，不读取物性、不计算Jacobian，不合并周期节点。 调用者保证共形无悬挂网格；构建通过不等于几何、约束或可解性检查通过。 构建后只读查询可并发；底层Mesh不得通过其他别名替换、移动或修改。 复制深复制映射；移动后来源只允许析构或赋值。所有span受当前对象寿命限制。 </p><div class="fragment"><div class="line"><span class="keyword">auto</span> dofs=result.space_-&gt;cellDofs(0); </div>
+<div class="textblock"><p>共享活动网格并拥有连续 P1 标量空间的映射表。 </p>
+<p>二维使用完整 Triangle3，三维使用完整 Tet4，同一实例中的活动单元维数一致。按原网格的连续节点索引升序对参与的顶点编号。同一节点被多个单元引用时，共享一个全局自由度。坐标重合的不同节点仍分别编号。</p>
+<dl class="section user"><dt>活动行、局部号和全局号</dt><dd><a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#a2746af62e4fe413f7c84bacdbbc2b795" title="借用原网格单元引用序列。">cells()</a> 保持构建时的活动行序。cellDofs(e) 按母单元原有连接次序返回局部顶点到全局自由度的映射。cellPosition() 用原网格 CellRef 查询活动行，nodeDof() 接收原网格中的零基节点索引，dofInfo() 可以从全局自由度反查节点。活动行交换会改变逐单元数组次序，而同一顶点集合的全局编号依然按节点索引确定。</dd></dl>
+<dl class="section user"><dt>所有权与下游复用</dt><dd>空间保存网格的共享所有权及活动序列和元型键的副本。查询返回的引用或 span 应在对应对象有效期内使用。边界迹由母单元局部侧顺序提取，后续可用同一编号准备约束和符号组装。周期、幽灵和分区关系由上层显式处理。</dd></dl>
+<dl class="section user"><dt>使用示例</dt><dd></dd></dl>
+<div class="fragment"><div class="line">std::vector&lt;emberfield::fem::DofIndex&gt; firstActiveCellDofs(</div>
+<div class="line">    std::shared_ptr&lt;const emberfield::mesh::Mesh&gt; <a class="code hl_function" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#abcd6e56e1dbe30e6691a483c0f4cf376">mesh</a>,</div>
+<div class="line">    std::span&lt;const emberfield::mesh::CellRef&gt; active,</div>
+<div class="line">    std::span&lt;const emberfield::fem::ElementKey&gt; keys) {</div>
+<div class="line">    <span class="keyword">using namespace </span><a class="code hl_namespace" href="namespaceemberfield_1_1fem.html">emberfield::fem</a>;</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> built = <a class="code hl_friend" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#ab36339eb39e57c800e258866cf3090f9">buildFiniteElementSpace</a>(<a class="code hl_function" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#abcd6e56e1dbe30e6691a483c0f4cf376">mesh</a>, active, keys);</div>
+<div class="line">    <span class="keywordflow">if</span> (!built.space_) {</div>
+<div class="line">        <span class="keywordflow">return</span> {};</div>
+<div class="line">    }</div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> row = built.space_-&gt;cellPosition(active.front());</div>
+<div class="line">    <span class="keywordflow">if</span> (!row) {</div>
+<div class="line">        <span class="keywordflow">return</span> {};</div>
+<div class="line">    }</div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> dofs = built.space_-&gt;cellDofs(*row);</div>
+<div class="line">    <span class="keywordflow">return</span> {dofs.begin(), dofs.end()};</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassemberfield_1_1fem_1_1FiniteElementSpace_html_ab36339eb39e57c800e258866cf3090f9"><div class="ttname"><a href="classemberfield_1_1fem_1_1FiniteElementSpace.html#ab36339eb39e57c800e258866cf3090f9">emberfield::fem::FiniteElementSpace::buildFiniteElementSpace</a></div><div class="ttdeci">friend SpaceBuildResult buildFiniteElementSpace(std::shared_ptr&lt; const mesh::Mesh &gt; mesh, std::span&lt; const mesh::CellRef &gt; active, std::span&lt; const ElementKey &gt; elements, SpaceLimits limits)</div><div class="ttdoc">为活动单元构造连续一阶标量有限元空间。</div></div>
+<div class="ttc" id="aclassemberfield_1_1fem_1_1FiniteElementSpace_html_abcd6e56e1dbe30e6691a483c0f4cf376"><div class="ttname"><a href="classemberfield_1_1fem_1_1FiniteElementSpace.html#abcd6e56e1dbe30e6691a483c0f4cf376">emberfield::fem::FiniteElementSpace::mesh</a></div><div class="ttdeci">const mesh::Mesh &amp; mesh() const noexcept</div><div class="ttdoc">借用构建空间所用的网格。</div><div class="ttdef"><b>Definition</b> Space.cuh:159</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1fem_html"><div class="ttname"><a href="namespaceemberfield_1_1fem.html">emberfield::fem</a></div><div class="ttdoc">提供参考有限元、求积规则和数值诊断类型。</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a1c93fe4785b8e95a4f45a0eca505cf13" name="a1c93fe4785b8e95a4f45a0eca505cf13"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1c93fe4785b8e95a4f45a0eca505cf13">&#9670;&#160;</a></span>cellCount()</h2>
@@ -158,9 +182,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>获取单元数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>活动单元数。<div class="fragment"><div class="line"><span class="keyword">auto</span> n=s.cellCount(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询空间纳入的活动单元数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>活动行数。 </dd></dl>
 
 </div>
 </div>
@@ -180,16 +203,20 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>获取一行局部到全局映射。 </p>
+<p>查询活动行的局部到全局编号。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">cell</td><td>空间内行号，非单元tag。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">cell</td><td>零基活动行号，范围为 [0, <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#a1c93fe4785b8e95a4f45a0eca505cf13" title="查询空间纳入的活动单元数。">cellCount()</a>)。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>cell小于cellCount。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>只读span；越界抛out_of_range。 <div class="fragment"><div class="line"><span class="keyword">auto</span> row=s.cellDofs(0); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>按母单元连接顺序排列的只读视图，随空间对象有效。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::out_of_range</td><td>活动行越界。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -217,16 +244,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>二分定位活动单元。 </p>
+<p>按网格单元身份二分定位活动行。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">cell</td><td>Mesh中的单元位置。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">cell</td><td>原网格的块索引和块内行。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>可选空间行号；非活动单元为空，不抛输入异常。<div class="fragment"><div class="line"><span class="keyword">auto</span> e=s.cellPosition({0,0}); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>对应的零基活动行。查无该单元时为空。 </dd></dl>
 
 </div>
 </div>
@@ -253,9 +278,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>借用活动顺序；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>对象寿命内的只读span。 <div class="fragment"><div class="line"><span class="keyword">auto</span> c=s.cells(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用原网格单元引用序列。 </p>
+<dl class="section return"><dt>Returns</dt><dd>按活动输入顺序保存的视图，随空间对象有效。 </dd></dl>
 
 </div>
 </div>
@@ -282,9 +306,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>获取维数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>2或3。<div class="fragment"><div class="line"><span class="keyword">auto</span> d=s.dimension(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询活动参考单元的共同拓扑维数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>二维三角形空间为 2，三维四面体空间为 3。 </dd></dl>
 
 </div>
 </div>
@@ -311,9 +334,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>获取DOF数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>全局DOF数。<div class="fragment"><div class="line"><span class="keyword">auto</span> n=s.dofCount(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询全局连续标量自由度总数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>活动顶点去重后得到的全局向量长度。 </dd></dl>
 
 </div>
 </div>
@@ -333,16 +355,20 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>借用DOF来源。 </p>
+<p>按全局编号查询自由度来源。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">dof</td><td>全局编号。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dof</td><td>零基全局自由度编号。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>dof有效。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>只读引用；越界抛out_of_range。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; info=s.dofInfo(0); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>源信息的只读引用，随空间对象有效。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::out_of_range</td><td>全局编号越界。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -370,16 +396,20 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询单元有限元键。 </p>
+<p>查询活动单元的元型、基函数族和阶次。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">cell</td><td>空间内行号。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">cell</td><td>零基活动行号。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>cell有效。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>键值；越界抛out_of_range。<div class="fragment"><div class="line"><span class="keyword">auto</span> k=s.elementKey(0); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>该行的参考元目录键。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::out_of_range</td><td>活动行越界。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -406,9 +436,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>借用Mesh；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>对象寿命内的只读引用。 <div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; m=s.mesh(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用构建空间所用的网格。 </p>
+<dl class="section return"><dt>Returns</dt><dd>原共享网格的只读引用。 </dd></dl>
 
 </div>
 </div>
@@ -428,22 +457,26 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>查询活动顶点的DOF。 </p>
+<p>查询网格节点在空间中的全局自由度。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">node</td><td>Mesh节点位置。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">node</td><td>原网格节点的零基数组索引。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>node在Mesh内。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>可选编号；未参与节点为空，节点越界抛out_of_range。 <div class="fragment"><div class="line"><span class="keyword">auto</span> i=s.nodeDof(0); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>对应自由度。有效节点未参与活动空间时为空。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::out_of_range</td><td>原网格节点索引越界。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="acf3637fb6c2cd156386e014f8f7ac35e" name="acf3637fb6c2cd156386e014f8f7ac35e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acf3637fb6c2cd156386e014f8f7ac35e">&#9670;&#160;</a></span>buildFiniteElementSpace</h2>
+<a id="ab36339eb39e57c800e258866cf3090f9" name="ab36339eb39e57c800e258866cf3090f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab36339eb39e57c800e258866cf3090f9">&#9670;&#160;</a></span>buildFiniteElementSpace</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -473,7 +506,7 @@ Friends</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype"><a class="el" href="structemberfield_1_1fem_1_1SpaceLimits.html">SpaceLimits</a>&#160;</td>
-          <td class="paramname"><em>limits</em> = <code>{}</code>&#160;</td>
+          <td class="paramname"><em>limits</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -488,33 +521,31 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>构建连续P1空间；不依赖Case/JSON/CUDA。 </p>
+<p>为活动单元构造连续一阶标量有限元空间。 </p>
+<p>先检查网格、活动表与元型键数组的关联及资源上限。逐行验证单元引用、统一维数和完整一阶几何布局。构建器分别检查重复 CellRef、单元内重复节点以及不同单元引用相同完整节点集合的情况。顶点连接按原顺序记录，拓扑重复判定使用节点身份。</p>
+<dl class="section user"><dt>编号与查找表</dt><dd>按节点索引排序去重后产生全局自由度，验证唯一编号规模。局部编号表沿每个单元原连接顺序填充，活动行保留输入次序。另建按 CellRef 排序的辅助查找表，便于原网格单元身份反查活动行。</dd></dl>
+<dl class="section user"><dt>诊断和发布</dt><dd>异常的网格输入、预算超限或元型错配进入结果诊断。周期或分区关系存在时报告 UnappliedRelations 警告，空间仍按本地连接构建。保留错误标志独立于诊断容量，只有全部必要检查通过才移入共享空间。后续物理入口可以对该空间执行自己的适用性检查。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">mesh</td><td>共享只读网格。</td></tr>
-    <tr><td class="paramname">active</td><td>唯一有效、同维的活动单元。 </td></tr>
-    <tr><td class="paramname">elements</td><td>每活动单元的有限元键。</td></tr>
-    <tr><td class="paramname">limits</td><td>正资源预算。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">mesh</td><td>非空网格的共享所有权。空指针形成诊断。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">active</td><td>非空活动单元引用数组，顺序成为空间行序。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">elements</td><td>与 active 逐行对应的连续 Lagrange P1 元型键。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">limits</td><td>活动行、局部和全局自由度及诊断上限。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>调用者保证几何共形无悬挂，且不通过别名修改底层Mesh；输入span只在调用期借用。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>完整空间或限长诊断；非法输入和超限不发布部分空间。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>空间或失败报告。成功时也可能附有未应用网格关系的警告。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>非法限额；标准资源异常传播。无设备操作。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_friend" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#acf3637fb6c2cd156386e014f8f7ac35e">buildFiniteElementSpace</a>(<a class="code hl_function" href="classemberfield_1_1fem_1_1FiniteElementSpace.html#abcd6e56e1dbe30e6691a483c0f4cf376">mesh</a>,active,keys); </div>
-<div class="ttc" id="aclassemberfield_1_1fem_1_1FiniteElementSpace_html_abcd6e56e1dbe30e6691a483c0f4cf376"><div class="ttname"><a href="classemberfield_1_1fem_1_1FiniteElementSpace.html#abcd6e56e1dbe30e6691a483c0f4cf376">emberfield::fem::FiniteElementSpace::mesh</a></div><div class="ttdeci">const mesh::Mesh &amp; mesh() const noexcept</div><div class="ttdoc">借用Mesh；无参数无额外前提。</div><div class="ttdef"><b>Definition</b> Space.cuh:77</div></div>
-<div class="ttc" id="aclassemberfield_1_1fem_1_1FiniteElementSpace_html_acf3637fb6c2cd156386e014f8f7ac35e"><div class="ttname"><a href="classemberfield_1_1fem_1_1FiniteElementSpace.html#acf3637fb6c2cd156386e014f8f7ac35e">emberfield::fem::FiniteElementSpace::buildFiniteElementSpace</a></div><div class="ttdeci">friend SpaceBuildResult buildFiniteElementSpace(std::shared_ptr&lt; const mesh::Mesh &gt;, std::span&lt; const mesh::CellRef &gt;, std::span&lt; const ElementKey &gt;, SpaceLimits)</div><div class="ttdoc">构建连续P1空间；不依赖Case/JSON/CUDA。</div><div class="ttdef"><b>Definition</b> Space.cu:61</div></div>
-</div><!-- fragment --> </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>任一限额为零。 </td></tr>
   </table>
   </dd>
 </dl>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following files:<ul>
-<li>include/FEM/Space/<a class="el" href="Space_8cuh_source.html">Space.cuh</a></li>
-<li>src/FEM/Space/<a class="el" href="Space_8cu.html">Space.cu</a></li>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>include/Backend/FEM/Space/<a class="el" href="Space_8cuh_source.html">Space.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

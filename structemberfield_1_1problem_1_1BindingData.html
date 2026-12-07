@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>完整绑定构建值，由bindCase临时构造，不直接公开为已验证结果。  
+<p>持有绑定所需的输入快照和按索引对应的活动域关系。  
  <a href="structemberfield_1_1problem_1_1BindingData.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -125,11 +125,10 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a81fc2877aaabd97b63cf081cc77ce97a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>完整绑定构建值，由bindCase临时构造，不直接公开为已验证结果。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1BindingData.html">BindingData</a> data; data.<a class="code hl_variable" href="structemberfield_1_1problem_1_1BindingData.html#a1ef89e473975f095fb42e97126d5b172">mesh_</a>=mesh; </div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1BindingData_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1BindingData.html">emberfield::problem::BindingData</a></div><div class="ttdoc">完整绑定构建值，由bindCase临时构造，不直接公开为已验证结果。</div><div class="ttdef"><b>Definition</b> Binding.cuh:36</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1BindingData_html_a1ef89e473975f095fb42e97126d5b172"><div class="ttname"><a href="structemberfield_1_1problem_1_1BindingData.html#a1ef89e473975f095fb42e97126d5b172">emberfield::problem::BindingData::mesh_</a></div><div class="ttdeci">std::shared_ptr&lt; const mesh::Mesh &gt; mesh_</div><div class="ttdoc">不可变网格所有权。</div><div class="ttdef"><b>Definition</b> Binding.cuh:37</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>持有绑定所需的输入快照和按索引对应的活动域关系。 </p>
+<p>active_ 的行序用于 materialIndices_，后者引用 definition_.materials_。三个 <a class="el" href="structemberfield_1_1problem_1_1BoundSelection.html" title="保存单条定义到网格成员的映射。">BoundSelection</a> 数组各自引用对应定义类别。侧拓扑按活动单元建立，因而外侧表示只属于一个活动母单元的侧。拓扑和边界关联完整时，绝热列表以相同的侧索引保存未覆盖外侧。</p>
+<p>实体索引各有自己的作用域。活动行索引的是 active_，其中的 CellRef 才用于查询 Mesh 的块及块内行。materialIndices_ 指向材料表，sources_ 中的 definitionIndex_ 指向源定义。外侧的用途和母单元要从 topology_ 读取，facets_ 中的编号索引的是共享拓扑表。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="aebe380590e4237fa957bc424b73ea3bf" name="aebe380590e4237fa957bc424b73ea3bf"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aebe380590e4237fa957bc424b73ea3bf">&#9670;&#160;</a></span>active_</h2>
 
@@ -291,7 +290,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Binding_8cuh_source.html">Binding.cuh</a></li>
+<li>include/Backend/Case/<a class="el" href="Binding_8cuh_source.html">Binding.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

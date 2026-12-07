@@ -89,36 +89,63 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>排序唯一的全空间温度约束及压缩来源，不缩减空间。  
+<p>按全局编号保存规定温度、起点值和边界定义来源。  
  <a href="classemberfield_1_1problem_1_1DirichletConstraints.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a7709a5e7b897cb25a9d2a78d1ec35e3f" id="r_a7709a5e7b897cb25a9d2a78d1ec35e3f"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="namespaceemberfield_1_1fem.html#a31646bfb18bdf92a35a04b2ccf318c18">fem::DofIndex</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1DirichletConstraints.html#a7709a5e7b897cb25a9d2a78d1ec35e3f">dofs</a> () const noexcept</td></tr>
-<tr class="memdesc:a7709a5e7b897cb25a9d2a78d1ec35e3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">规定温度DOF；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a7709a5e7b897cb25a9d2a78d1ec35e3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询升序排列的受约束全局自由度。  <br /></td></tr>
 <tr class="separator:a7709a5e7b897cb25a9d2a78d1ec35e3f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9ae5bbd8b8cc5f968269ca15077f7921" id="r_a9ae5bbd8b8cc5f968269ca15077f7921"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; double &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1DirichletConstraints.html#a9ae5bbd8b8cc5f968269ca15077f7921">temperatures</a> () const noexcept</td></tr>
-<tr class="memdesc:a9ae5bbd8b8cc5f968269ca15077f7921"><td class="mdescLeft">&#160;</td><td class="mdescRight">K值；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a9ae5bbd8b8cc5f968269ca15077f7921"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询与 <a class="el" href="classemberfield_1_1problem_1_1DirichletConstraints.html#a7709a5e7b897cb25a9d2a78d1ec35e3f" title="查询升序排列的受约束全局自由度。">dofs()</a> 逐项对应的起始温度，单位为开尔文。  <br /></td></tr>
 <tr class="separator:a9ae5bbd8b8cc5f968269ca15077f7921"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5b014c99152a2d82c3af499b1051e3ff" id="r_a5b014c99152a2d82c3af499b1051e3ff"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; std::size_t &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1DirichletConstraints.html#a5b014c99152a2d82c3af499b1051e3ff">sourceOffsets</a> () const noexcept</td></tr>
-<tr class="memdesc:a5b014c99152a2d82c3af499b1051e3ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">来源段边界；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a5b014c99152a2d82c3af499b1051e3ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询各约束的来源段偏移。  <br /></td></tr>
 <tr class="separator:a5b014c99152a2d82c3af499b1051e3ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af34d40fad8690f8f475e2e480c25b287" id="r_af34d40fad8690f8f475e2e480c25b287"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; std::size_t &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1DirichletConstraints.html#af34d40fad8690f8f475e2e480c25b287">sourceIndices</a> () const noexcept</td></tr>
-<tr class="memdesc:af34d40fad8690f8f475e2e480c25b287"><td class="mdescLeft">&#160;</td><td class="mdescRight">边界定义索引；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:af34d40fad8690f8f475e2e480c25b287"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询按约束分段的边界定义下标。  <br /></td></tr>
 <tr class="separator:af34d40fad8690f8f475e2e480c25b287"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
 <tr class="memitem:ad78a70615faf9e0130526cb71438e441" id="r_ad78a70615faf9e0130526cb71438e441"><td class="memItemLeft" align="right" valign="top">class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1DirichletConstraints.html#ad78a70615faf9e0130526cb71438e441">PreparedConditions</a></td></tr>
 <tr class="separator:ad78a70615faf9e0130526cb71438e441"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa504a426079fdb778e30d8bbb9d931db" id="r_aa504a426079fdb778e30d8bbb9d931db"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="classemberfield_1_1problem_1_1DirichletConstraints.html">DirichletConstraints</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1DirichletConstraints.html#aa504a426079fdb778e30d8bbb9d931db">buildDirichletConstraints</a> (const <a class="el" href="classemberfield_1_1problem_1_1BoundCase.html">BoundCase</a> &amp;, const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">fem::FiniteElementSpace</a> &amp;, std::size_t, <a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html">Diagnostics</a> &amp;)</td></tr>
-<tr class="memdesc:aa504a426079fdb778e30d8bbb9d931db"><td class="mdescLeft">&#160;</td><td class="mdescRight">归并规定温度。  <br /></td></tr>
-<tr class="separator:aa504a426079fdb778e30d8bbb9d931db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a14394d747fe637b9da56c68e7e80ff4e" id="r_a14394d747fe637b9da56c68e7e80ff4e"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="classemberfield_1_1problem_1_1DirichletConstraints.html">DirichletConstraints</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1DirichletConstraints.html#a14394d747fe637b9da56c68e7e80ff4e">buildDirichletConstraints</a> (const <a class="el" href="classemberfield_1_1problem_1_1BoundCase.html">BoundCase</a> &amp;bound, const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">fem::FiniteElementSpace</a> &amp;space, std::size_t maxAssociations, <a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html">Diagnostics</a> &amp;diagnostics)</td></tr>
+<tr class="memdesc:a14394d747fe637b9da56c68e7e80ff4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">从规定温度边界提取并归并全局约束。  <br /></td></tr>
+<tr class="separator:a14394d747fe637b9da56c68e7e80ff4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>排序唯一的全空间温度约束及压缩来源，不缩减空间。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> c=<a class="code hl_friend" href="classemberfield_1_1problem_1_1DirichletConstraints.html#aa504a426079fdb778e30d8bbb9d931db">buildDirichletConstraints</a>(b,s,limit,d); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1DirichletConstraints_html_aa504a426079fdb778e30d8bbb9d931db"><div class="ttname"><a href="classemberfield_1_1problem_1_1DirichletConstraints.html#aa504a426079fdb778e30d8bbb9d931db">emberfield::problem::DirichletConstraints::buildDirichletConstraints</a></div><div class="ttdeci">friend std::optional&lt; DirichletConstraints &gt; buildDirichletConstraints(const BoundCase &amp;, const fem::FiniteElementSpace &amp;, std::size_t, Diagnostics &amp;)</div><div class="ttdoc">归并规定温度。</div><div class="ttdef"><b>Definition</b> Conditions.cu:24</div></div>
+<div class="textblock"><p>按全局编号保存规定温度、起点值和边界定义来源。 </p>
+<p><a class="el" href="classemberfield_1_1problem_1_1DirichletConstraints.html#a7709a5e7b897cb25a9d2a78d1ec35e3f" title="查询升序排列的受约束全局自由度。">dofs()</a> 严格升序，temperatures() 与其同长，单位为开尔文。sourceOffsets() 长度为约束数加一，第 i 段为 [offsets[i], offsets[i + 1])，其中的 <a class="el" href="classemberfield_1_1problem_1_1DirichletConstraints.html#af34d40fad8690f8f475e2e480c25b287" title="查询按约束分段的边界定义下标。">sourceIndices()</a> 元素引用原边界定义数组。每段非空，来源下标升序去重。空约束保留一个零偏移。</p>
+<p>起点温度用于稳态约束或瞬态初值一致性检查。时间推进可沿相同的 DOF 和来源索引重新采样。返回的数组引用由约束对象持有，须在对象有效期内使用。</p>
+<dl class="section user"><dt>使用示例</dt><dd></dd></dl>
+<div class="fragment"><div class="line"><span class="keywordtype">void</span> readConstraintOrigins(<span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1problem_1_1BoundCase.html">emberfield::problem::BoundCase</a>&amp; bound,</div>
+<div class="line">                           <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">emberfield::fem::FiniteElementSpace</a>&amp; space) {</div>
+<div class="line">    <a class="code hl_class" href="classemberfield_1_1problem_1_1Diagnostics.html">emberfield::problem::Diagnostics</a> diagnostics(100);</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> fixed = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#aac86b705e2bbdbb1b5f4b8a05df89462">emberfield::problem::buildDirichletConstraints</a>(bound, space, 1000000, diagnostics);</div>
+<div class="line">    <span class="keywordflow">if</span> (!fixed || diagnostics.hasErrors()) {</div>
+<div class="line">        <span class="keywordflow">return</span>;</div>
+<div class="line">    }</div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; boundaries = bound.<a class="code hl_function" href="classemberfield_1_1problem_1_1BoundCase.html#aaa50607e6f0c565593940ab3fcee5146">data</a>().<a class="code hl_variable" href="structemberfield_1_1problem_1_1BindingData.html#a683430f39409f4157fb6166b6a639719">definition_</a>.<a class="code hl_variable" href="structemberfield_1_1problem_1_1CaseDefinition.html#a72e431887fd8dbd6faf08569f10e0d55">boundaries_</a>;</div>
+<div class="line">    <span class="keywordflow">for</span> (std::size_t i = 0; i &lt; fixed-&gt;dofs().size(); ++i) {</div>
+<div class="line">        <span class="keyword">const</span> <span class="keyword">auto</span> dof = fixed-&gt;dofs()[i];</div>
+<div class="line">        <span class="keyword">const</span> <span class="keyword">auto</span> kelvin = fixed-&gt;temperatures()[i];</div>
+<div class="line">        <span class="keyword">const</span> <span class="keyword">auto</span> firstSource = fixed-&gt;sourceOffsets()[i];</div>
+<div class="line">        <span class="keyword">const</span> <span class="keyword">auto</span>&amp; <span class="keywordtype">id</span> = boundaries.at(fixed-&gt;sourceIndices()[firstSource]).id_;</div>
+<div class="line">        (void)dof;</div>
+<div class="line">        (void)kelvin;</div>
+<div class="line">        (void)<span class="keywordtype">id</span>;</div>
+<div class="line">    }</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassemberfield_1_1fem_1_1FiniteElementSpace_html"><div class="ttname"><a href="classemberfield_1_1fem_1_1FiniteElementSpace.html">emberfield::fem::FiniteElementSpace</a></div><div class="ttdoc">共享活动网格并拥有连续 P1 标量空间的映射表。</div><div class="ttdef"><b>Definition</b> Space.cuh:138</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1BoundCase_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1BoundCase.html">emberfield::problem::BoundCase</a></div><div class="ttdoc">持有通过绑定检查的算例、活动网格和物理引用。</div><div class="ttdef"><b>Definition</b> Binding.cuh:125</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1BoundCase_html_aaa50607e6f0c565593940ab3fcee5146"><div class="ttname"><a href="classemberfield_1_1problem_1_1BoundCase.html#aaa50607e6f0c565593940ab3fcee5146">emberfield::problem::BoundCase::data</a></div><div class="ttdeci">const BindingData &amp; data() const noexcept</div><div class="ttdoc">借用定义快照、网格和已解析关联。</div><div class="ttdef"><b>Definition</b> Binding.cuh:131</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1Diagnostics_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1Diagnostics.html">emberfield::problem::Diagnostics</a></div><div class="ttdoc">按限额收集诊断并独立记录错误结论。</div><div class="ttdef"><b>Definition</b> Diagnostics.cuh:86</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_aac86b705e2bbdbb1b5f4b8a05df89462"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#aac86b705e2bbdbb1b5f4b8a05df89462">emberfield::problem::buildDirichletConstraints</a></div><div class="ttdeci">std::optional&lt; DirichletConstraints &gt; buildDirichletConstraints(const BoundCase &amp;bound, const fem::FiniteElementSpace &amp;space, std::size_t maxAssociations, Diagnostics &amp;diagnostics)</div><div class="ttdoc">从规定温度边界提取并归并全局约束。</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1BindingData_html_a683430f39409f4157fb6166b6a639719"><div class="ttname"><a href="structemberfield_1_1problem_1_1BindingData.html#a683430f39409f4157fb6166b6a639719">emberfield::problem::BindingData::definition_</a></div><div class="ttdeci">CaseDefinition definition_</div><div class="ttdoc">定义快照。</div><div class="ttdef"><b>Definition</b> Binding.cuh:78</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html_a72e431887fd8dbd6faf08569f10e0d55"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html#a72e431887fd8dbd6faf08569f10e0d55">emberfield::problem::CaseDefinition::boundaries_</a></div><div class="ttdeci">std::vector&lt; BoundaryCondition &gt; boundaries_</div><div class="ttdoc">外边界条件。</div><div class="ttdef"><b>Definition</b> Definition.cuh:437</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a7709a5e7b897cb25a9d2a78d1ec35e3f" name="a7709a5e7b897cb25a9d2a78d1ec35e3f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7709a5e7b897cb25a9d2a78d1ec35e3f">&#9670;&#160;</a></span>dofs()</h2>
@@ -143,9 +170,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>规定温度DOF；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.dofs(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询升序排列的受约束全局自由度。 </p>
+<dl class="section return"><dt>Returns</dt><dd>升序排列的受约束全局自由度。 </dd></dl>
 
 </div>
 </div>
@@ -172,9 +198,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>边界定义索引；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.sourceIndices();</div>
-</div><!-- fragment --> </dd></dl>
+<p>查询按约束分段的边界定义下标。 </p>
+<dl class="section return"><dt>Returns</dt><dd>按约束分段的边界定义下标。 </dd></dl>
 
 </div>
 </div>
@@ -201,9 +226,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>来源段边界；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.sourceOffsets();</div>
-</div><!-- fragment --> </dd></dl>
+<p>查询各约束的来源段偏移。 </p>
+<dl class="section return"><dt>Returns</dt><dd>各约束的来源段偏移。 </dd></dl>
 
 </div>
 </div>
@@ -230,15 +254,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>K值；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.temperatures(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询与 <a class="el" href="classemberfield_1_1problem_1_1DirichletConstraints.html#a7709a5e7b897cb25a9d2a78d1ec35e3f" title="查询升序排列的受约束全局自由度。">dofs()</a> 逐项对应的起始温度，单位为开尔文。 </p>
+<dl class="section return"><dt>Returns</dt><dd>与 <a class="el" href="classemberfield_1_1problem_1_1DirichletConstraints.html#a7709a5e7b897cb25a9d2a78d1ec35e3f" title="查询升序排列的受约束全局自由度。">dofs()</a> 逐项对应的起始温度，单位为开尔文。 </dd></dl>
 
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="aa504a426079fdb778e30d8bbb9d931db" name="aa504a426079fdb778e30d8bbb9d931db"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa504a426079fdb778e30d8bbb9d931db">&#9670;&#160;</a></span>buildDirichletConstraints</h2>
+<a id="a14394d747fe637b9da56c68e7e80ff4e" name="a14394d747fe637b9da56c68e7e80ff4e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14394d747fe637b9da56c68e7e80ff4e">&#9670;&#160;</a></span>buildDirichletConstraints</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -283,23 +306,27 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>归并规定温度。 </p>
+<p>从规定温度边界提取并归并全局约束。 </p>
+<p>核对原网格、活动行和支持的温度元型。先验证每条规定温度选中的侧有唯一活动母单元，并累计迹自由度访问数。预算检查完成后，每个不同的边界定义与侧组合产生一组提案，温度取瞬态起点或稳态时刻零。</p>
+<p>提案按全局自由度、定义下标、母单元和局部侧排序。共享自由度上的场在整个分析区间比较，检查区间端点及曲线节点，对阶跃同时检查左极限。不同来源只有在场值一致时才可共用一个约束。结果保存升序自由度、起始值和去重的定义索引，以便后续重新采样。冲突诊断包含边界来源和可用的持久节点标签。</p>
+<dl class="section user"><dt>来源归并与空约束</dt><dd></dd></dl>
+<p>同一条边界经多个侧覆盖同一自由度时，只保留一个定义来源。不同定义的比较使用分析区间内的时间节点及分段左极限，因此起点相同、后续发生跳变的条件仍可能冲突。成功时来源段可用于逐步重新取样。无规定温度时偏移数组仍含首项零，便于与非空情况采用相同的分段读法。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">bound</td><td>绑定定义。</td></tr>
-    <tr><td class="paramname">space</td><td>同源空间。 </td></tr>
-    <tr><td class="paramname">maxAssociations</td><td>提案访问上限。</td></tr>
-    <tr><td class="paramname">diagnostics</td><td>追加诊断。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">bound</td><td>提供规定温度定义及活动域的侧拓扑。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">space</td><td>与 bound 共享网格、活动行和离散方式的温度空间。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">maxAssociations</td><td>展开前允许的迹自由度访问总数。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">diagnostics</td><td>追加同源、侧、预算和温度冲突诊断。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>正预算。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>有值表示成功（可空约束），冲突nullopt；系统异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> c=<a class="code hl_friend" href="classemberfield_1_1problem_1_1DirichletConstraints.html#aa504a426079fdb778e30d8bbb9d931db">buildDirichletConstraints</a>(b,s,limit,d); </div>
-</div><!-- fragment --> </dd></dl>
-<p>&lt; 全局编号。</p>
-<p>&lt; 规范化K值。</p>
-<p>&lt; 来源定义。</p>
-<p>&lt; 来源侧。</p>
+<dl class="section return"><dt>Returns</dt><dd>归并后的约束。没有规定温度时返回含空约束的 optional，检查失败时返回 std::nullopt。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>maxAssociations 为零。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -326,7 +353,7 @@ Friends</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Conditions_8cuh_source.html">Conditions.cuh</a></li>
+<li>include/Backend/Case/<a class="el" href="Backend_2Case_2Conditions_8cuh_source.html">Conditions.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

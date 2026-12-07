@@ -88,26 +88,25 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>节点或单纯形内插值项。  
+<p>保存用节点温度计算单个探针值的稀疏插值权重。  
  <a href="structemberfield_1_1thermal_1_1TemperatureSample.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:af385042b51c7ee01bfe0c260dd865340" id="r_af385042b51c7ee01bfe0c260dd865340"><td class="memItemLeft" align="right" valign="top">std::uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1TemperatureSample.html#af385042b51c7ee01bfe0c260dd865340">dofs_</a> [4]</td></tr>
-<tr class="memdesc:af385042b51c7ee01bfe0c260dd865340"><td class="mdescLeft">&#160;</td><td class="mdescRight">全局索引。  <br /></td></tr>
+<tr class="memdesc:af385042b51c7ee01bfe0c260dd865340"><td class="mdescLeft">&#160;</td><td class="mdescRight">温度向量中的全局自由度索引。  <br /></td></tr>
 <tr class="separator:af385042b51c7ee01bfe0c260dd865340"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a070d21edc061b1b9bac9a3ef59353246" id="r_a070d21edc061b1b9bac9a3ef59353246"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1TemperatureSample.html#a070d21edc061b1b9bac9a3ef59353246">weights_</a> [4]</td></tr>
-<tr class="memdesc:a070d21edc061b1b9bac9a3ef59353246"><td class="mdescLeft">&#160;</td><td class="mdescRight">非负重心权重，总和1。  <br /></td></tr>
+<tr class="memdesc:a070d21edc061b1b9bac9a3ef59353246"><td class="mdescLeft">&#160;</td><td class="mdescRight">与有效索引逐项对应的无量纲权重。  <br /></td></tr>
 <tr class="separator:a070d21edc061b1b9bac9a3ef59353246"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5129e89b2f2e7b705f3f84afa5771b33" id="r_a5129e89b2f2e7b705f3f84afa5771b33"><td class="memItemLeft" align="right" valign="top">unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1TemperatureSample.html#a5129e89b2f2e7b705f3f84afa5771b33">count_</a></td></tr>
-<tr class="memdesc:a5129e89b2f2e7b705f3f84afa5771b33"><td class="mdescLeft">&#160;</td><td class="mdescRight">1..4。  <br /></td></tr>
+<tr class="memdesc:a5129e89b2f2e7b705f3f84afa5771b33"><td class="mdescLeft">&#160;</td><td class="mdescRight">有效索引及权重项数，范围为 1 到 4。  <br /></td></tr>
 <tr class="separator:a5129e89b2f2e7b705f3f84afa5771b33"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>节点或单纯形内插值项。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1thermal_1_1TemperatureSample.html">TemperatureSample</a> s{}; </div>
-<div class="ttc" id="astructemberfield_1_1thermal_1_1TemperatureSample_html"><div class="ttname"><a href="structemberfield_1_1thermal_1_1TemperatureSample.html">emberfield::thermal::TemperatureSample</a></div><div class="ttdoc">节点或单纯形内插值项。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cuh:65</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>保存用节点温度计算单个探针值的稀疏插值权重。 </p>
+<p>节点探针使用一个自由度和单位权重。P1 三角形或四面体探针分别用三项或四项重心权重。 求值只读取前 count_ 项。主机批入口验证全局索引范围、非负有限权重及权重和，并允许权重和 与 1 的绝对差至多为 std::numeric_limits&lt;double&gt;::epsilon() 的 128 倍。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a5129e89b2f2e7b705f3f84afa5771b33" name="a5129e89b2f2e7b705f3f84afa5771b33"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5129e89b2f2e7b705f3f84afa5771b33">&#9670;&#160;</a></span>count_</h2>
 
@@ -120,7 +119,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>1..4。 </p>
+<p>有效索引及权重项数，范围为 1 到 4。 </p>
 
 </div>
 </div>
@@ -136,7 +135,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>全局索引。 </p>
+<p>温度向量中的全局自由度索引。 </p>
 
 </div>
 </div>
@@ -152,12 +151,12 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>非负重心权重，总和1。 </p>
+<p>与有效索引逐项对应的无量纲权重。 </p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Thermal/<a class="el" href="PostprocessOperations_8cuh_source.html">PostprocessOperations.cuh</a></li>
+<li>include/Core/DataStructure/Thermal/<a class="el" href="Samples_8cuh_source.html">Samples.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

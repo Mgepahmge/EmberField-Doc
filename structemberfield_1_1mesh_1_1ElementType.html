@@ -89,7 +89,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>中立的单元布局描述，文件类型编号由IO适配器映射。  
+<p>描述单元拓扑、阶次以及连接行的局部节点约定。  
  <a href="structemberfield_1_1mesh_1_1ElementType.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -117,10 +117,18 @@ Public Attributes</h2></td></tr>
 <tr class="separator:aff1cd6bc1d0f5cd2d179ccaff50d4568"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>中立的单元布局描述，文件类型编号由IO适配器映射。 </p>
-<p>连通性次序属于referenceLayout的约定，不能按标签重新排序。 自定义单元可注册自己的布局键，核心模型不依赖Gmsh编号。 </p><dl class="section note"><dt>Note</dt><dd>内置complete、edge-only等布局采用Gmsh参考单元局部节点次序； 布局键是连接表语义，而非文件编号，不同节点次序必须使用不同布局键。 <div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1mesh_1_1ElementType.html">ElementType</a> triangle{<a class="code hl_enumvalue" href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b">CellFamily::Triangle</a>,2,3,1,<span class="stringliteral">&quot;complete&quot;</span>}; </div>
-<div class="ttc" id="anamespaceemberfield_1_1mesh_html_a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b"><div class="ttname"><a href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b">emberfield::mesh::CellFamily::Triangle</a></div><div class="ttdeci">@ Triangle</div></div>
-<div class="ttc" id="astructemberfield_1_1mesh_1_1ElementType_html"><div class="ttname"><a href="structemberfield_1_1mesh_1_1ElementType.html">emberfield::mesh::ElementType</a></div><div class="ttdoc">中立的单元布局描述，文件类型编号由IO适配器映射。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:76</div></div>
+<div class="textblock"><p>描述单元拓扑、阶次以及连接行的局部节点约定。 </p>
+<p>family_ 表示拓扑族，dimension_ 表示参考单元维度，order_ 表示多项式阶次。 referenceLayout_ 将连接行映射到具体的参考节点顺序。同一拓扑族和阶次可以有多个布局。 例如内置 complete 与 edge-only 布局采用各自的 Gmsh 参考节点顺序。 消费连接的算法应以自身支持的布局为依据，按该顺序解释每行节点。</p>
+<p>nodeCount_ 为正时网格要求每行长度匹配该值。为零时网格允许变长连接， 每行仍须至少含一个节点。Mesh 构造检查描述符的基本结构和连接长度， 算法侧另行判断是否支持该描述符。</p>
+<dl class="section user"><dt>使用示例</dt><dd><div class="fragment"><div class="line"><span class="keyword">using </span><a class="code hl_enumeration" href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5">emberfield::mesh::CellFamily</a>;</div>
+<div class="line"><span class="keyword">using </span><a class="code hl_struct" href="structemberfield_1_1mesh_1_1ElementType.html">emberfield::mesh::ElementType</a>;</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1mesh_1_1ElementType.html">ElementType</a> linearTriangle{<a class="code hl_enumvalue" href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b">CellFamily::Triangle</a>, 2, 3, 1, <span class="stringliteral">&quot;complete&quot;</span>};</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> localNodeCount = linearTriangle.<a class="code hl_variable" href="structemberfield_1_1mesh_1_1ElementType.html#a1a1f836f418c1831ab4f018c903d3b18">nodeCount_</a>;</div>
+<div class="ttc" id="anamespaceemberfield_1_1mesh_html_a991e9d640ee67963598a921162985ce5"><div class="ttname"><a href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5">emberfield::mesh::CellFamily</a></div><div class="ttdeci">CellFamily</div><div class="ttdoc">标识参考单元的拓扑族。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:76</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1mesh_html_a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b"><div class="ttname"><a href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b">emberfield::mesh::CellFamily::Triangle</a></div><div class="ttdeci">@ Triangle</div><div class="ttdoc">三角形。</div></div>
+<div class="ttc" id="astructemberfield_1_1mesh_1_1ElementType_html"><div class="ttname"><a href="structemberfield_1_1mesh_1_1ElementType.html">emberfield::mesh::ElementType</a></div><div class="ttdoc">描述单元拓扑、阶次以及连接行的局部节点约定。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:112</div></div>
+<div class="ttc" id="astructemberfield_1_1mesh_1_1ElementType_html_a1a1f836f418c1831ab4f018c903d3b18"><div class="ttname"><a href="structemberfield_1_1mesh_1_1ElementType.html#a1a1f836f418c1831ab4f018c903d3b18">emberfield::mesh::ElementType::nodeCount_</a></div><div class="ttdeci">std::size_t nodeCount_</div><div class="ttdoc">固定节点数；0表示变长单元。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:115</div></div>
 </div><!-- fragment --> </dd></dl>
 </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a8c3928722f942452344484b259d7008b" name="a8c3928722f942452344484b259d7008b"></a>
@@ -233,7 +241,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/DataStructure/Mesh/<a class="el" href="Mesh_8cuh_source.html">Mesh.cuh</a></li>
+<li>include/Core/DataStructure/Mesh/<a class="el" href="Mesh_8cuh_source.html">Mesh.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

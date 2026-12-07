@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['公共_20api_0',['CUDA/C++20 公共 API',['../md_docs_2user-guide.html#autotoc_md108',1,'']]]
+  ['在内存中求解并取得结果_0',['在内存中求解并取得结果',['../md_docs_2user__guide.html#autotoc_md46',1,'']]]
 ];

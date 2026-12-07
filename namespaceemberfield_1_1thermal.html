@@ -89,52 +89,59 @@ $(function() {
   <div class="headertitle"><div class="title">emberfield::thermal Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>提供局部热积分、GPU 批计算及热场后处理接口。  
+<a href="namespaceemberfield_1_1thermal.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:namespaceemberfield_1_1thermal_1_1detail" id="r_namespaceemberfield_1_1thermal_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal_1_1detail.html">detail</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1thermal_1_1detail"><td class="mdescLeft">&#160;</td><td class="mdescRight">后处理专用的有界设备执行组件，不改变独立主机适配接口。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html">BoundaryPowerSample</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">已积分的侧面线性功率项。  <a href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">按常数项与节点温度权重表示单个自然边界侧的外向功率。  <a href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1ConvectionContribution.html">ConvectionContribution</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">同一侧对流矩阵和载荷的组合，不丢弃环境温度项。  <a href="classemberfield_1_1thermal_1_1ConvectionContribution.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有同一次侧积分生成的对流矩阵和环境载荷。  <a href="classemberfield_1_1thermal_1_1ConvectionContribution.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">GpuBatchLimits</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">GPU批处理形状和输入大小预算，调用方控制，不取自JSON。  <a href="structemberfield_1_1thermal_1_1GpuBatchLimits.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1GpuConvectionBatch.html">GpuConvectionBatch</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">一批同序对流矩阵与载荷的组合。  <a href="classemberfield_1_1thermal_1_1GpuConvectionBatch.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">一并持有同批同序的设备对流矩阵和环境载荷。  <a href="classemberfield_1_1thermal_1_1GpuConvectionBatch.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">不可变设备积分数据，与配置/材料查找解耦，可供多次独立批积分复用。  <a href="classemberfield_1_1thermal_1_1GpuElementBatch.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有可反复积分的同形状设备求积表。  <a href="classemberfield_1_1thermal_1_1GpuElementBatch.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html">GpuLocalMatrixBatch</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">方阵批的设备所有权，结果不自动回读主机。  <a href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">独立持有一批按实体排列的设备局部矩阵。  <a href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">向量批的设备所有权，结果不自动回读主机。  <a href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">独立持有一批按实体排列的设备局部载荷。  <a href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1IntegrationView.html">IntegrationView</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">在局部热积分期间借用同一单元或侧的求积表。  <a href="structemberfield_1_1thermal_1_1IntegrationView.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1LocalMatrix.html">LocalMatrix</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">局部方阵拥有值，不携带全局索引或设备资源。  <a href="classemberfield_1_1thermal_1_1LocalMatrix.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有一个单元或边界侧的主机局部矩阵。  <a href="classemberfield_1_1thermal_1_1LocalMatrix.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1LocalVector.html">LocalVector</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">局部载荷拥有值，不携带全局索引或设备资源。  <a href="classemberfield_1_1thermal_1_1LocalVector.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有一个单元或边界侧的主机局部向量。  <a href="classemberfield_1_1thermal_1_1LocalVector.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1P1CellSample.html">P1CellSample</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">一次主机准备的P1单元数据。  <a href="structemberfield_1_1thermal_1_1P1CellSample.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供重建一个线性三角形或四面体温度场所需的几何、编号及物性。  <a href="structemberfield_1_1thermal_1_1P1CellSample.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1P1CellValue.html">P1CellValue</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">逐单元GPU重建后的主机结果。  <a href="structemberfield_1_1thermal_1_1P1CellValue.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存一个 P1 单元的温度梯度、热流密度和体积分。  <a href="structemberfield_1_1thermal_1_1P1CellValue.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1RegionStatistics.html">RegionStatistics</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">区域批归约结果。  <a href="structemberfield_1_1thermal_1_1RegionStatistics.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存选定单元集合上的温度极值和可相加的体积积分。  <a href="structemberfield_1_1thermal_1_1RegionStatistics.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1TemperatureSample.html">TemperatureSample</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">节点或单纯形内插值项。  <a href="structemberfield_1_1thermal_1_1TemperatureSample.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存用节点温度计算单个探针值的稀疏插值权重。  <a href="structemberfield_1_1thermal_1_1TemperatureSample.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
@@ -148,64 +155,66 @@ Enumerations</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:aee4ef634118308eadf789bacdebf4aa7" id="r_aee4ef634118308eadf789bacdebf4aa7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1LocalMatrix.html">LocalMatrix</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#aee4ef634118308eadf789bacdebf4aa7">integrateConductivity</a> (const <a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html">fem::CellIntegrationData</a> &amp;data, std::span&lt; const double &gt; conductivity, double sectionScale)</td></tr>
-<tr class="memdesc:aee4ef634118308eadf789bacdebf4aa7"><td class="mdescLeft">&#160;</td><td class="mdescRight">积分导热刚度。  <br /></td></tr>
+<tr class="memdesc:aee4ef634118308eadf789bacdebf4aa7"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算导热刚度。  <br /></td></tr>
 <tr class="separator:aee4ef634118308eadf789bacdebf4aa7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7d2bca73f52e7e26e2f1bd3630371e4f" id="r_a7d2bca73f52e7e26e2f1bd3630371e4f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1LocalMatrix.html">LocalMatrix</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a7d2bca73f52e7e26e2f1bd3630371e4f">integrateCapacity</a> (const <a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html">fem::CellIntegrationData</a> &amp;data, std::span&lt; const double &gt; volumetricCapacity, double sectionScale)</td></tr>
-<tr class="memdesc:a7d2bca73f52e7e26e2f1bd3630371e4f"><td class="mdescLeft">&#160;</td><td class="mdescRight">积分一致容量。  <br /></td></tr>
+<tr class="memdesc:a7d2bca73f52e7e26e2f1bd3630371e4f"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算一致热容量。  <br /></td></tr>
 <tr class="separator:a7d2bca73f52e7e26e2f1bd3630371e4f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a82182a33fecb42df9f55c96e912148e8" id="r_a82182a33fecb42df9f55c96e912148e8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1LocalVector.html">LocalVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a82182a33fecb42df9f55c96e912148e8">integrateVolumeSource</a> (const <a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html">fem::CellIntegrationData</a> &amp;data, std::span&lt; const double &gt; source, double sectionScale)</td></tr>
-<tr class="memdesc:a82182a33fecb42df9f55c96e912148e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">积分体源载荷。  <br /></td></tr>
+<tr class="memdesc:a82182a33fecb42df9f55c96e912148e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算体热源载荷。  <br /></td></tr>
 <tr class="separator:a82182a33fecb42df9f55c96e912148e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a029efb0ce2aa9356a75c63c1bfa96a6c" id="r_a029efb0ce2aa9356a75c63c1bfa96a6c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1LocalVector.html">LocalVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a029efb0ce2aa9356a75c63c1bfa96a6c">integrateOutwardFlux</a> (const <a class="el" href="classemberfield_1_1fem_1_1FacetIntegrationData.html">fem::FacetIntegrationData</a> &amp;data, std::span&lt; const double &gt; outwardFlux, double sectionScale)</td></tr>
-<tr class="memdesc:a029efb0ce2aa9356a75c63c1bfa96a6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">积分向外通量的负载荷。  <br /></td></tr>
+<tr class="memdesc:a029efb0ce2aa9356a75c63c1bfa96a6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算规定向外热流的载荷。  <br /></td></tr>
 <tr class="separator:a029efb0ce2aa9356a75c63c1bfa96a6c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a48f885d0f66da6b1c7eb02a69786a9b2" id="r_a48f885d0f66da6b1c7eb02a69786a9b2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1ConvectionContribution.html">ConvectionContribution</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a48f885d0f66da6b1c7eb02a69786a9b2">integrateConvection</a> (const <a class="el" href="classemberfield_1_1fem_1_1FacetIntegrationData.html">fem::FacetIntegrationData</a> &amp;data, std::span&lt; const double &gt; coefficient, std::span&lt; const double &gt; ambientTemperature, double sectionScale)</td></tr>
-<tr class="memdesc:a48f885d0f66da6b1c7eb02a69786a9b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">成对积分对流项。  <br /></td></tr>
+<tr class="memdesc:a48f885d0f66da6b1c7eb02a69786a9b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算对流边界的矩阵和载荷。  <br /></td></tr>
 <tr class="separator:a48f885d0f66da6b1c7eb02a69786a9b2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae7762b36ced108612562626e4d136a0e" id="r_ae7762b36ced108612562626e4d136a0e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#ae7762b36ced108612562626e4d136a0e">uploadCellBatch</a> (std::span&lt; const <a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html">fem::CellIntegrationData</a> &gt; tables, <a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">GpuBatchLimits</a> limits={})</td></tr>
-<tr class="memdesc:ae7762b36ced108612562626e4d136a0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">上传同形状体积分表。  <br /></td></tr>
+<tr class="memdesc:ae7762b36ced108612562626e4d136a0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">上传同形状的体积分表。  <br /></td></tr>
 <tr class="separator:ae7762b36ced108612562626e4d136a0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac132d97f07bef784d96a25a69380c35f" id="r_ac132d97f07bef784d96a25a69380c35f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#ac132d97f07bef784d96a25a69380c35f">uploadFacetBatch</a> (std::span&lt; const <a class="el" href="classemberfield_1_1fem_1_1FacetIntegrationData.html">fem::FacetIntegrationData</a> &gt; tables, <a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">GpuBatchLimits</a> limits={})</td></tr>
-<tr class="memdesc:ac132d97f07bef784d96a25a69380c35f"><td class="mdescLeft">&#160;</td><td class="mdescRight">上传同形状侧积分表。  <br /></td></tr>
+<tr class="memdesc:ac132d97f07bef784d96a25a69380c35f"><td class="mdescLeft">&#160;</td><td class="mdescRight">上传同形状的边界迹积分表。  <br /></td></tr>
 <tr class="separator:ac132d97f07bef784d96a25a69380c35f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aebbdff2a403505cbaebe14e3d4ece068" id="r_aebbdff2a403505cbaebe14e3d4ece068"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html">GpuLocalMatrixBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#aebbdff2a403505cbaebe14e3d4ece068">integrateConductivityBatch</a> (const <a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, std::span&lt; const double &gt; conductivity, std::span&lt; const double &gt; sectionScales)</td></tr>
-<tr class="memdesc:aebbdff2a403505cbaebe14e3d4ece068"><td class="mdescLeft">&#160;</td><td class="mdescRight">批量GPU积分导热。  <br /></td></tr>
+<tr class="memdesc:aebbdff2a403505cbaebe14e3d4ece068"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算 GPU 批量导热刚度。  <br /></td></tr>
 <tr class="separator:aebbdff2a403505cbaebe14e3d4ece068"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afb6675a800fa8b243c3d3c9d57bc5703" id="r_afb6675a800fa8b243c3d3c9d57bc5703"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html">GpuLocalMatrixBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#afb6675a800fa8b243c3d3c9d57bc5703">integrateCapacityBatch</a> (const <a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, std::span&lt; const double &gt; volumetricCapacity, std::span&lt; const double &gt; sectionScales)</td></tr>
-<tr class="memdesc:afb6675a800fa8b243c3d3c9d57bc5703"><td class="mdescLeft">&#160;</td><td class="mdescRight">批量GPU积分一致容量。  <br /></td></tr>
+<tr class="memdesc:afb6675a800fa8b243c3d3c9d57bc5703"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算 GPU 批量一致容量。  <br /></td></tr>
 <tr class="separator:afb6675a800fa8b243c3d3c9d57bc5703"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3ce60568645913fe89ac0d7f68da2576" id="r_a3ce60568645913fe89ac0d7f68da2576"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a3ce60568645913fe89ac0d7f68da2576">integrateVolumeSourceBatch</a> (const <a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, std::span&lt; const double &gt; source, std::span&lt; const double &gt; sectionScales)</td></tr>
-<tr class="memdesc:a3ce60568645913fe89ac0d7f68da2576"><td class="mdescLeft">&#160;</td><td class="mdescRight">批量GPU积分体源。  <br /></td></tr>
+<tr class="memdesc:a3ce60568645913fe89ac0d7f68da2576"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算 GPU 批量体源载荷。  <br /></td></tr>
 <tr class="separator:a3ce60568645913fe89ac0d7f68da2576"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af70a6cfa2af2ca44c3390d7972f91b16" id="r_af70a6cfa2af2ca44c3390d7972f91b16"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#af70a6cfa2af2ca44c3390d7972f91b16">integrateOutwardFluxBatch</a> (const <a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, std::span&lt; const double &gt; outwardFlux, std::span&lt; const double &gt; sectionScales)</td></tr>
-<tr class="memdesc:af70a6cfa2af2ca44c3390d7972f91b16"><td class="mdescLeft">&#160;</td><td class="mdescRight">批量GPU积分向外通量负载荷。  <br /></td></tr>
+<tr class="memdesc:af70a6cfa2af2ca44c3390d7972f91b16"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算 GPU 批量外向热流载荷。  <br /></td></tr>
 <tr class="separator:af70a6cfa2af2ca44c3390d7972f91b16"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6809153bab0dcbc1af3faa00847d40af" id="r_a6809153bab0dcbc1af3faa00847d40af"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuConvectionBatch.html">GpuConvectionBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a6809153bab0dcbc1af3faa00847d40af">integrateConvectionBatch</a> (const <a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, std::span&lt; const double &gt; coefficient, std::span&lt; const double &gt; ambientTemperature, std::span&lt; const double &gt; sectionScales)</td></tr>
-<tr class="memdesc:a6809153bab0dcbc1af3faa00847d40af"><td class="mdescLeft">&#160;</td><td class="mdescRight">批量GPU积分对流矩阵和载荷。  <br /></td></tr>
+<tr class="memdesc:a6809153bab0dcbc1af3faa00847d40af"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算 GPU 批量对流贡献。  <br /></td></tr>
 <tr class="separator:a6809153bab0dcbc1af3faa00847d40af"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a234ebfb3273889ddbc6e7a2d6d242bc7" id="r_a234ebfb3273889ddbc6e7a2d6d242bc7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a234ebfb3273889ddbc6e7a2d6d242bc7">addLocalVectorBatches</a> (const <a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, const <a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a> &amp;left, const <a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a> &amp;right)</td></tr>
-<tr class="memdesc:a234ebfb3273889ddbc6e7a2d6d242bc7"><td class="mdescLeft">&#160;</td><td class="mdescRight">在GPU上对同源局部向量逐项相加。  <br /></td></tr>
+<tr class="memdesc:a234ebfb3273889ddbc6e7a2d6d242bc7"><td class="mdescLeft">&#160;</td><td class="mdescRight">在设备上相加两份同源局部载荷。  <br /></td></tr>
 <tr class="separator:a234ebfb3273889ddbc6e7a2d6d242bc7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa4c37375b87d9fd9d33497c71ed7d2e3" id="r_aa4c37375b87d9fd9d33497c71ed7d2e3"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structemberfield_1_1thermal_1_1P1CellValue.html">P1CellValue</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#aa4c37375b87d9fd9d33497c71ed7d2e3">evaluateP1Gradient</a> (std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1P1CellSample.html">P1CellSample</a> &gt; cells, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;temperature)</td></tr>
-<tr class="memdesc:aa4c37375b87d9fd9d33497c71ed7d2e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">同时计算批内P1梯度和积分。  <br /></td></tr>
+<tr class="memdesc:aa4c37375b87d9fd9d33497c71ed7d2e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">重建 P1 单元温度梯度及积分量。  <br /></td></tr>
 <tr class="separator:aa4c37375b87d9fd9d33497c71ed7d2e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8420c8c8ce2c25c809dd91377dac7a54" id="r_a8420c8c8ce2c25c809dd91377dac7a54"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::array&lt; double, 3 &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a8420c8c8ce2c25c809dd91377dac7a54">applyFourierLaw</a> (std::span&lt; const std::array&lt; double, 3 &gt; &gt; gradients, std::span&lt; const double &gt; conductivity)</td></tr>
-<tr class="memdesc:a8420c8c8ce2c25c809dd91377dac7a54"><td class="mdescLeft">&#160;</td><td class="mdescRight">GPU计算q=-k gradT。  <br /></td></tr>
+<tr class="memdesc:a8420c8c8ce2c25c809dd91377dac7a54"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算各向同性 Fourier 热流密度。  <br /></td></tr>
 <tr class="separator:a8420c8c8ce2c25c809dd91377dac7a54"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afc4942f36cd789eaf7f92304c8538e75" id="r_afc4942f36cd789eaf7f92304c8538e75"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#afc4942f36cd789eaf7f92304c8538e75">integrateBoundaryPowerBatch</a> (std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html">BoundaryPowerSample</a> &gt; samples, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;temperature)</td></tr>
-<tr class="memdesc:afc4942f36cd789eaf7f92304c8538e75"><td class="mdescLeft">&#160;</td><td class="mdescRight">GPU侧面功率积分的线性求值。  <br /></td></tr>
+<tr class="memdesc:afc4942f36cd789eaf7f92304c8538e75"><td class="mdescLeft">&#160;</td><td class="mdescRight">求值一批边界侧的外向功率。  <br /></td></tr>
 <tr class="separator:afc4942f36cd789eaf7f92304c8538e75"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6695a35715eb24e51f05230905d0dcad" id="r_a6695a35715eb24e51f05230905d0dcad"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a6695a35715eb24e51f05230905d0dcad">sumValues</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;values, std::span&lt; const std::uint64_t &gt; selected={})</td></tr>
-<tr class="memdesc:a6695a35715eb24e51f05230905d0dcad"><td class="mdescLeft">&#160;</td><td class="mdescRight">GPU求和和选择DOF归约。  <br /></td></tr>
+<tr class="memdesc:a6695a35715eb24e51f05230905d0dcad"><td class="mdescLeft">&#160;</td><td class="mdescRight">在设备上对全部或选定分量求和。  <br /></td></tr>
 <tr class="separator:a6695a35715eb24e51f05230905d0dcad"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5be9a99fcf2999601d9cac7173c59061" id="r_a5be9a99fcf2999601d9cac7173c59061"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1thermal_1_1RegionStatistics.html">RegionStatistics</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a5be9a99fcf2999601d9cac7173c59061">reduceRegion</a> (std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1P1CellValue.html">P1CellValue</a> &gt; values, std::span&lt; const double &gt; volumes)</td></tr>
-<tr class="memdesc:a5be9a99fcf2999601d9cac7173c59061"><td class="mdescLeft">&#160;</td><td class="mdescRight">GPU归约一批区域单元。  <br /></td></tr>
+<tr class="memdesc:a5be9a99fcf2999601d9cac7173c59061"><td class="mdescLeft">&#160;</td><td class="mdescRight">由主机单元数据计算区域统计。  <br /></td></tr>
 <tr class="separator:a5be9a99fcf2999601d9cac7173c59061"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7c14341bcf0de21e864feeb7bbda6f0b" id="r_a7c14341bcf0de21e864feeb7bbda6f0b"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a7c14341bcf0de21e864feeb7bbda6f0b">interpolateTemperature</a> (std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1TemperatureSample.html">TemperatureSample</a> &gt; samples, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;temperature)</td></tr>
-<tr class="memdesc:a7c14341bcf0de21e864feeb7bbda6f0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">GPU gather及加权插值，只回读传感器标量。  <br /></td></tr>
+<tr class="memdesc:a7c14341bcf0de21e864feeb7bbda6f0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">从设备温度向量求值一批探针。  <br /></td></tr>
 <tr class="separator:a7c14341bcf0de21e864feeb7bbda6f0b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Enumeration Type Documentation</h2>
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>提供局部热积分、GPU 批计算及热场后处理接口。 </p>
+</div><h2 class="groupheader">Enumeration Type Documentation</h2>
 <a id="a86d45c59c3657c3d2a99466d573634dd" name="a86d45c59c3657c3d2a99466d573634dd"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a86d45c59c3657c3d2a99466d573634dd">&#9670;&#160;</a></span>GpuBatchKind</h2>
 
@@ -228,8 +237,10 @@ Functions</h2></td></tr>
 
 <p>区分体表与迹表，GPU入口严格核对kind。 </p>
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a86d45c59c3657c3d2a99466d573634dda1a66ab62bfc858b7bcf9e01aa9cd1841" name="a86d45c59c3657c3d2a99466d573634dda1a66ab62bfc858b7bcf9e01aa9cd1841"></a>Cell&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a86d45c59c3657c3d2a99466d573634dda0b16659cd14eb8ec2cc6869c9c0f6f7e" name="a86d45c59c3657c3d2a99466d573634dda0b16659cd14eb8ec2cc6869c9c0f6f7e"></a>Facet&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a86d45c59c3657c3d2a99466d573634dda1a66ab62bfc858b7bcf9e01aa9cd1841" name="a86d45c59c3657c3d2a99466d573634dda1a66ab62bfc858b7bcf9e01aa9cd1841"></a>Cell&#160;</td><td class="fielddoc"><p>体单元批次。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a86d45c59c3657c3d2a99466d573634dda0b16659cd14eb8ec2cc6869c9c0f6f7e" name="a86d45c59c3657c3d2a99466d573634dda0b16659cd14eb8ec2cc6869c9c0f6f7e"></a>Facet&#160;</td><td class="fielddoc"><p>边界面批次。 </p>
+</td></tr>
 </table>
 
 </div>
@@ -267,19 +278,27 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>在GPU上对同源局部向量逐项相加。 </p>
+<p>在设备上相加两份同源局部载荷。 </p>
+<p>以批次身份、形状和设备核对两输入。逐批行执行加和并检查数值状态，成功时返回自有设备数组。</p>
+<dl class="section user"><dt>同源条件</dt><dd>两个结果须共享 batch 的上传身份。实体数及局部自由度数相同只是形状条件， 身份还约束实体和局部槽对应关系。成功结果可以继续作为同批后续累加的输入。 计算期间输入批保持只读，数值检查失败时整份新候选被释放。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">batch</td><td>几何来源。 </td></tr>
-    <tr><td class="paramname">left</td><td>左贡献。</td></tr>
-    <tr><td class="paramname">right</td><td>右贡献。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">batch</td><td>两份结果共享的来源批。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">left</td><td>左操作数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">right</td><td>右操作数。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>同一批来源、设备和形状。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>新设备向量，不改输入；非有限和抛EvaluationError。 <div class="fragment"><div class="line"><span class="keyword">auto</span> sum=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a234ebfb3273889ddbc6e7a2d6d242bc7">addLocalVectorBatches</a>(batch,a,b); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a234ebfb3273889ddbc6e7a2d6d242bc7"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a234ebfb3273889ddbc6e7a2d6d242bc7">emberfield::thermal::addLocalVectorBatches</a></div><div class="ttdeci">GpuLocalVectorBatch addLocalVectorBatches(const GpuElementBatch &amp;batch, const GpuLocalVectorBatch &amp;left, const GpuLocalVectorBatch &amp;right)</div><div class="ttdoc">在GPU上对同源局部向量逐项相加。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:410</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>当前设备与批设备一致。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>同源且同序的新局部向量批。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>来源身份、形状或设备不匹配。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>批行加和不可表示。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备操作失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -309,18 +328,26 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>GPU计算q=-k gradT。 </p>
+<p>计算各向同性 Fourier 热流密度。 </p>
+<p>在设备上逐项按 -k 乘以三个梯度分量，再回读主机数组。二维厚度用于功率积分，热流密度本身以单位面积计。</p>
+<dl class="section user"><dt>温度梯度到热流</dt><dd>梯度及导热率按相同单元顺序传入，导热率须与产生各梯度的物理区域对应。 负号使热流沿降温方向。返回三分量可供场输出，边界总功率还需在相应边界上按模型取积分。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">gradients</td><td>三分量扁平梯度。</td></tr>
-    <tr><td class="paramname">conductivity</td><td>每单元正系数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">gradients</td><td>三分量梯度，单位 K/m。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">conductivity</td><td>同序正有限导热率，单位 W/(m·K)。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>同序有限。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>同序三分量热流，非有限抛overflow_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> q=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a8420c8c8ce2c25c809dd91377dac7a54">applyFourierLaw</a>(g,k); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a8420c8c8ce2c25c809dd91377dac7a54"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a8420c8c8ce2c25c809dd91377dac7a54">emberfield::thermal::applyFourierLaw</a></div><div class="ttdeci">std::vector&lt; std::array&lt; double, 3 &gt; &gt; applyFourierLaw(std::span&lt; const std::array&lt; double, 3 &gt; &gt; gradients, std::span&lt; const double &gt; conductivity)</div><div class="ttdoc">GPU计算q=-k gradT。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:185</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>当前设备可用于分配和执行。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>同序热流密度，单位 W/m²。两数组均空时返回空数组。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>样本数不等或导热率非正。 </td></tr>
+    <tr><td class="paramname">std::overflow_error</td><td>输入或输出非有限。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备运算或传输失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -350,21 +377,23 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>同时计算批内P1梯度和积分。 </p>
+<p>重建 P1 单元温度梯度及积分量。 </p>
+<p>把主机单元样本上传，按局部自由度读取温度并计算梯度、节点极值、温度体积分和储热量。结果按输入顺序回读。热流密度可单独由 Fourier 接口计算。</p>
+<dl class="section user"><dt>设备计算与返回内容</dt><dd>按样本验证单元维数、有效自由度编号、体积及梯度数据后上传样本。 单元温度梯度由各节点温度乘对应基函数梯度后相加。温度体积分用节点平均值乘物理体积， 储热量再乘该单元体热容。该路径的热流字段保持初始化值，需要热流时可调用 <a class="el" href="namespaceemberfield_1_1thermal.html#a8420c8c8ce2c25c809dd91377dac7a54" title="计算各向同性 Fourier 热流密度。">applyFourierLaw()</a>。 结果完成回读及有限性校验后交付。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">cells</td><td>有效单元数据。</td></tr>
-    <tr><td class="paramname">temperature</td><td>同设备global状态。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">cells</td><td>二维三角形或三维四面体的 P1 样本。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">temperature</td><td>以全局自由度编号排列的温度，单位 K。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>当前设备与输入一致，无并发修改。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>同序拥有的主机结果。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>温度向量使用当前设备的全局存储，外部写入已经完成。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>主机单元值数组。空样本返回空数组。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>非法形状；CudaError设备失败；overflow_error非有限结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> v=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#aa4c37375b87d9fd9d33497c71ed7d2e3">evaluateP1Gradient</a>(cells,t); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_aa4c37375b87d9fd9d33497c71ed7d2e3"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#aa4c37375b87d9fd9d33497c71ed7d2e3">emberfield::thermal::evaluateP1Gradient</a></div><div class="ttdeci">std::vector&lt; P1CellValue &gt; evaluateP1Gradient(std::span&lt; const P1CellSample &gt; cells, const Vector&lt; double &gt; &amp;temperature)</div><div class="ttdoc">同时计算批内P1梯度和积分。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:148</div></div>
-</div><!-- fragment --> </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>单元维数、体积、自由度编号或设备存储不合要求。 </td></tr>
+    <tr><td class="paramname">std::overflow_error</td><td>梯度数据或计算结果非有限。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备运算或传输失败。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -397,18 +426,26 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>GPU侧面功率积分的线性求值。 </p>
+<p>求值一批边界侧的外向功率。 </p>
+<p>以样本常数项加上各迹自由度温度与已积分权重的乘积和。正结果表示能量流出。规定外向通量可仅给常数项，对流样本通过温度项及环境常数项共同表示。</p>
+<dl class="section user"><dt>与系统载荷的符号关系</dt><dd>对流样本的权重乘设备温度后与环境常数项合成外向功率。 外向功率与局部边界载荷对右端的贡献采用各自的符号约定。 样本已携带积分权重，入口只计算线性组合，并按样本顺序回读经有限性检查的功率。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">samples</td><td>一批预积分项。</td></tr>
-    <tr><td class="paramname">temperature</td><td>温度。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">samples</td><td>按侧排列的已积分功率样本，每项最多引用三个自由度。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">temperature</td><td>全局温度，单位 K。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>样本合法、当前设备一致。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>逐侧向外功率；非法invalid_argument。 <div class="fragment"><div class="line"><span class="keyword">auto</span> p=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#afc4942f36cd789eaf7f92304c8538e75">integrateBoundaryPowerBatch</a>(s,t); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_afc4942f36cd789eaf7f92304c8538e75"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#afc4942f36cd789eaf7f92304c8538e75">emberfield::thermal::integrateBoundaryPowerBatch</a></div><div class="ttdeci">std::vector&lt; double &gt; integrateBoundaryPowerBatch(std::span&lt; const BoundaryPowerSample &gt; samples, const Vector&lt; double &gt; &amp;temperature)</div><div class="ttdoc">GPU侧面功率积分的线性求值。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:219</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>温度向量使用当前设备的全局存储，外部写入已经完成。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>逐侧主机功率，单位 W。空样本返回空数组。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>自由度编号、迹项数或设备存储非法。 </td></tr>
+    <tr><td class="paramname">std::overflow_error</td><td>系数或结果非有限。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备运算或传输失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -444,19 +481,27 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>积分一致容量。 </p>
+<p>计算一致热容量。 </p>
+<p>以两基函数的乘积积分，生成一致容量矩阵。使用二次或更高精度规则。 Backend 分配完整输出并借用积分表调用 Core，成功后返回拥有数据的结果。</p>
+<dl class="section user"><dt>质量项与时间离散</dt><dd>使用物理权重乘截面尺度，再乘该点体热容与两个基函数值。 对角及非对角条目均保留，供后向 Euler 组合容量项及历史温度项。 输入为已经合成的体热容，例如密度乘比热。若正容量的贡献全部消失， 或计算过程出现不可表示的条目，则候选结果随异常清理。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">data</td><td>二次精确体表。</td></tr>
-    <tr><td class="paramname">volumetricCapacity</td><td>按点的正有限cV。 </td></tr>
-    <tr><td class="paramname">sectionScale</td><td>二维厚度或三维1。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">data</td><td>单元体积分表。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">volumetricCapacity</td><td>逐点正有限体热容，单位 J/(m³·K)。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">sectionScale</td><td>二维正有限厚度，单位 m。三维取 1。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>样本数等于点数。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>局部M，J/K，不是M/dt；非法参数invalid_argument，数值失败EvaluationError。 <div class="fragment"><div class="line"><span class="keyword">auto</span> m=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a7d2bca73f52e7e26e2f1bd3630371e4f">integrateCapacity</a>(t,cSamples,0.01); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a7d2bca73f52e7e26e2f1bd3630371e4f"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a7d2bca73f52e7e26e2f1bd3630371e4f">emberfield::thermal::integrateCapacity</a></div><div class="ttdeci">LocalMatrix integrateCapacity(const fem::CellIntegrationData &amp;data, std::span&lt; const double &gt; volumetricCapacity, double sectionScale)</div><div class="ttdoc">积分一致容量。</div><div class="ttdef"><b>Definition</b> ElementOperations.cu:82</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>各样本与积分点一一对应并按原表顺序排列。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>对称局部矩阵，单位 J/K。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>样本数、取值范围、截面尺度或求积精度不满足条件。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>局部数值在计算过程中不可表示。 </td></tr>
+    <tr><td class="paramname">std::bad_alloc</td><td>分配局部结果失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -492,20 +537,27 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>批量GPU积分一致容量。 </p>
+<p>计算 GPU 批量一致容量。 </p>
+<p>对局部基函数乘积加权，生成一致容量矩阵，单位 J/K。 校验主机样本后分配输出，Core 上传本次系数并计算，Backend 检查批行数值状态。</p>
+<dl class="section user"><dt>计算到交付</dt><dd>用驻留基值生成各实体的方阵。每个求积项以体热容乘缩放后的物理权重， 再乘对应两个基函数值。保留完整行主序方阵，供装配一致容量及随后组合瞬态系统。 任一实体出现不可表示的数值时，整批候选由局部所有者释放。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">batch</td><td>设备几何批。 </td></tr>
-    <tr><td class="paramname">volumetricCapacity</td><td>按e*q+r排列的有限系数，取值范围与单表接口一致。 </td></tr>
-    <tr><td class="paramname">sectionScales</td><td>每实体二维厚度或三维1。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">batch</td><td>体积分批，求积精度至少为 2。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">volumetricCapacity</td><td>实体优先、实体内按点排列的正有限体热容，单位 J/(m³·K)。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">sectionScales</td><td>每实体一项。二维用正有限厚度，单位 m。三维各项取 1。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>系数来源按同表点顺序，数量为size*pointCount，当前设备必须为批次设备。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>全部有限的设备局部结果；错误参数invalid_argument、数值失败EvaluationError、CUDA失败CudaError。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>同步错误检查只回读每实体状态，不回读全部矩阵；无逐单元kernel启动。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#afb6675a800fa8b243c3d3c9d57bc5703">integrateCapacityBatch</a>(batch,samples,scales); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_afb6675a800fa8b243c3d3c9d57bc5703"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#afb6675a800fa8b243c3d3c9d57bc5703">emberfield::thermal::integrateCapacityBatch</a></div><div class="ttdeci">GpuLocalMatrixBatch integrateCapacityBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; volumetricCapacity, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分一致容量。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:376</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>当前设备等于批次设备，逐点数组长度均为批大小乘每实体点数。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>按原批顺序持有设备条目的新结果，保留该批来源身份。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>批类别、精度、设备或主机样本不符合要求。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>某批行数值不可表示，异常附来源实体。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备执行、分配或传输失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -541,19 +593,27 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>积分导热刚度。 </p>
+<p>计算导热刚度。 </p>
+<p>以物理梯度内积乘导热率及实际权重，累加上三角后镜像，保留局部基函数顺序。 Backend 分配完整输出并借用积分表调用 Core，成功后返回拥有数据的结果。</p>
+<dl class="section user"><dt>权重、梯度与装配顺序</dt><dd>令 w 为表中的物理权重乘截面尺度。对每个点，用该点的导热率乘 w， 再与两个基函数的物理梯度点积相乘。各点的贡献累加到矩阵对应槽。 二维物理权重来自面积测度，厚度只由 sectionScale 计入一次。 返回方阵的 a、b 对应原积分表的局部自由度，可用同一局部到全局映射装配。 即使系数有效，若刚度贡献全部消失，Core 也会报告数值下溢。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">data</td><td>体表。</td></tr>
-    <tr><td class="paramname">conductivity</td><td>按点的正有限k。 </td></tr>
-    <tr><td class="paramname">sectionScale</td><td>二维厚度或三维1。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">data</td><td>单元体积分表。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">conductivity</td><td>逐点正有限导热率，单位 W/(m·K)。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">sectionScale</td><td>二维正有限厚度，单位 m。三维取 1。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>样本数等于点数，来源同表。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>局部K，W/K；非法参数invalid_argument，数值失败EvaluationError。 <div class="fragment"><div class="line"><span class="keyword">auto</span> k=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#aee4ef634118308eadf789bacdebf4aa7">integrateConductivity</a>(t,kSamples,0.01); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_aee4ef634118308eadf789bacdebf4aa7"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#aee4ef634118308eadf789bacdebf4aa7">emberfield::thermal::integrateConductivity</a></div><div class="ttdeci">LocalMatrix integrateConductivity(const fem::CellIntegrationData &amp;data, std::span&lt; const double &gt; conductivity, double sectionScale)</div><div class="ttdoc">积分导热刚度。</div><div class="ttdef"><b>Definition</b> ElementOperations.cu:52</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>各样本与积分点一一对应并按原表顺序排列。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>对称局部矩阵，单位 W/K。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>样本数、取值范围、截面尺度或求积精度不满足条件。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>局部数值在计算过程中不可表示。 </td></tr>
+    <tr><td class="paramname">std::bad_alloc</td><td>分配局部结果失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -589,20 +649,27 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>批量GPU积分导热。 </p>
+<p>计算 GPU 批量导热刚度。 </p>
+<p>用物理梯度和逐点导热率生成各单元刚度矩阵，单位 W/K。 校验主机样本后分配输出，Core 上传本次系数并计算，Backend 检查批行数值状态。</p>
+<dl class="section user"><dt>计算到交付</dt><dd>先核对体批与本次样本，随后依据设备上的物理梯度表计算每实体的局部对称方阵。 第 e 个实体的条目 (a, b) 位于 (e*n + a)*n + b，n 为每实体自由度数。 设备返回逐实体状态，Backend 将首个失败位置映射回母单元。成功时矩阵值仍在设备， 可交给后续装配接口或由 copyToHost() 显式回读。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">batch</td><td>设备几何批。 </td></tr>
-    <tr><td class="paramname">conductivity</td><td>按e*q+r排列的有限系数，取值范围与单表接口一致。 </td></tr>
-    <tr><td class="paramname">sectionScales</td><td>每实体二维厚度或三维1。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">batch</td><td>体积分批，求积精度至少为 1。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">conductivity</td><td>实体优先、实体内按点排列的正有限导热率，单位 W/(m·K)。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">sectionScales</td><td>每实体一项。二维用正有限厚度，单位 m。三维各项取 1。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>系数来源按同表点顺序，数量为size*pointCount，当前设备必须为批次设备。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>全部有限的设备局部结果；错误参数invalid_argument、数值失败EvaluationError、CUDA失败CudaError。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>同步错误检查只回读每实体状态，不回读全部矩阵；无逐单元kernel启动。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#aebbdff2a403505cbaebe14e3d4ece068">integrateConductivityBatch</a>(batch,samples,scales); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_aebbdff2a403505cbaebe14e3d4ece068"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#aebbdff2a403505cbaebe14e3d4ece068">emberfield::thermal::integrateConductivityBatch</a></div><div class="ttdeci">GpuLocalMatrixBatch integrateConductivityBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; conductivity, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分导热。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:368</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>当前设备等于批次设备，逐点数组长度均为批大小乘每实体点数。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>按原批顺序持有设备条目的新结果，保留该批来源身份。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>批类别、精度、设备或主机样本不符合要求。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>某批行数值不可表示，异常附来源实体。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备执行、分配或传输失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -644,20 +711,28 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>成对积分对流项。 </p>
+<p>计算对流边界的矩阵和载荷。 </p>
+<p>用同一组权重、迹基函数与换热系数生成矩阵 H 和环境载荷 f。离散系统在左端累加 H，在右端累加 f。至少使用二次精确规则。 Backend 分配完整输出并借用积分表调用 Core，成功后返回拥有数据的结果。</p>
+<dl class="section user"><dt>离散贡献</dt><dd>矩阵条目累加 w*h*N_a*N_b，环境载荷条目累加 w*h*T_ambient*N_a， 其中 w 已乘截面尺度，N 为侧上的迹基函数。对于同序局部温度 T， 两项共同给出外向对流项 H*T - f。若所有换热系数为零，两项均为零。 当正对流的矩阵贡献在数值上全部消失，或任何乘加不可表示时，整对结果均不会返回。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">data</td><td>二次精确侧表。</td></tr>
-    <tr><td class="paramname">coefficient</td><td>按点的有限h&gt;=0。 </td></tr>
-    <tr><td class="paramname">ambientTemperature</td><td>按点的有限K值&gt;=0。</td></tr>
-    <tr><td class="paramname">sectionScale</td><td>二维厚度或三维1。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">data</td><td>边界侧迹积分表。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">coefficient</td><td>逐点非负有限换热系数，单位 W/(m²·K)。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">ambientTemperature</td><td>逐点非负有限环境温度，单位 K。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">sectionScale</td><td>二维正有限厚度，单位 m。三维取 1。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>样本数与点数相等且同表采样。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>H及f∞；非法参数invalid_argument，数值失败EvaluationError。 <div class="fragment"><div class="line"><span class="keyword">auto</span> c=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a48f885d0f66da6b1c7eb02a69786a9b2">integrateConvection</a>(t,hSamples,ambientSamples,0.01); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a48f885d0f66da6b1c7eb02a69786a9b2"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a48f885d0f66da6b1c7eb02a69786a9b2">emberfield::thermal::integrateConvection</a></div><div class="ttdeci">ConvectionContribution integrateConvection(const fem::FacetIntegrationData &amp;data, std::span&lt; const double &gt; coefficient, std::span&lt; const double &gt; ambientTemperature, double sectionScale)</div><div class="ttdoc">成对积分对流项。</div><div class="ttdef"><b>Definition</b> ElementOperations.cu:145</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>各样本与积分点一一对应并按原表顺序排列。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>同一迹顺序的成对结果。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>样本数、取值范围、截面尺度或求积精度不满足条件。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>局部数值在计算过程中不可表示。 </td></tr>
+    <tr><td class="paramname">std::bad_alloc</td><td>分配局部结果失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -699,21 +774,28 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>批量GPU积分对流矩阵和载荷。 </p>
+<p>计算 GPU 批量对流贡献。 </p>
+<p>同批生成对流矩阵和环境载荷，分别用于更新左端和右端。 校验主机样本后分配输出，Core 上传本次系数并计算，Backend 检查批行数值状态。</p>
+<dl class="section user"><dt>成对计算和提交</dt><dd>分配一份设备方阵批及一份设备载荷批，按同一顺序上传换热系数、环境温度和尺度。 同一实体生成矩阵 H 以及环境载荷 f，分别加入全局矩阵和右端。 Core 回读每个实体的数值状态。通过全部检查后两份设备结果才一并返回， 其布局分别为每实体 n*n 项与 n 项，并共享同一来源身份。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">batch</td><td>设备几何批。 </td></tr>
-    <tr><td class="paramname">coefficient</td><td>按e*q+r排列的有限系数，取值范围与单表接口一致。 </td></tr>
-    <tr><td class="paramname">ambientTemperature</td><td>按点非负K值。 </td></tr>
-    <tr><td class="paramname">sectionScales</td><td>每实体二维厚度或三维1。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">batch</td><td>侧积分批，求积精度至少为 2。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">coefficient</td><td>实体优先、实体内按点排列的非负有限换热系数，单位 W/(m²·K)。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">ambientTemperature</td><td>同样本顺序的非负有限环境温度，单位 K。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">sectionScales</td><td>每实体一项。二维用正有限厚度，单位 m。三维各项取 1。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>系数来源按同表点顺序，数量为size*pointCount，当前设备必须为批次设备。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>全部有限的设备局部结果；错误参数invalid_argument、数值失败EvaluationError、CUDA失败CudaError。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>同步错误检查只回读每实体状态，不回读全部矩阵；无逐单元kernel启动。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a6809153bab0dcbc1af3faa00847d40af">integrateConvectionBatch</a>(batch,samples,ambient,scales); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a6809153bab0dcbc1af3faa00847d40af"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a6809153bab0dcbc1af3faa00847d40af">emberfield::thermal::integrateConvectionBatch</a></div><div class="ttdeci">GpuConvectionBatch integrateConvectionBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; coefficient, std::span&lt; const double &gt; ambientTemperature, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分对流矩阵和载荷。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:400</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>当前设备等于批次设备，逐点数组长度均为批大小乘每实体点数。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>按原批顺序持有设备条目的新结果，保留该批来源身份。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>批类别、精度、设备或主机样本不符合要求。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>某批行数值不可表示，异常附来源实体。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备执行、分配或传输失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -749,19 +831,27 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>积分向外通量的负载荷。 </p>
+<p>计算规定向外热流的载荷。 </p>
+<p>按迹基函数积分并取负号。正外向热流减少方程右端。至少使用一次精确规则。 Backend 分配完整输出并借用积分表调用 Core，成功后返回拥有数据的结果。</p>
+<dl class="section user"><dt>通量方向及侧测度</dt><dd>输入应已按外法向定义。入口将每个样本乘迹基函数、物理权重和截面尺度后取负， 因此负的外向热流表示流入，并增加右端。二维边权重乘厚度得到有效面积， 三维侧权重直接提供面积测度。返回条目按侧表的迹自由度排列。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">data</td><td>侧表。</td></tr>
-    <tr><td class="paramname">outwardFlux</td><td>按点的q·n，正值向外。 </td></tr>
-    <tr><td class="paramname">sectionScale</td><td>二维厚度或三维1。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">data</td><td>边界侧迹积分表。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">outwardFlux</td><td>逐点有符号外向热流密度，单位 W/m²，须有限。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">sectionScale</td><td>二维正有限厚度，单位 m。三维取 1。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>样本数相等且规则至少一次精确。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>迹载荷，W；非法参数invalid_argument，数值失败EvaluationError。 <div class="fragment"><div class="line"><span class="keyword">auto</span> f=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a029efb0ce2aa9356a75c63c1bfa96a6c">integrateOutwardFlux</a>(t,gSamples,0.01); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a029efb0ce2aa9356a75c63c1bfa96a6c"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a029efb0ce2aa9356a75c63c1bfa96a6c">emberfield::thermal::integrateOutwardFlux</a></div><div class="ttdeci">LocalVector integrateOutwardFlux(const fem::FacetIntegrationData &amp;data, std::span&lt; const double &gt; outwardFlux, double sectionScale)</div><div class="ttdoc">积分向外通量的负载荷。</div><div class="ttdef"><b>Definition</b> ElementOperations.cu:127</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>各样本与积分点一一对应并按原表顺序排列。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>按迹自由度排列的局部右端，单位 W。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>样本数、取值范围、截面尺度或求积精度不满足条件。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>局部数值在计算过程中不可表示。 </td></tr>
+    <tr><td class="paramname">std::bad_alloc</td><td>分配局部结果失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -797,20 +887,27 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>批量GPU积分向外通量负载荷。 </p>
+<p>计算 GPU 批量外向热流载荷。 </p>
+<p>对外向热流取负载荷，正外向通量减少右端，结果单位 W。 校验主机样本后分配输出，Core 上传本次系数并计算，Backend 检查批行数值状态。</p>
+<dl class="section user"><dt>局部侧载荷</dt><dd>每侧结果使用批内的迹自由度顺序，输入为沿外向方向定义的标量热流密度。 设备用已上传的迹基值与物理权重积分并取负，截面尺度只在本次积分乘入。 局部侧编号参与错误定位，返回的局部载荷可按原迹自由度映射散射。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">batch</td><td>设备几何批。 </td></tr>
-    <tr><td class="paramname">outwardFlux</td><td>按e*q+r排列的有限系数，取值范围与单表接口一致。 </td></tr>
-    <tr><td class="paramname">sectionScales</td><td>每实体二维厚度或三维1。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">batch</td><td>侧积分批，求积精度至少为 1。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">outwardFlux</td><td>实体优先、实体内按点排列的有限的有符号外向热流密度，单位 W/m²。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">sectionScales</td><td>每实体一项。二维用正有限厚度，单位 m。三维各项取 1。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>系数来源按同表点顺序，数量为size*pointCount，当前设备必须为批次设备。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>全部有限的设备局部结果；错误参数invalid_argument、数值失败EvaluationError、CUDA失败CudaError。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>同步错误检查只回读每实体状态，不回读全部矩阵；无逐单元kernel启动。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#af70a6cfa2af2ca44c3390d7972f91b16">integrateOutwardFluxBatch</a>(batch,samples,scales); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_af70a6cfa2af2ca44c3390d7972f91b16"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#af70a6cfa2af2ca44c3390d7972f91b16">emberfield::thermal::integrateOutwardFluxBatch</a></div><div class="ttdeci">GpuLocalVectorBatch integrateOutwardFluxBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; outwardFlux, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分向外通量负载荷。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:392</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>当前设备等于批次设备，逐点数组长度均为批大小乘每实体点数。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>按原批顺序持有设备条目的新结果，保留该批来源身份。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>批类别、精度、设备或主机样本不符合要求。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>某批行数值不可表示，异常附来源实体。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备执行、分配或传输失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -846,19 +943,27 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>积分体源载荷。 </p>
+<p>计算体热源载荷。 </p>
+<p>以基函数加权积分。正热源增加方程右端，负热源减少右端。至少使用一次精确规则。 Backend 分配完整输出并借用积分表调用 Core，成功后返回拥有数据的结果。</p>
+<dl class="section user"><dt>样本及局部编号</dt><dd>每个自由度累加其基函数在各积分点的值与源密度、物理权重和截面尺度的乘积。 常量源也应为每个积分点提供一项。结果是单元局部载荷，可沿单元自由度映射散射到全局右端。 零系数或正负项抵消允许得到零载荷。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">data</td><td>体表。</td></tr>
-    <tr><td class="paramname">source</td><td>按点的有限有符号Q。 </td></tr>
-    <tr><td class="paramname">sectionScale</td><td>二维厚度或三维1。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">data</td><td>单元体积分表。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">source</td><td>逐点有符号体热源，单位 W/m³，须有限。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">sectionScale</td><td>二维正有限厚度，单位 m。三维取 1。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>样本数相等且规则至少一次精确。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>局部f，W；非法参数invalid_argument，数值失败EvaluationError。 <div class="fragment"><div class="line"><span class="keyword">auto</span> f=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a82182a33fecb42df9f55c96e912148e8">integrateVolumeSource</a>(t,qSamples,0.01); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a82182a33fecb42df9f55c96e912148e8"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a82182a33fecb42df9f55c96e912148e8">emberfield::thermal::integrateVolumeSource</a></div><div class="ttdeci">LocalVector integrateVolumeSource(const fem::CellIntegrationData &amp;data, std::span&lt; const double &gt; source, double sectionScale)</div><div class="ttdoc">积分体源载荷。</div><div class="ttdef"><b>Definition</b> ElementOperations.cu:109</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>各样本与积分点一一对应并按原表顺序排列。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>局部右端，单位 W。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>样本数、取值范围、截面尺度或求积精度不满足条件。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>局部数值在计算过程中不可表示。 </td></tr>
+    <tr><td class="paramname">std::bad_alloc</td><td>分配局部结果失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -894,20 +999,27 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>批量GPU积分体源。 </p>
+<p>计算 GPU 批量体源载荷。 </p>
+<p>生成各单元的体源右端，正源增加载荷，结果单位 W。 校验主机样本后分配输出，Core 上传本次系数并计算，Backend 检查批行数值状态。</p>
+<dl class="section user"><dt>重复积分与累加</dt><dd>第 e 个实体的源样本位于从 e*q 起的 q 项，输出从 e*n 起连续存放 n 项。 常量源可在该实体对应的所有积分点重复填值。多个来源可分别用同一个批积分， 再通过 addLocalVectorBatches 在设备上顺序累加，各来源和每次加法均保持数值检查。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">batch</td><td>设备几何批。 </td></tr>
-    <tr><td class="paramname">source</td><td>按e*q+r排列的有限系数，取值范围与单表接口一致。 </td></tr>
-    <tr><td class="paramname">sectionScales</td><td>每实体二维厚度或三维1。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">batch</td><td>体积分批，求积精度至少为 1。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">source</td><td>实体优先、实体内按点排列的有限的有符号体热源，单位 W/m³。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">sectionScales</td><td>每实体一项。二维用正有限厚度，单位 m。三维各项取 1。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>系数来源按同表点顺序，数量为size*pointCount，当前设备必须为批次设备。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>全部有限的设备局部结果；错误参数invalid_argument、数值失败EvaluationError、CUDA失败CudaError。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>同步错误检查只回读每实体状态，不回读全部矩阵；无逐单元kernel启动。 <div class="fragment"><div class="line"><span class="keyword">auto</span> r=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a3ce60568645913fe89ac0d7f68da2576">integrateVolumeSourceBatch</a>(batch,samples,scales); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a3ce60568645913fe89ac0d7f68da2576"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a3ce60568645913fe89ac0d7f68da2576">emberfield::thermal::integrateVolumeSourceBatch</a></div><div class="ttdeci">GpuLocalVectorBatch integrateVolumeSourceBatch(const GpuElementBatch &amp;batch, std::span&lt; const double &gt; source, std::span&lt; const double &gt; sectionScales)</div><div class="ttdoc">批量GPU积分体源。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:384</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>当前设备等于批次设备，逐点数组长度均为批大小乘每实体点数。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>按原批顺序持有设备条目的新结果，保留该批来源身份。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>批类别、精度、设备或主机样本不符合要求。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>某批行数值不可表示，异常附来源实体。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备执行、分配或传输失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -937,21 +1049,23 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>GPU gather及加权插值，只回读传感器标量。 </p>
+<p>从设备温度向量求值一批探针。 </p>
+<p>逐样本收集有效自由度，以对应权重加权并仅回读探针标量。每样本使用 1 至 4 项，权重为有限非负值，权重和与 1 的差不超过 double 机器精度的 128 倍。</p>
+<dl class="section user"><dt>探针布局与复用</dt><dd>节点探针可用一个自由度及单位权重，单纯形内探针可用定位阶段给出的重心权重。 只读取每个样本有效项，输入探针的排列决定主机输出顺序。每次调用上传样本与权重， 直接从当前设备的全局温度向量取值，回读经有限性检查的逐探针结果。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">samples</td><td>已定位样本。 </td></tr>
-    <tr><td class="paramname">temperature</td><td>当前全DOF温度。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">samples</td><td>按探针顺序排列的编号与权重。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">temperature</td><td>全局温度，单位 K。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>global同设备。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>同序温度。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>温度向量使用当前设备的全局存储，外部写入已经完成。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>按探针顺序排列的温度，空样本返回空数组。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>非法索引/权重；数值/CUDA异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> v=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a7c14341bcf0de21e864feeb7bbda6f0b">interpolateTemperature</a>(s,t); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a7c14341bcf0de21e864feeb7bbda6f0b"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a7c14341bcf0de21e864feeb7bbda6f0b">emberfield::thermal::interpolateTemperature</a></div><div class="ttdeci">std::vector&lt; double &gt; interpolateTemperature(std::span&lt; const TemperatureSample &gt; samples, const Vector&lt; double &gt; &amp;temperature)</div><div class="ttdoc">GPU gather及加权插值，只回读传感器标量。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:298</div></div>
-</div><!-- fragment --> </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>布局、编号、权重或设备存储不符合要求。 </td></tr>
+    <tr><td class="paramname">std::overflow_error</td><td>插值结果非有限。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备运算或传输失败。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -984,18 +1098,26 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>GPU归约一批区域单元。 </p>
+<p>由主机单元数据计算区域统计。 </p>
+<p>上传两组同序数据，在设备上合并温度极值并对温度体积分、储热量和体积求和。需要平均温度时以总积分除以总体积。</p>
+<dl class="section user"><dt>规约与体积平均</dt><dd>每个单元的温度最小值和最大值分别参与区域极值，温度积分、储热量和体积独立相加。 调用方分批处理时，可用同样规则合并各区间结果。最后以总温度积分除以总体积， 即可在单元体积不相等的情况下得到体积平均温度。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">values</td><td>同序重建值。</td></tr>
-    <tr><td class="paramname">volumes</td><td>正单元体积。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">values</td><td>非空的同区单元值。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">volumes</td><td>各单元正有限物理体积，单位 m³，二维体积已包含厚度。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>非空等长有限数组。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>五个标量；非法invalid_argument，非有限overflow_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> s=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a5be9a99fcf2999601d9cac7173c59061">reduceRegion</a>(v,volume); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a5be9a99fcf2999601d9cac7173c59061"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a5be9a99fcf2999601d9cac7173c59061">emberfield::thermal::reduceRegion</a></div><div class="ttdeci">RegionStatistics reduceRegion(std::span&lt; const P1CellValue &gt; values, std::span&lt; const double &gt; volumes)</div><div class="ttdoc">GPU归约一批区域单元。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:272</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>两数组使用同一单元顺序。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>区域温度极值、体积分、储热量和总体积。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>输入为空、尺寸不等或体积非正。 </td></tr>
+    <tr><td class="paramname">std::overflow_error</td><td>参与规约的值或结果非有限。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备运算或传输失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -1025,18 +1147,26 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>GPU求和和选择DOF归约。 </p>
+<p>在设备上对全部或选定分量求和。 </p>
+<p>先做分块规约，再对部分和归约并回读一个值。选定编号按出现次数参与求和，重复编号重复计入。</p>
+<dl class="section user"><dt>选择与回读</dt><dd>传入索引时，先检查每个索引再上传，规约按索引读取向量。空索引直接沿连续数组规约。 两阶段结果只将最终标量回读。可用于对约束自由度的离散反力求和。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">values</td><td>设备数值。</td></tr>
-    <tr><td class="paramname">selected</td><td>空时归约所有，否则只归约指定索引。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">values</td><td>当前设备的全局向量。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">selected</td><td>零基索引序列。空序列表示使用全部分量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>当前设备一致、索引有效。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>有限总和；数值失败overflow_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> total=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#a6695a35715eb24e51f05230905d0dcad">sumValues</a>(v); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a6695a35715eb24e51f05230905d0dcad"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a6695a35715eb24e51f05230905d0dcad">emberfield::thermal::sumValues</a></div><div class="ttdeci">double sumValues(const Vector&lt; double &gt; &amp;values, std::span&lt; const std::uint64_t &gt; selected={})</div><div class="ttdoc">GPU求和和选择DOF归约。</div><div class="ttdef"><b>Definition</b> PostprocessOperations.cu:249</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>向量外部写入已完成。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>主机和。空向量的全量和为零。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>选择索引越界或存储不符合要求。 </td></tr>
+    <tr><td class="paramname">std::overflow_error</td><td>归约结果非有限。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备运算或传输失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -1066,18 +1196,25 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>上传同形状体积分表。 </p>
+<p>上传同形状的体积分表。 </p>
+<p>检查有限元空间对象身份与各表的维数、点数、精度及局部维数。每实体最多 4 个局部自由度和 4 个求积点。按实体顺序展平数据后上传至当前设备。</p>
+<dl class="section user"><dt>容量与所有权</dt><dd>上传前核算实体数以及权重、基值、梯度和候选局部方阵的扁平长度。 maxScalars_ 分别约束这些数组的元素数。成功后可以释放主机表，批对象保留设备缓冲区 及有限元空间、母单元身份。后续积分只需提供本次系数和截面尺度。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">tables</td><td>同维、同n/q和同space的表。 </td></tr>
-    <tr><td class="paramname">limits</td><td>正预算。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">tables</td><td>非空、同空间且布局一致的主机表序列。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">limits</td><td>正的实体数和逐数组标量预算。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>输入非空，空间不变。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>拥有设备几何的批；非法形状invalid_argument，超额length_error，CUDA失败CudaError。 <div class="fragment"><div class="line"><span class="keyword">auto</span> b=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#ae7762b36ced108612562626e4d136a0e">uploadCellBatch</a>(tables); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_ae7762b36ced108612562626e4d136a0e"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#ae7762b36ced108612562626e4d136a0e">emberfield::thermal::uploadCellBatch</a></div><div class="ttdeci">GpuElementBatch uploadCellBatch(std::span&lt; const fem::CellIntegrationData &gt; tables, GpuBatchLimits limits={})</div><div class="ttdoc">上传同形状体积分表。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:348</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>独立持有设备数据和来源身份的积分批。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>表为空、预算为零或布局不受支持或不匹配。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>实体数或平坦数组长度超限。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备分配或传输失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -1107,18 +1244,25 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>上传同形状侧积分表。 </p>
+<p>上传同形状的边界迹积分表。 </p>
+<p>检查有限元空间对象身份与各表的维数、点数、精度及局部维数。每实体最多 3 个局部自由度和 4 个求积点。按实体顺序展平数据后上传至当前设备。</p>
+<dl class="section user"><dt>侧批顺序</dt><dd>按表序保存物理权重和迹基值，并记录每行的母单元及局部侧号。 预算检查覆盖候选局部方阵的扁平长度，便于同一批后续生成对流结果。 每次上传建立独立的来源身份，后续同源加法应复用同一次上传产生的批。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">tables</td><td>同维、同nf/q及同space的表。 </td></tr>
-    <tr><td class="paramname">limits</td><td>正预算。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">tables</td><td>非空、同空间且布局一致的主机表序列。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">limits</td><td>正的实体数和逐数组标量预算。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>非空。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>设备迹批，失败同体批。 <div class="fragment"><div class="line"><span class="keyword">auto</span> b=<a class="code hl_function" href="namespaceemberfield_1_1thermal.html#ac132d97f07bef784d96a25a69380c35f">uploadFacetBatch</a>(tables); </div>
-<div class="ttc" id="anamespaceemberfield_1_1thermal_html_ac132d97f07bef784d96a25a69380c35f"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#ac132d97f07bef784d96a25a69380c35f">emberfield::thermal::uploadFacetBatch</a></div><div class="ttdeci">GpuElementBatch uploadFacetBatch(std::span&lt; const fem::FacetIntegrationData &gt; tables, GpuBatchLimits limits={})</div><div class="ttdoc">上传同形状侧积分表。</div><div class="ttdef"><b>Definition</b> GpuElementOperations.cu:351</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>独立持有设备数据和来源身份的积分批。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>表为空、预算为零或布局不受支持或不匹配。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>实体数或平坦数组长度超限。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备分配或传输失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

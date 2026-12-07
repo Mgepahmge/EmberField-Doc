@@ -1,13 +1,23 @@
 var searchData=
 [
-  ['basistable_0',['BasisTable',['../structemberfield_1_1fem_1_1BasisTable.html',1,'emberfield::fem']]],
-  ['bicgstab_1',['BiCgStab',['../classemberfield_1_1BiCgStab.html',1,'emberfield']]],
-  ['bicgstaboptions_2',['BiCgStabOptions',['../structemberfield_1_1BiCgStabOptions.html',1,'emberfield']]],
-  ['bindingdata_3',['BindingData',['../structemberfield_1_1problem_1_1BindingData.html',1,'emberfield::problem']]],
-  ['bindresult_4',['BindResult',['../structemberfield_1_1problem_1_1BindResult.html',1,'emberfield::problem']]],
-  ['boundarycondition_5',['BoundaryCondition',['../structemberfield_1_1problem_1_1BoundaryCondition.html',1,'emberfield::problem']]],
-  ['boundarypower_6',['BoundaryPower',['../structemberfield_1_1problem_1_1BoundaryPower.html',1,'emberfield::problem']]],
-  ['boundarypowersample_7',['BoundaryPowerSample',['../structemberfield_1_1thermal_1_1BoundaryPowerSample.html',1,'emberfield::thermal']]],
-  ['boundcase_8',['BoundCase',['../classemberfield_1_1problem_1_1BoundCase.html',1,'emberfield::problem']]],
-  ['boundselection_9',['BoundSelection',['../structemberfield_1_1problem_1_1BoundSelection.html',1,'emberfield::problem']]]
+  ['backwardeulerplan_0',['BackwardEulerPlan',['../classemberfield_1_1systems_1_1detail_1_1BackwardEulerPlan.html',1,'emberfield::systems::detail']]],
+  ['basistable_1',['BasisTable',['../structemberfield_1_1fem_1_1BasisTable.html',1,'emberfield::fem']]],
+  ['bicgstab_2',['BiCgStab',['../classemberfield_1_1BiCgStab.html',1,'emberfield']]],
+  ['bicgstabresources_3',['BiCgStabResources',['../structemberfield_1_1iteration_1_1BiCgStabResources.html',1,'emberfield::iteration']]],
+  ['bicgstabsmroptions_4',['BiCgStabSmrOptions',['../structemberfield_1_1BiCgStabSmrOptions.html',1,'emberfield']]],
+  ['bicgstabsolveroptions_5',['BiCgStabSolverOptions',['../structemberfield_1_1BiCgStabSolverOptions.html',1,'emberfield']]],
+  ['bicgstabworkspace_6',['BiCgStabWorkspace',['../structemberfield_1_1algorithms_1_1BiCgStabWorkspace.html',1,'emberfield::algorithms']]],
+  ['bindingdata_7',['BindingData',['../structemberfield_1_1problem_1_1BindingData.html',1,'emberfield::problem']]],
+  ['bindresult_8',['BindResult',['../structemberfield_1_1problem_1_1BindResult.html',1,'emberfield::problem']]],
+  ['blashandle_9',['BlasHandle',['../classemberfield_1_1execution_1_1BlasHandle.html',1,'emberfield::execution']]],
+  ['blockrelaxation_10',['BlockRelaxation',['../classemberfield_1_1BlockRelaxation.html',1,'emberfield']]],
+  ['blockrelaxationpreoptions_11',['BlockRelaxationPreOptions',['../structemberfield_1_1BlockRelaxationPreOptions.html',1,'emberfield']]],
+  ['blockrelaxationsmoother_12',['BlockRelaxationSmoother',['../classemberfield_1_1BlockRelaxationSmoother.html',1,'emberfield']]],
+  ['blockrelaxationsmroptions_13',['BlockRelaxationSmrOptions',['../structemberfield_1_1BlockRelaxationSmrOptions.html',1,'emberfield']]],
+  ['boundarycondition_14',['BoundaryCondition',['../structemberfield_1_1problem_1_1BoundaryCondition.html',1,'emberfield::problem']]],
+  ['boundarypower_15',['BoundaryPower',['../structemberfield_1_1problem_1_1BoundaryPower.html',1,'emberfield::problem']]],
+  ['boundarypowerquadrature_16',['BoundaryPowerQuadrature',['../structemberfield_1_1algorithms_1_1thermal_1_1BoundaryPowerQuadrature.html',1,'emberfield::algorithms::thermal']]],
+  ['boundarypowersample_17',['BoundaryPowerSample',['../structemberfield_1_1thermal_1_1BoundaryPowerSample.html',1,'emberfield::thermal']]],
+  ['boundcase_18',['BoundCase',['../classemberfield_1_1problem_1_1BoundCase.html',1,'emberfield::problem']]],
+  ['boundselection_19',['BoundSelection',['../structemberfield_1_1problem_1_1BoundSelection.html',1,'emberfield::problem']]]
 ];

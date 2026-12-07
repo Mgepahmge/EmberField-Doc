@@ -88,35 +88,44 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>限长诊断集合；截断不丢失错误状态。  
+<p>按限额收集诊断并独立记录错误结论。  
  <a href="classemberfield_1_1problem_1_1Diagnostics.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:aa9356f90cfdc6123eff82848ebdcd14b" id="r_aa9356f90cfdc6123eff82848ebdcd14b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html#aa9356f90cfdc6123eff82848ebdcd14b">Diagnostics</a> (std::size_t limit=100)</td></tr>
-<tr class="memdesc:aa9356f90cfdc6123eff82848ebdcd14b"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建集合。  <br /></td></tr>
+<tr class="memdesc:aa9356f90cfdc6123eff82848ebdcd14b"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建一个初始为空的限长诊断集合。  <br /></td></tr>
 <tr class="separator:aa9356f90cfdc6123eff82848ebdcd14b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adee5ee9782f2ed1ece15a9721c3b3184" id="r_adee5ee9782f2ed1ece15a9721c3b3184"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html#adee5ee9782f2ed1ece15a9721c3b3184">add</a> (<a class="el" href="structemberfield_1_1problem_1_1Diagnostic.html">Diagnostic</a> value)</td></tr>
-<tr class="memdesc:adee5ee9782f2ed1ece15a9721c3b3184"><td class="mdescLeft">&#160;</td><td class="mdescRight">添加诊断。  <br /></td></tr>
+<tr class="memdesc:adee5ee9782f2ed1ece15a9721c3b3184"><td class="mdescLeft">&#160;</td><td class="mdescRight">记录诊断结论，容量允许时保存具体条目。  <br /></td></tr>
 <tr class="separator:adee5ee9782f2ed1ece15a9721c3b3184"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a83ea738dd90e1e2ad341c1c221387be6" id="r_a83ea738dd90e1e2ad341c1c221387be6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html#a83ea738dd90e1e2ad341c1c221387be6">append</a> (const <a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html">Diagnostics</a> &amp;other)</td></tr>
-<tr class="memdesc:a83ea738dd90e1e2ad341c1c221387be6"><td class="mdescLeft">&#160;</td><td class="mdescRight">合并另一集合。  <br /></td></tr>
+<tr class="memdesc:a83ea738dd90e1e2ad341c1c221387be6"><td class="mdescLeft">&#160;</td><td class="mdescRight">将另一集合的条目及截断状态合并到本集合。  <br /></td></tr>
 <tr class="separator:a83ea738dd90e1e2ad341c1c221387be6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a60bcf567d4a448e310c11f450965e3aa" id="r_a60bcf567d4a448e310c11f450965e3aa"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html#a60bcf567d4a448e310c11f450965e3aa">hasErrors</a> () const noexcept</td></tr>
-<tr class="memdesc:a60bcf567d4a448e310c11f450965e3aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询是否出现错误；无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a60bcf567d4a448e310c11f450965e3aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断是否记录过错误。  <br /></td></tr>
 <tr class="separator:a60bcf567d4a448e310c11f450965e3aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a83757c9ee718230691eb7f36a3c5174a" id="r_a83757c9ee718230691eb7f36a3c5174a"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="structemberfield_1_1problem_1_1Diagnostic.html">Diagnostic</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html#a83757c9ee718230691eb7f36a3c5174a">entries</a> () const noexcept</td></tr>
-<tr class="memdesc:a83757c9ee718230691eb7f36a3c5174a"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用诊断数组；无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a83757c9ee718230691eb7f36a3c5174a"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用当前保留的诊断数组。  <br /></td></tr>
 <tr class="separator:a83757c9ee718230691eb7f36a3c5174a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a186d8cca730211c7a84cc619adba353d" id="r_a186d8cca730211c7a84cc619adba353d"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html#a186d8cca730211c7a84cc619adba353d">omitted</a> () const noexcept</td></tr>
-<tr class="memdesc:a186d8cca730211c7a84cc619adba353d"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询省略条数；无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a186d8cca730211c7a84cc619adba353d"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询因限额而省略的诊断数。  <br /></td></tr>
 <tr class="separator:a186d8cca730211c7a84cc619adba353d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>限长诊断集合；截断不丢失错误状态。 </p>
-<div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1problem_1_1Diagnostics.html">Diagnostics</a> d(10); d.add({<a class="code hl_enumvalue" href="namespaceemberfield_1_1problem.html#a8f9b51ade799fbdbf03a243f1ef2543ea902b0d55fddef6f8d651fe1035b7d4bd">Severity::Error</a>,<span class="stringliteral">&quot;INVALID&quot;</span>,<span class="stringliteral">&quot;/time&quot;</span>,{}, {},<span class="stringliteral">&quot;非法时间&quot;</span>}); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1Diagnostics_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1Diagnostics.html">emberfield::problem::Diagnostics</a></div><div class="ttdoc">限长诊断集合；截断不丢失错误状态。</div><div class="ttdef"><b>Definition</b> Diagnostics.cuh:41</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_html_a8f9b51ade799fbdbf03a243f1ef2543ea902b0d55fddef6f8d651fe1035b7d4bd"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a8f9b51ade799fbdbf03a243f1ef2543ea902b0d55fddef6f8d651fe1035b7d4bd">emberfield::problem::Severity::Error</a></div><div class="ttdeci">@ Error</div></div>
+<div class="textblock"><p>按限额收集诊断并独立记录错误结论。 </p>
+<p>保留最早加入的至多 limit 条诊断，维持插入顺序。 后续诊断更新 omitted_，若为错误仍设置 hasErrors_。 因此报告展示可遍历 <a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html#a83757c9ee718230691eb7f36a3c5174a" title="借用当前保留的诊断数组。">entries()</a>，流程是否失败应直接查看 <a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html#a60bcf567d4a448e310c11f450965e3aa" title="判断是否记录过错误。">hasErrors()</a>。</p>
+<dl class="section user"><dt>合并和生命周期</dt><dd>append 按来源保存顺序追加诊断，来源的省略数量一并累加，已记录的错误状态也会传递。 目标保留自己的限额。自合并使用调用前的值副本，效果与追加独立副本相同。 借用 <a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html#a83757c9ee718230691eb7f36a3c5174a" title="借用当前保留的诊断数组。">entries()</a> 中的元素时，后续添加可能使引用和迭代器失效。 添加或合并期间发生分配异常时，已更新的标志或已加入的记录可能保留。</dd></dl>
+<div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1problem_1_1Diagnostics.html">Diagnostics</a> report(1);</div>
+<div class="line">report.add({.severity_ = <a class="code hl_enumvalue" href="namespaceemberfield_1_1problem.html#a8f9b51ade799fbdbf03a243f1ef2543ea0eaadb4fcb48a0a0ed7bc9868be9fbaa">Severity::Warning</a>, .code_ = <span class="stringliteral">&quot;NOTICE&quot;</span>});</div>
+<div class="line">report.add({.severity_ = <a class="code hl_enumvalue" href="namespaceemberfield_1_1problem.html#a8f9b51ade799fbdbf03a243f1ef2543ea902b0d55fddef6f8d651fe1035b7d4bd">Severity::Error</a>, .code_ = <span class="stringliteral">&quot;INVALID_VALUE&quot;</span>, .path_ = <span class="stringliteral">&quot;/time&quot;</span>});</div>
+<div class="line"><span class="keyword">const</span> <span class="keywordtype">bool</span> blocked = report.hasErrors();</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1problem_1_1Diagnostics.html#a186d8cca730211c7a84cc619adba353d">omitted</a> = report.omitted();</div>
+<div class="line"><span class="comment">// blocked 为 true，omitted 为 1，entries() 仍只保存第一条警告。</span></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1Diagnostics_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1Diagnostics.html">emberfield::problem::Diagnostics</a></div><div class="ttdoc">按限额收集诊断并独立记录错误结论。</div><div class="ttdef"><b>Definition</b> Diagnostics.cuh:86</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1Diagnostics_html_a186d8cca730211c7a84cc619adba353d"><div class="ttname"><a href="classemberfield_1_1problem_1_1Diagnostics.html#a186d8cca730211c7a84cc619adba353d">emberfield::problem::Diagnostics::omitted</a></div><div class="ttdeci">std::size_t omitted() const noexcept</div><div class="ttdoc">查询因限额而省略的诊断数。</div><div class="ttdef"><b>Definition</b> Diagnostics.cuh:128</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a8f9b51ade799fbdbf03a243f1ef2543ea0eaadb4fcb48a0a0ed7bc9868be9fbaa"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a8f9b51ade799fbdbf03a243f1ef2543ea0eaadb4fcb48a0a0ed7bc9868be9fbaa">emberfield::problem::Severity::Warning</a></div><div class="ttdeci">@ Warning</div><div class="ttdoc">提醒调用方关注的诊断。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a8f9b51ade799fbdbf03a243f1ef2543ea902b0d55fddef6f8d651fe1035b7d4bd"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a8f9b51ade799fbdbf03a243f1ef2543ea902b0d55fddef6f8d651fe1035b7d4bd">emberfield::problem::Severity::Error</a></div><div class="ttdeci">@ Error</div><div class="ttdoc">导致当前阶段失败的诊断。</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="aa9356f90cfdc6123eff82848ebdcd14b" name="aa9356f90cfdc6123eff82848ebdcd14b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa9356f90cfdc6123eff82848ebdcd14b">&#9670;&#160;</a></span>Diagnostics()</h2>
@@ -142,16 +151,19 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>创建集合。 </p>
+<p>创建一个初始为空的限长诊断集合。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">limit</td><td>最多保存条数。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">limit</td><td>可保存的最大诊断条数，默认 100。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>limit大于0，否则抛invalid_argument。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1problem_1_1Diagnostics.html">Diagnostics</a> d(100); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>限额为零。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -172,16 +184,20 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>添加诊断。 </p>
+<p>记录诊断结论，容量允许时保存具体条目。 </p>
+<p>先根据严重级别更新错误标志，再判断是否有剩余容量。 有容量时将条目移动到数组末尾，否则只增加省略计数。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">value</td><td>独立拥有的诊断。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">value</td><td>按值交给收集器的诊断。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值，达到限额后仅更新状态和省略计数；分配失败抛标准异常。 <div class="fragment"><div class="line">d.add(diagnostic); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::bad_alloc</td><td>保存条目需要分配且分配失败。错误标志可能已更新。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -201,16 +217,20 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>合并另一集合。 </p>
+<p>将另一集合的条目及截断状态合并到本集合。 </p>
+<p>先合并错误标志，再按顺序添加其保留条目，添加时服从目标限额。 最终累加来源已经省略的条数。自合并先保存副本，再执行同一流程。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>来源。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>提供条目、错误标志与省略计数的来源。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>允许自合并。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值，保留来源截断错误状态。<div class="fragment"><div class="line">d.append(other); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::bad_alloc</td><td>复制或保存诊断时分配失败，非自合并路径可能留下部分追加结果。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -237,10 +257,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>借用诊断数组；无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>受当前对象生命周期限制的引用。 <div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; <a class="code hl_function" href="classemberfield_1_1problem_1_1Diagnostics.html#a83757c9ee718230691eb7f36a3c5174a">entries</a>=d.entries(); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1Diagnostics_html_a83757c9ee718230691eb7f36a3c5174a"><div class="ttname"><a href="classemberfield_1_1problem_1_1Diagnostics.html#a83757c9ee718230691eb7f36a3c5174a">emberfield::problem::Diagnostics::entries</a></div><div class="ttdeci">const std::vector&lt; Diagnostic &gt; &amp; entries() const noexcept</div><div class="ttdoc">借用诊断数组；无参数无前提。</div><div class="ttdef"><b>Definition</b> Diagnostics.cuh:58</div></div>
-</div><!-- fragment --> </dd></dl>
+<p>借用当前保留的诊断数组。 </p>
+<dl class="section return"><dt>Returns</dt><dd>按添加顺序排列的数组引用，元素引用可能在随后添加时失效。 </dd></dl>
 
 </div>
 </div>
@@ -267,9 +285,8 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询是否出现错误；无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>错误标志。 <div class="fragment"><div class="line"><span class="keywordflow">if</span>(d.hasErrors()) <span class="keywordflow">return</span>; </div>
-</div><!-- fragment --> </dd></dl>
+<p>判断是否记录过错误。 </p>
+<dl class="section return"><dt>Returns</dt><dd>包含已保存及超出限额的错误。 </dd></dl>
 
 </div>
 </div>
@@ -296,15 +313,13 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询省略条数；无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>超出限额的条数。 <div class="fragment"><div class="line"><span class="keyword">auto</span> n=d.omitted(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询因限额而省略的诊断数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>本集合直接省略和从来源合并的条数之和。 </dd></dl>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following files:<ul>
-<li>include/Simulation/Case/<a class="el" href="Diagnostics_8cuh_source.html">Diagnostics.cuh</a></li>
-<li>src/Simulation/Case/<a class="el" href="Diagnostics_8cu.html">Diagnostics.cu</a></li>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>include/Core/DataStructure/Case/<a class="el" href="Diagnostics_8cuh_source.html">Diagnostics.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

@@ -90,7 +90,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>一批同类型自然项及其稳定来源索引，不提前合并h/T∞。  
+<p>拥有同类自然项的设备端积分结果及索引。  
  <a href="classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
@@ -102,22 +102,33 @@ Public Types</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:af284030e3a5f9f59d62b568c6201a1e4" id="r_af284030e3a5f9f59d62b568c6201a1e4"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; std::size_t &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html#af284030e3a5f9f59d62b568c6201a1e4">naturalTermIndices</a> () const noexcept</td></tr>
-<tr class="memdesc:af284030e3a5f9f59d62b568c6201a1e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">结果到自然项行；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:af284030e3a5f9f59d62b568c6201a1e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询批下标对应的自然项索引。  <br /></td></tr>
 <tr class="separator:af284030e3a5f9f59d62b568c6201a1e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a642d01a7e4df5060218074f92533d4cc" id="r_a642d01a7e4df5060218074f92533d4cc"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html#acc321686e50452663c9218aa1bab90d3">Contribution</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html#a642d01a7e4df5060218074f92533d4cc">contribution</a> () const noexcept</td></tr>
-<tr class="memdesc:a642d01a7e4df5060218074f92533d4cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">设备侧贡献；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a642d01a7e4df5060218074f92533d4cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询同类边界的设备贡献。  <br /></td></tr>
 <tr class="separator:a642d01a7e4df5060218074f92533d4cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:ae436bf9a3032ce65ae48f199c33d9ff9" id="r_ae436bf9a3032ce65ae48f199c33d9ff9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html">GpuThermalBoundaryTerms</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html#ae436bf9a3032ce65ae48f199c33d9ff9">evaluateBoundaryBatch</a> (const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &amp;, std::span&lt; const std::size_t &gt;, <a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">thermal::GpuBatchLimits</a>, const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *)</td></tr>
-<tr class="memdesc:ae436bf9a3032ce65ae48f199c33d9ff9"><td class="mdescLeft">&#160;</td><td class="mdescRight">同类型自然项批积分。  <br /></td></tr>
-<tr class="separator:ae436bf9a3032ce65ae48f199c33d9ff9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb00200ad8d03f31b1e47e2f4603be1b" id="r_afb00200ad8d03f31b1e47e2f4603be1b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html">GpuThermalBoundaryTerms</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html#afb00200ad8d03f31b1e47e2f4603be1b">evaluateBoundaryBatch</a> (const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &amp;prepared, std::span&lt; const std::size_t &gt; <a class="el" href="classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html#af284030e3a5f9f59d62b568c6201a1e4">naturalTermIndices</a>, <a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">thermal::GpuBatchLimits</a> limits, const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *state)</td></tr>
+<tr class="memdesc:afb00200ad8d03f31b1e47e2f4603be1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">批量积分同类自然边界的局部贡献。  <br /></td></tr>
+<tr class="separator:afb00200ad8d03f31b1e47e2f4603be1b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>一批同类型自然项及其稳定来源索引，不提前合并h/T∞。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> t=<a class="code hl_friend" href="classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html#ae436bf9a3032ce65ae48f199c33d9ff9">evaluateBoundaryBatch</a>(p,rows); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1GpuThermalBoundaryTerms_html_ae436bf9a3032ce65ae48f199c33d9ff9"><div class="ttname"><a href="classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html#ae436bf9a3032ce65ae48f199c33d9ff9">emberfield::problem::GpuThermalBoundaryTerms::evaluateBoundaryBatch</a></div><div class="ttdeci">friend GpuThermalBoundaryTerms evaluateBoundaryBatch(const PreparedThermalCase &amp;, std::span&lt; const std::size_t &gt;, thermal::GpuBatchLimits, const EvaluatedThermalState *)</div><div class="ttdoc">同类型自然项批积分。</div><div class="ttdef"><b>Definition</b> GpuPreparation.cu:81</div></div>
+<div class="textblock"><p>拥有同类自然项的设备端积分结果及索引。 </p>
+<p>批下标依次映射到 <a class="el" href="classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html#af284030e3a5f9f59d62b568c6201a1e4" title="查询批下标对应的自然项索引。">naturalTermIndices()</a>。热流结果持有一个设备向量批，对流结果同时持有矩阵批和载荷批。使用结果时先按变体选取贡献，再沿相同批下标读取对应侧。返回的引用随批对象的生命周期有效。</p>
+<p>对流项的矩阵批和载荷批共享实体数与迹布局。若同一侧有多个自然定义，原自然项索引可区分它们，散入时同一全局位置累加对应贡献。</p>
+<dl class="section user"><dt>使用示例</dt><dd></dd></dl>
+<div class="fragment"><div class="line"><span class="keywordtype">bool</span> isConvectionBatch(<span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">emberfield::problem::PreparedThermalCase</a>&amp; prepared,</div>
+<div class="line">                       std::size_t naturalIndex,</div>
+<div class="line">                       <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">emberfield::problem::EvaluatedThermalState</a>* state) {</div>
+<div class="line">    <span class="keyword">const</span> std::array indices{naturalIndex};</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> batch = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#a7dbb5aadaeac63e2c7bde490bc1de859">emberfield::problem::evaluateBoundaryBatch</a>(prepared, indices, {}, state);</div>
+<div class="line">    <span class="keywordflow">return</span> std::holds_alternative&lt;emberfield::thermal::GpuConvectionBatch&gt;(batch.contribution());</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1EvaluatedThermalState_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">emberfield::problem::EvaluatedThermalState</a></div><div class="ttdoc">拥有时刻参数和计划来源。</div><div class="ttdef"><b>Definition</b> Temporal.cuh:83</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1PreparedThermalCase_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1PreparedThermalCase.html">emberfield::problem::PreparedThermalCase</a></div><div class="ttdoc">共同持有原活动域上的仿射几何和热物理关联。</div><div class="ttdef"><b>Definition</b> Preparation.cuh:173</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a7dbb5aadaeac63e2c7bde490bc1de859"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a7dbb5aadaeac63e2c7bde490bc1de859">emberfield::problem::evaluateBoundaryBatch</a></div><div class="ttdeci">GpuThermalBoundaryTerms evaluateBoundaryBatch(const PreparedThermalCase &amp;prepared, std::span&lt; const std::size_t &gt; naturalTermIndices, thermal::GpuBatchLimits limits={}, const EvaluatedThermalState *state=nullptr)</div><div class="ttdoc">批量积分同类自然边界的局部贡献。</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Typedef Documentation</h2>
 <a id="acc321686e50452663c9218aa1bab90d3" name="acc321686e50452663c9218aa1bab90d3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#acc321686e50452663c9218aa1bab90d3">&#9670;&#160;</a></span>Contribution</h2>
@@ -159,9 +170,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>设备侧贡献；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.contribution(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询同类边界的设备贡献。 </p>
+<dl class="section return"><dt>Returns</dt><dd>热流向量批或配对的对流贡献批。 </dd></dl>
 
 </div>
 </div>
@@ -188,16 +198,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>结果到自然项行；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"> <span class="keyword">auto</span></div>
-<div class="line">value=obj.naturalTermIndices(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询批下标对应的自然项索引。 </p>
+<dl class="section return"><dt>Returns</dt><dd>由批对象持有的自然项索引序列。 </dd></dl>
 
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="ae436bf9a3032ce65ae48f199c33d9ff9" name="ae436bf9a3032ce65ae48f199c33d9ff9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae436bf9a3032ce65ae48f199c33d9ff9">&#9670;&#160;</a></span>evaluateBoundaryBatch</h2>
+<a id="afb00200ad8d03f31b1e47e2f4603be1b" name="afb00200ad8d03f31b1e47e2f4603be1b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb00200ad8d03f31b1e47e2f4603be1b">&#9670;&#160;</a></span>evaluateBoundaryBatch</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -221,13 +229,13 @@ Friends</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype"><a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">thermal::GpuBatchLimits</a>&#160;</td>
-          <td class="paramname"><em>limits</em> = <code>{}</code>, </td>
+          <td class="paramname"><em>limits</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *&#160;</td>
-          <td class="paramname"><em>state</em> = <code>nullptr</code>&#160;</td>
+          <td class="paramname"><em>state</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -242,24 +250,38 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>同类型自然项批积分。 </p>
+<p>批量积分同类自然边界的局部贡献。 </p>
+<p>预算预检按二维每项 4 个标量或三维每项 9 个标量执行。首项决定批类型，后续项须同为外向热流或同为对流。构造二次侧积分表时核对活动母单元、局部侧和迹编号序列。参数按原边界定义下标取样，尺度为二维厚度或三维单位尺度。</p>
+<p>热流批产生符号按外向热流约定取负的载荷，对流批产生配对的矩阵和环境温度载荷。两类结果的批下标都对应输入自然项顺序，局部条目沿条件关联中的迹自由度排列。</p>
+<dl class="section user"><dt>多类边界与批次切分</dt><dd></dd></dl>
+<p>边界类型是按原定义判定的。上层遍历自然项时，可按类型把相邻索引切成多个批次，再对每批使用对应的变体分支。自然项顺序与拓扑侧顺序关联，同一侧有多个自然项时，每条贡献仍须用自己的定义取样。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">prepared</td><td>上下文。</td></tr>
-    <tr><td class="paramname">naturalTermIndices</td><td>自然项行。 </td></tr>
-    <tr><td class="paramname">limits</td><td>批预算。</td></tr>
-    <tr><td class="paramname">state</td><td>同源物理快照，空值仅支持常量自然条件。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">prepared</td><td>借用的联合准备对象。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">naturalTermIndices</td><td>非空的同类自然项索引序列。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">limits</td><td>批实体与标量上限。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">state</td><td>同源时刻快照。省略时各项使用的参数须均为常量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>非空且全部Flux或全部Convection，按原输入行顺序。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>设备侧贡献；混合类型invalid_argument，数值/CUDA失败传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> t=<a class="code hl_friend" href="classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html#ae436bf9a3032ce65ae48f199c33d9ff9">evaluateBoundaryBatch</a>(prepared,indices); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有设备贡献及来源自然项索引副本的批对象。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>空批、零限额、条件类型混用或快照不满足取样要求。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>请求超过批预算。 </td></tr>
+    <tr><td class="paramname">std::out_of_range</td><td>自然项索引越界。 </td></tr>
+    <tr><td class="paramname">std::logic_error</td><td>几何积分表和绑定侧关联不一致。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>侧几何或积分值无效。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备分配、传输或执行失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html" title="拥有同类自然项的设备端积分结果及索引。">GpuThermalBoundaryTerms</a> </dd></dl>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="GpuPreparation_8cuh_source.html">GpuPreparation.cuh</a></li>
+<li>include/Backend/Case/<a class="el" href="GpuPreparation_8cuh_source.html">GpuPreparation.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

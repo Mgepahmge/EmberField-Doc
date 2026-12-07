@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>独立拥有的批量参考基函数值与梯度。  
+<p>持有同一参考单元在多个点评估的基函数值与参考梯度。  
  <a href="structemberfield_1_1fem_1_1BasisTable.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -110,10 +110,9 @@ Public Attributes</h2></td></tr>
 <tr class="separator:af91563bc045417a6c2e70dce7497cdb0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>独立拥有的批量参考基函数值与梯度。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> table=<a class="code hl_function" href="namespaceemberfield_1_1fem.html#a301713d8ff5dd1263854f014d44654d1">evaluateBasis</a>(key,points); </div>
-<div class="ttc" id="anamespaceemberfield_1_1fem_html_a301713d8ff5dd1263854f014d44654d1"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#a301713d8ff5dd1263854f014d44654d1">emberfield::fem::evaluateBasis</a></div><div class="ttdeci">BasisTable evaluateBasis(const ElementKey &amp;key, std::span&lt; const std::array&lt; double, 3 &gt; &gt; points)</div><div class="ttdoc">计算参考基函数及参考梯度，不选择积分点或变换到物理坐标。</div><div class="ttdef"><b>Definition</b> ReferenceElement.cu:40</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>持有同一参考单元在多个点评估的基函数值与参考梯度。 </p>
+<p>values_ 按点和局部自由度展开，长度为 pointCount_*dofCount_。 gradients_ 在每个点与自由度的组合后连续保存 dimension_ 个参考坐标分量。 空点批次对应空数组。物理梯度由后续积分路径根据对应的几何逆映射计算。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a69192180cab575910ad02e1402792a96" name="a69192180cab575910ad02e1402792a96"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a69192180cab575910ad02e1402792a96">&#9670;&#160;</a></span>dimension_</h2>
 
@@ -195,7 +194,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/FEM/Element/<a class="el" href="ReferenceElement_8cuh_source.html">ReferenceElement.cuh</a></li>
+<li>include/Core/DataStructure/FEM/<a class="el" href="Core_2DataStructure_2FEM_2ReferenceElement_8cuh_source.html">ReferenceElement.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

@@ -88,109 +88,126 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>提供线性代数内部设备管理、库调用与结果传输设施。  
+<p>线性代数内部不可变矩阵导入与拥有语义。  
 <a href="namespaceemberfield_1_1linalg_1_1detail.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1detail_1_1CanonicalCsrSnapshot.html">CanonicalCsrSnapshot</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">共同持有一份独立的只读规范矩阵。  <a href="classemberfield_1_1linalg_1_1detail_1_1CanonicalCsrSnapshot.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1detail_1_1OperationScope.html">OperationScope</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">临时选择运算设备，并在退出时恢复调用方设备；禁止复制。  <a href="classemberfield_1_1linalg_1_1detail_1_1OperationScope.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">在当前线程的词法作用域内选择 CUDA 设备。  <a href="classemberfield_1_1linalg_1_1detail_1_1OperationScope.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存 cuSPARSE 生成的主机端 CSR 结果，结构索引使用 int。  <a href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存一次性稀疏库运算下载的主机 CSR 数组。  <a href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1linalg_1_1detail_1_1SpmvPlan.html">SpmvPlan</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">为同一份规范 CSR 快照准备可重复使用的 SpMV 资源。  <a href="classemberfield_1_1linalg_1_1detail_1_1SpmvPlan.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a7fafca01dfd11f453022eb32e3a974e3" id="r_a7fafca01dfd11f453022eb32e3a974e3"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a7fafca01dfd11f453022eb32e3a974e3"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a7fafca01dfd11f453022eb32e3a974e3">blasScale</a> (int count, T alpha, T *values)</td></tr>
-<tr class="memdesc:a7fafca01dfd11f453022eb32e3a974e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">缩放设备数据。  <br /></td></tr>
-<tr class="separator:a7fafca01dfd11f453022eb32e3a974e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa930a7634761814b49b206f8d48e8c00" id="r_aa930a7634761814b49b206f8d48e8c00"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:aa930a7634761814b49b206f8d48e8c00"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#aa930a7634761814b49b206f8d48e8c00">blasAxpy</a> (int count, T alpha, const T *x, T *y)</td></tr>
-<tr class="memdesc:aa930a7634761814b49b206f8d48e8c00"><td class="mdescLeft">&#160;</td><td class="mdescRight">累加 alpha*x 到 y。  <br /></td></tr>
-<tr class="separator:aa930a7634761814b49b206f8d48e8c00"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a830554faca82a4693fd22632f06c665e" id="r_a830554faca82a4693fd22632f06c665e"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a830554faca82a4693fd22632f06c665e"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a830554faca82a4693fd22632f06c665e">blasDot</a> (int count, const T *x, const T *y)</td></tr>
-<tr class="memdesc:a830554faca82a4693fd22632f06c665e"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算点积。  <br /></td></tr>
-<tr class="separator:a830554faca82a4693fd22632f06c665e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:add2ce409e4d3f2f9d4ddd040527541d0" id="r_add2ce409e4d3f2f9d4ddd040527541d0"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:add2ce409e4d3f2f9d4ddd040527541d0"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#add2ce409e4d3f2f9d4ddd040527541d0">blasNorm</a> (int count, const T *x, bool oneNorm)</td></tr>
-<tr class="memdesc:add2ce409e4d3f2f9d4ddd040527541d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算范数。  <br /></td></tr>
-<tr class="separator:add2ce409e4d3f2f9d4ddd040527541d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a666aeb4a03fe49f6ac19874eac7c83b0" id="r_a666aeb4a03fe49f6ac19874eac7c83b0"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a666aeb4a03fe49f6ac19874eac7c83b0"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a666aeb4a03fe49f6ac19874eac7c83b0">blasTranspose</a> (int rows, int columns, const T *input, T *output)</td></tr>
-<tr class="memdesc:a666aeb4a03fe49f6ac19874eac7c83b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">转置行主序矩阵。  <br /></td></tr>
-<tr class="separator:a666aeb4a03fe49f6ac19874eac7c83b0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0237f46d1e6c38a83bbec55901b9ca4e" id="r_a0237f46d1e6c38a83bbec55901b9ca4e"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a0237f46d1e6c38a83bbec55901b9ca4e"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a0237f46d1e6c38a83bbec55901b9ca4e">blasGemv</a> (int rows, int columns, const T *matrix, const T *x, T *y)</td></tr>
-<tr class="memdesc:a0237f46d1e6c38a83bbec55901b9ca4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算行主序矩阵向量积。  <br /></td></tr>
-<tr class="separator:a0237f46d1e6c38a83bbec55901b9ca4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7cf859f06b8c8d7584b5968770e26c7b" id="r_a7cf859f06b8c8d7584b5968770e26c7b"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a7cf859f06b8c8d7584b5968770e26c7b"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a7cf859f06b8c8d7584b5968770e26c7b">blasGemm</a> (int rows, int columns, int inner, const T *a, const T *b, T *c)</td></tr>
-<tr class="memdesc:a7cf859f06b8c8d7584b5968770e26c7b"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算行主序矩阵乘积。  <br /></td></tr>
-<tr class="separator:a7cf859f06b8c8d7584b5968770e26c7b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae5e8e672fa5ab7873d8f4b941ea1648a" id="r_ae5e8e672fa5ab7873d8f4b941ea1648a"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
-<tr class="memitem:ae5e8e672fa5ab7873d8f4b941ea1648a"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#ae5e8e672fa5ab7873d8f4b941ea1648a">sparseMv</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix, const T *x, T *y)</td></tr>
-<tr class="memdesc:ae5e8e672fa5ab7873d8f4b941ea1648a"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 计算 CSR 向量积。  <br /></td></tr>
-<tr class="separator:ae5e8e672fa5ab7873d8f4b941ea1648a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afe275a2a0d725f884189145f3d6a13e9" id="r_afe275a2a0d725f884189145f3d6a13e9"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
-<tr class="memitem:afe275a2a0d725f884189145f3d6a13e9"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#afe275a2a0d725f884189145f3d6a13e9">sparseMm</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix, std::size_t columns, const T *b, T *c)</td></tr>
-<tr class="memdesc:afe275a2a0d725f884189145f3d6a13e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 计算 CSR 与行主序矩阵乘积。  <br /></td></tr>
-<tr class="separator:afe275a2a0d725f884189145f3d6a13e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a54f27602f7f5dc695856f79cb8fede01" id="r_a54f27602f7f5dc695856f79cb8fede01"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a54f27602f7f5dc695856f79cb8fede01"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a54f27602f7f5dc695856f79cb8fede01">sparseAdd</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;a, const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;b, T beta)</td></tr>
-<tr class="memdesc:a54f27602f7f5dc695856f79cb8fede01"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 合并两个 CSR。  <br /></td></tr>
-<tr class="separator:a54f27602f7f5dc695856f79cb8fede01"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a75b0baf2758ace34e1a9f4c6b0eddab9" id="r_a75b0baf2758ace34e1a9f4c6b0eddab9"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a75b0baf2758ace34e1a9f4c6b0eddab9"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a75b0baf2758ace34e1a9f4c6b0eddab9">sparseTranspose</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;matrix)</td></tr>
-<tr class="memdesc:a75b0baf2758ace34e1a9f4c6b0eddab9"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 转置 CSR。  <br /></td></tr>
-<tr class="separator:a75b0baf2758ace34e1a9f4c6b0eddab9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab6ae385d88f68fc2e9c0a9c739348b04" id="r_ab6ae385d88f68fc2e9c0a9c739348b04"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:ab6ae385d88f68fc2e9c0a9c739348b04"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#ab6ae385d88f68fc2e9c0a9c739348b04">sparseGemm</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;a, const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;b)</td></tr>
-<tr class="memdesc:ab6ae385d88f68fc2e9c0a9c739348b04"><td class="mdescLeft">&#160;</td><td class="mdescRight">用 cuSPARSE 计算稀疏乘积。  <br /></td></tr>
-<tr class="separator:ab6ae385d88f68fc2e9c0a9c739348b04"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0c05107cd453212f0fb8c4a023f50e78" id="r_a0c05107cd453212f0fb8c4a023f50e78"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a0c05107cd453212f0fb8c4a023f50e78">commonDevice</a> (std::initializer_list&lt; int &gt; devices)</td></tr>
-<tr class="memdesc:a0c05107cd453212f0fb8c4a023f50e78"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查操作数设备是否一致。  <br /></td></tr>
-<tr class="separator:a0c05107cd453212f0fb8c4a023f50e78"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aebd2ef29c69d62f5b2a812048bcd3bf5" id="r_aebd2ef29c69d62f5b2a812048bcd3bf5"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#aebd2ef29c69d62f5b2a812048bcd3bf5">librarySize</a> (std::size_t count)</td></tr>
-<tr class="memdesc:aebd2ef29c69d62f5b2a812048bcd3bf5"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查 32 位库接口的尺寸。  <br /></td></tr>
-<tr class="separator:aebd2ef29c69d62f5b2a812048bcd3bf5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0e40f6f40fcc25d9c8404bb1e445f3b7" id="r_a0e40f6f40fcc25d9c8404bb1e445f3b7"><td class="memTemplParams" colspan="2">template&lt;BufferElement T&gt; </td></tr>
-<tr class="memitem:a0e40f6f40fcc25d9c8404bb1e445f3b7"><td class="memTemplItemLeft" align="right" valign="top">std::vector&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a0e40f6f40fcc25d9c8404bb1e445f3b7">hostCopy</a> (const <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;buffer)</td></tr>
-<tr class="memdesc:a0e40f6f40fcc25d9c8404bb1e445f3b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">下载存储数据。  <br /></td></tr>
-<tr class="separator:a0e40f6f40fcc25d9c8404bb1e445f3b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a17bdc01edca2d74bb8bcfba9e9aae98b" id="r_a17bdc01edca2d74bb8bcfba9e9aae98b"><td class="memTemplParams" colspan="2">template&lt;BufferElement T&gt; </td></tr>
-<tr class="memitem:a17bdc01edca2d74bb8bcfba9e9aae98b"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a17bdc01edca2d74bb8bcfba9e9aae98b">deviceCopy</a> (const <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;buffer)</td></tr>
-<tr class="memdesc:a17bdc01edca2d74bb8bcfba9e9aae98b"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建 global 深拷贝。  <br /></td></tr>
-<tr class="separator:a17bdc01edca2d74bb8bcfba9e9aae98b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1b5d5cc9b4e4e8e9ff545f873d439f3a" id="r_a1b5d5cc9b4e4e8e9ff545f873d439f3a"><td class="memTemplParams" colspan="2">template&lt;BufferElement T&gt; </td></tr>
-<tr class="memitem:a1b5d5cc9b4e4e8e9ff545f873d439f3a"><td class="memTemplItemLeft" align="right" valign="top">std::vector&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a1b5d5cc9b4e4e8e9ff545f873d439f3a">hostCopy</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;vector)</td></tr>
-<tr class="memdesc:a1b5d5cc9b4e4e8e9ff545f873d439f3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">显式下载向量的内部存储。  <br /></td></tr>
-<tr class="separator:a1b5d5cc9b4e4e8e9ff545f873d439f3a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7dcd47d7f4643c3f503518f8a8562c75" id="r_a7dcd47d7f4643c3f503518f8a8562c75"><td class="memTemplParams" colspan="2">template&lt;BufferElement T&gt; </td></tr>
-<tr class="memitem:a7dcd47d7f4643c3f503518f8a8562c75"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a7dcd47d7f4643c3f503518f8a8562c75">deviceCopy</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;vector)</td></tr>
-<tr class="memdesc:a7dcd47d7f4643c3f503518f8a8562c75"><td class="mdescLeft">&#160;</td><td class="mdescRight">显式复制向量的内部存储至 global。  <br /></td></tr>
-<tr class="separator:a7dcd47d7f4643c3f503518f8a8562c75"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a89a7cc7dff6ce399cb11fe6201cb53f8" id="r_a89a7cc7dff6ce399cb11fe6201cb53f8"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
-<tr class="memitem:a89a7cc7dff6ce399cb11fe6201cb53f8"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a89a7cc7dff6ce399cb11fe6201cb53f8">zero</a> (T *pointer, std::size_t count)</td></tr>
-<tr class="memdesc:a89a7cc7dff6ce399cb11fe6201cb53f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">将设备输出清零。  <br /></td></tr>
-<tr class="separator:a89a7cc7dff6ce399cb11fe6201cb53f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a12eb9818d060dbda781b9127cbe6a8ec" id="r_a12eb9818d060dbda781b9127cbe6a8ec"><td class="memTemplParams" colspan="2">template&lt;CsrIndex Out, Scalar T, CsrIndex I&gt; </td></tr>
-<tr class="memitem:a12eb9818d060dbda781b9127cbe6a8ec"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, Out &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a12eb9818d060dbda781b9127cbe6a8ec">canonical</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix)</td></tr>
-<tr class="memdesc:a12eb9818d060dbda781b9127cbe6a8ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">规范化 CSR 并转换索引，主机排序及合并重复项后上传。  <br /></td></tr>
-<tr class="separator:a12eb9818d060dbda781b9127cbe6a8ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab739af52af3644c68a105ad95f60d256" id="r_ab739af52af3644c68a105ad95f60d256"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
+<tr class="memitem:ab739af52af3644c68a105ad95f60d256"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1linalg_1_1detail_1_1CanonicalCsrSnapshot.html">CanonicalCsrSnapshot</a>&lt; T, I &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#ab739af52af3644c68a105ad95f60d256">freezeCanonical</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix)</td></tr>
+<tr class="memdesc:ab739af52af3644c68a105ad95f60d256"><td class="mdescLeft">&#160;</td><td class="mdescRight">在源矩阵设备建立独立的规范快照。  <br /></td></tr>
+<tr class="separator:ab739af52af3644c68a105ad95f60d256"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aecfc1d9623a84e8b6b54647a56153803" id="r_aecfc1d9623a84e8b6b54647a56153803"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
 <tr class="memitem:aecfc1d9623a84e8b6b54647a56153803"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#aecfc1d9623a84e8b6b54647a56153803">emptySparse</a> (std::size_t rows, std::size_t columns, <a class="el" href="namespaceemberfield.html#a952a9e9dd883d2b7a065250aa614ee91">MemoryStrategy</a> strategy)</td></tr>
-<tr class="memdesc:aecfc1d9623a84e8b6b54647a56153803"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造空稀疏结果，保留形状与策略。  <br /></td></tr>
+<tr class="memdesc:aecfc1d9623a84e8b6b54647a56153803"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造指定形状的空 CSR 模式。  <br /></td></tr>
 <tr class="separator:aecfc1d9623a84e8b6b54647a56153803"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a109de7a9dc80738180cd9e3d1b17ac4e" id="r_a109de7a9dc80738180cd9e3d1b17ac4e"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
 <tr class="memitem:a109de7a9dc80738180cd9e3d1b17ac4e"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a109de7a9dc80738180cd9e3d1b17ac4e">restoreSparse</a> (std::size_t rows, std::size_t columns, const <a class="el" href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt; &amp;data, <a class="el" href="namespaceemberfield.html#a952a9e9dd883d2b7a065250aa614ee91">MemoryStrategy</a> strategy)</td></tr>
-<tr class="memdesc:a109de7a9dc80738180cd9e3d1b17ac4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">将库的主机 CSR 结果恢复为目标索引与策略。  <br /></td></tr>
+<tr class="memdesc:a109de7a9dc80738180cd9e3d1b17ac4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">将主机库结果重建为目标索引和存储策略的 CSR。  <br /></td></tr>
 <tr class="separator:a109de7a9dc80738180cd9e3d1b17ac4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a12eb9818d060dbda781b9127cbe6a8ec" id="r_a12eb9818d060dbda781b9127cbe6a8ec"><td class="memTemplParams" colspan="2">template&lt;CsrIndex Out, Scalar T, CsrIndex I&gt; </td></tr>
+<tr class="memitem:a12eb9818d060dbda781b9127cbe6a8ec"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, Out &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a12eb9818d060dbda781b9127cbe6a8ec">canonical</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix)</td></tr>
+<tr class="memdesc:a12eb9818d060dbda781b9127cbe6a8ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">把 CSR 行整理为升序唯一列，并转换到目标索引类型。  <br /></td></tr>
+<tr class="separator:a12eb9818d060dbda781b9127cbe6a8ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0e40f6f40fcc25d9c8404bb1e445f3b7" id="r_a0e40f6f40fcc25d9c8404bb1e445f3b7"><td class="memTemplParams" colspan="2">template&lt;BufferElement T&gt; </td></tr>
+<tr class="memitem:a0e40f6f40fcc25d9c8404bb1e445f3b7"><td class="memTemplItemLeft" align="right" valign="top">std::vector&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a0e40f6f40fcc25d9c8404bb1e445f3b7">hostCopy</a> (const <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;buffer)</td></tr>
+<tr class="memdesc:a0e40f6f40fcc25d9c8404bb1e445f3b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">将缓冲区的全部元素复制到独立的主机数组。  <br /></td></tr>
+<tr class="separator:a0e40f6f40fcc25d9c8404bb1e445f3b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a17bdc01edca2d74bb8bcfba9e9aae98b" id="r_a17bdc01edca2d74bb8bcfba9e9aae98b"><td class="memTemplParams" colspan="2">template&lt;BufferElement T&gt; </td></tr>
+<tr class="memitem:a17bdc01edca2d74bb8bcfba9e9aae98b"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a17bdc01edca2d74bb8bcfba9e9aae98b">deviceCopy</a> (const <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;buffer)</td></tr>
+<tr class="memdesc:a17bdc01edca2d74bb8bcfba9e9aae98b"><td class="mdescLeft">&#160;</td><td class="mdescRight">在当前设备上创建源缓冲区的 Global 深拷贝。  <br /></td></tr>
+<tr class="separator:a17bdc01edca2d74bb8bcfba9e9aae98b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b5d5cc9b4e4e8e9ff545f873d439f3a" id="r_a1b5d5cc9b4e4e8e9ff545f873d439f3a"><td class="memTemplParams" colspan="2">template&lt;BufferElement T&gt; </td></tr>
+<tr class="memitem:a1b5d5cc9b4e4e8e9ff545f873d439f3a"><td class="memTemplItemLeft" align="right" valign="top">std::vector&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a1b5d5cc9b4e4e8e9ff545f873d439f3a">hostCopy</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;vector)</td></tr>
+<tr class="memdesc:a1b5d5cc9b4e4e8e9ff545f873d439f3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">将向量的值存储复制为独立的主机数组。  <br /></td></tr>
+<tr class="separator:a1b5d5cc9b4e4e8e9ff545f873d439f3a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7dcd47d7f4643c3f503518f8a8562c75" id="r_a7dcd47d7f4643c3f503518f8a8562c75"><td class="memTemplParams" colspan="2">template&lt;BufferElement T&gt; </td></tr>
+<tr class="memitem:a7dcd47d7f4643c3f503518f8a8562c75"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a7dcd47d7f4643c3f503518f8a8562c75">deviceCopy</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;vector)</td></tr>
+<tr class="memdesc:a7dcd47d7f4643c3f503518f8a8562c75"><td class="mdescLeft">&#160;</td><td class="mdescRight">复制向量的值存储到当前设备上的独立 Global 缓冲区。  <br /></td></tr>
+<tr class="separator:a7dcd47d7f4643c3f503518f8a8562c75"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0c05107cd453212f0fb8c4a023f50e78" id="r_a0c05107cd453212f0fb8c4a023f50e78"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a0c05107cd453212f0fb8c4a023f50e78">commonDevice</a> (std::initializer_list&lt; int &gt; devices)</td></tr>
+<tr class="memdesc:a0c05107cd453212f0fb8c4a023f50e78"><td class="mdescLeft">&#160;</td><td class="mdescRight">从多个归属编号中确定唯一的有效设备。  <br /></td></tr>
+<tr class="separator:a0c05107cd453212f0fb8c4a023f50e78"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4066b506513c6a3b482b6f807711185b" id="r_a4066b506513c6a3b482b6f807711185b"><td class="memTemplParams" colspan="2">template&lt;CsrIndex I&gt; </td></tr>
+<tr class="memitem:a4066b506513c6a3b482b6f807711185b"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a4066b506513c6a3b482b6f807711185b">canonicalPattern</a> (std::size_t rows, const I *offsets, const I *columns)</td></tr>
+<tr class="memdesc:a4066b506513c6a3b482b6f807711185b"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查设备 CSR 的行内列号是否严格递增。  <br /></td></tr>
+<tr class="separator:a4066b506513c6a3b482b6f807711185b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af7a7eecc29417de4cde1d542c841b893" id="r_af7a7eecc29417de4cde1d542c841b893"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:af7a7eecc29417de4cde1d542c841b893"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#af7a7eecc29417de4cde1d542c841b893">finiteValues</a> (std::size_t count, const T *values)</td></tr>
+<tr class="memdesc:af7a7eecc29417de4cde1d542c841b893"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查设备实数数组是否全部有限。  <br /></td></tr>
+<tr class="separator:af7a7eecc29417de4cde1d542c841b893"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7fafca01dfd11f453022eb32e3a974e3" id="r_a7fafca01dfd11f453022eb32e3a974e3"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:a7fafca01dfd11f453022eb32e3a974e3"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a7fafca01dfd11f453022eb32e3a974e3">blasScale</a> (int count, T alpha, T *values)</td></tr>
+<tr class="memdesc:a7fafca01dfd11f453022eb32e3a974e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">以临时 cuBLAS 句柄原位缩放设备向量。  <br /></td></tr>
+<tr class="separator:a7fafca01dfd11f453022eb32e3a974e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa930a7634761814b49b206f8d48e8c00" id="r_aa930a7634761814b49b206f8d48e8c00"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:aa930a7634761814b49b206f8d48e8c00"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#aa930a7634761814b49b206f8d48e8c00">blasAxpy</a> (int count, T alpha, const T *x, T *y)</td></tr>
+<tr class="memdesc:aa930a7634761814b49b206f8d48e8c00"><td class="mdescLeft">&#160;</td><td class="mdescRight">以临时 cuBLAS 句柄执行设备向量累加。  <br /></td></tr>
+<tr class="separator:aa930a7634761814b49b206f8d48e8c00"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a830554faca82a4693fd22632f06c665e" id="r_a830554faca82a4693fd22632f06c665e"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:a830554faca82a4693fd22632f06c665e"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a830554faca82a4693fd22632f06c665e">blasDot</a> (int count, const T *x, const T *y)</td></tr>
+<tr class="memdesc:a830554faca82a4693fd22632f06c665e"><td class="mdescLeft">&#160;</td><td class="mdescRight">以临时 cuBLAS 句柄归约设备向量内积。  <br /></td></tr>
+<tr class="separator:a830554faca82a4693fd22632f06c665e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:add2ce409e4d3f2f9d4ddd040527541d0" id="r_add2ce409e4d3f2f9d4ddd040527541d0"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:add2ce409e4d3f2f9d4ddd040527541d0"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#add2ce409e4d3f2f9d4ddd040527541d0">blasNorm</a> (int count, const T *x, bool oneNorm)</td></tr>
+<tr class="memdesc:add2ce409e4d3f2f9d4ddd040527541d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">以临时 cuBLAS 句柄计算设备向量范数。  <br /></td></tr>
+<tr class="separator:add2ce409e4d3f2f9d4ddd040527541d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a666aeb4a03fe49f6ac19874eac7c83b0" id="r_a666aeb4a03fe49f6ac19874eac7c83b0"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:a666aeb4a03fe49f6ac19874eac7c83b0"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a666aeb4a03fe49f6ac19874eac7c83b0">blasTranspose</a> (int rows, int columns, const T *input, T *output)</td></tr>
+<tr class="memdesc:a666aeb4a03fe49f6ac19874eac7c83b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">以临时 cuBLAS 句柄转置行主序矩阵。  <br /></td></tr>
+<tr class="separator:a666aeb4a03fe49f6ac19874eac7c83b0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0237f46d1e6c38a83bbec55901b9ca4e" id="r_a0237f46d1e6c38a83bbec55901b9ca4e"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:a0237f46d1e6c38a83bbec55901b9ca4e"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a0237f46d1e6c38a83bbec55901b9ca4e">blasGemv</a> (int rows, int columns, const T *matrix, const T *x, T *y)</td></tr>
+<tr class="memdesc:a0237f46d1e6c38a83bbec55901b9ca4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">以临时 cuBLAS 句柄计算行主序矩阵向量乘积。  <br /></td></tr>
+<tr class="separator:a0237f46d1e6c38a83bbec55901b9ca4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7cf859f06b8c8d7584b5968770e26c7b" id="r_a7cf859f06b8c8d7584b5968770e26c7b"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:a7cf859f06b8c8d7584b5968770e26c7b"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a7cf859f06b8c8d7584b5968770e26c7b">blasGemm</a> (int rows, int columns, int inner, const T *a, const T *b, T *c)</td></tr>
+<tr class="memdesc:a7cf859f06b8c8d7584b5968770e26c7b"><td class="mdescLeft">&#160;</td><td class="mdescRight">以临时 cuBLAS 句柄计算行主序矩阵乘积。  <br /></td></tr>
+<tr class="separator:a7cf859f06b8c8d7584b5968770e26c7b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae5e8e672fa5ab7873d8f4b941ea1648a" id="r_ae5e8e672fa5ab7873d8f4b941ea1648a"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
+<tr class="memitem:ae5e8e672fa5ab7873d8f4b941ea1648a"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#ae5e8e672fa5ab7873d8f4b941ea1648a">sparseMv</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix, const T *x, T *y)</td></tr>
+<tr class="memdesc:ae5e8e672fa5ab7873d8f4b941ea1648a"><td class="mdescLeft">&#160;</td><td class="mdescRight">用一次性 cuSPARSE 资源计算 CSR 矩阵向量乘积。  <br /></td></tr>
+<tr class="separator:ae5e8e672fa5ab7873d8f4b941ea1648a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afe275a2a0d725f884189145f3d6a13e9" id="r_afe275a2a0d725f884189145f3d6a13e9"><td class="memTemplParams" colspan="2">template&lt;Scalar T, CsrIndex I&gt; </td></tr>
+<tr class="memitem:afe275a2a0d725f884189145f3d6a13e9"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#afe275a2a0d725f884189145f3d6a13e9">sparseMm</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix, std::size_t columns, const T *b, T *c)</td></tr>
+<tr class="memdesc:afe275a2a0d725f884189145f3d6a13e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">用一次性 cuSPARSE 资源计算 CSR 与行主序稠密矩阵的乘积。  <br /></td></tr>
+<tr class="separator:afe275a2a0d725f884189145f3d6a13e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a54f27602f7f5dc695856f79cb8fede01" id="r_a54f27602f7f5dc695856f79cb8fede01"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:a54f27602f7f5dc695856f79cb8fede01"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a54f27602f7f5dc695856f79cb8fede01">sparseAdd</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;a, const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;b, T beta)</td></tr>
+<tr class="memdesc:a54f27602f7f5dc695856f79cb8fede01"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算两个规范 CSR 矩阵的稀疏和 A+beta*B。  <br /></td></tr>
+<tr class="separator:a54f27602f7f5dc695856f79cb8fede01"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75b0baf2758ace34e1a9f4c6b0eddab9" id="r_a75b0baf2758ace34e1a9f4c6b0eddab9"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:a75b0baf2758ace34e1a9f4c6b0eddab9"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a75b0baf2758ace34e1a9f4c6b0eddab9">sparseTranspose</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;matrix)</td></tr>
+<tr class="memdesc:a75b0baf2758ace34e1a9f4c6b0eddab9"><td class="mdescLeft">&#160;</td><td class="mdescRight">对规范的 32 位 CSR 执行带数值的转置。  <br /></td></tr>
+<tr class="separator:a75b0baf2758ace34e1a9f4c6b0eddab9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab6ae385d88f68fc2e9c0a9c739348b04" id="r_ab6ae385d88f68fc2e9c0a9c739348b04"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:ab6ae385d88f68fc2e9c0a9c739348b04"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#ab6ae385d88f68fc2e9c0a9c739348b04">sparseGemm</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;a, const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, int &gt; &amp;b)</td></tr>
+<tr class="memdesc:ab6ae385d88f68fc2e9c0a9c739348b04"><td class="mdescLeft">&#160;</td><td class="mdescRight">分阶段计算规范 32 位 CSR 矩阵的乘积 A*B。  <br /></td></tr>
+<tr class="separator:ab6ae385d88f68fc2e9c0a9c739348b04"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a89a7cc7dff6ce399cb11fe6201cb53f8" id="r_a89a7cc7dff6ce399cb11fe6201cb53f8"><td class="memTemplParams" colspan="2">template&lt;Scalar T&gt; </td></tr>
+<tr class="memitem:a89a7cc7dff6ce399cb11fe6201cb53f8"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1linalg_1_1detail.html#a89a7cc7dff6ce399cb11fe6201cb53f8">zero</a> (T *pointer, std::size_t count)</td></tr>
+<tr class="memdesc:a89a7cc7dff6ce399cb11fe6201cb53f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">在默认流上清零设备实数输出。  <br /></td></tr>
+<tr class="separator:a89a7cc7dff6ce399cb11fe6201cb53f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>提供线性代数内部设备管理、库调用与结果传输设施。 </p>
+<div class="textblock"><p>线性代数内部不可变矩阵导入与拥有语义。 </p>
+<p>提供线性代数内部的库调用与缓冲区操作。</p>
+<p>线性代数内部可复用稀疏执行组件。 </p>
 </div><h2 class="groupheader">Function Documentation</h2>
 <a id="aa930a7634761814b49b206f8d48e8c00" name="aa930a7634761814b49b206f8d48e8c00"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa930a7634761814b49b206f8d48e8c00">&#9670;&#160;</a></span>blasAxpy()</h2>
@@ -232,20 +249,32 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>累加 alpha*x 到 y。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">count</td><td>元素数。</td></tr>
-    <tr><td class="paramname">alpha</td><td>系数。</td></tr>
-    <tr><td class="paramname">x</td><td>输入。</td></tr>
-    <tr><td class="paramname">y</td><td>输出。 </td></tr>
+<p>以临时 cuBLAS 句柄执行设备向量累加。 </p>
+<p>以单位步长计算 y←y+alpha*x。</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>满足 Scalar 的实数精度。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>地址有效且所属当前设备。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#aa930a7634761814b49b206f8d48e8c00">blasAxpy</a>(3, 2.0, x, y); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_aa930a7634761814b49b206f8d48e8c00"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#aa930a7634761814b49b206f8d48e8c00">emberfield::linalg::detail::blasAxpy</a></div><div class="ttdeci">void blasAxpy(int count, T alpha, const T *x, T *y)</div><div class="ttdoc">累加 alpha*x 到 y。</div><div class="ttdef"><b>Definition</b> Backend.cu:145</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">count</td><td>元素数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">alpha</td><td>主机缩放系数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>连续设备输入。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">y</td><td>连续设备累加目标。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>尺寸、数组及别名满足对应稠密原语的契约，存储可由当前 CUDA 设备访问。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备查询或默认流同步失败。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>cuBLAS 创建、配置或计算失败。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespaceemberfield_1_1operators_1_1dense.html#ab02e1892a9f1903919cef63368e0335d" title="将缩放后的输入向量累加到目标。">emberfield::operators::dense::blasAxpy</a> </dd></dl>
 
 </div>
 </div>
@@ -283,19 +312,32 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算点积。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">count</td><td>元素数。</td></tr>
-    <tr><td class="paramname">x</td><td>输入。</td></tr>
-    <tr><td class="paramname">y</td><td>输入。 </td></tr>
+<p>以临时 cuBLAS 句柄归约设备向量内积。 </p>
+<p>底层规约将主机结果写入局部标量，完成后可用于迭代系数。</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>满足 Scalar 的实数精度。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>地址有效且所属当前设备。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>点积。<div class="fragment"><div class="line"><span class="keyword">auto</span> value = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a830554faca82a4693fd22632f06c665e">blasDot</a>(3, x, y); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a830554faca82a4693fd22632f06c665e"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a830554faca82a4693fd22632f06c665e">emberfield::linalg::detail::blasDot</a></div><div class="ttdeci">T blasDot(int count, const T *x, const T *y)</div><div class="ttdoc">计算点积。</div><div class="ttdef"><b>Definition</b> Backend.cu:158</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">count</td><td>元素数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>左设备向量。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">y</td><td>右设备向量。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>尺寸、数组及别名满足对应稠密原语的契约，存储可由当前 CUDA 设备访问。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>主机上的内积。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备查询或默认流同步失败。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>cuBLAS 创建、配置或计算失败。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespaceemberfield_1_1operators_1_1dense.html#ac7fe49f33be5149944a3f8b54f9df60d" title="计算两个连续设备向量的实数内积。">emberfield::operators::dense::blasDot</a> </dd></dl>
 
 </div>
 </div>
@@ -351,22 +393,34 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算行主序矩阵乘积。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">rows</td><td>结果行数。</td></tr>
-    <tr><td class="paramname">columns</td><td>结果列数。 </td></tr>
-    <tr><td class="paramname">inner</td><td>内维度。</td></tr>
-    <tr><td class="paramname">a</td><td>左矩阵。</td></tr>
-    <tr><td class="paramname">b</td><td>右矩阵。</td></tr>
-    <tr><td class="paramname">c</td><td>输出。 </td></tr>
+<p>以临时 cuBLAS 句柄计算行主序矩阵乘积。 </p>
+<p>构造时启用 CUBLAS_PEDANTIC_MATH，再交给稠密算子以转置视图计算 C=A*B。</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>满足 Scalar 的实数精度。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>维度正且地址有效。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a7cf859f06b8c8d7584b5968770e26c7b">blasGemm</a>(2, 4, 3, a, b, c); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a7cf859f06b8c8d7584b5968770e26c7b"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a7cf859f06b8c8d7584b5968770e26c7b">emberfield::linalg::detail::blasGemm</a></div><div class="ttdeci">void blasGemm(int rows, int columns, int inner, const T *a, const T *b, T *c)</div><div class="ttdoc">计算行主序矩阵乘积。</div><div class="ttdef"><b>Definition</b> Backend.cu:226</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">rows</td><td>左矩阵行数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">columns</td><td>右矩阵列数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">inner</td><td>两矩阵共有的内维度。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">a</td><td>形状为 rows×inner 的行主序左矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">b</td><td>形状为 inner×columns 的行主序右矩阵。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">c</td><td>形状为 rows×columns 的独立行主序输出。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>尺寸、数组及别名满足对应稠密原语的契约，存储可由当前 CUDA 设备访问。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备查询或默认流同步失败。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>cuBLAS 创建、配置或计算失败。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespaceemberfield_1_1operators_1_1dense.html#a5384dd6440c277a8c441eab5cacbd505" title="计算两个行主序稠密设备矩阵的乘积。">emberfield::operators::dense::blasGemm</a> </dd></dl>
 
 </div>
 </div>
@@ -416,21 +470,33 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算行主序矩阵向量积。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">rows</td><td>行数。</td></tr>
-    <tr><td class="paramname">columns</td><td>列数。</td></tr>
-    <tr><td class="paramname">matrix</td><td>矩阵。 </td></tr>
-    <tr><td class="paramname">x</td><td>向量。</td></tr>
-    <tr><td class="paramname">y</td><td>输出。</td></tr>
+<p>以临时 cuBLAS 句柄计算行主序矩阵向量乘积。 </p>
+<p>委托稠密算子处理列主视图，覆盖设备输出为 A*x。</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>满足 Scalar 的实数精度。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>维度正且地址有效。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a0237f46d1e6c38a83bbec55901b9ca4e">blasGemv</a>(2, 3, a, x, y); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a0237f46d1e6c38a83bbec55901b9ca4e"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a0237f46d1e6c38a83bbec55901b9ca4e">emberfield::linalg::detail::blasGemv</a></div><div class="ttdeci">void blasGemv(int rows, int columns, const T *matrix, const T *x, T *y)</div><div class="ttdoc">计算行主序矩阵向量积。</div><div class="ttdef"><b>Definition</b> Backend.cu:210</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">rows</td><td>矩阵行数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">columns</td><td>矩阵列数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>紧凑行主序设备矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>长度为 columns 的设备向量。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">y</td><td>长度为 rows 的独立设备输出。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>尺寸、数组及别名满足对应稠密原语的契约，存储可由当前 CUDA 设备访问。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备查询或默认流同步失败。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>cuBLAS 创建、配置或计算失败。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespaceemberfield_1_1operators_1_1dense.html#a5239b141cec3d1777d5dc35efb0d1f0e" title="计算行主序稠密矩阵与向量的乘积。">emberfield::operators::dense::blasGemv</a> </dd></dl>
 
 </div>
 </div>
@@ -468,19 +534,32 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>计算范数。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">count</td><td>元素数。</td></tr>
-    <tr><td class="paramname">x</td><td>输入。</td></tr>
-    <tr><td class="paramname">oneNorm</td><td>是否计算一范数。 </td></tr>
+<p>以临时 cuBLAS 句柄计算设备向量范数。 </p>
+<p>转发范数选择及连续向量，返回同步获得的主机标量。</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>满足 Scalar 的实数精度。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>地址有效且所属当前设备。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>范数。<div class="fragment"><div class="line"><span class="keyword">auto</span> value = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#add2ce409e4d3f2f9d4ddd040527541d0">blasNorm</a>(3, x, <span class="keyword">false</span>); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_add2ce409e4d3f2f9d4ddd040527541d0"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#add2ce409e4d3f2f9d4ddd040527541d0">emberfield::linalg::detail::blasNorm</a></div><div class="ttdeci">T blasNorm(int count, const T *x, bool oneNorm)</div><div class="ttdoc">计算范数。</div><div class="ttdef"><b>Definition</b> Backend.cu:173</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">count</td><td>元素数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>连续设备向量。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">oneNorm</td><td>为真时取一范数，否则取二范数。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>尺寸、数组及别名满足对应稠密原语的契约，存储可由当前 CUDA 设备访问。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>主机上的范数。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备查询或默认流同步失败。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>cuBLAS 创建、配置或计算失败。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespaceemberfield_1_1operators_1_1dense.html#acf1e1335cb797b2a0d08538b19bb4089" title="计算连续设备向量的一范数或二范数。">emberfield::operators::dense::blasNorm</a> </dd></dl>
 
 </div>
 </div>
@@ -518,19 +597,31 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>缩放设备数据。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">count</td><td>元素数。</td></tr>
-    <tr><td class="paramname">alpha</td><td>系数。</td></tr>
-    <tr><td class="paramname">values</td><td>设备数据。 </td></tr>
+<p>以临时 cuBLAS 句柄原位缩放设备向量。 </p>
+<p>计算 values[i]←alpha*values[i]。</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>满足 Scalar 的实数精度。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>count 非负，地址有效，当前设备正确。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a7fafca01dfd11f453022eb32e3a974e3">blasScale</a>(3, 2.0, pointer); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a7fafca01dfd11f453022eb32e3a974e3"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a7fafca01dfd11f453022eb32e3a974e3">emberfield::linalg::detail::blasScale</a></div><div class="ttdeci">void blasScale(int count, T alpha, T *values)</div><div class="ttdoc">缩放设备数据。</div><div class="ttdef"><b>Definition</b> Backend.cu:132</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">count</td><td>元素数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">alpha</td><td>主机缩放系数。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">values</td><td>连续设备向量。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>尺寸、数组及别名满足对应稠密原语的契约，存储可由当前 CUDA 设备访问。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备查询或默认流同步失败。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>cuBLAS 创建、配置或计算失败。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespaceemberfield_1_1operators_1_1dense.html#a912f48069e494ebbfff70b38f48ff08c" title="原位缩放连续设备向量。">emberfield::operators::dense::blasScale</a> </dd></dl>
 
 </div>
 </div>
@@ -574,20 +665,32 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>转置行主序矩阵。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">rows</td><td>行数。</td></tr>
-    <tr><td class="paramname">columns</td><td>列数。</td></tr>
-    <tr><td class="paramname">input</td><td>输入。</td></tr>
-    <tr><td class="paramname">output</td><td>输出。 </td></tr>
+<p>以临时 cuBLAS 句柄转置行主序矩阵。 </p>
+<p>委托稠密算子解释设备存储及转置后的维度。</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>满足 Scalar 的实数精度。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>维度正且地址有效，输入输出不重叠。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a666aeb4a03fe49f6ac19874eac7c83b0">blasTranspose</a>(2, 3, a, b); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a666aeb4a03fe49f6ac19874eac7c83b0"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a666aeb4a03fe49f6ac19874eac7c83b0">emberfield::linalg::detail::blasTranspose</a></div><div class="ttdeci">void blasTranspose(int rows, int columns, const T *input, T *output)</div><div class="ttdoc">转置行主序矩阵。</div><div class="ttdef"><b>Definition</b> Backend.cu:192</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">rows</td><td>原行数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">columns</td><td>原列数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">input</td><td>紧凑行主序设备输入。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">output</td><td>形状为 columns×rows 的独立行主序设备输出。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>尺寸、数组及别名满足对应稠密原语的契约，存储可由当前 CUDA 设备访问。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备查询或默认流同步失败。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>cuBLAS 创建、配置或计算失败。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespaceemberfield_1_1operators_1_1dense.html#afe29fbff1112273039dcd9fcee779a2a" title="将行主序设备矩阵转置至独立矩阵。">emberfield::operators::dense::blasTranspose</a> </dd></dl>
 
 </div>
 </div>
@@ -609,24 +712,94 @@ template&lt;CsrIndex Out, Scalar T, CsrIndex I&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>规范化 CSR 并转换索引，主机排序及合并重复项后上传。 </p>
+<p>把 CSR 行整理为升序唯一列，并转换到目标索引类型。 </p>
+<p>先检查行列维度和原始存储条目数能否由目标类型表示。 当源与目标均为同一受支持的 int32 或 int64 类型，且输入可走设备检查时， 每次验证列模式，已规范的输入直接复制各数组。通过模式检查只说明列结构可用于该路径。</p>
+<dl class="section user"><dt>主机规范化路径</dt><dd>其余输入复制到主机。逐行收集列和值，按列稳定排序，再依输入相对次序累加重复列。 例如一行的列 [2,0,2] 和系数 [5,4,-5] 整理为列 [0,2] 和系数 [4,0]。 显式零保留在结构中，构造的新矩阵独立拥有数组。若某行含 k 个条目，该行主要开销为稳定排序和线性归并。 数值累加采用 T，有限性由相应算法入口验证。</dd></dl>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">Out</td><td>结果索引。</td></tr>
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
-    <tr><td class="paramname">I</td><td>来源索引。</td></tr>
+    <tr><td class="paramname">Out</td><td>目标 CSR 索引类型。 </td></tr>
+    <tr><td class="paramname">T</td><td>系数精度。 </td></tr>
+    <tr><td class="paramname">I</td><td>输入 CSR 索引类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">matrix</td><td>输入。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>借用的有效 CSR。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>所有尺寸均能由 Out 表示，当前设备正确。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>有序且无重复的 global CSR。 <div class="fragment"><div class="line"><span class="keyword">auto</span> input = canonical&lt;int&gt;(matrix); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>当前设备与矩阵运算要求一致，调用方已同步外部写入。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>列号升序且坐标唯一的独立 CSR，使用全局设备存储。默认空矩阵可返回默认构造的 CSR。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>行列维度或原始存储条目数超出目标索引范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>分配、传输和设备检查的异常向调用方传播。</dd></dl>
+<div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> normalized = canonical&lt;int&gt;(matrix);</div>
+<div class="line"><span class="comment">// normalized 持有独立数组，调用者可据此建立持久化矩阵快照。</span></div>
+</div><!-- fragment --> 
+</div>
+</div>
+<a id="a4066b506513c6a3b482b6f807711185b" name="a4066b506513c6a3b482b6f807711185b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4066b506513c6a3b482b6f807711185b">&#9670;&#160;</a></span>canonicalPattern()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;CsrIndex I&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">bool emberfield::linalg::detail::canonicalPattern </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>rows</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const I *&#160;</td>
+          <td class="paramname"><em>offsets</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const I *&#160;</td>
+          <td class="paramname"><em>columns</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>检查设备 CSR 的行内列号是否严格递增。 </p>
+<p>空行集合直接返回 true。非空时清零临时设备状态字，按索引宽度使用 32 位或 64 位检查入口。启动检查后将状态复制到主机，重复列与无序列都返回 false。调用者已保证偏移、列范围及数组容量安全。</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">I</td><td>满足 CsrIndex 的索引类型。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">rows</td><td>CSR 行数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">offsets</td><td>有效行偏移。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">columns</td><td>有效列索引。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>所有行的列号严格递增时为 true。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>状态缓冲分配、清零、检查启动或状态读取失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -654,17 +827,21 @@ template&lt;CsrIndex Out, Scalar T, CsrIndex I&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>检查操作数设备是否一致。 </p>
+<p>从多个归属编号中确定唯一的有效设备。 </p>
+<p>忽略所有负值。遇到第一个非负值时记录该设备， 随后每个非负值须与之相同。全为空归属时返回 -1，可直接交给 OperationScope。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">devices</td><td>设备编号，忽略 -1。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">devices</td><td>操作数的设备编号序列，负值表示未绑定。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无额外约束，不一致时抛异常。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>公共设备或 -1。 <div class="fragment"><div class="line"><span class="keyword">auto</span> device = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a0c05107cd453212f0fb8c4a023f50e78">commonDevice</a>({x.deviceId(), y.deviceId()}); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a0c05107cd453212f0fb8c4a023f50e78"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a0c05107cd453212f0fb8c4a023f50e78">emberfield::linalg::detail::commonDevice</a></div><div class="ttdeci">int commonDevice(std::initializer_list&lt; int &gt; devices)</div><div class="ttdoc">检查操作数设备是否一致。</div><div class="ttdef"><b>Definition</b> Operations.cuh:21</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>公共设备编号，所有编号均为负或序列为空时为 -1。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>两个非负设备编号不同。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -686,23 +863,28 @@ template&lt;BufferElement T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>创建 global 深拷贝。 </p>
+<p>在当前设备上创建源缓冲区的 Global 深拷贝。 </p>
+<p>先按元素数分配独立的目标缓冲，再由存储层按来源策略执行复制。 非空源须属于当前设备，源可使用存储层支持的不同策略。目标采用默认的 Global 策略。 调用方安排源生产及目标消费的依赖，跨流或主机消费时按需要等待传输完成。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>元素类型。</td></tr>
+    <tr><td class="paramname">T</td><td>满足 BufferElement 的元素类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">buffer</td><td>来源。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">buffer</td><td>待复制的源缓冲区。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>当前设备为所属设备。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>设备缓冲区。<div class="fragment"><div class="line"><span class="keyword">auto</span> copy = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a17bdc01edca2d74bb8bcfba9e9aae98b">deviceCopy</a>(buffer); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a17bdc01edca2d74bb8bcfba9e9aae98b"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a17bdc01edca2d74bb8bcfba9e9aae98b">emberfield::linalg::detail::deviceCopy</a></div><div class="ttdeci">CudaBuffer&lt; T &gt; deviceCopy(const CudaBuffer&lt; T &gt; &amp;buffer)</div><div class="ttdoc">创建 global 深拷贝。</div><div class="ttdef"><b>Definition</b> Operations.cuh:57</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有独立 Global 存储的缓冲区，空源对应空结果。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>非空源与新分配的目标属于不同设备。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备分配、切换或传输失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -724,22 +906,28 @@ template&lt;BufferElement T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>显式复制向量的内部存储至 global。 </p>
+<p>复制向量的值存储到当前设备上的独立 Global 缓冲区。 </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>元素类型。</td></tr>
+    <tr><td class="paramname">T</td><td>满足 BufferElement 的元素类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">vector</td><td>来源。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">vector</td><td>已完成生产的源向量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>当前设备为所属设备。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>设备缓冲区。<div class="fragment"><div class="line"><span class="keyword">auto</span> copy = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a17bdc01edca2d74bb8bcfba9e9aae98b">deviceCopy</a>(x); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>非空向量须属于当前设备，消费方按传输依赖读取结果。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>按向量元素顺序保存数据的 Global 缓冲区。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>非空向量与目标设备不一致。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备分配、切换或传输失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -777,26 +965,131 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>构造空稀疏结果，保留形状与策略。 </p>
+<p>构造指定形状的空 CSR 模式。 </p>
+<p>零行零列时使用默认空表示。其余形状用全零行偏移构建空模式。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
-    <tr><td class="paramname">I</td><td>索引类型。 </td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 的有符号索引类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">rows</td><td>行数。</td></tr>
-    <tr><td class="paramname">columns</td><td>列数。</td></tr>
-    <tr><td class="paramname">strategy</td><td>策略。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rows</td><td>行数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">columns</td><td>列数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">strategy</td><td>目标内存策略。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>尺寸可表示。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>空 CSR。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = emptySparse&lt;double, int&gt;(2, 3, <a class="code hl_struct" href="structemberfield_1_1GlobalMemory.html">GlobalMemory</a>{}); </div>
-<div class="ttc" id="astructemberfield_1_1GlobalMemory_html"><div class="ttname"><a href="structemberfield_1_1GlobalMemory.html">emberfield::GlobalMemory</a></div><div class="ttdoc">使用 cudaMalloc 分配设备全局内存的策略。</div><div class="ttdef"><b>Definition</b> Memory.cuh:22</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>保持形状和内存策略的零条目矩阵。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>所需元素数或矩阵尺寸超出相关运算的表示范围。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
+
+</div>
+</div>
+<a id="af7a7eecc29417de4cde1d542c841b893" name="af7a7eecc29417de4cde1d542c841b893"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7a7eecc29417de4cde1d542c841b893">&#9670;&#160;</a></span>finiteValues()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Scalar T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">bool emberfield::linalg::detail::finiteValues </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>count</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const T *&#160;</td>
+          <td class="paramname"><em>values</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>检查设备实数数组是否全部有限。 </p>
+<p>空数组直接返回 true。对非空输入清零临时状态字，设备检查遍历所有值，然后只回读整数状态。可用于调用数学库前确认数值范围。</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>满足 Scalar 的实数精度。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">count</td><td>元素数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">values</td><td>当前设备上可访问的连续实数数组。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>数组不含 NaN 或无穷时为 true。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>状态缓冲分配、清零、检查启动或状态读取失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ab739af52af3644c68a105ad95f60d256" name="ab739af52af3644c68a105ad95f60d256"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab739af52af3644c68a105ad95f60d256">&#9670;&#160;</a></span>freezeCanonical()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Scalar T, CsrIndex I&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classemberfield_1_1linalg_1_1detail_1_1CanonicalCsrSnapshot.html">CanonicalCsrSnapshot</a>&lt; T, I &gt; emberfield::linalg::detail::freezeCanonical </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;&#160;</td>
+          <td class="paramname"><em>matrix</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>在源矩阵设备建立独立的规范快照。 </p>
+<p>进入源矩阵设备，调用 Core 生成排序且已归并重复项的 CSR，再检查归并后系数是否有限。 只有候选通过检查才建立共享所有权。原矩阵可在函数成功返回后释放或更新。</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>系数精度。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 索引类型。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>提供结构与系数的矩阵。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>源矩阵的外部写入已完成。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>共同拥有规范矩阵的快照。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>规范化后的系数含 NaN 或无穷大，或输入违反规范化条件。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>输入超出规范化支持的容量。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>设备操作及分配错误向调用方传播，候选资源由局部对象清理。 </dd></dl>
 
 </div>
 </div>
@@ -818,23 +1111,29 @@ template&lt;BufferElement T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>下载存储数据。 </p>
+<p>将缓冲区的全部元素复制到独立的主机数组。 </p>
+<p>按源长度分配主机向量，再交由存储层复制。Global 存储执行设备到主机传输， 主机可访问的存储策略通过主机内存复制。非空复制由存储层在缓冲区所属设备作用域内完成。 空缓冲返回空数组，正常返回后可直接在主机读取结果。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>元素类型。</td></tr>
+    <tr><td class="paramname">T</td><td>满足 BufferElement 的元素类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">buffer</td><td>来源。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">buffer</td><td>待复制的源缓冲区。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>外部操作已同步。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>主机数组。<div class="fragment"><div class="line"><span class="keyword">auto</span> values = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a0e40f6f40fcc25d9c8404bb1e445f3b7">hostCopy</a>(buffer); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a0e40f6f40fcc25d9c8404bb1e445f3b7"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a0e40f6f40fcc25d9c8404bb1e445f3b7">emberfield::linalg::detail::hostCopy</a></div><div class="ttdeci">std::vector&lt; T &gt; hostCopy(const CudaBuffer&lt; T &gt; &amp;buffer)</div><div class="ttdoc">下载存储数据。</div><div class="ttdef"><b>Definition</b> Operations.cuh:47</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>调用方已完成对源数据的生产，复制期间保持源值稳定。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有独立存储的主机向量。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::bad_alloc</td><td>主机结果分配失败。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备作用域切换或传输失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -856,60 +1155,27 @@ template&lt;BufferElement T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>显式下载向量的内部存储。 </p>
+<p>将向量的值存储复制为独立的主机数组。 </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>元素类型。</td></tr>
+    <tr><td class="paramname">T</td><td>满足 BufferElement 的元素类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">vector</td><td>来源。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">vector</td><td>已完成生产的源向量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>外部访问已同步。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>主机数组。<div class="fragment"><div class="line"><span class="keyword">auto</span> host = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a0e40f6f40fcc25d9c8404bb1e445f3b7">hostCopy</a>(x); </div>
-</div><!-- fragment --> </dd></dl>
-
-</div>
-</div>
-<a id="aebd2ef29c69d62f5b2a812048bcd3bf5" name="aebd2ef29c69d62f5b2a812048bcd3bf5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aebd2ef29c69d62f5b2a812048bcd3bf5">&#9670;&#160;</a></span>librarySize()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">int emberfield::linalg::detail::librarySize </td>
-          <td>(</td>
-          <td class="paramtype">std::size_t&#160;</td>
-          <td class="paramname"><em>count</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>检查 32 位库接口的尺寸。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">count</td><td>尺寸。 </td></tr>
+<dl class="section return"><dt>Returns</dt><dd>按原元素顺序排列的主机数组。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::bad_alloc</td><td>主机结果分配失败。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备作用域切换或传输失败。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无额外约束，超范围抛 length_error。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>int 尺寸。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keywordtype">int</span> size = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#aebd2ef29c69d62f5b2a812048bcd3bf5">librarySize</a>(vector.size()); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_aebd2ef29c69d62f5b2a812048bcd3bf5"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#aebd2ef29c69d62f5b2a812048bcd3bf5">emberfield::linalg::detail::librarySize</a></div><div class="ttdeci">int librarySize(std::size_t count)</div><div class="ttdoc">检查 32 位库接口的尺寸。</div><div class="ttdef"><b>Definition</b> Operations.cuh:37</div></div>
-</div><!-- fragment --> </dd></dl>
 
 </div>
 </div>
@@ -953,26 +1219,33 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>将库的主机 CSR 结果恢复为目标索引与策略。 </p>
+<p>将主机库结果重建为目标索引和存储策略的 CSR。 </p>
+<p>按输出索引类型建立主机偏移与列索引，再交给 CSR 构造器验证和复制。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
-    <tr><td class="paramname">I</td><td>目标索引。</td></tr>
+    <tr><td class="paramname">T</td><td>元素的实数精度，支持 float 和 double。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 的有符号索引类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">rows</td><td>行数。</td></tr>
-    <tr><td class="paramname">columns</td><td>列数。 </td></tr>
-    <tr><td class="paramname">data</td><td>主机结果。</td></tr>
-    <tr><td class="paramname">strategy</td><td>策略。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rows</td><td>行数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">columns</td><td>列数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">data</td><td>已有的主机偏移、列索引和数值。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">strategy</td><td>目标内存策略。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>尺寸合法。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>CSR 结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = restoreSparse&lt;double, long&gt;(2, 3, data, <a class="code hl_struct" href="structemberfield_1_1GlobalMemory.html">GlobalMemory</a>{}); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入的外部写入已完成。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>独立持有重建数据的 CSR。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>恢复后的 CSR 数组不满足结构约束。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>传输、分配和数学库异常向调用方传播。 </dd></dl>
 
 </div>
 </div>
@@ -1010,19 +1283,39 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>用 cuSPARSE 合并两个 CSR。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">a</td><td>左矩阵。</td></tr>
-    <tr><td class="paramname">b</td><td>右矩阵。</td></tr>
-    <tr><td class="paramname">beta</td><td>右矩阵系数。 </td></tr>
+<p>计算两个规范 CSR 矩阵的稀疏和 A+beta*B。 </p>
+<p>使用 32 位结构的 GEAM2 入口，结果条目数最多为两个输入存储条目数之和。先按该上界检查结构计数范围。</p>
+<dl class="section user"><dt>结构与数值阶段</dt><dd><ol type="1">
+<li>创建临时句柄和传统矩阵描述符，分配 m+1 个设备行偏移，按精度查询工作区大小。</li>
+<li>使用同形输入的 CSR 结构生成结果行偏移和实际存储项数，再按该数量分配列和值。共用坐标只占一个结果结构槽。</li>
+<li>若结果项数为正，调用对应精度的数值入口，取左系数 1、右系数 beta。结构阶段已经产生行偏移，零项结果跳过数值调用。</li>
+<li>同步默认流后将三组结果下载到主机。返回值独立持有数组，上层再按需要构造目标设备矩阵。</li>
+</ol>
+</dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>实数精度。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>形状相同，结构有序且无重复，索引为 int。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>主机结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a54f27602f7f5dc695856f79cb8fede01">sparseAdd</a>(a, b, 1.0); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a54f27602f7f5dc695856f79cb8fede01"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a54f27602f7f5dc695856f79cb8fede01">emberfield::linalg::detail::sparseAdd</a></div><div class="ttdeci">SparseHostData&lt; T &gt; sparseAdd(const CsrMatrix&lt; T, int &gt; &amp;a, const CsrMatrix&lt; T, int &gt; &amp;b, T beta)</div><div class="ttdoc">用 cuSPARSE 合并两个 CSR。</div><div class="ttdef"><b>Definition</b> Backend.cu:296</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">a</td><td>规范的 32 位 CSR 左矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">b</td><td>与 a 同形的规范 32 位 CSR 右矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">beta</td><td>右矩阵的主机缩放系数。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入结构有序且列唯一、维度能用 int 表示，数据位于当前设备。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有行偏移、列号和数值的主机 CSR 数据。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>两输入条目数上界超出 int 范围。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>cuSPARSE 调用失败。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备资源操作、同步或下载失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -1054,19 +1347,46 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>用 cuSPARSE 计算稀疏乘积。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">a</td><td>左矩阵。</td></tr>
-    <tr><td class="paramname">b</td><td>右矩阵。 </td></tr>
+<p>分阶段计算规范 32 位 CSR 矩阵的乘积 A*B。 </p>
+<p>使用 cuSPARSE 默认 SpGEMM 算法，以非转置模式和系数 alpha=1、beta=0 计算乘积。设 A 为 m×k、B 为 k×n，输出描述符首先记录 m×n 的尺寸、零条目和空数据指针。</p>
+<dl class="section user"><dt>工作估算、计算与装配</dt><dd><ol type="1">
+<li>建立两份输入 CSR 描述符、空结果描述符和 SpGEMM 过程描述符。工作估算先用空缓冲查询字节数，再分配并实际执行估算。 2. 加载同一过程描述符，先查询计算阶段暂存大小，再分配第二个缓冲执行计算。估算与计算资源保持有效，供后续阶段继续使用。</li>
+<li>读取结果描述符给出的实际条目数，检查能否用 int 表示。分配 m+1 项行偏移和对应列、值，重绑结果描述符的设备指针。</li>
+<li>使用复制阶段将库内计算结果物化到实存储。默认流同步后下载三组数组。</li>
+</ol>
+</dd></dl>
+<dl class="section user"><dt>数据所有权</dt><dd>输入矩阵仅借用，两个工作区和各描述符均为本次调用资源。返回的主机数组由调用者独立持有，尺寸从原操作数推得。</dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>实数精度。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>内维度匹配，规范化的非零 int 索引矩阵属于当前设备。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>主机结果。 <div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#ab6ae385d88f68fc2e9c0a9c739348b04">sparseGemm</a>(a, b); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_ab6ae385d88f68fc2e9c0a9c739348b04"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#ab6ae385d88f68fc2e9c0a9c739348b04">emberfield::linalg::detail::sparseGemm</a></div><div class="ttdeci">SparseHostData&lt; T &gt; sparseGemm(const CsrMatrix&lt; T, int &gt; &amp;a, const CsrMatrix&lt; T, int &gt; &amp;b)</div><div class="ttdoc">用 cuSPARSE 计算稀疏乘积。</div><div class="ttdef"><b>Definition</b> Backend.cu:383</div></div>
-</div><!-- fragment --> </dd></dl>
-
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">a</td><td>规范的 32 位 CSR 左矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">b</td><td>内维度与 a 匹配的规范 32 位 CSR 右矩阵。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>非空输入位于当前设备，形状、索引及计数满足该 SpGEMM 入口要求。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>乘积的主机 CSR 行偏移、列号和数值。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>结果存储项数不能用 int 表示。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>cuSPARSE 调用失败。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备资源操作、同步或下载失败。</td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="fragment"><div class="line"><span class="comment">// a 和 b 是当前设备上内维度匹配的规范 CSR。</span></div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> product = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#ab6ae385d88f68fc2e9c0a9c739348b04">sparseGemm</a>(a, b);</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> rows = a.rowCount();</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> columns = b.columnCount();</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> stored = product.values_.size();</div>
+<div class="line"><span class="comment">// 按 rows、columns 和返回的三组主机数组构造目标矩阵。</span></div>
+<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_ab6ae385d88f68fc2e9c0a9c739348b04"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#ab6ae385d88f68fc2e9c0a9c739348b04">emberfield::linalg::detail::sparseGemm</a></div><div class="ttdeci">SparseHostData&lt; T &gt; sparseGemm(const CsrMatrix&lt; T, int &gt; &amp;a, const CsrMatrix&lt; T, int &gt; &amp;b)</div><div class="ttdoc">分阶段计算规范 32 位 CSR 矩阵的乘积 A*B。</div><div class="ttdef"><b>Definition</b> LibraryOperations.cuh:512</div></div>
+</div><!-- fragment --> 
 </div>
 </div>
 <a id="afe275a2a0d725f884189145f3d6a13e9" name="afe275a2a0d725f884189145f3d6a13e9"></a>
@@ -1109,20 +1429,33 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>用 cuSPARSE 计算 CSR 与行主序矩阵乘积。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">matrix</td><td>已规范化 CSR。 </td></tr>
-    <tr><td class="paramname">columns</td><td>右矩阵列数。</td></tr>
-    <tr><td class="paramname">b</td><td>右矩阵。</td></tr>
-    <tr><td class="paramname">c</td><td>输出。 </td></tr>
+<p>用一次性 cuSPARSE 资源计算 CSR 与行主序稠密矩阵的乘积。 </p>
+<p>对 m×k 的 CSR 矩阵，右操作数 B 为 k×columns，结果 C 为 m×columns。两份稠密描述符明确指定行主序和等于 columns 的行距，不需要转置视图。</p>
+<dl class="section user"><dt>执行顺序</dt><dd>创建稀疏和稠密描述符，以非转置、alpha=1、beta=0 的配置查询工作区，分配本次设备暂存后调用 SpMM。结果直接覆盖 c，默认流同步完成后释放临时资源。</dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>实数精度。 </td></tr>
+    <tr><td class="paramname">I</td><td>满足 CsrIndex 的结构索引类型。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>非零矩阵及指针属于当前设备。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#afe275a2a0d725f884189145f3d6a13e9">sparseMm</a>(matrix, 3, b, c); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_afe275a2a0d725f884189145f3d6a13e9"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#afe275a2a0d725f884189145f3d6a13e9">emberfield::linalg::detail::sparseMm</a></div><div class="ttdeci">void sparseMm(const CsrMatrix&lt; T, I &gt; &amp;matrix, std::size_t columns, const T *b, T *c)</div><div class="ttdoc">用 cuSPARSE 计算 CSR 与行主序矩阵乘积。</div><div class="ttdef"><b>Definition</b> Backend.cu:268</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>规范 CSR 左矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">columns</td><td>右矩阵及结果的列数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">b</td><td>紧凑行主序设备右矩阵。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">c</td><td>独立的紧凑行主序设备结果。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输入和输出可由当前设备访问，尺寸匹配且输出与输入独立。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::runtime_error</td><td>cuSPARSE 调用失败。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备资源操作或流同步失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -1160,19 +1493,32 @@ template&lt;Scalar T, CsrIndex I&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>用 cuSPARSE 计算 CSR 向量积。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">matrix</td><td>已规范化的设备 CSR。</td></tr>
-    <tr><td class="paramname">x</td><td>输入。</td></tr>
-    <tr><td class="paramname">y</td><td>输出。 </td></tr>
+<p>用一次性 cuSPARSE 资源计算 CSR 矩阵向量乘积。 </p>
+<p>设矩阵为 m×k，建立借用原 CSR 数据的描述符，再将 x、y 分别绑定为 k 和 m 个元素的稠密向量。以非转置模式查询默认 SpMV 算法的工作区字节数，分配临时设备缓冲后计算 y=A*x。</p>
+<dl class="section user"><dt>完成条件</dt><dd>alpha=1，beta=0，因此覆盖原有 y。矩阵结构与数值保持只读。句柄、三个描述符和临时缓冲仅在本次调用内持有。默认流同步后，输出仍在调用者的设备存储中。</dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>实数精度。 </td></tr>
+    <tr><td class="paramname">I</td><td>满足 CsrIndex 的结构索引类型。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>非零矩阵及指针属于当前设备。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#ae5e8e672fa5ab7873d8f4b941ea1648a">sparseMv</a>(matrix, x, y); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_ae5e8e672fa5ab7873d8f4b941ea1648a"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#ae5e8e672fa5ab7873d8f4b941ea1648a">emberfield::linalg::detail::sparseMv</a></div><div class="ttdeci">void sparseMv(const CsrMatrix&lt; T, I &gt; &amp;matrix, const T *x, T *y)</div><div class="ttdoc">用 cuSPARSE 计算 CSR 向量积。</div><div class="ttdef"><b>Definition</b> Backend.cu:246</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>规范 CSR 矩阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>长度为矩阵列数的设备向量。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">y</td><td>长度为矩阵行数的独立设备输出。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>所有存储属于当前设备，输出与输入独立，尺寸满足所选 cuSPARSE 算法要求。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::runtime_error</td><td>cuSPARSE 调用失败。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备资源操作或流同步失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -1194,17 +1540,30 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>用 cuSPARSE 转置 CSR。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">matrix</td><td>规范化 int 索引矩阵。 </td></tr>
+<p>对规范的 32 位 CSR 执行带数值的转置。 </p>
+<p>从 m×k 的源矩阵生成 k×m 的结果。使用数值型 CSR 到 CSC 转换，原矩阵的列偏移在逻辑转置后成为结果行偏移，原行下标成为结果列号。输出偏移有 k+1 项，列号和值分别保留原条目数。</p>
+<dl class="section user"><dt>资源与写回</dt><dd>创建临时句柄和设备输出，先查询转换工作区，再按零基索引执行转换。同步默认流并下载所有输出数组。调用者保留交换后的矩阵形状，按目标索引与存储策略构造结果。</dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>实数精度。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>非零且属于当前设备。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>主机结果。<div class="fragment"><div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a75b0baf2758ace34e1a9f4c6b0eddab9">sparseTranspose</a>(matrix); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a75b0baf2758ace34e1a9f4c6b0eddab9"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a75b0baf2758ace34e1a9f4c6b0eddab9">emberfield::linalg::detail::sparseTranspose</a></div><div class="ttdeci">SparseHostData&lt; T &gt; sparseTranspose(const CsrMatrix&lt; T, int &gt; &amp;matrix)</div><div class="ttdoc">用 cuSPARSE 转置 CSR。</div><div class="ttdef"><b>Definition</b> Backend.cu:358</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>含存储条目的规范 32 位 CSR 输入。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>矩阵在当前设备，各维度及条目数可由 int 表示。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>可用作转置 CSR 的主机数组。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::runtime_error</td><td>cuSPARSE 调用失败。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备资源操作、同步或下载失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -1236,24 +1595,29 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>将设备输出清零。 </p>
+<p>在默认流上清零设备实数输出。 </p>
+<p>空数组直接返回。对非空数组，核对元素数换算为字节后的范围，调用 cudaMemset，并同步默认流。常用于构造空乘积或清除本次运算的预分配结果。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>精度。</td></tr>
+    <tr><td class="paramname">T</td><td>满足 Scalar 的实数类型。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">pointer</td><td>设备地址。</td></tr>
-    <tr><td class="paramname">count</td><td>元素数。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">pointer</td><td>可写设备指针，非空数组时须有效。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">count</td><td>要清零的元素数。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>地址有效且属于当前设备。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1linalg_1_1detail.html#a89a7cc7dff6ce399cb11fe6201cb53f8">zero</a>(pointer, 3); </div>
-<div class="ttc" id="anamespaceemberfield_1_1linalg_1_1detail_html_a89a7cc7dff6ce399cb11fe6201cb53f8"><div class="ttname"><a href="namespaceemberfield_1_1linalg_1_1detail.html#a89a7cc7dff6ce399cb11fe6201cb53f8">emberfield::linalg::detail::zero</a></div><div class="ttdeci">void zero(T *pointer, std::size_t count)</div><div class="ttdoc">将设备输出清零。</div><div class="ttdef"><b>Definition</b> Operations.cuh:81</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>目标地址属于当前设备。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>字节数乘积不可表示。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>清零或默认流同步失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

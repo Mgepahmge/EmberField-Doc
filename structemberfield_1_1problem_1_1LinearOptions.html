@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>第一版使用恒等预条件子，AMG完整协议尚未适配。  
+<p>保存线性方法、预条件子、容差和数值初猜策略。  
  <a href="structemberfield_1_1problem_1_1LinearOptions.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -96,6 +96,9 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a8c0bd282505bd5110085b5ba6ec6b27d" id="r_a8c0bd282505bd5110085b5ba6ec6b27d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1problem.html#a80993c30edfa80fd24c863170e6ebb92">LinearMethod</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1LinearOptions.html#a8c0bd282505bd5110085b5ba6ec6b27d">method_</a> {<a class="el" href="namespaceemberfield_1_1problem.html#a80993c30edfa80fd24c863170e6ebb92a6bcbe76b286b41b05033be051dca7eb8">LinearMethod::BiCgStab</a>}</td></tr>
 <tr class="memdesc:a8c0bd282505bd5110085b5ba6ec6b27d"><td class="mdescLeft">&#160;</td><td class="mdescRight">方法。  <br /></td></tr>
 <tr class="separator:a8c0bd282505bd5110085b5ba6ec6b27d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af0d14b2061186fd3a3f91628e2e6481b" id="r_af0d14b2061186fd3a3f91628e2e6481b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1PreconditionerOptions.html">PreconditionerOptions</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1LinearOptions.html#af0d14b2061186fd3a3f91628e2e6481b">preconditioner_</a></td></tr>
+<tr class="memdesc:af0d14b2061186fd3a3f91628e2e6481b"><td class="mdescLeft">&#160;</td><td class="mdescRight">固定线性预条件动作。  <br /></td></tr>
+<tr class="separator:af0d14b2061186fd3a3f91628e2e6481b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a383ab27ea0596c3883757925bd599dca" id="r_a383ab27ea0596c3883757925bd599dca"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1LinearOptions.html#a383ab27ea0596c3883757925bd599dca">relativeTolerance_</a> {1e-8}</td></tr>
 <tr class="memdesc:a383ab27ea0596c3883757925bd599dca"><td class="mdescLeft">&#160;</td><td class="mdescRight">非负相对容差。  <br /></td></tr>
 <tr class="separator:a383ab27ea0596c3883757925bd599dca"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -110,12 +113,9 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a86a1c3d9c0d004c04f69fbb12cc383c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>第一版使用恒等预条件子，AMG完整协议尚未适配。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1LinearOptions.html">LinearOptions</a> options; options.<a class="code hl_variable" href="structemberfield_1_1problem_1_1LinearOptions.html#a8c0bd282505bd5110085b5ba6ec6b27d">method_</a>=<a class="code hl_enumvalue" href="namespaceemberfield_1_1problem.html#a80993c30edfa80fd24c863170e6ebb92a8ae552d52f3a24d1e36e99787dd9144d">LinearMethod::Cg</a>; </div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_html_a80993c30edfa80fd24c863170e6ebb92a8ae552d52f3a24d1e36e99787dd9144d"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a80993c30edfa80fd24c863170e6ebb92a8ae552d52f3a24d1e36e99787dd9144d">emberfield::problem::LinearMethod::Cg</a></div><div class="ttdeci">@ Cg</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1LinearOptions_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1LinearOptions.html">emberfield::problem::LinearOptions</a></div><div class="ttdoc">第一版使用恒等预条件子，AMG完整协议尚未适配。</div><div class="ttdef"><b>Definition</b> Definition.cuh:131</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1LinearOptions_html_a8c0bd282505bd5110085b5ba6ec6b27d"><div class="ttname"><a href="structemberfield_1_1problem_1_1LinearOptions.html#a8c0bd282505bd5110085b5ba6ec6b27d">emberfield::problem::LinearOptions::method_</a></div><div class="ttdeci">LinearMethod method_</div><div class="ttdoc">方法。</div><div class="ttdef"><b>Definition</b> Definition.cuh:132</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>保存线性方法、预条件子、容差和数值初猜策略。 </p>
+<p>默认使用 BiCGStab 与恒等预条件。绝对容差和相对容差必须有限且非负， 且至少一项为正。PreviousStep 仅适用于瞬态，从上一已接受温度构造初猜。 求解器使用本配置和当步方程，物理初态仍由 <a class="el" href="structemberfield_1_1problem_1_1InitialState.html" title="为瞬态物理初态提供全域温度与局部覆盖。">InitialState</a> 决定。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a924a37e83d3a40b549693866c7b590a3" name="a924a37e83d3a40b549693866c7b590a3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a924a37e83d3a40b549693866c7b590a3">&#9670;&#160;</a></span>absoluteTolerance_</h2>
 
@@ -180,6 +180,22 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="af0d14b2061186fd3a3f91628e2e6481b" name="af0d14b2061186fd3a3f91628e2e6481b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0d14b2061186fd3a3f91628e2e6481b">&#9670;&#160;</a></span>preconditioner_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structemberfield_1_1problem_1_1PreconditionerOptions.html">PreconditionerOptions</a> emberfield::problem::LinearOptions::preconditioner_</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>固定线性预条件动作。 </p>
+
+</div>
+</div>
 <a id="a383ab27ea0596c3883757925bd599dca" name="a383ab27ea0596c3883757925bd599dca"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a383ab27ea0596c3883757925bd599dca">&#9670;&#160;</a></span>relativeTolerance_</h2>
 
@@ -197,7 +213,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Definition_8cuh_source.html">Definition.cuh</a></li>
+<li>include/Core/DataStructure/Case/<a class="el" href="Definition_8cuh_source.html">Definition.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

@@ -89,13 +89,13 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>不同阶段的能力诊断，不使合法定义被误认为可执行。  
+<p>记录当前绑定快照的能力诊断和后续检查。  
  <a href="structemberfield_1_1problem_1_1CapabilityReport.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ad59ff608ed96be132e2ea29a657bd475" id="r_ad59ff608ed96be132e2ea29a657bd475"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1CapabilityReport.html#ad59ff608ed96be132e2ea29a657bd475">executable</a> () const noexcept</td></tr>
-<tr class="memdesc:ad59ff608ed96be132e2ea29a657bd475"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询执行前提是否全部成立；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:ad59ff608ed96be132e2ea29a657bd475"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断当前能力报告是否已满足全部执行前提。  <br /></td></tr>
 <tr class="separator:ad59ff608ed96be132e2ea29a657bd475"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -108,9 +108,9 @@ Public Attributes</h2></td></tr>
 <tr class="separator:ae3d19be2c60425d0831e03545d680049"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>不同阶段的能力诊断，不使合法定义被误认为可执行。 </p>
-<div class="fragment"><div class="line"><span class="keywordtype">bool</span> ready=report.executable(); </div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>记录当前绑定快照的能力诊断和后续检查。 </p>
+<p>几何、自由度与系统等检查由各后续入口执行。该快照保留绑定时的状态，后续入口各自返回报告。 </p>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="ad59ff608ed96be132e2ea29a657bd475" name="ad59ff608ed96be132e2ea29a657bd475"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad59ff608ed96be132e2ea29a657bd475">&#9670;&#160;</a></span>executable()</h2>
 
@@ -134,9 +134,8 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询执行前提是否全部成立；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>无能力错误且无待检项时为true。<div class="fragment"><div class="line"><span class="keyword">auto</span> ready=r.executable(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>判断当前能力报告是否已满足全部执行前提。 </p>
+<dl class="section return"><dt>Returns</dt><dd>无能力错误且无待检项时为 true。 </dd></dl>
 
 </div>
 </div>
@@ -174,7 +173,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Binding_8cuh_source.html">Binding.cuh</a></li>
+<li>include/Backend/Case/<a class="el" href="Binding_8cuh_source.html">Binding.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

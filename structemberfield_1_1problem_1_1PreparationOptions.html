@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>调用者控制的数值门槛与资源预算，不覆盖算例中的单位和厚度。  
+<p>保存几何判据、条件展开预算和诊断容量。  
  <a href="structemberfield_1_1problem_1_1PreparationOptions.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -119,11 +119,13 @@ Public Attributes</h2></td></tr>
 <tr class="separator:adcce7320e634f8b674513ed454cfc82a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>调用者控制的数值门槛与资源预算，不覆盖算例中的单位和厚度。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1PreparationOptions.html">PreparationOptions</a> o; o.<a class="code hl_variable" href="structemberfield_1_1problem_1_1PreparationOptions.html#aba1dce51bfdb267eed0bbf7182eb5596">maxCells_</a>=10000; </div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1PreparationOptions_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1PreparationOptions.html">emberfield::problem::PreparationOptions</a></div><div class="ttdoc">调用者控制的数值门槛与资源预算，不覆盖算例中的单位和厚度。</div><div class="ttdef"><b>Definition</b> PreparationOptions.cuh:10</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1PreparationOptions_html_aba1dce51bfdb267eed0bbf7182eb5596"><div class="ttname"><a href="structemberfield_1_1problem_1_1PreparationOptions.html#aba1dce51bfdb267eed0bbf7182eb5596">emberfield::problem::PreparationOptions::maxCells_</a></div><div class="ttdeci">std::size_t maxCells_</div><div class="ttdoc">活动单元上限。</div><div class="ttdef"><b>Definition</b> PreparationOptions.cuh:14</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>保存几何判据、条件展开预算和诊断容量。 </p>
+<p>母侧按活动单元的局部侧计数，共享内侧有两个使用记录。条件准备在展开前累计活动行、体源成员、边界侧节点及瞬态单元自由度访问。约束与初温也各有独立的访问预算入口。</p>
+<dl class="section user"><dt>几何阈值及其单位</dt><dd></dd></dl>
+<p>归一化行列式用于识别接近退化的映射，detTolerance_ 默认为机器 epsilon 的 128 倍。maxCondition_ 限制归一化 Jacobian 与逆矩阵的 Frobenius 范数乘积，默认 1e12。normalTolerance_ 用于外法向的单位长度与相对切向正交性检查，默认 1e-10。这三项为无量纲。绝对平面容差以米为单位，读取算例分析配置。</p>
+<dl class="section user"><dt>访问量的计数</dt><dd></dd></dl>
+<p>邻接两个母单元的侧消耗两个母侧使用记录。体源成员数按各源覆盖的行累计，边界按每条关联的侧节点数累计。瞬态还需访问每个单元的局部自由度来建立前态，所以同一全局自由度可计入多次。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a763f4a8bf4a8e480472b311373b38c17" name="a763f4a8bf4a8e480472b311373b38c17"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a763f4a8bf4a8e480472b311373b38c17">&#9670;&#160;</a></span>detTolerance_</h2>
 
@@ -253,7 +255,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="PreparationOptions_8cuh_source.html">PreparationOptions.cuh</a></li>
+<li>include/Backend/Case/<a class="el" href="PreparationOptions_8cuh_source.html">PreparationOptions.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

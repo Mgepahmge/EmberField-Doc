@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>EmberField: include/FEM/Space/Space.cuh File Reference</title>
+<title>EmberField: include/Backend/FEM/Space/Space.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_7eb4ac807cc754d18b1586ab73c0097d.html">FEM</a></li><li class="navelem"><a class="el" href="dir_0f33c2c6d568790c8962990d83ed4eb4.html">Space</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_f4013d3eae64c9c1fb1596877551a6ac.html">Backend</a></li><li class="navelem"><a class="el" href="dir_d2ccbae20a807b0787e7f243eca55a35.html">FEM</a></li><li class="navelem"><a class="el" href="dir_0dfc6e6dca2bf535997f796b5d233fde.html">Space</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -91,10 +91,10 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>定义只读连续P1有限元空间、限长诊断和独立编号接口。  
+<p>构建连续一阶有限元空间及网格与自由度之间的编号映射。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="FacetTopology_8cuh_source.html">DataStructure/Mesh/FacetTopology.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="ReferenceElement_8cuh_source.html">FEM/Element/ReferenceElement.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Core_2DataStructure_2FEM_2ReferenceElement_8cuh_source.html">Core/DataStructure/FEM/ReferenceElement.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="Core_2DataStructure_2Mesh_2FacetTopology_8cuh_source.html">Core/DataStructure/Mesh/FacetTopology.cuh</a>&gt;</code><br />
 <code>#include &lt;memory&gt;</code><br />
 </div>
 <p><a href="Space_8cuh_source.html">Go to the source code of this file.</a></p>
@@ -102,28 +102,28 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1fem_1_1DofInfo.html">emberfield::fem::DofInfo</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">全局自由度的来源，不强迫未来所有自由度都关联一个节点。  <a href="structemberfield_1_1fem_1_1DofInfo.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存全局自由度在参考元和网格上的来源。  <a href="structemberfield_1_1fem_1_1DofInfo.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1fem_1_1SpaceIssue.html">emberfield::fem::SpaceIssue</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">单条空间诊断，可携带单元与局部自由度位置。  <a href="structemberfield_1_1fem_1_1SpaceIssue.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">记录编号警告或错误，并在可定位时附上原网格单元与局部位置。  <a href="structemberfield_1_1fem_1_1SpaceIssue.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1fem_1_1SpaceLimits.html">emberfield::fem::SpaceLimits</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">限制空间构建的工作量；所有上限必须为正。  <a href="structemberfield_1_1fem_1_1SpaceLimits.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">分别限制活动行、局部展开、全局编号和诊断条数。  <a href="structemberfield_1_1fem_1_1SpaceLimits.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1fem_1_1SpaceBuildResult.html">emberfield::fem::SpaceBuildResult</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">事务构建结果；错误时不发布空间，截断后仍保留错误标志。  <a href="structemberfield_1_1fem_1_1SpaceBuildResult.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存最终空间和限长构建诊断。  <a href="structemberfield_1_1fem_1_1SpaceBuildResult.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">emberfield::fem::FiniteElementSpace</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">组合拥有映射并共享只读Mesh的未约束标量空间。  <a href="classemberfield_1_1fem_1_1FiniteElementSpace.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">共享活动网格并拥有连续 P1 标量空间的映射表。  <a href="classemberfield_1_1fem_1_1FiniteElementSpace.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
-<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">跨模块的性能分析范围工具。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespaceemberfield_1_1fem" id="r_namespaceemberfield_1_1fem"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1fem.html">emberfield::fem</a></td></tr>
-<tr class="memdesc:namespaceemberfield_1_1fem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供参考有限元、形函数和不施加物理约束的自由度空间。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1fem"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供参考有限元、求积规则和数值诊断类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="typedef-members" name="typedef-members"></a>
@@ -163,17 +163,19 @@ Enumerations</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a45d4a2739d3f621d813bcca4910e75c1" id="r_a45d4a2739d3f621d813bcca4910e75c1"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1fem.html#a45d4a2739d3f621d813bcca4910e75c1">emberfield::fem::spaceIssueName</a> (<a class="el" href="namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347">SpaceIssueCode</a> code) noexcept</td></tr>
-<tr class="memdesc:a45d4a2739d3f621d813bcca4910e75c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">将代码转换为稳定字符串；无动态分配。  <br /></td></tr>
+<tr class="memdesc:a45d4a2739d3f621d813bcca4910e75c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">将诊断枚举转换为稳定的静态字符串。  <br /></td></tr>
 <tr class="separator:a45d4a2739d3f621d813bcca4910e75c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a96b7faeb873217d1bbbbb8d40ed23719" id="r_a96b7faeb873217d1bbbbb8d40ed23719"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1fem_1_1SpaceBuildResult.html">SpaceBuildResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1fem.html#a96b7faeb873217d1bbbbb8d40ed23719">emberfield::fem::buildFiniteElementSpace</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1mesh_1_1Mesh.html">mesh::Mesh</a> &gt; mesh, std::span&lt; const <a class="el" href="structemberfield_1_1mesh_1_1CellRef.html">mesh::CellRef</a> &gt; active, std::span&lt; const <a class="el" href="structemberfield_1_1fem_1_1ElementKey.html">ElementKey</a> &gt; elements, <a class="el" href="structemberfield_1_1fem_1_1SpaceLimits.html">SpaceLimits</a> limits={})</td></tr>
-<tr class="memdesc:a96b7faeb873217d1bbbbb8d40ed23719"><td class="mdescLeft">&#160;</td><td class="mdescRight">构建连续P1空间；不依赖Case/JSON/CUDA。  <br /></td></tr>
+<tr class="memdesc:a96b7faeb873217d1bbbbb8d40ed23719"><td class="mdescLeft">&#160;</td><td class="mdescRight">为活动单元构造连续一阶标量有限元空间。  <br /></td></tr>
 <tr class="separator:a96b7faeb873217d1bbbbb8d40ed23719"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad0f9deedef8ae0ae6dc86e9f79350b96" id="r_ad0f9deedef8ae0ae6dc86e9f79350b96"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="namespaceemberfield_1_1fem.html#a31646bfb18bdf92a35a04b2ccf318c18">DofIndex</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1fem.html#ad0f9deedef8ae0ae6dc86e9f79350b96">emberfield::fem::facetDofs</a> (const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">FiniteElementSpace</a> &amp;space, <a class="el" href="structemberfield_1_1mesh_1_1FacetUse.html">mesh::FacetUse</a> use)</td></tr>
-<tr class="memdesc:ad0f9deedef8ae0ae6dc86e9f79350b96"><td class="mdescLeft">&#160;</td><td class="mdescRight">按母单元侧参数顺序提取全局DOF，不排序、不判断外边界。  <br /></td></tr>
+<tr class="memdesc:ad0f9deedef8ae0ae6dc86e9f79350b96"><td class="mdescLeft">&#160;</td><td class="mdescRight">沿母单元参考侧顺序取得迹自由度的全局编号。  <br /></td></tr>
 <tr class="separator:ad0f9deedef8ae0ae6dc86e9f79350b96"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>定义只读连续P1有限元空间、限长诊断和独立编号接口。 </p>
+<div class="textblock"><p>构建连续一阶有限元空间及网格与自由度之间的编号映射。 </p>
+<dl class="section author"><dt>Author</dt><dd>Mgepahmge (<a href="https://github.com/Mgepahmge">https://github.com/Mgepahmge</a>) </dd></dl>
+<p>空间构建器检查活动单元和参考元键，管理局部连接工作区与不可变结果。几何求值、迹自由度查询和符号组装借用同一套活动行与全局编号。 </p>
 </div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

@@ -1,13 +1,20 @@
 var searchData=
 [
   ['affinecellgeometry_0',['AffineCellGeometry',['../classemberfield_1_1fem_1_1AffineCellGeometry.html',1,'emberfield::fem']]],
-  ['amg_1',['Amg',['../classemberfield_1_1Amg.html',1,'emberfield']]],
-  ['amglevelstatistics_2',['AmgLevelStatistics',['../structemberfield_1_1AmgLevelStatistics.html',1,'emberfield']]],
-  ['amgoptions_3',['AmgOptions',['../structemberfield_1_1AmgOptions.html',1,'emberfield']]],
-  ['analysis_4',['Analysis',['../structemberfield_1_1problem_1_1Analysis.html',1,'emberfield::problem']]],
-  ['assembledthermalmodel_5',['AssembledThermalModel',['../classemberfield_1_1problem_1_1AssembledThermalModel.html',1,'emberfield::problem']]],
-  ['assemblyaccumulator_6',['AssemblyAccumulator',['../classemberfield_1_1assembly_1_1AssemblyAccumulator.html',1,'emberfield::assembly']]],
-  ['assemblylimits_7',['AssemblyLimits',['../structemberfield_1_1assembly_1_1AssemblyLimits.html',1,'emberfield::assembly']]],
-  ['assemblyplan_8',['AssemblyPlan',['../classemberfield_1_1assembly_1_1AssemblyPlan.html',1,'emberfield::assembly']]],
-  ['assemblyvalues_9',['AssemblyValues',['../structemberfield_1_1assembly_1_1AssemblyValues.html',1,'emberfield::assembly']]]
+  ['affinegeometrydata_1',['AffineGeometryData',['../structemberfield_1_1algorithms_1_1fem_1_1AffineGeometryData.html',1,'emberfield::algorithms::fem']]],
+  ['affinemapview_2',['AffineMapView',['../structemberfield_1_1algorithms_1_1fem_1_1AffineMapView.html',1,'emberfield::algorithms::fem']]],
+  ['aggregatetransfer_3',['AggregateTransfer',['../structemberfield_1_1algorithms_1_1multigrid_1_1AggregateTransfer.html',1,'emberfield::algorithms::multigrid']]],
+  ['aggregationworkspace_4',['AggregationWorkspace',['../classemberfield_1_1algorithms_1_1multigrid_1_1AggregationWorkspace.html',1,'emberfield::algorithms::multigrid']]],
+  ['amg_5',['Amg',['../classemberfield_1_1Amg.html',1,'emberfield']]],
+  ['amglevelstatistics_6',['AmgLevelStatistics',['../structemberfield_1_1AmgLevelStatistics.html',1,'emberfield']]],
+  ['amgpreoptions_7',['AmgPreOptions',['../structemberfield_1_1AmgPreOptions.html',1,'emberfield']]],
+  ['analysis_8',['Analysis',['../structemberfield_1_1problem_1_1Analysis.html',1,'emberfield::problem']]],
+  ['archivemetadata_9',['ArchiveMetadata',['../structemberfield_1_1io_1_1ArchiveMetadata.html',1,'emberfield::io']]],
+  ['assembledthermalmodel_10',['AssembledThermalModel',['../classemberfield_1_1problem_1_1AssembledThermalModel.html',1,'emberfield::problem']]],
+  ['assemblyaccumulator_11',['AssemblyAccumulator',['../classemberfield_1_1assembly_1_1AssemblyAccumulator.html',1,'emberfield::assembly']]],
+  ['assemblycounts_12',['AssemblyCounts',['../structemberfield_1_1algorithms_1_1fem_1_1AssemblyCounts.html',1,'emberfield::algorithms::fem']]],
+  ['assemblylimits_13',['AssemblyLimits',['../structemberfield_1_1assembly_1_1AssemblyLimits.html',1,'emberfield::assembly']]],
+  ['assemblyoutput_14',['AssemblyOutput',['../structemberfield_1_1algorithms_1_1fem_1_1AssemblyOutput.html',1,'emberfield::algorithms::fem']]],
+  ['assemblyplan_15',['AssemblyPlan',['../classemberfield_1_1assembly_1_1AssemblyPlan.html',1,'emberfield::assembly']]],
+  ['assemblyvalues_16',['AssemblyValues',['../structemberfield_1_1assembly_1_1AssemblyValues.html',1,'emberfield::assembly']]]
 ];

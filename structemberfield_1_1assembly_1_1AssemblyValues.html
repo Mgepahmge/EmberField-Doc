@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>接管完整组装结果的组合值。  
+<p>拥有从累加器移出的设备矩阵与载荷。  
  <a href="structemberfield_1_1assembly_1_1AssemblyValues.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -101,9 +101,9 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a12f0a9344c3aa68015cbcbab83cc0737"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>接管完整组装结果的组合值。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> values=std::move(accumulator).release(); </div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>拥有从累加器移出的设备矩阵与载荷。 </p>
+<p>matrix_ 和 load_ 使用同一符号计划的全局自由度编号。未写入的数值保持零。移出操作保留实际已累加的结果，由调用方决定本次数值组装涵盖哪些模板。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a12f0a9344c3aa68015cbcbab83cc0737" name="a12f0a9344c3aa68015cbcbab83cc0737"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a12f0a9344c3aa68015cbcbab83cc0737">&#9670;&#160;</a></span>load_</h2>
 
@@ -137,7 +137,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/FEM/Assembly/<a class="el" href="FEM_2Assembly_2Operations_8cuh_source.html">Operations.cuh</a></li>
+<li>include/Backend/FEM/Assembly/<a class="el" href="FEM_2Assembly_2Operations_8cuh_source.html">Operations.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

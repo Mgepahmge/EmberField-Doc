@@ -84,13 +84,13 @@ $(function() {
   <div class="summary">
 <a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
-<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
+<a href="#friends">Friends</a> &#124;
 <a href="classemberfield_1_1CsrMatrix-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">emberfield::CsrMatrix&lt; T, Index &gt; Class Template Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>使用独立缓冲区保存行偏移、列索引与非零元素的 CSR 矩阵。  
+<p>拥有零基压缩稀疏行布局的形状、结构与数值。  
  <a href="classemberfield_1_1CsrMatrix.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
@@ -102,82 +102,98 @@ Public Types</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a247e4774a029b4cb05dfc5163933efec" id="r_a247e4774a029b4cb05dfc5163933efec"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#a247e4774a029b4cb05dfc5163933efec">CsrMatrix</a> ()=default</td></tr>
-<tr class="memdesc:a247e4774a029b4cb05dfc5163933efec"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建无存储的空矩阵，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:a247e4774a029b4cb05dfc5163933efec"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造无分配的 0 × 0 矩阵。  <br /></td></tr>
 <tr class="separator:a247e4774a029b4cb05dfc5163933efec"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4cb8da7e2b300d2adf14870401d43143" id="r_a4cb8da7e2b300d2adf14870401d43143"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#a4cb8da7e2b300d2adf14870401d43143">CsrMatrix</a> (std::size_t rows, std::size_t columns, std::span&lt; const Index &gt; <a class="el" href="classemberfield_1_1CsrMatrix.html#abc508f385be7783caa354fe2e5b53fad">rowOffsets</a>, std::span&lt; const Index &gt; <a class="el" href="classemberfield_1_1CsrMatrix.html#a04e5336102a6f08a1aa54823cb66c080">columnIndices</a>, std::span&lt; const T &gt; <a class="el" href="classemberfield_1_1CsrMatrix.html#a155877e1c5171ae18218bdda1fba27ab">values</a>, <a class="el" href="namespaceemberfield.html#a952a9e9dd883d2b7a065250aa614ee91">MemoryStrategy</a> strategy=<a class="el" href="structemberfield_1_1GlobalMemory.html">GlobalMemory</a>{})</td></tr>
-<tr class="memdesc:a4cb8da7e2b300d2adf14870401d43143"><td class="mdescLeft">&#160;</td><td class="mdescRight">校验主机 CSR 数据并按策略复制到内部存储。  <br /></td></tr>
+<tr class="memdesc:a4cb8da7e2b300d2adf14870401d43143"><td class="mdescLeft">&#160;</td><td class="mdescRight">验证主机 CSR 数据并复制到三个自有缓冲区。  <br /></td></tr>
 <tr class="separator:a4cb8da7e2b300d2adf14870401d43143"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abdd5a6290de2d9c9dcadbe3d3cf3c572" id="r_abdd5a6290de2d9c9dcadbe3d3cf3c572"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#abdd5a6290de2d9c9dcadbe3d3cf3c572">CsrMatrix</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a> &amp;other)=default</td></tr>
-<tr class="memdesc:abdd5a6290de2d9c9dcadbe3d3cf3c572"><td class="mdescLeft">&#160;</td><td class="mdescRight">深拷贝全部数据及策略。  <br /></td></tr>
+<tr class="memdesc:abdd5a6290de2d9c9dcadbe3d3cf3c572"><td class="mdescLeft">&#160;</td><td class="mdescRight">在来源设备上深复制存储与策略。  <br /></td></tr>
 <tr class="separator:abdd5a6290de2d9c9dcadbe3d3cf3c572"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1235c99b92dbde7f4d9867f9cdc27019" id="r_a1235c99b92dbde7f4d9867f9cdc27019"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#a1235c99b92dbde7f4d9867f9cdc27019">CsrMatrix</a> (<a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a> &amp;&amp;other) noexcept</td></tr>
-<tr class="memdesc:a1235c99b92dbde7f4d9867f9cdc27019"><td class="mdescLeft">&#160;</td><td class="mdescRight">接管来源并清空其维度。  <br /></td></tr>
+<tr class="memdesc:a1235c99b92dbde7f4d9867f9cdc27019"><td class="mdescLeft">&#160;</td><td class="mdescRight">接管来源存储的所有权。  <br /></td></tr>
 <tr class="separator:a1235c99b92dbde7f4d9867f9cdc27019"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a70579f9a449dd5a6dcebd01be8a7d027" id="r_a70579f9a449dd5a6dcebd01be8a7d027"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#a70579f9a449dd5a6dcebd01be8a7d027">operator=</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a> &amp;other)</td></tr>
-<tr class="memdesc:a70579f9a449dd5a6dcebd01be8a7d027"><td class="mdescLeft">&#160;</td><td class="mdescRight">以强异常保证复制结构、数值及策略。  <br /></td></tr>
+<tr class="memdesc:a70579f9a449dd5a6dcebd01be8a7d027"><td class="mdescLeft">&#160;</td><td class="mdescRight">以来源副本替换当前存储。  <br /></td></tr>
 <tr class="separator:a70579f9a449dd5a6dcebd01be8a7d027"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0548fe4ab81f853e854af1709879cc24" id="r_a0548fe4ab81f853e854af1709879cc24"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#a0548fe4ab81f853e854af1709879cc24">operator=</a> (<a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a> &amp;&amp;other) noexcept</td></tr>
-<tr class="memdesc:a0548fe4ab81f853e854af1709879cc24"><td class="mdescLeft">&#160;</td><td class="mdescRight">接管来源并释放旧存储。  <br /></td></tr>
+<tr class="memdesc:a0548fe4ab81f853e854af1709879cc24"><td class="mdescLeft">&#160;</td><td class="mdescRight">接管来源并释放当前存储。  <br /></td></tr>
 <tr class="separator:a0548fe4ab81f853e854af1709879cc24"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab8cd0c073d17cd9a62467c9d60554a66" id="r_ab8cd0c073d17cd9a62467c9d60554a66"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#ab8cd0c073d17cd9a62467c9d60554a66">swap</a> (<a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a> &amp;other) noexcept</td></tr>
-<tr class="memdesc:ab8cd0c073d17cd9a62467c9d60554a66"><td class="mdescLeft">&#160;</td><td class="mdescRight">交换维度、策略及三个缓冲区。  <br /></td></tr>
+<tr class="memdesc:ab8cd0c073d17cd9a62467c9d60554a66"><td class="mdescLeft">&#160;</td><td class="mdescRight">交换完整存储状态和所有权。  <br /></td></tr>
 <tr class="separator:ab8cd0c073d17cd9a62467c9d60554a66"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2c81e444328445967a883c4397e1cb16" id="r_a2c81e444328445967a883c4397e1cb16"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#a2c81e444328445967a883c4397e1cb16">changeMemoryType</a> (<a class="el" href="namespaceemberfield.html#a952a9e9dd883d2b7a065250aa614ee91">MemoryStrategy</a> strategy)</td></tr>
-<tr class="memdesc:a2c81e444328445967a883c4397e1cb16"><td class="mdescLeft">&#160;</td><td class="mdescRight">保留矩阵内容并原地转换全部缓冲区，失败不改变原对象。  <br /></td></tr>
+<tr class="memdesc:a2c81e444328445967a883c4397e1cb16"><td class="mdescLeft">&#160;</td><td class="mdescRight">迁移 CSR 的三个缓冲区并统一提交。  <br /></td></tr>
 <tr class="separator:a2c81e444328445967a883c4397e1cb16"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2a3eb6e2032ce050bc4c59ad0b54bb7e" id="r_a2a3eb6e2032ce050bc4c59ad0b54bb7e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#a2a3eb6e2032ce050bc4c59ad0b54bb7e">copyValuesFromHost</a> (std::span&lt; const T &gt; <a class="el" href="classemberfield_1_1CsrMatrix.html#a155877e1c5171ae18218bdda1fba27ab">values</a>)</td></tr>
-<tr class="memdesc:a2a3eb6e2032ce050bc4c59ad0b54bb7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">从主机更新非零元素，保持稀疏结构不变。  <br /></td></tr>
+<tr class="memdesc:a2a3eb6e2032ce050bc4c59ad0b54bb7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">按现有 CSR 条目顺序更新全部系数。  <br /></td></tr>
 <tr class="separator:a2a3eb6e2032ce050bc4c59ad0b54bb7e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a93ee078231c9ebcec7ce73199b741dcb" id="r_a93ee078231c9ebcec7ce73199b741dcb"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#a93ee078231c9ebcec7ce73199b741dcb">rowCount</a> () const noexcept</td></tr>
-<tr class="memdesc:a93ee078231c9ebcec7ce73199b741dcb"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询行数，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:a93ee078231c9ebcec7ce73199b741dcb"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询矩阵行数。  <br /></td></tr>
 <tr class="separator:a93ee078231c9ebcec7ce73199b741dcb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a51782f3eac917cde93de0230b2ef51ac" id="r_a51782f3eac917cde93de0230b2ef51ac"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#a51782f3eac917cde93de0230b2ef51ac">columnCount</a> () const noexcept</td></tr>
-<tr class="memdesc:a51782f3eac917cde93de0230b2ef51ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询列数，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:a51782f3eac917cde93de0230b2ef51ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询矩阵列数。  <br /></td></tr>
 <tr class="separator:a51782f3eac917cde93de0230b2ef51ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3df25b0bfed34bde5d66bc4c37a82cf6" id="r_a3df25b0bfed34bde5d66bc4c37a82cf6"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#a3df25b0bfed34bde5d66bc4c37a82cf6">nonZeroCount</a> () const noexcept</td></tr>
-<tr class="memdesc:a3df25b0bfed34bde5d66bc4c37a82cf6"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询存储的非零数，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:a3df25b0bfed34bde5d66bc4c37a82cf6"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询存储条目数。  <br /></td></tr>
 <tr class="separator:a3df25b0bfed34bde5d66bc4c37a82cf6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad9e6a5ff53f65c3dc13baba7b050cfe5" id="r_ad9e6a5ff53f65c3dc13baba7b050cfe5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield.html#a285ad61bfda9b0767f730d0cb98b75ce">MemoryType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#ad9e6a5ff53f65c3dc13baba7b050cfe5">memoryType</a> () const noexcept</td></tr>
-<tr class="memdesc:ad9e6a5ff53f65c3dc13baba7b050cfe5"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询类型，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:ad9e6a5ff53f65c3dc13baba7b050cfe5"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询分配策略的类别。  <br /></td></tr>
 <tr class="separator:ad9e6a5ff53f65c3dc13baba7b050cfe5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abc508f385be7783caa354fe2e5b53fad" id="r_abc508f385be7783caa354fe2e5b53fad"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; Index &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#abc508f385be7783caa354fe2e5b53fad">rowOffsets</a> () const noexcept</td></tr>
-<tr class="memdesc:abc508f385be7783caa354fe2e5b53fad"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取只读行偏移接口，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:abc508f385be7783caa354fe2e5b53fad"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用行偏移存储。  <br /></td></tr>
 <tr class="separator:abc508f385be7783caa354fe2e5b53fad"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a04e5336102a6f08a1aa54823cb66c080" id="r_a04e5336102a6f08a1aa54823cb66c080"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; Index &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#a04e5336102a6f08a1aa54823cb66c080">columnIndices</a> () const noexcept</td></tr>
-<tr class="memdesc:a04e5336102a6f08a1aa54823cb66c080"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取只读列索引接口，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:a04e5336102a6f08a1aa54823cb66c080"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用列索引存储。  <br /></td></tr>
 <tr class="separator:a04e5336102a6f08a1aa54823cb66c080"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a155877e1c5171ae18218bdda1fba27ab" id="r_a155877e1c5171ae18218bdda1fba27ab"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#a155877e1c5171ae18218bdda1fba27ab">values</a> () const noexcept</td></tr>
-<tr class="memdesc:a155877e1c5171ae18218bdda1fba27ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取只读数值接口，无参数、无额外约束。  <br /></td></tr>
+<tr class="memdesc:a155877e1c5171ae18218bdda1fba27ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用系数存储。  <br /></td></tr>
 <tr class="separator:a155877e1c5171ae18218bdda1fba27ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3c9c309ead40ccf7da2c8d34fedb9fc8" id="r_a3c9c309ead40ccf7da2c8d34fedb9fc8"><td class="memItemLeft" align="right" valign="top">T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#a3c9c309ead40ccf7da2c8d34fedb9fc8">deviceValues</a> ()</td></tr>
-<tr class="memdesc:a3c9c309ead40ccf7da2c8d34fedb9fc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取可写设备数值地址，无参数。  <br /></td></tr>
+<tr class="memdesc:a3c9c309ead40ccf7da2c8d34fedb9fc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用分配所属设备可访问的地址。  <br /></td></tr>
 <tr class="separator:a3c9c309ead40ccf7da2c8d34fedb9fc8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae79f701adc312c6519147dc93ad39036" id="r_ae79f701adc312c6519147dc93ad39036"><td class="memItemLeft" align="right" valign="top">const T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#ae79f701adc312c6519147dc93ad39036">deviceValues</a> () const</td></tr>
-<tr class="memdesc:ae79f701adc312c6519147dc93ad39036"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取只读设备数值地址，无参数。  <br /></td></tr>
+<tr class="memdesc:ae79f701adc312c6519147dc93ad39036"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用分配所属设备可访问的地址。  <br /></td></tr>
 <tr class="separator:ae79f701adc312c6519147dc93ad39036"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
-Static Public Member Functions</h2></td></tr>
-<tr class="memitem:abeb762f60941a4b8e560e75c9499a643" id="r_abeb762f60941a4b8e560e75c9499a643"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#abeb762f60941a4b8e560e75c9499a643">fromBuffers</a> (std::size_t rows, std::size_t columns, <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; Index &gt; &amp;&amp;offsets, <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; Index &gt; &amp;&amp;indices, <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;&amp;<a class="el" href="classemberfield_1_1CsrMatrix.html#a155877e1c5171ae18218bdda1fba27ab">values</a>)</td></tr>
-<tr class="memdesc:abeb762f60941a4b8e560e75c9499a643"><td class="mdescLeft">&#160;</td><td class="mdescRight">验证并接管 GPU 算法生成的三个 global 缓冲区，避免下载整个结构。  <br /></td></tr>
-<tr class="separator:abeb762f60941a4b8e560e75c9499a643"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+Friends</h2></td></tr>
+<tr class="memitem:adfdf112468178b97c26fc1133a193c21" id="r_adfdf112468178b97c26fc1133a193c21"><td class="memTemplParams" colspan="2">template&lt;BufferElement U, CsrIndex J&gt; </td></tr>
+<tr class="memitem:adfdf112468178b97c26fc1133a193c21"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; U, J &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classemberfield_1_1CsrMatrix.html#adfdf112468178b97c26fc1133a193c21">makeDeviceCsr</a> (std::size_t, std::size_t, <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; J &gt; &amp;&amp;, <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; J &gt; &amp;&amp;, <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; U &gt; &amp;&amp;)</td></tr>
+<tr class="separator:adfdf112468178b97c26fc1133a193c21"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt;<br />
-class emberfield::CsrMatrix&lt; T, Index &gt;</div><p>使用独立缓冲区保存行偏移、列索引与非零元素的 CSR 矩阵。 </p>
+class emberfield::CsrMatrix&lt; T, Index &gt;</div><p>拥有零基压缩稀疏行布局的形状、结构与数值。 </p>
+<p>行 r 的条目位于 [rowOffsets[r], rowOffsets[r + 1])。每个位置的列索引与数值成对， 空行由相等的相邻偏移表示。结构化构造总是保留 rows + 1 个行偏移，末项等于存储条目数。 允许未排序列、重复列和显式零，nonZeroCount() 统计实际存储条目。需要有序且无重复结构的操作 通过相应的规范化入口获取独立快照，并使用与该快照匹配的执行计划。</p>
+<dl class="section user"><dt>构造与更新</dt><dd>主机输入构造先验证结构，再复制三个数组。设备全局缓冲区可由 <a class="el" href="classemberfield_1_1CsrMatrix.html#adfdf112468178b97c26fc1133a193c21">makeDeviceCsr()</a> 验证后移入， 供设备侧已生成的 CSR 结果使用。行偏移与列索引通过只读缓冲区接口访问。数值可用主机复制或 可写设备地址独立更新，更新数组应沿用原有条目顺序。</dd></dl>
+<dl class="section user"><dt>设备和生命周期</dt><dd>三组缓冲区采用同一策略，非空分配关联同一设备。默认构造与移动后的来源为 0 × 0 空对象， 此时也没有行偏移分配。深复制分别复制结构和数值。迁移策略时三个缓冲区一并提交， 成功后重新借用地址，并重新绑定依赖旧地址的描述符。释放存储前须结束对它的异步访问。</dd></dl>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>满足 BufferElement 的元素类型。</td></tr>
-    <tr><td class="paramname">Index</td><td>满足 CsrIndex 的索引类型。</td></tr>
+    <tr><td class="paramname">T</td><td>满足 BufferElement 的系数类型。 </td></tr>
+    <tr><td class="paramname">Index</td><td>32 位或 64 位有符号索引，默认 std::int32_t。</td></tr>
   </table>
   </dd>
 </dl>
-<p>构造时检查 CSR 结构；允许未排序的列索引、重复列索引及显式零元素。 索引接口只读以保护结构，数值可单独更新。三个缓冲区始终具有相同内存策略。 默认及移动后对象为无存储的 0×0 空矩阵；正常构造的行偏移长度为行数加一。 </p><div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keywordtype">int</span> offsets[]{0, 1, 2};</div>
-<div class="line"><span class="keyword">const</span> <span class="keywordtype">int</span> columns[]{0, 1};</div>
-<div class="line"><span class="keyword">const</span> <span class="keywordtype">double</span> entries[]{2.0, 3.0};</div>
-<div class="line"><a class="code hl_class" href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix&lt;double&gt;</a> matrix(2, 2, offsets, columns, entries);</div>
-<div class="ttc" id="aclassemberfield_1_1CsrMatrix_html"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix</a></div><div class="ttdoc">使用独立缓冲区保存行偏移、列索引与非零元素的 CSR 矩阵。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:38</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Typedef Documentation</h2>
+<dl class="section user"><dt>使用示例</dt><dd>构造一个含空行的矩阵，在同一稀疏结构上更新系数，再导出数值。 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="CsrMatrix_8cuh.html">Core/DataStructure/Storage/CsrMatrix.cuh</a>&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;array&gt;</span></div>
+<div class="line"> </div>
+<div class="line">std::array&lt;double, 3&gt; replaceCsrCoefficients() {</div>
+<div class="line">    <span class="keyword">const</span> std::array&lt;std::int32_t, 4&gt; offsets{0, 2, 2, 3};</div>
+<div class="line">    <span class="keyword">const</span> std::array&lt;std::int32_t, 3&gt; columns{0, 2, 1};</div>
+<div class="line">    <span class="keyword">const</span> std::array entries{4.0, -1.0, 5.0};</div>
+<div class="line">    <a class="code hl_class" href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix&lt;double&gt;</a> matrix(3, 3, offsets, columns, entries);</div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">const</span> std::array updated{8.0, -2.0, 10.0};</div>
+<div class="line">    matrix.copyValuesFromHost(updated);</div>
+<div class="line">    std::array&lt;double, 3&gt; output{};</div>
+<div class="line">    matrix.values().copyToHost(output);</div>
+<div class="line">    <span class="keywordflow">return</span> output;</div>
+<div class="line">}</div>
+<div class="ttc" id="aCsrMatrix_8cuh_html"><div class="ttname"><a href="CsrMatrix_8cuh.html">CsrMatrix.cuh</a></div><div class="ttdoc">定义独占 CSR 结构与系数存储的稀疏矩阵。</div></div>
+<div class="ttc" id="aclassemberfield_1_1CsrMatrix_html"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix</a></div><div class="ttdoc">拥有零基压缩稀疏行布局的形状、结构与数值。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:64</div></div>
+</div><!-- fragment --> </dd></dl>
+</div><h2 class="groupheader">Member Typedef Documentation</h2>
 <a id="a818152a4a5674aab3a80ce00876be9da" name="a818152a4a5674aab3a80ce00876be9da"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a818152a4a5674aab3a80ce00876be9da">&#9670;&#160;</a></span>ValueType</h2>
 
@@ -222,9 +238,7 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>创建无存储的空矩阵，无参数、无额外约束。 </p>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix&lt;double&gt;</a> matrix; </div>
-</div><!-- fragment --> </dd></dl>
+<p>构造无分配的 0 × 0 矩阵。 </p>
 
 </div>
 </div>
@@ -288,21 +302,28 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>校验主机 CSR 数据并按策略复制到内部存储。 </p>
+<p>验证主机 CSR 数据并复制到三个自有缓冲区。 </p>
+<p>验证维度、数组关系及各索引后，在当前设备按同一策略分配并复制结构和系数。 输入可在构造返回后释放。任何后续分配或复制失败时，已获得的成员缓冲区由析构清理。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">rows</td><td>行数。</td></tr>
-    <tr><td class="paramname">columns</td><td>列数。</td></tr>
-    <tr><td class="paramname">rowOffsets</td><td>行偏移数组。 </td></tr>
-    <tr><td class="paramname">columnIndices</td><td>列索引数组。</td></tr>
-    <tr><td class="paramname">values</td><td>非零元素数组。</td></tr>
-    <tr><td class="paramname">strategy</td><td>内存策略。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rows</td><td>矩阵逻辑行数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">columns</td><td>矩阵逻辑列数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rowOffsets</td><td>长度为 rows + 1 的行偏移。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">columnIndices</td><td>与系数一一对应的零基列索引。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">values</td><td>按 CSR 条目排列的全部数值。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">strategy</td><td>三组存储采用的内存策略，默认 Global。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>偏移从 0 开始单调不减且末项等于非零数，列索引合法，尺寸可由 Index 表示。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix&lt;double&gt;</a> matrix(2, 2, offsets, columns, entries); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>维度或条目数超出索引类型，或所需长度与字节数无法表示。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>CSR 偏移、数组长度或列索引非法。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备查询、分配或传输失败。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>选择 Mapped 且当前设备不支持映射。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -332,16 +353,21 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>深拷贝全部数据及策略。 </p>
+<p>在来源设备上深复制存储与策略。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>来源。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>来源对象。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>异步访问已结束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><span class="keyword">auto</span> copy = matrix; </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>调用方已完成可能与本操作冲突的外部异步访问。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备切换、分配或复制失败。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>复制 Mapped 分配时所属设备不支持映射。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -371,16 +397,13 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>接管来源并清空其维度。 </p>
+<p>接管来源存储的所有权。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>来源。</td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">other</td><td>来源对象，转移后恢复为默认空矩阵。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无额外约束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line"><span class="keyword">auto</span> moved = std::move(matrix); </div>
-</div><!-- fragment --> </dd></dl>
 
 </div>
 </div>
@@ -411,17 +434,22 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>保留矩阵内容并原地转换全部缓冲区，失败不改变原对象。 </p>
+<p>迁移 CSR 的三个缓冲区并统一提交。 </p>
+<p>类型相同直接返回。类型不同时先深复制矩阵，在临时副本中逐个迁移行偏移、 列索引和系数，全部成功后交换。任一中间分配或复制失败时，原矩阵和旧地址仍可用。 调用方应在成功后更新依赖旧地址的稀疏描述符或借用视图。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">strategy</td><td>新策略。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">strategy</td><td>三组缓冲区共同采用的目标策略。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>异步访问已结束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">matrix.changeMemoryType(<a class="code hl_struct" href="structemberfield_1_1PinnedMemory.html">emberfield::PinnedMemory</a>{}); </div>
-<div class="ttc" id="astructemberfield_1_1PinnedMemory_html"><div class="ttname"><a href="structemberfield_1_1PinnedMemory.html">emberfield::PinnedMemory</a></div><div class="ttdoc">使用 cudaMallocHost 分配页锁定主机内存的策略。</div><div class="ttdef"><b>Definition</b> Memory.cuh:26</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>调用方已完成可能与本操作冲突的外部异步访问。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备切换或 CUDA 复制失败。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>需要建立 Mapped 分配且目标设备不支持映射。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -450,9 +478,8 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>查询列数，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>列数。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> columns = matrix.columnCount(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询矩阵列数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>逻辑列数。 </dd></dl>
 
 </div>
 </div>
@@ -481,9 +508,8 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>获取只读列索引接口，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>列索引缓冲区常量引用。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>* columns = matrix.columnIndices().deviceData(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用列索引存储。 </p>
+<dl class="section return"><dt>Returns</dt><dd>按存储条目排列的零基列索引缓冲区常量引用。 </dd></dl>
 
 </div>
 </div>
@@ -513,16 +539,23 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>从主机更新非零元素，保持稀疏结构不变。 </p>
+<p>按现有 CSR 条目顺序更新全部系数。 </p>
+<p>复制沿用已有数值地址及行列结构。存在重复列或显式零时仍按实际存储条目提供系数。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">values</td><td>新数值。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">values</td><td>长度等于 <a class="el" href="classemberfield_1_1CsrMatrix.html#a3df25b0bfed34bde5d66bc4c37a82cf6" title="查询存储条目数。">nonZeroCount()</a> 的主机数值范围。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>数量等于非零数且异步访问已结束。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。 <div class="fragment"><div class="line">matrix.copyValuesFromHost(entries); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>调用方已完成可能与本操作冲突的外部异步访问。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>长度不匹配，或非空范围的主机地址为空。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>主机范围换算为字节时溢出。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备切换或 CUDA 复制失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -551,10 +584,15 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>获取可写设备数值地址，无参数。 </p>
-<dl class="section pre"><dt>Precondition</dt><dd>非空 pinned 不可调用，使用所属设备。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>设备数值地址。<div class="fragment"><div class="line"><span class="keyword">auto</span>* entries = matrix.deviceValues(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用分配所属设备可访问的地址。 </p>
+<dl class="section return"><dt>Returns</dt><dd>可写设备地址，空存储返回 nullptr。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>非空 Pinned 存储。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>Mapped 地址查询或设备切换失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -583,83 +621,16 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>获取只读设备数值地址，无参数。 </p>
-<dl class="section pre"><dt>Precondition</dt><dd>同可写版本。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>只读设备地址。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>* entries = std::as_const(matrix).deviceValues(); </div>
-</div><!-- fragment --> </dd></dl>
-
-</div>
-</div>
-<a id="abeb762f60941a4b8e560e75c9499a643" name="abeb762f60941a4b8e560e75c9499a643"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abeb762f60941a4b8e560e75c9499a643">&#9670;&#160;</a></span>fromBuffers()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">static <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a> <a class="el" href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix</a>&lt; T, Index &gt;::fromBuffers </td>
-          <td>(</td>
-          <td class="paramtype">std::size_t&#160;</td>
-          <td class="paramname"><em>rows</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">std::size_t&#160;</td>
-          <td class="paramname"><em>columns</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; Index &gt; &amp;&amp;&#160;</td>
-          <td class="paramname"><em>offsets</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; Index &gt; &amp;&amp;&#160;</td>
-          <td class="paramname"><em>indices</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; T &gt; &amp;&amp;&#160;</td>
-          <td class="paramname"><em>values</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>验证并接管 GPU 算法生成的三个 global 缓冲区，避免下载整个结构。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">rows</td><td>行数。</td></tr>
-    <tr><td class="paramname">columns</td><td>列数。</td></tr>
-    <tr><td class="paramname">offsets</td><td>行偏移所有权。 </td></tr>
-    <tr><td class="paramname">indices</td><td>列索引所有权。</td></tr>
-    <tr><td class="paramname">values</td><td>数值所有权。 </td></tr>
+<p>借用分配所属设备可访问的地址。 </p>
+<dl class="section return"><dt>Returns</dt><dd>只读设备地址，空存储返回 nullptr。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>非空 Pinned 存储。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>Mapped 地址查询或设备切换失败。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>缓冲区属于同一设备且为 global；结构合法，尺寸不超出 Index。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>拥有这些缓冲区的矩阵；校验失败不移动输入。</dd></dl>
-<p>在所属 GPU 校验偏移和列索引，允许重复、无序与显式零。 不检查数值有限性，这与主机构造接口一致。调用完成后恢复调用方设备。 </p><div class="fragment"><div class="line"><span class="keyword">auto</span> a = <a class="code hl_function" href="classemberfield_1_1CsrMatrix.html#abeb762f60941a4b8e560e75c9499a643">CsrMatrix&lt;double&gt;::fromBuffers</a>(n,n,std::move(rp),std::move(ci),std::move(v)); </div>
-<div class="ttc" id="aclassemberfield_1_1CsrMatrix_html_abeb762f60941a4b8e560e75c9499a643"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html#abeb762f60941a4b8e560e75c9499a643">emberfield::CsrMatrix::fromBuffers</a></div><div class="ttdeci">static CsrMatrix fromBuffers(std::size_t rows, std::size_t columns, CudaBuffer&lt; Index &gt; &amp;&amp;offsets, CudaBuffer&lt; Index &gt; &amp;&amp;indices, CudaBuffer&lt; T &gt; &amp;&amp;values)</div><div class="ttdoc">验证并接管 GPU 算法生成的三个 global 缓冲区，避免下载整个结构。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:53</div></div>
-</div><!-- fragment --> 
+
 </div>
 </div>
 <a id="ad9e6a5ff53f65c3dc13baba7b050cfe5" name="ad9e6a5ff53f65c3dc13baba7b050cfe5"></a>
@@ -687,9 +658,8 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>查询类型，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>三个缓冲区共同的内存类别。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> type = matrix.memoryType(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询分配策略的类别。 </p>
+<dl class="section return"><dt>Returns</dt><dd>当前 MemoryType，空存储也保留类别。 </dd></dl>
 
 </div>
 </div>
@@ -718,9 +688,8 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>查询存储的非零数，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>非零数，含显式零。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> count = matrix.nonZeroCount(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询存储条目数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>数值缓冲区长度，每个重复或显式零条目各计一次。 </dd></dl>
 
 </div>
 </div>
@@ -750,16 +719,23 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>以强异常保证复制结构、数值及策略。 </p>
+<p>以来源副本替换当前存储。 </p>
+<p>先完整复制，再通过交换提交。分配或复制临时对象失败时，原内容仍可用。 成功替换后应重新获取目标的地址或视图。自赋值直接返回。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>来源。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>来源对象。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>异步访问已结束。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>当前对象。<div class="fragment"><div class="line">target = source; </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>当前对象。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>调用方已完成可能与本操作冲突的外部异步访问。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备切换或 CUDA 复制失败。 </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>需要建立 Mapped 分配且目标设备不支持映射。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -789,16 +765,15 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>接管来源并释放旧存储。 </p>
+<p>接管来源并释放当前存储。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>来源。</td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">other</td><td>所有权来源，自移动时保留当前内容。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>异步访问已结束。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>当前对象。<div class="fragment"><div class="line">target = std::move(source); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>当前对象。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>释放目标旧存储前，其外部异步访问已结束。 </dd></dl>
 
 </div>
 </div>
@@ -827,9 +802,8 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>查询行数，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>行数。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> rows = matrix.rowCount(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询矩阵行数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>逻辑行数。 </dd></dl>
 
 </div>
 </div>
@@ -858,9 +832,8 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>获取只读行偏移接口，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>行偏移缓冲区常量引用。 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>* offsets = matrix.rowOffsets().deviceData(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用行偏移存储。 </p>
+<dl class="section return"><dt>Returns</dt><dd>行起点与末端偏移的缓冲区常量引用。 </dd></dl>
 
 </div>
 </div>
@@ -890,16 +863,14 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>交换维度、策略及三个缓冲区。 </p>
+<p>交换完整存储状态和所有权。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">other</td><td>交换对象。</td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">other</td><td>参与交换的对象。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无额外约束。 </dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值。<div class="fragment"><div class="line">target.swap(source); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>已借出的地址随原分配转移到另一个所有者。 </dd></dl>
 
 </div>
 </div>
@@ -928,14 +899,72 @@ template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>获取只读数值接口，无参数、无额外约束。 </p>
-<dl class="section return"><dt>Returns</dt><dd>数值缓冲区常量引用。 <div class="fragment"><div class="line">matrix.values().copyToHost(entries); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用系数存储。 </p>
+<dl class="section return"><dt>Returns</dt><dd>按存储条目排列的系数缓冲区常量引用。 </dd></dl>
+
+</div>
+</div>
+<h2 class="groupheader">Friends And Related Symbol Documentation</h2>
+<a id="adfdf112468178b97c26fc1133a193c21" name="adfdf112468178b97c26fc1133a193c21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adfdf112468178b97c26fc1133a193c21">&#9670;&#160;</a></span>makeDeviceCsr</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;BufferElement T, CsrIndex Index = std::int32_t&gt; </div>
+<div class="memtemplate">
+template&lt;BufferElement U, CsrIndex J&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; U, J &gt; makeDeviceCsr </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; J &gt; &amp;&amp;&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; J &gt; &amp;&amp;&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; U &gt; &amp;&amp;&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/DataStructure/Storage/<a class="el" href="CsrMatrix_8cuh_source.html">CsrMatrix.cuh</a></li>
+<li>include/Core/DataStructure/Storage/<a class="el" href="CsrMatrix_8cuh_source.html">CsrMatrix.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

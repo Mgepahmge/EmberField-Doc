@@ -89,52 +89,67 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>母单元实际基与梯度，权重不含厚度，查询不延长对象寿命。  
+<p>持有物理体单元的点、权重、基值与梯度。  
  <a href="classemberfield_1_1fem_1_1CellIntegrationData.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a82f7dafa0a69e47b653efda1a850a1b1" id="r_a82f7dafa0a69e47b653efda1a850a1b1"><td class="memItemLeft" align="right" valign="top">const std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">FiniteElementSpace</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html#a82f7dafa0a69e47b653efda1a850a1b1">space</a> () const noexcept</td></tr>
-<tr class="memdesc:a82f7dafa0a69e47b653efda1a850a1b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">空间来源；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a82f7dafa0a69e47b653efda1a850a1b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询积分表的编号来源。  <br /></td></tr>
 <tr class="separator:a82f7dafa0a69e47b653efda1a850a1b1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a455117bb0aef74c6cef5c294e9efe35b" id="r_a455117bb0aef74c6cef5c294e9efe35b"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html#a455117bb0aef74c6cef5c294e9efe35b">cellRow</a> () const noexcept</td></tr>
-<tr class="memdesc:a455117bb0aef74c6cef5c294e9efe35b"><td class="mdescLeft">&#160;</td><td class="mdescRight">母单元空间行；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a455117bb0aef74c6cef5c294e9efe35b"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询积分表对应的母单元行。  <br /></td></tr>
 <tr class="separator:a455117bb0aef74c6cef5c294e9efe35b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a37239e508af422e9bb069dec3a598795" id="r_a37239e508af422e9bb069dec3a598795"><td class="memItemLeft" align="right" valign="top">unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html#a37239e508af422e9bb069dec3a598795">dimension</a> () const noexcept</td></tr>
-<tr class="memdesc:a37239e508af422e9bb069dec3a598795"><td class="mdescLeft">&#160;</td><td class="mdescRight">母单元维数；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a37239e508af422e9bb069dec3a598795"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询表中梯度分量数。  <br /></td></tr>
 <tr class="separator:a37239e508af422e9bb069dec3a598795"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aea7ce04f12c731f277aa6161dfba7315" id="r_aea7ce04f12c731f277aa6161dfba7315"><td class="memItemLeft" align="right" valign="top">unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html#aea7ce04f12c731f277aa6161dfba7315">exactDegree</a> () const noexcept</td></tr>
-<tr class="memdesc:aea7ce04f12c731f277aa6161dfba7315"><td class="mdescLeft">&#160;</td><td class="mdescRight">真实规则精度；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:aea7ce04f12c731f277aa6161dfba7315"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询实际选中规则的精度。  <br /></td></tr>
 <tr class="separator:aea7ce04f12c731f277aa6161dfba7315"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abbd5d62a2b6ad66e1ae7a1dbf16d3a0f" id="r_abbd5d62a2b6ad66e1ae7a1dbf16d3a0f"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; std::array&lt; double, 3 &gt; &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html#abbd5d62a2b6ad66e1ae7a1dbf16d3a0f">points</a> () const noexcept</td></tr>
-<tr class="memdesc:abbd5d62a2b6ad66e1ae7a1dbf16d3a0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">米制实际积分点；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:abbd5d62a2b6ad66e1ae7a1dbf16d3a0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询物理求积点。  <br /></td></tr>
 <tr class="separator:abbd5d62a2b6ad66e1ae7a1dbf16d3a0f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a41a05821f3ae279421ca4af63e984dd0" id="r_a41a05821f3ae279421ca4af63e984dd0"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; double &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html#a41a05821f3ae279421ca4af63e984dd0">physicalWeights</a> () const noexcept</td></tr>
-<tr class="memdesc:a41a05821f3ae279421ca4af63e984dd0"><td class="mdescLeft">&#160;</td><td class="mdescRight">含实际测度的正权重；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a41a05821f3ae279421ca4af63e984dd0"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询缩放后的求积权重。  <br /></td></tr>
 <tr class="separator:a41a05821f3ae279421ca4af63e984dd0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8424bd744e5050cef4c5e02f175a5aca" id="r_a8424bd744e5050cef4c5e02f175a5aca"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; double &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html#a8424bd744e5050cef4c5e02f175a5aca">values</a> () const noexcept</td></tr>
-<tr class="memdesc:a8424bd744e5050cef4c5e02f175a5aca"><td class="mdescLeft">&#160;</td><td class="mdescRight">逐点局部基值；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a8424bd744e5050cef4c5e02f175a5aca"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询求积点的形函数值。  <br /></td></tr>
 <tr class="separator:a8424bd744e5050cef4c5e02f175a5aca"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7708ebe562fc412e7bd1e88419bfefe0" id="r_a7708ebe562fc412e7bd1e88419bfefe0"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; double &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html#a7708ebe562fc412e7bd1e88419bfefe0">gradients</a> () const noexcept</td></tr>
-<tr class="memdesc:a7708ebe562fc412e7bd1e88419bfefe0"><td class="mdescLeft">&#160;</td><td class="mdescRight">逐点实际梯度；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a7708ebe562fc412e7bd1e88419bfefe0"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询形函数的物理梯度。  <br /></td></tr>
 <tr class="separator:a7708ebe562fc412e7bd1e88419bfefe0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae8b12f3597b39ae7d31025af4f0ce1b1" id="r_ae8b12f3597b39ae7d31025af4f0ce1b1"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html#ae8b12f3597b39ae7d31025af4f0ce1b1">pointCount</a> () const noexcept</td></tr>
-<tr class="memdesc:ae8b12f3597b39ae7d31025af4f0ce1b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">积分点数；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:ae8b12f3597b39ae7d31025af4f0ce1b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询所选规则的点数。  <br /></td></tr>
 <tr class="separator:ae8b12f3597b39ae7d31025af4f0ce1b1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab1e3f8662026b556455d332c2b50747f" id="r_ab1e3f8662026b556455d332c2b50747f"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html#ab1e3f8662026b556455d332c2b50747f">dofCount</a> () const noexcept</td></tr>
-<tr class="memdesc:ab1e3f8662026b556455d332c2b50747f"><td class="mdescLeft">&#160;</td><td class="mdescRight">局部自由度数；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:ab1e3f8662026b556455d332c2b50747f"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询体单元积分表的局部宽度。  <br /></td></tr>
 <tr class="separator:ab1e3f8662026b556455d332c2b50747f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:aa43fab067f26903af5b619a711175a20" id="r_aa43fab067f26903af5b619a711175a20"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html">CellIntegrationData</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html#aa43fab067f26903af5b619a711175a20">evaluateCellIntegration</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1PreparedGeometry.html">PreparedGeometry</a> &gt;, std::size_t, unsigned)</td></tr>
-<tr class="memdesc:aa43fab067f26903af5b619a711175a20"><td class="mdescLeft">&#160;</td><td class="mdescRight">构建单元积分表。  <br /></td></tr>
-<tr class="separator:aa43fab067f26903af5b619a711175a20"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab74de903fff64b983d426a722811a4f3" id="r_ab74de903fff64b983d426a722811a4f3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html">CellIntegrationData</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html#ab74de903fff64b983d426a722811a4f3">evaluateCellIntegration</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1PreparedGeometry.html">PreparedGeometry</a> &gt; geometry, std::size_t <a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html#a455117bb0aef74c6cef5c294e9efe35b">cellRow</a>, unsigned degree)</td></tr>
+<tr class="memdesc:ab74de903fff64b983d426a722811a4f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">将参考单纯形求积规则映射到指定活动单元。  <br /></td></tr>
+<tr class="separator:ab74de903fff64b983d426a722811a4f3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>母单元实际基与梯度，权重不含厚度，查询不延长对象寿命。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> t=<a class="code hl_friend" href="classemberfield_1_1fem_1_1CellIntegrationData.html#aa43fab067f26903af5b619a711175a20">evaluateCellIntegration</a>(g,0,2); </div>
-<div class="ttc" id="aclassemberfield_1_1fem_1_1CellIntegrationData_html_aa43fab067f26903af5b619a711175a20"><div class="ttname"><a href="classemberfield_1_1fem_1_1CellIntegrationData.html#aa43fab067f26903af5b619a711175a20">emberfield::fem::CellIntegrationData::evaluateCellIntegration</a></div><div class="ttdeci">friend CellIntegrationData evaluateCellIntegration(std::shared_ptr&lt; const PreparedGeometry &gt;, std::size_t, unsigned)</div><div class="ttdoc">构建单元积分表。</div><div class="ttdef"><b>Definition</b> Integration.cu:32</div></div>
+<div class="textblock"><p>持有物理体单元的点、权重、基值与梯度。 </p>
+<p>设求积点数为 Q、局部自由度数为 N、母单元维数为 D。points() 与 <a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html#a41a05821f3ae279421ca4af63e984dd0" title="查询缩放后的求积权重。">physicalWeights()</a> 长度为 Q。第 q 点的第 a 个形函数值位于 q × N + a，物理梯度的第 i 个分量位于 (q × N + a) × D + i。局部列与 <a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html#a82f7dafa0a69e47b653efda1a850a1b1" title="查询积分表的编号来源。">space()</a>-&gt;cellDofs(cellRow()) 同序。二维点使用零 z 分量，梯度仅含 x、y 分量。物理梯度单位为每米。</p>
+<dl class="section user"><dt>所有权与复用</dt><dd>各数组由表持有，表共享有限元空间。准备几何离开作用域后，这些数组和局部编号仍有效。同一个表可与不同材料或源样本组合，或和其他同形体积分表一同上传。</dd></dl>
+<dl class="section user"><dt>局部行的读法</dt><dd></dd></dl>
+<p>例如二次规则的三角形有 3 个点、3 个局部自由度和 2 个物理方向。基值数组有 9 个数，梯度数组有 18 个数。读取第 2 个点、第 1 个局部自由度的 y 向梯度时，按零基索引取 <a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html#a7708ebe562fc412e7bd1e88419bfefe0" title="查询形函数的物理梯度。">gradients()</a>[7]，其中 7 = (1 × 3 + 0) × 2 + 1。</p>
+<dl class="section user"><dt>使用示例</dt><dd></dd></dl>
+<div class="fragment"><div class="line"><span class="keywordtype">double</span> integrateLocalBasis(std::shared_ptr&lt;const emberfield::fem::PreparedGeometry&gt; geometry,</div>
+<div class="line">                           std::size_t <a class="code hl_function" href="classemberfield_1_1fem_1_1CellIntegrationData.html#a455117bb0aef74c6cef5c294e9efe35b">cellRow</a>) {</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> table = <a class="code hl_function" href="namespaceemberfield_1_1fem.html#a03215cb2bdcc060b98da32857796e8d7">emberfield::fem::evaluateCellIntegration</a>(geometry, <a class="code hl_function" href="classemberfield_1_1fem_1_1CellIntegrationData.html#a455117bb0aef74c6cef5c294e9efe35b">cellRow</a>);</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> localCount = table.dofCount();</div>
+<div class="line">    <span class="keywordtype">double</span> integral = 0.0;</div>
+<div class="line">    <span class="keywordflow">for</span> (std::size_t point = 0; point &lt; table.pointCount(); ++point) {</div>
+<div class="line">        integral += table.physicalWeights()[point] * table.values()[point * localCount];</div>
+<div class="line">    }</div>
+<div class="line">    <span class="keywordflow">return</span> integral;</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassemberfield_1_1fem_1_1CellIntegrationData_html_a455117bb0aef74c6cef5c294e9efe35b"><div class="ttname"><a href="classemberfield_1_1fem_1_1CellIntegrationData.html#a455117bb0aef74c6cef5c294e9efe35b">emberfield::fem::CellIntegrationData::cellRow</a></div><div class="ttdeci">std::size_t cellRow() const noexcept</div><div class="ttdoc">查询积分表对应的母单元行。</div><div class="ttdef"><b>Definition</b> Integration.cuh:118</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1fem_html_a03215cb2bdcc060b98da32857796e8d7"><div class="ttname"><a href="namespaceemberfield_1_1fem.html#a03215cb2bdcc060b98da32857796e8d7">emberfield::fem::evaluateCellIntegration</a></div><div class="ttdeci">CellIntegrationData evaluateCellIntegration(std::shared_ptr&lt; const PreparedGeometry &gt; geometry, std::size_t cellRow, unsigned degree=2)</div><div class="ttdoc">将参考单纯形求积规则映射到指定活动单元。</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a455117bb0aef74c6cef5c294e9efe35b" name="a455117bb0aef74c6cef5c294e9efe35b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a455117bb0aef74c6cef5c294e9efe35b">&#9670;&#160;</a></span>cellRow()</h2>
@@ -159,9 +174,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>母单元空间行；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.cellRow(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询积分表对应的母单元行。 </p>
+<dl class="section return"><dt>Returns</dt><dd>空间中的零基活动行。 </dd></dl>
 
 </div>
 </div>
@@ -188,9 +202,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>母单元维数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.dimension(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询表中梯度分量数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>母单元维数。 </dd></dl>
 
 </div>
 </div>
@@ -217,9 +230,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>局部自由度数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.dofCount(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询体单元积分表的局部宽度。 </p>
+<dl class="section return"><dt>Returns</dt><dd>该活动行的母单元自由度数。 </dd></dl>
 
 </div>
 </div>
@@ -246,9 +258,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>真实规则精度；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.exactDegree();</div>
-</div><!-- fragment --> </dd></dl>
+<p>查询实际选中规则的精度。 </p>
+<dl class="section return"><dt>Returns</dt><dd>参考规则保证精确的最高多项式次数。 </dd></dl>
 
 </div>
 </div>
@@ -275,9 +286,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>逐点实际梯度；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.gradients(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询形函数的物理梯度。 </p>
+<dl class="section return"><dt>Returns</dt><dd>按点、局部自由度和物理方向平铺的每米梯度引用。 </dd></dl>
 
 </div>
 </div>
@@ -304,10 +314,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>含实际测度的正权重；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"> <span class="keyword">auto</span></div>
-<div class="line">value=obj.physicalWeights(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询缩放后的求积权重。 </p>
+<dl class="section return"><dt>Returns</dt><dd>已包含体 Jacobian 行列式绝对值的正权重引用。 </dd></dl>
 
 </div>
 </div>
@@ -334,9 +342,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>积分点数；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.pointCount(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询所选规则的点数。 </p>
+<dl class="section return"><dt>Returns</dt><dd>位置及权重数组的共同长度。 </dd></dl>
 
 </div>
 </div>
@@ -363,9 +370,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>米制实际积分点；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.points(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询物理求积点。 </p>
+<dl class="section return"><dt>Returns</dt><dd>按求积点序排列的米制三分量坐标引用。 </dd></dl>
 
 </div>
 </div>
@@ -392,9 +398,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>空间来源；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.space(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询积分表的编号来源。 </p>
+<dl class="section return"><dt>Returns</dt><dd>原空间的共享指针引用。 </dd></dl>
 
 </div>
 </div>
@@ -421,15 +426,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>逐点局部基值；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.values(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询求积点的形函数值。 </p>
+<dl class="section return"><dt>Returns</dt><dd>按点和局部自由度平铺的数组引用。 </dd></dl>
 
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="aa43fab067f26903af5b619a711175a20" name="aa43fab067f26903af5b619a711175a20"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa43fab067f26903af5b619a711175a20">&#9670;&#160;</a></span>evaluateCellIntegration</h2>
+<a id="ab74de903fff64b983d426a722811a4f3" name="ab74de903fff64b983d426a722811a4f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab74de903fff64b983d426a722811a4f3">&#9670;&#160;</a></span>evaluateCellIntegration</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -453,7 +457,7 @@ Friends</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">unsigned&#160;</td>
-          <td class="paramname"><em>degree</em> = <code>2</code>&#160;</td>
+          <td class="paramname"><em>degree</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -468,29 +472,36 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>构建单元积分表。 </p>
+<p>将参考单纯形求积规则映射到指定活动单元。 </p>
+<p>按活动行取得几何和元型，选择该元型的参考规则并求形函数表。请求 0 或 1 使用一次规则，请求 2 使用二次规则。将参考点用仿射变换映到物理坐标，将参考权重乘以 Jacobian 行列式绝对值，将参考梯度乘以逆 Jacobian 的转置。基函数值与参考点的求值结果相同。</p>
+<dl class="section user"><dt>数据布局与精度</dt><dd>位置、权重、基值和梯度采用共同的求积点顺序。梯度按点、局部自由度和物理分量平铺。二维权重以平方米计，三维权重以立方米计。表精度描述规则对多项式的精确次数，复杂材料或载荷的精度取决于被积函数。</dd></dl>
+<dl class="section user"><dt>选取求积规则</dt><dd></dd></dl>
+<p>对仿射 P1 单元，形函数的物理梯度在单元内为常量。导热系数为常量时，梯度内积用一次规则即可积分。两个形函数相乘为二次多项式，因此常量体热容的一致容量矩阵应选二次规则。一次规则在三角形和四面体上均有 1 个点，二次规则分别有 3 个点和 4 个点。各物理权重之和在浮点误差范围内等于对应单元的面积或体积。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">geometry</td><td>已准备几何。</td></tr>
-    <tr><td class="paramname">cellRow</td><td>活动行。 </td></tr>
-    <tr><td class="paramname">degree</td><td>请求精度0..2。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">geometry</td><td>非空的活动域准备几何。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">cellRow</td><td>从零开始的活动行索引。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">degree</td><td>所需的参考规则精度，允许 0、1 或 2。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>geometry非空。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>拥有数组的表。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有物理数组及空间所有权的积分表。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>非法请求；out_of_range越界；EvaluationError数值失败。 <div class="fragment"><div class="line"><span class="keyword">auto</span> t=<a class="code hl_friend" href="classemberfield_1_1fem_1_1CellIntegrationData.html#aa43fab067f26903af5b619a711175a20">evaluateCellIntegration</a>(g,0,2); </div>
-</div><!-- fragment --> </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>几何为空或求积精度不受支持。 </td></tr>
+    <tr><td class="paramname">std::out_of_range</td><td>活动行索引越界。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>积分表长度乘法溢出。 </td></tr>
+    <tr><td class="paramname">std::logic_error</td><td>参考基表违反尺寸约定。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">EvaluationError</a></td><td>物理点、梯度或正权重无法表示。 </td></tr>
   </table>
   </dd>
 </dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html" title="持有物理体单元的点、权重、基值与梯度。">CellIntegrationData</a> </dd></dl>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/FEM/Element/<a class="el" href="Integration_8cuh_source.html">Integration.cuh</a></li>
+<li>include/Backend/FEM/Element/<a class="el" href="Backend_2FEM_2Element_2Integration_8cuh_source.html">Integration.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

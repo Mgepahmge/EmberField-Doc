@@ -89,35 +89,35 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>同一个体单元的物理贡献组合，不包含自然侧项。  
+<p>拥有同一活动单元上沿母元局部顺序排列的体积分结果。  
  <a href="classemberfield_1_1problem_1_1ThermalCellTerms.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a2c317f736b6e4935bb5bf466949543dc" id="r_a2c317f736b6e4935bb5bf466949543dc"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalCellTerms.html#a2c317f736b6e4935bb5bf466949543dc">cellRow</a> () const noexcept</td></tr>
-<tr class="memdesc:a2c317f736b6e4935bb5bf466949543dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">来源活动行；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a2c317f736b6e4935bb5bf466949543dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询局部贡献对应的活动单元行。  <br /></td></tr>
 <tr class="separator:a2c317f736b6e4935bb5bf466949543dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac2441325cc589916683cc91169a1a645" id="r_ac2441325cc589916683cc91169a1a645"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1thermal_1_1LocalMatrix.html">thermal::LocalMatrix</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalCellTerms.html#ac2441325cc589916683cc91169a1a645">conductivity</a> () const noexcept</td></tr>
-<tr class="memdesc:ac2441325cc589916683cc91169a1a645"><td class="mdescLeft">&#160;</td><td class="mdescRight">导热K；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:ac2441325cc589916683cc91169a1a645"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询母单元局部顺序下的导热矩阵。  <br /></td></tr>
 <tr class="separator:ac2441325cc589916683cc91169a1a645"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3b8edae0c768d50b3a2e80f340af08bf" id="r_a3b8edae0c768d50b3a2e80f340af08bf"><td class="memItemLeft" align="right" valign="top">const std::optional&lt; <a class="el" href="classemberfield_1_1thermal_1_1LocalMatrix.html">thermal::LocalMatrix</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalCellTerms.html#a3b8edae0c768d50b3a2e80f340af08bf">capacity</a> () const noexcept</td></tr>
-<tr class="memdesc:a3b8edae0c768d50b3a2e80f340af08bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">瞬态一致容量M；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a3b8edae0c768d50b3a2e80f340af08bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询母单元一致容量矩阵，稳态为空。  <br /></td></tr>
 <tr class="separator:a3b8edae0c768d50b3a2e80f340af08bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abc4981d03f244e75ae64f55b26785a57" id="r_abc4981d03f244e75ae64f55b26785a57"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1thermal_1_1LocalVector.html">thermal::LocalVector</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalCellTerms.html#abc4981d03f244e75ae64f55b26785a57">load</a> () const noexcept</td></tr>
-<tr class="memdesc:abc4981d03f244e75ae64f55b26785a57"><td class="mdescLeft">&#160;</td><td class="mdescRight">合计体源载荷；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:abc4981d03f244e75ae64f55b26785a57"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询同一母单元的总源载荷。  <br /></td></tr>
 <tr class="separator:abc4981d03f244e75ae64f55b26785a57"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:a65b0abff53213260fca6a8ec43653632" id="r_a65b0abff53213260fca6a8ec43653632"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1ThermalCellTerms.html">ThermalCellTerms</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalCellTerms.html#a65b0abff53213260fca6a8ec43653632">evaluateCellTerms</a> (const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &amp;, std::size_t, const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *)</td></tr>
-<tr class="memdesc:a65b0abff53213260fca6a8ec43653632"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算一行体局部项。  <br /></td></tr>
-<tr class="separator:a65b0abff53213260fca6a8ec43653632"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a30a940c24a258ea60a917254cdee0bd2" id="r_a30a940c24a258ea60a917254cdee0bd2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1ThermalCellTerms.html">ThermalCellTerms</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalCellTerms.html#a30a940c24a258ea60a917254cdee0bd2">evaluateCellTerms</a> (const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &amp;prepared, std::size_t <a class="el" href="classemberfield_1_1problem_1_1ThermalCellTerms.html#a2c317f736b6e4935bb5bf466949543dc">cellRow</a>, const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *state)</td></tr>
+<tr class="memdesc:a30a940c24a258ea60a917254cdee0bd2"><td class="mdescLeft">&#160;</td><td class="mdescRight">对指定活动行积分导热刚度、瞬态容量与体源载荷。  <br /></td></tr>
+<tr class="separator:a30a940c24a258ea60a917254cdee0bd2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>同一个体单元的物理贡献组合，不包含自然侧项。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> t=<a class="code hl_friend" href="classemberfield_1_1problem_1_1ThermalCellTerms.html#a65b0abff53213260fca6a8ec43653632">evaluateCellTerms</a>(p,0); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1ThermalCellTerms_html_a65b0abff53213260fca6a8ec43653632"><div class="ttname"><a href="classemberfield_1_1problem_1_1ThermalCellTerms.html#a65b0abff53213260fca6a8ec43653632">emberfield::problem::ThermalCellTerms::evaluateCellTerms</a></div><div class="ttdeci">friend ThermalCellTerms evaluateCellTerms(const PreparedThermalCase &amp;, std::size_t, const EvaluatedThermalState *)</div><div class="ttdoc">计算一行体局部项。</div><div class="ttdef"><b>Definition</b> Preparation.cu:72</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>拥有同一活动单元上沿母元局部顺序排列的体积分结果。 </p>
+<p><a class="el" href="classemberfield_1_1problem_1_1ThermalCellTerms.html#ac2441325cc589916683cc91169a1a645" title="查询母单元局部顺序下的导热矩阵。">conductivity()</a> 给出局部导热矩阵，capacity() 仅在瞬态包含一致容量矩阵，load() 给出该单元所有体源的载荷和。cellRow() 供调用方查找同一准备空间的局部到全局映射。局部数组由结果对象持有，可以在本次积分的工作表销毁后继续读取。</p>
+<p>将导热与容量写入全局矩阵时，用 <a class="el" href="classemberfield_1_1problem_1_1ThermalCellTerms.html#a2c317f736b6e4935bb5bf466949543dc" title="查询局部贡献对应的活动单元行。">cellRow()</a> 找到其自由度表。局部方阵以该表解释行列，局部源向量以同一表解释分量。体积分不包含自然项，后续完整算子还要沿自然侧关联散入热流和对流贡献。 </p>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a3b8edae0c768d50b3a2e80f340af08bf" name="a3b8edae0c768d50b3a2e80f340af08bf"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3b8edae0c768d50b3a2e80f340af08bf">&#9670;&#160;</a></span>capacity()</h2>
 
@@ -141,9 +141,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>瞬态一致容量M；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.capacity(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询母单元一致容量矩阵，稳态为空。 </p>
+<dl class="section return"><dt>Returns</dt><dd>母单元一致容量矩阵，稳态为空。 </dd></dl>
 
 </div>
 </div>
@@ -170,9 +169,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>来源活动行；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.cellRow(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询局部贡献对应的活动单元行。 </p>
+<dl class="section return"><dt>Returns</dt><dd>局部贡献对应的活动单元行。 </dd></dl>
 
 </div>
 </div>
@@ -199,9 +197,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>导热K；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.conductivity(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询母单元局部顺序下的导热矩阵。 </p>
+<dl class="section return"><dt>Returns</dt><dd>母单元局部顺序下的导热矩阵。 </dd></dl>
 
 </div>
 </div>
@@ -228,15 +225,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>合计体源载荷；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.load(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询同一母单元的总源载荷。 </p>
+<dl class="section return"><dt>Returns</dt><dd>同一母单元的总源载荷。 </dd></dl>
 
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="a65b0abff53213260fca6a8ec43653632" name="a65b0abff53213260fca6a8ec43653632"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a65b0abff53213260fca6a8ec43653632">&#9670;&#160;</a></span>evaluateCellTerms</h2>
+<a id="a30a940c24a258ea60a917254cdee0bd2" name="a30a940c24a258ea60a917254cdee0bd2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a30a940c24a258ea60a917254cdee0bd2">&#9670;&#160;</a></span>evaluateCellTerms</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -260,7 +256,7 @@ Friends</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *&#160;</td>
-          <td class="paramname"><em>state</em> = <code>nullptr</code>&#160;</td>
+          <td class="paramname"><em>state</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -275,23 +271,34 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>计算一行体局部项。 </p>
+<p>对指定活动行积分导热刚度、瞬态容量与体源载荷。 </p>
+<p>先检查可选快照是否来自同一个准备对象，再构造该活动行的二次物理积分表。沿材料映射读取导热系数并形成局部刚度。瞬态还读取体热容或以密度和比热的乘积求得体热容，生成一致容量矩阵。二维各贡献乘以算例厚度，三维采用单位尺度。</p>
+<p>沿该活动行的体源索引段逐项采样、积分和受检累加。快照按原源定义下标提供时刻值。无快照时，逐个读取该行的常量源。没有源的行仍返回与局部自由度数等长的零载荷。结果按母单元的局部自由度排列，调用方可使用同一行的全局映射进一步组装。</p>
+<dl class="section user"><dt>结果布局及物理尺度</dt><dd></dd></dl>
+<p>导热项用物理梯度积分，容量与体源用形函数值积分。二维按已缩放的面积乘米制厚度，三维直接按体积尺度。局部导热矩阵与一致容量矩阵采用相同的行列顺序，源载荷与该行的局部自由度逐一对应。各源依原定义索引累加以保留来源顺序。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">prepared</td><td>联合对象。</td></tr>
-    <tr><td class="paramname">cellRow</td><td>活动行。 </td></tr>
-    <tr><td class="paramname">state</td><td>同源时刻快照；空值只接受常量体源。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">prepared</td><td>借用的联合准备对象。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">cellRow</td><td>零基活动行索引。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">state</td><td>可选时刻快照，须由引用 prepared 本体的计划生成。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>来源不变。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>K、瞬态M及合计体源；数值失败EvaluationError，越界out_of_range。 <div class="fragment"><div class="line"><span class="keyword">auto</span> t=<a class="code hl_friend" href="classemberfield_1_1problem_1_1ThermalCellTerms.html#a65b0abff53213260fca6a8ec43653632">evaluateCellTerms</a>(prepared,0); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有导热矩阵、可选容量矩阵及总载荷的局部结果。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>快照来源错配，或缺少该行时变源所需的快照。 </td></tr>
+    <tr><td class="paramname">std::out_of_range</td><td>活动行越界。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>几何、积分或体热容求值失效。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html" title="共同持有原活动域上的仿射几何和热物理关联。">PreparedThermalCase</a> </dd></dl>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Preparation_8cuh_source.html">Preparation.cuh</a></li>
+<li>include/Backend/Case/<a class="el" href="Preparation_8cuh_source.html">Preparation.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

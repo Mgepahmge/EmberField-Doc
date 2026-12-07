@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['几何、局部热运算与条件准备_0',['几何、局部热运算与条件准备',['../md_docs_2thermal-preparation.html',1,'']]]
+  ['资源限制配置_0',['资源限制配置',['../md_docs_2limits.html',1,'']]]
 ];

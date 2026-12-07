@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>EmberField: include/Simulation/Case/Run.cuh Source File</title>
+<title>EmberField: include/Frontend/Run.cuh Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -82,7 +82,7 @@ $(document).ready(function() { init_codefold(0); });
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_70fe44939dae87975fdf547a6dba5505.html">Simulation</a></li><li class="navelem"><a class="el" href="dir_567d380d5cd7e09c4eec432c9fa202f3.html">Case</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_a8a55fb53a07408a3888a8b571e5219f.html">Frontend</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -90,17 +90,25 @@ $(document).ready(function() { init_codefold(0); });
 </div><!--header-->
 <div class="contents">
 <a href="Run_8cuh.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#pragma once</span></div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;<a class="code" href="Simulation_2Case_2ResourceLimits_8cuh.html">Simulation/Case/ResourceLimits.cuh</a>&gt;</span></div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;csignal&gt;</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;filesystem&gt;</span></div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceemberfield_1_1problem.html">emberfield::problem</a> {</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="namespaceemberfield_1_1problem.html#a349725de5d741c086cd1d53ca598c56f">runCase</a>(<span class="keyword">const</span> std::filesystem::path&amp; input, <span class="keyword">const</span> std::filesystem::path&amp; output,</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>                <span class="keyword">const</span> <span class="keyword">volatile</span> std::sig_atomic_t* interrupted = <span class="keyword">nullptr</span>, <span class="keyword">const</span> ResourceLimits&amp; limits = {});</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>} <span class="comment">// namespace emberfield::problem</span></div>
-<div class="ttc" id="aSimulation_2Case_2ResourceLimits_8cuh_html"><div class="ttname"><a href="Simulation_2Case_2ResourceLimits_8cuh.html">ResourceLimits.cuh</a></div><div class="ttdoc">完整运行的分阶段资源策略及逐字段输出覆盖。</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_html"><div class="ttname"><a href="namespaceemberfield_1_1problem.html">emberfield::problem</a></div><div class="ttdoc">物理算例的组装适配，不承担通用稀疏运算。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:9</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_html_a349725de5d741c086cd1d53ca598c56f"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a349725de5d741c086cd1d53ca598c56f">emberfield::problem::runCase</a></div><div class="ttdeci">int runCase(const std::filesystem::path &amp;input, const std::filesystem::path &amp;output, const volatile std::sig_atomic_t *interrupted=nullptr, const ResourceLimits &amp;limits={})</div><div class="ttdoc">加载、准备、GPU组装并求解，按配置发布结果。</div><div class="ttdef"><b>Definition</b> Run.cu:140</div></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;<a class="code" href="RunObserver_8cuh.html">Core/DataStructure/Case/RunObserver.cuh</a>&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;<a class="code" href="ResourceLimits_8cuh.html">Frontend/ResourceLimits.cuh</a>&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;csignal&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;filesystem&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceemberfield_1_1problem.html">emberfield::problem</a> {</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="namespaceemberfield_1_1problem.html#a349725de5d741c086cd1d53ca598c56f">   34</a></span>    <span class="keywordtype">int</span> <a class="code hl_function" href="namespaceemberfield_1_1problem.html#a349725de5d741c086cd1d53ca598c56f">runCase</a>(<span class="keyword">const</span> std::filesystem::path&amp; input, <span class="keyword">const</span> std::filesystem::path&amp; output,</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>                <span class="keyword">const</span> <span class="keyword">volatile</span> std::sig_atomic_t* interrupted = <span class="keyword">nullptr</span>, <span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1problem_1_1ResourceLimits.html">ResourceLimits</a>&amp; limits = {});</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno"><a class="line" href="namespaceemberfield_1_1problem.html#a046c3846f62ed253f37eee4ccccc401e">   79</a></span>    <span class="keywordtype">int</span> <a class="code hl_function" href="namespaceemberfield_1_1problem.html#a349725de5d741c086cd1d53ca598c56f">runCase</a>(<span class="keyword">const</span> std::filesystem::path&amp; input, <span class="keyword">const</span> std::filesystem::path&amp; output,</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>                <span class="keyword">const</span> <span class="keyword">volatile</span> std::sig_atomic_t* interrupted, <span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1problem_1_1ResourceLimits.html">ResourceLimits</a>&amp; limits, <a class="code hl_class" href="classemberfield_1_1problem_1_1RunObserver.html">RunObserver</a>* observer,</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>                <a class="code hl_class" href="classemberfield_1_1problem_1_1RunControl.html">RunControl</a>* control);</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>} <span class="comment">// namespace emberfield::problem</span></div>
+<div class="ttc" id="aResourceLimits_8cuh_html"><div class="ttname"><a href="ResourceLimits_8cuh.html">ResourceLimits.cuh</a></div><div class="ttdoc">汇总 Frontend 运行的分阶段限额和算例输出预算覆盖项。</div></div>
+<div class="ttc" id="aRunObserver_8cuh_html"><div class="ttname"><a href="RunObserver_8cuh.html">RunObserver.cuh</a></div><div class="ttdoc">定义内存运行观察接口和进度事件传递边界。</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1RunControl_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1RunControl.html">emberfield::problem::RunControl</a></div><div class="ttdoc">在运行线程与控制端之间传递单向取消请求。</div><div class="ttdef"><b>Definition</b> RunObserver.cuh:28</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1RunObserver_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1RunObserver.html">emberfield::problem::RunObserver</a></div><div class="ttdoc">统一接收运行事件、批次进度和线性求解迭代信息。</div><div class="ttdef"><b>Definition</b> RunObserver.cuh:150</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html"><div class="ttname"><a href="namespaceemberfield_1_1problem.html">emberfield::problem</a></div><div class="ttdoc">物理算例的组装适配，不承担通用稀疏运算。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a349725de5d741c086cd1d53ca598c56f"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a349725de5d741c086cd1d53ca598c56f">emberfield::problem::runCase</a></div><div class="ttdeci">int runCase(const std::filesystem::path &amp;input, const std::filesystem::path &amp;output, const volatile std::sig_atomic_t *interrupted=nullptr, const ResourceLimits &amp;limits={})</div><div class="ttdoc">运行热算例并将进度和诊断交给默认终端呈现器。</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1ResourceLimits_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ResourceLimits.html">emberfield::problem::ResourceLimits</a></div><div class="ttdoc">汇总从读入算例到发布结果所需的各阶段限额。</div><div class="ttdef"><b>Definition</b> ResourceLimits.cuh:76</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

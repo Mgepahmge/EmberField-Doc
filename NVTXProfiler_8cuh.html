@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>EmberField: include/NVTXProfiler.cuh File Reference</title>
+<title>EmberField: include/Core/DataStructure/Instrumentation/NVTXProfiler.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -77,7 +77,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_8213943ce0b792be39d34390845932ae.html">Core</a></li><li class="navelem"><a class="el" href="dir_f9014bbf93fec2ffefa9255269e22f1e.html">DataStructure</a></li><li class="navelem"><a class="el" href="dir_4cb7c01d1f51d6bab8e19a3d5ed3706f.html">Instrumentation</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -90,7 +90,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>可在编译期移除的RAII NVTX范围与快捷标签宏。  
+<p>定义 NVTX 线程栈范围及可按构建配置启停的作用域宏。  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;array&gt;</code><br />
 <code>#include &lt;cstdint&gt;</code><br />
@@ -106,25 +106,25 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1NvtxProfiler.html">emberfield::NvtxProfiler</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造时压入、释放或析构时弹出一个当前线程NVTX范围。  <a href="classemberfield_1_1NvtxProfiler.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">以对象生命周期管理当前线程的一次 NVTX 栈范围。  <a href="classemberfield_1_1NvtxProfiler.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
-<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">跨模块的性能分析范围工具。 <br /></td></tr>
+<tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
 <tr class="memitem:acd71d48dd8cb6a5795f782902c8602cd" id="r_acd71d48dd8cb6a5795f782902c8602cd"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="NVTXProfiler_8cuh.html#acd71d48dd8cb6a5795f782902c8602cd">EMBERFIELD_NVTX_SCOPE</a>(name)&#160;&#160;&#160;    [[maybe_unused]] <a class="el" href="classemberfield_1_1NvtxProfiler.html">::emberfield::NvtxProfiler</a> EMBERFIELD_NVTX_JOIN(emberfieldNvtxRange_, __COUNTER__)(name)</td></tr>
-<tr class="memdesc:acd71d48dd8cb6a5795f782902c8602cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建作用域标签；name为有效C字符串，关闭开关时参数不求值。  <br /></td></tr>
+<tr class="memdesc:acd71d48dd8cb6a5795f782902c8602cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">在当前块声明一个默认颜色的范围。  <br /></td></tr>
 <tr class="separator:acd71d48dd8cb6a5795f782902c8602cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac9fc0e79ef896b2a07b64a7d278545cf" id="r_ac9fc0e79ef896b2a07b64a7d278545cf"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="NVTXProfiler_8cuh.html#ac9fc0e79ef896b2a07b64a7d278545cf">EMBERFIELD_NVTX_SCOPE_COLOR</a>(name,  color)</td></tr>
-<tr class="memdesc:ac9fc0e79ef896b2a07b64a7d278545cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建固定颜色作用域标签；关闭开关时全部参数不求值。  <br /></td></tr>
+<tr class="memdesc:ac9fc0e79ef896b2a07b64a7d278545cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">在当前块声明一个固定颜色的范围。  <br /></td></tr>
 <tr class="separator:ac9fc0e79ef896b2a07b64a7d278545cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a54c1d4eaab8508db832c571d3028ae59" id="r_a54c1d4eaab8508db832c571d3028ae59"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="NVTXProfiler_8cuh.html#a54c1d4eaab8508db832c571d3028ae59">EMBERFIELD_NVTX_SCOPE_RANDOM</a>(name)</td></tr>
-<tr class="memdesc:a54c1d4eaab8508db832c571d3028ae59"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建随机调色板作用域标签；关闭开关时参数不求值。  <br /></td></tr>
+<tr class="memdesc:a54c1d4eaab8508db832c571d3028ae59"><td class="mdescLeft">&#160;</td><td class="mdescRight">在当前块声明一个随机调色板颜色的范围。  <br /></td></tr>
 <tr class="separator:a54c1d4eaab8508db832c571d3028ae59"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
@@ -150,8 +150,9 @@ Enumerations</h2></td></tr>
 <tr class="separator:a555a7833a7dcaa8e8fff97cb7777e0be"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>可在编译期移除的RAII NVTX范围与快捷标签宏。 </p>
-<p>改编自T-BLAEQ的NVTXProfiler，保留颜色与可选调用编号；修改为项目命名、 线程局部编号、显式编译开关和禁止移动的栈范围。原许可证见third-party/NVTXProfiler/LICENSE。 关闭开关时仅定义空宏，不包含NVTX头文件、不求值标签参数。 </p>
+<div class="textblock"><p>定义 NVTX 线程栈范围及可按构建配置启停的作用域宏。 </p>
+<dl class="section author"><dt>Author</dt><dd>Mgepahmge (<a href="https://github.com/Mgepahmge">https://github.com/Mgepahmge</a>) </dd></dl>
+<p>改编自 T-BLAEQ 的 NVTXProfiler，保留颜色与可选调用编号。原许可证见 third-party/NVTXProfiler/LICENSE。 启用 EMBERFIELD_ENABLE_NVTX 时提供 RAII 对象与标签宏。关闭时仅提供空宏，宏参数不求值。 </p>
 </div><h2 class="groupheader">Macro Definition Documentation</h2>
 <a id="acd71d48dd8cb6a5795f782902c8602cd" name="acd71d48dd8cb6a5795f782902c8602cd"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#acd71d48dd8cb6a5795f782902c8602cd">&#9670;&#160;</a></span>EMBERFIELD_NVTX_SCOPE</h2>
@@ -169,15 +170,29 @@ Enumerations</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>创建作用域标签；name为有效C字符串，关闭开关时参数不求值。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
+<p>在当前块声明一个默认颜色的范围。 </p>
+<p>启用时声明具有独立名称的局部对象，在其作用域结束时弹栈。禁用时展开为空。 </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">name</td><td>标签名称。<div class="fragment"><div class="line"><a class="code hl_define" href="NVTXProfiler_8cuh.html#acd71d48dd8cb6a5795f782902c8602cd">EMBERFIELD_NVTX_SCOPE</a>(<span class="stringliteral">&quot;assembly&quot;</span>); </div>
-<div class="ttc" id="aNVTXProfiler_8cuh_html_acd71d48dd8cb6a5795f782902c8602cd"><div class="ttname"><a href="NVTXProfiler_8cuh.html#acd71d48dd8cb6a5795f782902c8602cd">EMBERFIELD_NVTX_SCOPE</a></div><div class="ttdeci">#define EMBERFIELD_NVTX_SCOPE(name)</div><div class="ttdoc">创建作用域标签；name为有效C字符串，关闭开关时参数不求值。</div><div class="ttdef"><b>Definition</b> NVTXProfiler.cuh:150</div></div>
-</div><!-- fragment --> </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">name</td><td>指向以 NUL 结尾的标签字符串。</td></tr>
   </table>
   </dd>
 </dl>
+<dl class="section user"><dt>使用示例</dt><dd>此写法适用于启用和禁用两种构建。 <div class="fragment"><div class="line">{</div>
+<div class="line">    <a class="code hl_define" href="NVTXProfiler_8cuh.html#acd71d48dd8cb6a5795f782902c8602cd">EMBERFIELD_NVTX_SCOPE</a>(<span class="stringliteral">&quot;assembly&quot;</span>);</div>
+<div class="line">    {</div>
+<div class="line">        <a class="code hl_define" href="NVTXProfiler_8cuh.html#ac9fc0e79ef896b2a07b64a7d278545cf">EMBERFIELD_NVTX_SCOPE_COLOR</a>(<span class="stringliteral">&quot;scatter&quot;</span>, <a class="code hl_enumvalue" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0beace0e27a9031d2062e7c3c99c9e691432">emberfield::NvtxColor::SkyBlue</a>);</div>
+<div class="line">        <span class="comment">// 在此提交散布操作。</span></div>
+<div class="line">    }</div>
+<div class="line">    {</div>
+<div class="line">        <a class="code hl_define" href="NVTXProfiler_8cuh.html#a54c1d4eaab8508db832c571d3028ae59">EMBERFIELD_NVTX_SCOPE_RANDOM</a>(<span class="stringliteral">&quot;finalize&quot;</span>);</div>
+<div class="line">        <span class="comment">// 在此提交收尾操作。</span></div>
+<div class="line">    }</div>
+<div class="line">}</div>
+<div class="ttc" id="aNVTXProfiler_8cuh_html_a54c1d4eaab8508db832c571d3028ae59"><div class="ttname"><a href="NVTXProfiler_8cuh.html#a54c1d4eaab8508db832c571d3028ae59">EMBERFIELD_NVTX_SCOPE_RANDOM</a></div><div class="ttdeci">#define EMBERFIELD_NVTX_SCOPE_RANDOM(name)</div><div class="ttdoc">在当前块声明一个随机调色板颜色的范围。</div><div class="ttdef"><b>Definition</b> NVTXProfiler.cuh:232</div></div>
+<div class="ttc" id="aNVTXProfiler_8cuh_html_ac9fc0e79ef896b2a07b64a7d278545cf"><div class="ttname"><a href="NVTXProfiler_8cuh.html#ac9fc0e79ef896b2a07b64a7d278545cf">EMBERFIELD_NVTX_SCOPE_COLOR</a></div><div class="ttdeci">#define EMBERFIELD_NVTX_SCOPE_COLOR(name, color)</div><div class="ttdoc">在当前块声明一个固定颜色的范围。</div><div class="ttdef"><b>Definition</b> NVTXProfiler.cuh:224</div></div>
+<div class="ttc" id="aNVTXProfiler_8cuh_html_acd71d48dd8cb6a5795f782902c8602cd"><div class="ttname"><a href="NVTXProfiler_8cuh.html#acd71d48dd8cb6a5795f782902c8602cd">EMBERFIELD_NVTX_SCOPE</a></div><div class="ttdeci">#define EMBERFIELD_NVTX_SCOPE(name)</div><div class="ttdoc">在当前块声明一个默认颜色的范围。</div><div class="ttdef"><b>Definition</b> NVTXProfiler.cuh:216</div></div>
+<div class="ttc" id="anamespaceemberfield_html_a555a7833a7dcaa8e8fff97cb7777e0beace0e27a9031d2062e7c3c99c9e691432"><div class="ttname"><a href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0beace0e27a9031d2062e7c3c99c9e691432">emberfield::NvtxColor::SkyBlue</a></div><div class="ttdeci">@ SkyBlue</div><div class="ttdoc">天蓝。</div></div>
+</div><!-- fragment --> </dd></dl>
 
 </div>
 </div>
@@ -208,17 +223,14 @@ Enumerations</h2></td></tr>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    [[maybe_unused]] <a class="code hl_class" href="classemberfield_1_1NvtxProfiler.html">::emberfield::NvtxProfiler</a> EMBERFIELD_NVTX_JOIN(emberfieldNvtxRange_, __COUNTER__)(               \</div>
 <div class="line">        name, <a class="code hl_enumvalue" href="classemberfield_1_1NvtxProfiler.html#afc24ae23c033a59feb64414ec36a5789a4457d440870ad6d42bab9082d9bf9b61">::emberfield::NvtxProfiler::ColorMode::Fixed</a>, <span class="keyword">static_cast&lt;</span>std::uint32_t<span class="keyword">&gt;</span>(color))</div>
-<div class="ttc" id="aclassemberfield_1_1NvtxProfiler_html"><div class="ttname"><a href="classemberfield_1_1NvtxProfiler.html">emberfield::NvtxProfiler</a></div><div class="ttdoc">构造时压入、释放或析构时弹出一个当前线程NVTX范围。</div><div class="ttdef"><b>Definition</b> NVTXProfiler.cuh:52</div></div>
-<div class="ttc" id="aclassemberfield_1_1NvtxProfiler_html_afc24ae23c033a59feb64414ec36a5789a4457d440870ad6d42bab9082d9bf9b61"><div class="ttname"><a href="classemberfield_1_1NvtxProfiler.html#afc24ae23c033a59feb64414ec36a5789a4457d440870ad6d42bab9082d9bf9b61">emberfield::NvtxProfiler::ColorMode::Fixed</a></div><div class="ttdeci">@ Fixed</div></div>
+<div class="ttc" id="aclassemberfield_1_1NvtxProfiler_html"><div class="ttname"><a href="classemberfield_1_1NvtxProfiler.html">emberfield::NvtxProfiler</a></div><div class="ttdoc">以对象生命周期管理当前线程的一次 NVTX 栈范围。</div><div class="ttdef"><b>Definition</b> NVTXProfiler.cuh:77</div></div>
+<div class="ttc" id="aclassemberfield_1_1NvtxProfiler_html_afc24ae23c033a59feb64414ec36a5789a4457d440870ad6d42bab9082d9bf9b61"><div class="ttname"><a href="classemberfield_1_1NvtxProfiler.html#afc24ae23c033a59feb64414ec36a5789a4457d440870ad6d42bab9082d9bf9b61">emberfield::NvtxProfiler::ColorMode::Fixed</a></div><div class="ttdeci">@ Fixed</div><div class="ttdoc">使用固定颜色。</div></div>
 </div><!-- fragment -->
-<p>创建固定颜色作用域标签；关闭开关时全部参数不求值。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
+<p>在当前块声明一个固定颜色的范围。 </p>
+<p>启用时声明具有独立名称的局部对象，在其作用域结束时弹栈。禁用时展开为空。 </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">name</td><td>标签名称。</td></tr>
-    <tr><td class="paramname">color</td><td>ARGB整数或NvtxColor。 <div class="fragment"><div class="line"><a class="code hl_define" href="NVTXProfiler_8cuh.html#ac9fc0e79ef896b2a07b64a7d278545cf">EMBERFIELD_NVTX_SCOPE_COLOR</a>(<span class="stringliteral">&quot;solve&quot;</span>, <a class="code hl_enumvalue" href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bead382816a3cbeed082c9e216e7392eed1">emberfield::NvtxColor::Green</a>); </div>
-<div class="ttc" id="aNVTXProfiler_8cuh_html_ac9fc0e79ef896b2a07b64a7d278545cf"><div class="ttname"><a href="NVTXProfiler_8cuh.html#ac9fc0e79ef896b2a07b64a7d278545cf">EMBERFIELD_NVTX_SCOPE_COLOR</a></div><div class="ttdeci">#define EMBERFIELD_NVTX_SCOPE_COLOR(name, color)</div><div class="ttdoc">创建固定颜色作用域标签；关闭开关时全部参数不求值。</div><div class="ttdef"><b>Definition</b> NVTXProfiler.cuh:155</div></div>
-<div class="ttc" id="anamespaceemberfield_html_a555a7833a7dcaa8e8fff97cb7777e0bead382816a3cbeed082c9e216e7392eed1"><div class="ttname"><a href="namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bead382816a3cbeed082c9e216e7392eed1">emberfield::NvtxColor::Green</a></div><div class="ttdeci">@ Green</div></div>
-</div><!-- fragment --> </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">name</td><td>指向以 NUL 结尾的标签字符串。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">color</td><td>可转换为 std::uint32_t 的 ARGB 值，例如 NvtxColor 的枚举值。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -242,14 +254,12 @@ Enumerations</h2></td></tr>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    [[maybe_unused]] <a class="code hl_class" href="classemberfield_1_1NvtxProfiler.html">::emberfield::NvtxProfiler</a> EMBERFIELD_NVTX_JOIN(emberfieldNvtxRange_, __COUNTER__)(               \</div>
 <div class="line">        name, <a class="code hl_enumvalue" href="classemberfield_1_1NvtxProfiler.html#afc24ae23c033a59feb64414ec36a5789a64663f4646781c9c0110838b905daa23">::emberfield::NvtxProfiler::ColorMode::Random</a>)</div>
-<div class="ttc" id="aclassemberfield_1_1NvtxProfiler_html_afc24ae23c033a59feb64414ec36a5789a64663f4646781c9c0110838b905daa23"><div class="ttname"><a href="classemberfield_1_1NvtxProfiler.html#afc24ae23c033a59feb64414ec36a5789a64663f4646781c9c0110838b905daa23">emberfield::NvtxProfiler::ColorMode::Random</a></div><div class="ttdeci">@ Random</div></div>
+<div class="ttc" id="aclassemberfield_1_1NvtxProfiler_html_afc24ae23c033a59feb64414ec36a5789a64663f4646781c9c0110838b905daa23"><div class="ttname"><a href="classemberfield_1_1NvtxProfiler.html#afc24ae23c033a59feb64414ec36a5789a64663f4646781c9c0110838b905daa23">emberfield::NvtxProfiler::ColorMode::Random</a></div><div class="ttdeci">@ Random</div><div class="ttdoc">选择生成的颜色。</div></div>
 </div><!-- fragment -->
-<p>创建随机调色板作用域标签；关闭开关时参数不求值。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
+<p>在当前块声明一个随机调色板颜色的范围。 </p>
+<p>启用时声明具有独立名称的局部对象，在其作用域结束时弹栈。禁用时展开为空。 </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">name</td><td>标签名称。<div class="fragment"><div class="line"><a class="code hl_define" href="NVTXProfiler_8cuh.html#a54c1d4eaab8508db832c571d3028ae59">EMBERFIELD_NVTX_SCOPE_RANDOM</a>(<span class="stringliteral">&quot;step&quot;</span>); </div>
-<div class="ttc" id="aNVTXProfiler_8cuh_html_a54c1d4eaab8508db832c571d3028ae59"><div class="ttname"><a href="NVTXProfiler_8cuh.html#a54c1d4eaab8508db832c571d3028ae59">EMBERFIELD_NVTX_SCOPE_RANDOM</a></div><div class="ttdeci">#define EMBERFIELD_NVTX_SCOPE_RANDOM(name)</div><div class="ttdoc">创建随机调色板作用域标签；关闭开关时参数不求值。</div><div class="ttdef"><b>Definition</b> NVTXProfiler.cuh:160</div></div>
-</div><!-- fragment --> </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">name</td><td>指向以 NUL 结尾的标签字符串。 </td></tr>
   </table>
   </dd>
 </dl>

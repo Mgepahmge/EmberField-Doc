@@ -89,19 +89,19 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>共享准备对象并保存一次建立、多次使用的符号计划。  
+<p>共享热准备对象和可复用的符号散入计划。  
  <a href="classemberfield_1_1problem_1_1ThermalAssemblyPlan.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:aa6d0f92f4affba96eefa5a36847f2c24" id="r_aa6d0f92f4affba96eefa5a36847f2c24"><td class="memItemLeft" align="right" valign="top">const std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalAssemblyPlan.html#aa6d0f92f4affba96eefa5a36847f2c24">prepared</a> () const noexcept</td></tr>
-<tr class="memdesc:aa6d0f92f4affba96eefa5a36847f2c24"><td class="mdescLeft">&#160;</td><td class="mdescRight">准备上下文，无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:aa6d0f92f4affba96eefa5a36847f2c24"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询符号计划对应的算例上下文。  <br /></td></tr>
 <tr class="separator:aa6d0f92f4affba96eefa5a36847f2c24"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a407ace944a31dce3503e2a4ce55cc352" id="r_a407ace944a31dce3503e2a4ce55cc352"><td class="memItemLeft" align="right" valign="top">const std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1assembly_1_1AssemblyPlan.html">assembly::AssemblyPlan</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalAssemblyPlan.html#a407ace944a31dce3503e2a4ce55cc352">plan</a> () const noexcept</td></tr>
-<tr class="memdesc:a407ace944a31dce3503e2a4ce55cc352"><td class="mdescLeft">&#160;</td><td class="mdescRight">符号计划，无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a407ace944a31dce3503e2a4ce55cc352"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询公共符号图和散入映射。  <br /></td></tr>
 <tr class="separator:a407ace944a31dce3503e2a4ce55cc352"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7388143fd86b5d13a5fb81f530511988" id="r_a7388143fd86b5d13a5fb81f530511988"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structemberfield_1_1problem_1_1ThermalAssemblyOptions.html">ThermalAssemblyOptions</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalAssemblyPlan.html#a7388143fd86b5d13a5fb81f530511988">options</a> () const noexcept</td></tr>
-<tr class="memdesc:a7388143fd86b5d13a5fb81f530511988"><td class="mdescLeft">&#160;</td><td class="mdescRight">批与预算选项，无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a7388143fd86b5d13a5fb81f530511988"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询构造时保存的组装配置。  <br /></td></tr>
 <tr class="separator:a7388143fd86b5d13a5fb81f530511988"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
@@ -110,10 +110,26 @@ Friends</h2></td></tr>
 <tr class="separator:aa6f2a9aa70670d7f891c8b74453babad"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>共享准备对象并保存一次建立、多次使用的符号计划。 </p>
-<p>模板顺序为全部活动体行、全部自然关联行。自然条件重复定义各自保留， 不先合并h或环境温度；侧模板严格使用迹自由度顺序。 </p><div class="fragment"><div class="line"><span class="keyword">auto</span> p=<a class="code hl_function" href="namespaceemberfield_1_1problem.html#a2b937b1b0ed998a6f5e6415a71c6b6fa">buildThermalAssemblyPlan</a>(<a class="code hl_function" href="classemberfield_1_1problem_1_1ThermalAssemblyPlan.html#aa6d0f92f4affba96eefa5a36847f2c24">prepared</a>); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1ThermalAssemblyPlan_html_aa6d0f92f4affba96eefa5a36847f2c24"><div class="ttname"><a href="classemberfield_1_1problem_1_1ThermalAssemblyPlan.html#aa6d0f92f4affba96eefa5a36847f2c24">emberfield::problem::ThermalAssemblyPlan::prepared</a></div><div class="ttdeci">const std::shared_ptr&lt; const PreparedThermalCase &gt; &amp; prepared() const noexcept</div><div class="ttdoc">准备上下文，无参数无额外前提。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:26</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_html_a2b937b1b0ed998a6f5e6415a71c6b6fa"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a2b937b1b0ed998a6f5e6415a71c6b6fa">emberfield::problem::buildThermalAssemblyPlan</a></div><div class="ttdeci">std::shared_ptr&lt; const ThermalAssemblyPlan &gt; buildThermalAssemblyPlan(std::shared_ptr&lt; const PreparedThermalCase &gt; prepared, ThermalAssemblyOptions options={})</div><div class="ttdoc">构建热模型符号映射。</div><div class="ttdef"><b>Definition</b> Assembly.cu:38</div></div>
+<div class="textblock"><p>共享热准备对象和可复用的符号散入计划。 </p>
+<p>前 cellCount 个模板对应活动行，其后的模板对应自然项序列。符号计划用这些模板建立统一 CSR 图、局部到全局写入映射和自由度连通分量。构建计划后，可对同一网格、空间及物理关联反复进行组装，也可在瞬态上下文中复用设备映射。准备对象和图的生命由共享所有权维持。</p>
+<dl class="section user"><dt>模板与数值的对应</dt><dd></dd></dl>
+<p>设活动行数为 n，局部体项的模板编号等于活动行，编号为 j 的自然项使用模板 n + j。热流模板参与统一符号图，但求值时只累加载荷。瞬态容量使用同一图，侧模板所对应的容量数值仍为零贡献。符号结构由连接关系决定，可由多次同源数值组装复用。</p>
+<dl class="section user"><dt>使用示例</dt><dd></dd></dl>
+<div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1problem_1_1AssembledThermalModel.html">emberfield::problem::AssembledThermalModel</a> assembleConstantModel(</div>
+<div class="line">    std::shared_ptr&lt;const emberfield::problem::PreparedThermalCase&gt; <a class="code hl_function" href="classemberfield_1_1problem_1_1ThermalAssemblyPlan.html#aa6d0f92f4affba96eefa5a36847f2c24">prepared</a>) {</div>
+<div class="line">    <a class="code hl_struct" href="structemberfield_1_1problem_1_1ThermalAssemblyOptions.html">emberfield::problem::ThermalAssemblyOptions</a> <a class="code hl_function" href="classemberfield_1_1problem_1_1ThermalAssemblyPlan.html#a7388143fd86b5d13a5fb81f530511988">options</a>;</div>
+<div class="line">    <a class="code hl_function" href="classemberfield_1_1problem_1_1ThermalAssemblyPlan.html#a7388143fd86b5d13a5fb81f530511988">options</a>.<a class="code hl_variable" href="structemberfield_1_1problem_1_1ThermalAssemblyOptions.html#aa92e64ba884f89bc81f374d304582b6b">batchElements_</a> = 512;</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1problem_1_1ThermalAssemblyPlan.html#a407ace944a31dce3503e2a4ce55cc352">plan</a> = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#a2b937b1b0ed998a6f5e6415a71c6b6fa">emberfield::problem::buildThermalAssemblyPlan</a>(<a class="code hl_function" href="classemberfield_1_1problem_1_1ThermalAssemblyPlan.html#aa6d0f92f4affba96eefa5a36847f2c24">prepared</a>, <a class="code hl_function" href="classemberfield_1_1problem_1_1ThermalAssemblyPlan.html#a7388143fd86b5d13a5fb81f530511988">options</a>);</div>
+<div class="line">    <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1problem.html#aef64d607b021ab3642449bceb3e1d244">emberfield::problem::assembleThermalModel</a>(<a class="code hl_function" href="classemberfield_1_1problem_1_1ThermalAssemblyPlan.html#a407ace944a31dce3503e2a4ce55cc352">plan</a>);</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html">emberfield::problem::AssembledThermalModel</a></div><div class="ttdoc">持有施加规定温度前的设备矩阵和全局热载荷。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:115</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1ThermalAssemblyPlan_html_a407ace944a31dce3503e2a4ce55cc352"><div class="ttname"><a href="classemberfield_1_1problem_1_1ThermalAssemblyPlan.html#a407ace944a31dce3503e2a4ce55cc352">emberfield::problem::ThermalAssemblyPlan::plan</a></div><div class="ttdeci">const std::shared_ptr&lt; const assembly::AssemblyPlan &gt; &amp; plan() const noexcept</div><div class="ttdoc">查询公共符号图和散入映射。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:74</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1ThermalAssemblyPlan_html_a7388143fd86b5d13a5fb81f530511988"><div class="ttname"><a href="classemberfield_1_1problem_1_1ThermalAssemblyPlan.html#a7388143fd86b5d13a5fb81f530511988">emberfield::problem::ThermalAssemblyPlan::options</a></div><div class="ttdeci">const ThermalAssemblyOptions &amp; options() const noexcept</div><div class="ttdoc">查询构造时保存的组装配置。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:79</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1ThermalAssemblyPlan_html_aa6d0f92f4affba96eefa5a36847f2c24"><div class="ttname"><a href="classemberfield_1_1problem_1_1ThermalAssemblyPlan.html#aa6d0f92f4affba96eefa5a36847f2c24">emberfield::problem::ThermalAssemblyPlan::prepared</a></div><div class="ttdeci">const std::shared_ptr&lt; const PreparedThermalCase &gt; &amp; prepared() const noexcept</div><div class="ttdoc">查询符号计划对应的算例上下文。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:69</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a2b937b1b0ed998a6f5e6415a71c6b6fa"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a2b937b1b0ed998a6f5e6415a71c6b6fa">emberfield::problem::buildThermalAssemblyPlan</a></div><div class="ttdeci">std::shared_ptr&lt; const ThermalAssemblyPlan &gt; buildThermalAssemblyPlan(std::shared_ptr&lt; const PreparedThermalCase &gt; prepared, ThermalAssemblyOptions options={})</div><div class="ttdoc">按准备空间建立热矩阵与载荷的符号组装计划。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_aef64d607b021ab3642449bceb3e1d244"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#aef64d607b021ab3642449bceb3e1d244">emberfield::problem::assembleThermalModel</a></div><div class="ttdeci">AssembledThermalModel assembleThermalModel(std::shared_ptr&lt; const ThermalAssemblyPlan &gt; plan)</div><div class="ttdoc">组装常量参数模型，使用空进度观察者。</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1ThermalAssemblyOptions_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ThermalAssemblyOptions.html">emberfield::problem::ThermalAssemblyOptions</a></div><div class="ttdoc">配置符号组装规模和设备积分批规模。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:30</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1ThermalAssemblyOptions_html_aa92e64ba884f89bc81f374d304582b6b"><div class="ttname"><a href="structemberfield_1_1problem_1_1ThermalAssemblyOptions.html#aa92e64ba884f89bc81f374d304582b6b">emberfield::problem::ThermalAssemblyOptions::batchElements_</a></div><div class="ttdeci">std::size_t batchElements_</div><div class="ttdoc">批内实体上限，受GPU数组预算进一步限制。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:33</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a7388143fd86b5d13a5fb81f530511988" name="a7388143fd86b5d13a5fb81f530511988"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7388143fd86b5d13a5fb81f530511988">&#9670;&#160;</a></span>options()</h2>
@@ -138,9 +154,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>批与预算选项，无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> o=a.options(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询构造时保存的组装配置。 </p>
+<dl class="section return"><dt>Returns</dt><dd>符号和设备批预算的只读引用。 </dd></dl>
 
 </div>
 </div>
@@ -167,9 +182,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>符号计划，无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>共享只读对象。<div class="fragment"><div class="line"><span class="keyword">auto</span> p=a.plan(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询公共符号图和散入映射。 </p>
+<dl class="section return"><dt>Returns</dt><dd>通用组装计划的共享指针引用。 </dd></dl>
 
 </div>
 </div>
@@ -196,9 +210,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>准备上下文，无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>共享只读对象。<div class="fragment"><div class="line"><span class="keyword">auto</span> p=a.prepared(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询符号计划对应的算例上下文。 </p>
+<dl class="section return"><dt>Returns</dt><dd>原联合准备对象的共享指针引用。 </dd></dl>
 
 </div>
 </div>
@@ -213,7 +226,7 @@ Friends</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">friend class <a class="el" href="classemberfield_1_1problem_1_1detail_1_1ThermalAssemblyAccess.html">detail::ThermalAssemblyAccess</a></td>
+          <td class="memname">friend class detail::ThermalAssemblyAccess</td>
         </tr>
       </table>
   </td>
@@ -226,7 +239,7 @@ Friends</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Assembly_8cuh_source.html">Assembly.cuh</a></li>
+<li>include/Backend/Case/<a class="el" href="Backend_2Case_2Assembly_8cuh_source.html">Assembly.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

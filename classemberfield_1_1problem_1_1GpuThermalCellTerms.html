@@ -89,34 +89,46 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>一批体单元的设备物理贡献与活动行顺序，供GPU装配消费。  
+<p>拥有一批体单元的设备端积分结果。  
  <a href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:aabe2c45b298cf8fb8cc670f4c2c95a5e" id="r_aabe2c45b298cf8fb8cc670f4c2c95a5e"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; std::size_t &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html#aabe2c45b298cf8fb8cc670f4c2c95a5e">cellRows</a> () const noexcept</td></tr>
-<tr class="memdesc:aabe2c45b298cf8fb8cc670f4c2c95a5e"><td class="mdescLeft">&#160;</td><td class="mdescRight">结果实体到空间行；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:aabe2c45b298cf8fb8cc670f4c2c95a5e"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询批下标对应的活动单元行。  <br /></td></tr>
 <tr class="separator:aabe2c45b298cf8fb8cc670f4c2c95a5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4144841eb7dc327c70ad9fe39dc477f4" id="r_a4144841eb7dc327c70ad9fe39dc477f4"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html">thermal::GpuLocalMatrixBatch</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html#a4144841eb7dc327c70ad9fe39dc477f4">conductivity</a> () const noexcept</td></tr>
-<tr class="memdesc:a4144841eb7dc327c70ad9fe39dc477f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">设备K；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a4144841eb7dc327c70ad9fe39dc477f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询设备导热矩阵批。  <br /></td></tr>
 <tr class="separator:a4144841eb7dc327c70ad9fe39dc477f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2787ce0869077951d3976cf356268896" id="r_a2787ce0869077951d3976cf356268896"><td class="memItemLeft" align="right" valign="top">const std::optional&lt; <a class="el" href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html">thermal::GpuLocalMatrixBatch</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html#a2787ce0869077951d3976cf356268896">capacity</a> () const noexcept</td></tr>
-<tr class="memdesc:a2787ce0869077951d3976cf356268896"><td class="mdescLeft">&#160;</td><td class="mdescRight">瞬态设备M；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a2787ce0869077951d3976cf356268896"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询设备容量矩阵批。  <br /></td></tr>
 <tr class="separator:a2787ce0869077951d3976cf356268896"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afacbd32801839791a43a45e21fdc848d" id="r_afacbd32801839791a43a45e21fdc848d"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html">thermal::GpuLocalVectorBatch</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html#afacbd32801839791a43a45e21fdc848d">load</a> () const noexcept</td></tr>
-<tr class="memdesc:afacbd32801839791a43a45e21fdc848d"><td class="mdescLeft">&#160;</td><td class="mdescRight">设备源合计；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:afacbd32801839791a43a45e21fdc848d"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询设备体源载荷批。  <br /></td></tr>
 <tr class="separator:afacbd32801839791a43a45e21fdc848d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:a4fdc2aa0040ce6ef9210048fddc7386e" id="r_a4fdc2aa0040ce6ef9210048fddc7386e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html">GpuThermalCellTerms</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html#a4fdc2aa0040ce6ef9210048fddc7386e">evaluateCellBatch</a> (const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &amp;, std::span&lt; const std::size_t &gt;, <a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">thermal::GpuBatchLimits</a>, const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *)</td></tr>
-<tr class="memdesc:a4fdc2aa0040ce6ef9210048fddc7386e"><td class="mdescLeft">&#160;</td><td class="mdescRight">按输入活动行顺序批量计算体贡献。  <br /></td></tr>
-<tr class="separator:a4fdc2aa0040ce6ef9210048fddc7386e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab328a0175393b3a00a0b39ada5c2e81b" id="r_ab328a0175393b3a00a0b39ada5c2e81b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html">GpuThermalCellTerms</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html#ab328a0175393b3a00a0b39ada5c2e81b">evaluateCellBatch</a> (const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &amp;prepared, std::span&lt; const std::size_t &gt; <a class="el" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html#aabe2c45b298cf8fb8cc670f4c2c95a5e">cellRows</a>, <a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">thermal::GpuBatchLimits</a> limits, const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *state)</td></tr>
+<tr class="memdesc:ab328a0175393b3a00a0b39ada5c2e81b"><td class="mdescLeft">&#160;</td><td class="mdescRight">批量生成导热刚度、瞬态容量和体源载荷。  <br /></td></tr>
+<tr class="separator:ab328a0175393b3a00a0b39ada5c2e81b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>一批体单元的设备物理贡献与活动行顺序，供GPU装配消费。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> t=<a class="code hl_friend" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html#a4fdc2aa0040ce6ef9210048fddc7386e">evaluateCellBatch</a>(p,rows); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1GpuThermalCellTerms_html_a4fdc2aa0040ce6ef9210048fddc7386e"><div class="ttname"><a href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html#a4fdc2aa0040ce6ef9210048fddc7386e">emberfield::problem::GpuThermalCellTerms::evaluateCellBatch</a></div><div class="ttdeci">friend GpuThermalCellTerms evaluateCellBatch(const PreparedThermalCase &amp;, std::span&lt; const std::size_t &gt;, thermal::GpuBatchLimits, const EvaluatedThermalState *)</div><div class="ttdoc">按输入活动行顺序批量计算体贡献。</div><div class="ttdef"><b>Definition</b> GpuPreparation.cu:24</div></div>
+<div class="textblock"><p>拥有一批体单元的设备端积分结果。 </p>
+<p>第 i 个矩阵和载荷对应 <a class="el" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html#aabe2c45b298cf8fb8cc670f4c2c95a5e" title="查询批下标对应的活动单元行。">cellRows()</a>[i]，所有分量沿同一母单元局部自由度顺序。稳态的 <a class="el" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html#a2787ce0869077951d3976cf356268896" title="查询设备容量矩阵批。">capacity()</a> 为空，瞬态容量和导热矩阵共用同一批布局。设备数组由各子批对象持有，散入操作借用这些数组时须保持批对象有效。</p>
+<p>矩阵批和载荷批的 values() 可供设备累加器直接借用。各批实体的局部自由度下标沿参考元布局解释，活动行通过 <a class="el" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html#aabe2c45b298cf8fb8cc670f4c2c95a5e" title="查询批下标对应的活动单元行。">cellRows()</a> 映射回 <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html#aa7a8dae3360340388c7ce0eddf2966d7" title="查询几何与条件共用的温度空间。">PreparedThermalCase::space()</a>。在只计算局部项的场景也可保留返回对象供后续设备操作使用。</p>
+<dl class="section user"><dt>使用示例</dt><dd></dd></dl>
+<div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html">emberfield::problem::GpuThermalCellTerms</a> sampleCellOnDevice(</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">emberfield::problem::PreparedThermalCase</a>&amp; prepared,</div>
+<div class="line">    std::size_t row,</div>
+<div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">emberfield::problem::EvaluatedThermalState</a>* state) {</div>
+<div class="line">    <span class="keyword">const</span> std::array rows{row};</div>
+<div class="line">    <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1problem.html#a0ff3c8db86deb704938a0ff47ba2423c">emberfield::problem::evaluateCellBatch</a>(prepared, rows, {}, state);</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1EvaluatedThermalState_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">emberfield::problem::EvaluatedThermalState</a></div><div class="ttdoc">拥有时刻参数和计划来源。</div><div class="ttdef"><b>Definition</b> Temporal.cuh:83</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1GpuThermalCellTerms_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html">emberfield::problem::GpuThermalCellTerms</a></div><div class="ttdoc">拥有一批体单元的设备端积分结果。</div><div class="ttdef"><b>Definition</b> GpuPreparation.cuh:99</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1PreparedThermalCase_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1PreparedThermalCase.html">emberfield::problem::PreparedThermalCase</a></div><div class="ttdoc">共同持有原活动域上的仿射几何和热物理关联。</div><div class="ttdef"><b>Definition</b> Preparation.cuh:173</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a0ff3c8db86deb704938a0ff47ba2423c"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a0ff3c8db86deb704938a0ff47ba2423c">emberfield::problem::evaluateCellBatch</a></div><div class="ttdeci">GpuThermalCellTerms evaluateCellBatch(const PreparedThermalCase &amp;prepared, std::span&lt; const std::size_t &gt; cellRows, thermal::GpuBatchLimits limits={}, const EvaluatedThermalState *state=nullptr)</div><div class="ttdoc">批量生成导热刚度、瞬态容量和体源载荷。</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a2787ce0869077951d3976cf356268896" name="a2787ce0869077951d3976cf356268896"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2787ce0869077951d3976cf356268896">&#9670;&#160;</a></span>capacity()</h2>
@@ -141,9 +153,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>瞬态设备M；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.capacity(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询设备容量矩阵批。 </p>
+<dl class="section return"><dt>Returns</dt><dd>瞬态时为与导热批同序的容量批，稳态为空。 </dd></dl>
 
 </div>
 </div>
@@ -170,9 +181,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>结果实体到空间行；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.cellRows();</div>
-</div><!-- fragment --> </dd></dl>
+<p>查询批下标对应的活动单元行。 </p>
+<dl class="section return"><dt>Returns</dt><dd>由批对象持有的活动行序列。 </dd></dl>
 
 </div>
 </div>
@@ -199,9 +209,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>设备K；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.conductivity(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询设备导热矩阵批。 </p>
+<dl class="section return"><dt>Returns</dt><dd>沿请求行顺序排列的矩阵批引用。 </dd></dl>
 
 </div>
 </div>
@@ -228,15 +237,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>设备源合计；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.load(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询设备体源载荷批。 </p>
+<dl class="section return"><dt>Returns</dt><dd>沿请求行顺序排列的向量批引用。 </dd></dl>
 
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="a4fdc2aa0040ce6ef9210048fddc7386e" name="a4fdc2aa0040ce6ef9210048fddc7386e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4fdc2aa0040ce6ef9210048fddc7386e">&#9670;&#160;</a></span>evaluateCellBatch</h2>
+<a id="ab328a0175393b3a00a0b39ada5c2e81b" name="ab328a0175393b3a00a0b39ada5c2e81b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab328a0175393b3a00a0b39ada5c2e81b">&#9670;&#160;</a></span>evaluateCellBatch</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -260,13 +268,13 @@ Friends</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype"><a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">thermal::GpuBatchLimits</a>&#160;</td>
-          <td class="paramname"><em>limits</em> = <code>{}</code>, </td>
+          <td class="paramname"><em>limits</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *&#160;</td>
-          <td class="paramname"><em>state</em> = <code>nullptr</code>&#160;</td>
+          <td class="paramname"><em>state</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -281,24 +289,37 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>按输入活动行顺序批量计算体贡献。 </p>
+<p>批量生成导热刚度、瞬态容量和体源载荷。 </p>
+<p>先检查快照身份和批预算。二维按每实体 18 个标量、三维按 48 个标量预检平坦数组容量，再按请求顺序构造二次物理积分表并上传。每个单元的导热样本取其材料，瞬态另外提取体热容。二维贡献乘厚度，三维使用单位尺度。</p>
+<p>沿单元的压缩源关联取常量值或对应快照值，积分并在设备端累加。空源行形成零载荷。输出保持输入顺序，矩阵和向量的局部编号与该活动行的空间映射一致。</p>
+<dl class="section user"><dt>主机准备与设备结果</dt><dd></dd></dl>
+<p>活动行可以由上层按需选择，工厂按请求序依次取得物理积分表及每个实体的积分点样本。导热系数和体热容在单个单元内按常量填充，源的各项分别按源定义索引取值。设备批仅保有数值和来源序列，调用者据 <a class="el" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html#aabe2c45b298cf8fb8cc670f4c2c95a5e" title="查询批下标对应的活动单元行。">cellRows()</a> 关联全局模板。若使用通用组装的连续模板散入接口，批选择也应为相应的连续活动行。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">prepared</td><td>联合上下文。 </td></tr>
-    <tr><td class="paramname">cellRows</td><td>非空活动行数组。</td></tr>
-    <tr><td class="paramname">limits</td><td>批预算。 </td></tr>
-    <tr><td class="paramname">state</td><td>同源物理快照，空值仅支持常量源。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">prepared</td><td>借用的联合准备对象。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">cellRows</td><td>非空的零基活动行序列，按所需输出顺序排列。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">limits</td><td>批实体数与单个平坦数组的标量数上限。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">state</td><td>可选快照，所属计划须引用同一个 prepared。省略时所查体源须均为常量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>Mesh不可变；调用者决定流式分批，当前设备有效。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>拥有设备K、可选M和体源合计的批；越界/非法形状/数值/CUDA错误传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> t=<a class="code hl_friend" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html#a4fdc2aa0040ce6ef9210048fddc7386e">evaluateCellBatch</a>(prepared,rows); </div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>拥有设备积分结果及活动行副本的批对象。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>输入为空、限额为零、快照错配或缺少时变值。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>请求超过批预算。 </td></tr>
+    <tr><td class="paramname">std::out_of_range</td><td>活动行越界。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>几何、物性或积分值无效。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备分配、传输或执行失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="classemberfield_1_1problem_1_1GpuThermalCellTerms.html" title="拥有一批体单元的设备端积分结果。">GpuThermalCellTerms</a> </dd></dl>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="GpuPreparation_8cuh_source.html">GpuPreparation.cuh</a></li>
+<li>include/Backend/Case/<a class="el" href="GpuPreparation_8cuh_source.html">GpuPreparation.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

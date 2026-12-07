@@ -88,29 +88,28 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>保存 cuSPARSE 生成的主机端 CSR 结果，结构索引使用 int。  
+<p>保存一次性稀疏库运算下载的主机 CSR 数组。  
  <a href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a399bdeecd8cdfc28ed68a4f115da41af" id="r_a399bdeecd8cdfc28ed68a4f115da41af"><td class="memItemLeft" align="right" valign="top">std::vector&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html#a399bdeecd8cdfc28ed68a4f115da41af">offsets_</a></td></tr>
-<tr class="memdesc:a399bdeecd8cdfc28ed68a4f115da41af"><td class="mdescLeft">&#160;</td><td class="mdescRight">按行排列的偏移。  <br /></td></tr>
+<tr class="memdesc:a399bdeecd8cdfc28ed68a4f115da41af"><td class="mdescLeft">&#160;</td><td class="mdescRight">零基 CSR 行偏移，长度为行数加一。  <br /></td></tr>
 <tr class="separator:a399bdeecd8cdfc28ed68a4f115da41af"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abdc7f0022388c2eff340e25ba167a4cf" id="r_abdc7f0022388c2eff340e25ba167a4cf"><td class="memItemLeft" align="right" valign="top">std::vector&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html#abdc7f0022388c2eff340e25ba167a4cf">columns_</a></td></tr>
-<tr class="memdesc:abdc7f0022388c2eff340e25ba167a4cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">非零元素列索引。  <br /></td></tr>
+<tr class="memdesc:abdc7f0022388c2eff340e25ba167a4cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">按 CSR 槽排列的零基列索引。  <br /></td></tr>
 <tr class="separator:abdc7f0022388c2eff340e25ba167a4cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9a08b0173e8134d6769edf0927579ccd" id="r_a9a08b0173e8134d6769edf0927579ccd"><td class="memItemLeft" align="right" valign="top">std::vector&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html#a9a08b0173e8134d6769edf0927579ccd">values_</a></td></tr>
-<tr class="memdesc:a9a08b0173e8134d6769edf0927579ccd"><td class="mdescLeft">&#160;</td><td class="mdescRight">非零元素数值。  <br /></td></tr>
+<tr class="memdesc:a9a08b0173e8134d6769edf0927579ccd"><td class="mdescLeft">&#160;</td><td class="mdescRight">与列索引一一对应的系数。  <br /></td></tr>
 <tr class="separator:a9a08b0173e8134d6769edf0927579ccd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;Scalar T&gt;<br />
-struct emberfield::linalg::detail::SparseHostData&lt; T &gt;</div><p>保存 cuSPARSE 生成的主机端 CSR 结果，结构索引使用 int。 </p>
+struct emberfield::linalg::detail::SparseHostData&lt; T &gt;</div><p>保存一次性稀疏库运算下载的主机 CSR 数组。 </p>
+<p>三个向量独立拥有数据。行偏移使用零基 int 编号，末项等于列和值数组的长度。列和值逐项对应，显式零也可以占据结构槽。结果形状由调用者按原运算推得，可结合这些数组重新构造目标内存策略下的 CSR。</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">T</td><td>浮点精度。 <div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html">SparseHostData&lt;double&gt;</a> result; </div>
-<div class="ttc" id="astructemberfield_1_1linalg_1_1detail_1_1SparseHostData_html"><div class="ttname"><a href="structemberfield_1_1linalg_1_1detail_1_1SparseHostData.html">emberfield::linalg::detail::SparseHostData</a></div><div class="ttdoc">保存 cuSPARSE 生成的主机端 CSR 结果，结构索引使用 int。</div><div class="ttdef"><b>Definition</b> Backend.cuh:39</div></div>
-</div><!-- fragment --> </td></tr>
+    <tr><td class="paramname">T</td><td>满足 Scalar 的数值精度。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -129,7 +128,7 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>非零元素列索引。 </p>
+<p>按 CSR 槽排列的零基列索引。 </p>
 
 </div>
 </div>
@@ -147,7 +146,7 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>按行排列的偏移。 </p>
+<p>零基 CSR 行偏移，长度为行数加一。 </p>
 
 </div>
 </div>
@@ -165,12 +164,12 @@ template&lt;Scalar T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>非零元素数值。 </p>
+<p>与列索引一一对应的系数。 </p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Numerics/LinearAlgebra/<a class="el" href="Backend_8cuh_source.html">Backend.cuh</a></li>
+<li>include/Core/Operators/<a class="el" href="LibraryOperations_8cuh_source.html">LibraryOperations.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

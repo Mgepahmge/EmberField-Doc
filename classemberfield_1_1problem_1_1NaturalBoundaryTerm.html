@@ -89,37 +89,38 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>一个自然条件与一个活动外侧的有序关联。  
+<p>描述一条热流或对流定义在一个活动外侧上的迹关联。  
  <a href="classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a07c17f61ea8cbfbdd365c8909933ae2c" id="r_a07c17f61ea8cbfbdd365c8909933ae2c"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a07c17f61ea8cbfbdd365c8909933ae2c">definitionIndex</a> () const noexcept</td></tr>
-<tr class="memdesc:a07c17f61ea8cbfbdd365c8909933ae2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">边界定义行；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a07c17f61ea8cbfbdd365c8909933ae2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询原边界定义下标。  <br /></td></tr>
 <tr class="separator:a07c17f61ea8cbfbdd365c8909933ae2c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5feba40e83e4a8880ae2ab28b0971cca" id="r_a5feba40e83e4a8880ae2ab28b0971cca"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a5feba40e83e4a8880ae2ab28b0971cca">facetIndex</a> () const noexcept</td></tr>
-<tr class="memdesc:a5feba40e83e4a8880ae2ab28b0971cca"><td class="mdescLeft">&#160;</td><td class="mdescRight">拓扑侧行；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a5feba40e83e4a8880ae2ab28b0971cca"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询绑定拓扑中的外侧下标。  <br /></td></tr>
 <tr class="separator:a5feba40e83e4a8880ae2ab28b0971cca"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a30258a91691a3ff571e93bfb136096b6" id="r_a30258a91691a3ff571e93bfb136096b6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1mesh_1_1FacetUse.html">mesh::FacetUse</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a30258a91691a3ff571e93bfb136096b6">use</a> () const noexcept</td></tr>
-<tr class="memdesc:a30258a91691a3ff571e93bfb136096b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">母单元侧；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a30258a91691a3ff571e93bfb136096b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询母单元引用和母局部侧号。  <br /></td></tr>
 <tr class="separator:a30258a91691a3ff571e93bfb136096b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a100ec6c8efa028f342f2bad255f27e6c" id="r_a100ec6c8efa028f342f2bad255f27e6c"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; std::size_t &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a100ec6c8efa028f342f2bad255f27e6c">parentLocalDofs</a> () const noexcept</td></tr>
-<tr class="memdesc:a100ec6c8efa028f342f2bad255f27e6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">迹到母局部序；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a100ec6c8efa028f342f2bad255f27e6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询迹自由度在母单元中的局部编号。  <br /></td></tr>
 <tr class="separator:a100ec6c8efa028f342f2bad255f27e6c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a960e7412f49d12b0559ae3ff41135726" id="r_a960e7412f49d12b0559ae3ff41135726"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="namespaceemberfield_1_1fem.html#a31646bfb18bdf92a35a04b2ccf318c18">fem::DofIndex</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a960e7412f49d12b0559ae3ff41135726">globalDofs</a> () const noexcept</td></tr>
-<tr class="memdesc:a960e7412f49d12b0559ae3ff41135726"><td class="mdescLeft">&#160;</td><td class="mdescRight">有序全局迹DOF；无参数无额外前提。  <br /></td></tr>
+<tr class="memdesc:a960e7412f49d12b0559ae3ff41135726"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询与 <a class="el" href="classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a100ec6c8efa028f342f2bad255f27e6c" title="查询迹自由度在母单元中的局部编号。">parentLocalDofs()</a> 同序的全局编号。  <br /></td></tr>
 <tr class="separator:a960e7412f49d12b0559ae3ff41135726"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:a728b787175002c37f2a386678512bd24" id="r_a728b787175002c37f2a386678512bd24"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1ConditionPreparationResult.html">ConditionPreparationResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a728b787175002c37f2a386678512bd24">prepareConditions</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1BoundCase.html">BoundCase</a> &gt;, std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">fem::FiniteElementSpace</a> &gt;, const <a class="el" href="structemberfield_1_1problem_1_1PreparationOptions.html">PreparationOptions</a> &amp;)</td></tr>
-<tr class="memdesc:a728b787175002c37f2a386678512bd24"><td class="mdescLeft">&#160;</td><td class="mdescRight">准备完整离散条件。  <br /></td></tr>
-<tr class="separator:a728b787175002c37f2a386678512bd24"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5855849b6e326a9daf78ccb3cef9a757" id="r_a5855849b6e326a9daf78ccb3cef9a757"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1ConditionPreparationResult.html">ConditionPreparationResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a5855849b6e326a9daf78ccb3cef9a757">prepareConditions</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1BoundCase.html">BoundCase</a> &gt; bound, std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">fem::FiniteElementSpace</a> &gt; space, const <a class="el" href="structemberfield_1_1problem_1_1PreparationOptions.html">PreparationOptions</a> &amp;options)</td></tr>
+<tr class="memdesc:a5855849b6e326a9daf78ccb3cef9a757"><td class="mdescLeft">&#160;</td><td class="mdescRight">在已绑定活动域上准备材料、体源、自然边界、规定温度及初温。  <br /></td></tr>
+<tr class="separator:a5855849b6e326a9daf78ccb3cef9a757"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>一个自然条件与一个活动外侧的有序关联。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; term=conditions.naturalTerms()[0]; </div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>描述一条热流或对流定义在一个活动外侧上的迹关联。 </p>
+<p><a class="el" href="classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a5feba40e83e4a8880ae2ab28b0971cca" title="查询绑定拓扑中的外侧下标。">facetIndex()</a> 指定原绑定拓扑中的唯一外侧，use() 给出该侧的母单元和母局部侧号。parentLocalDofs() 和 <a class="el" href="classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a960e7412f49d12b0559ae3ff41135726" title="查询与 parentLocalDofs() 同序的全局编号。">globalDofs()</a> 采用相同迹顺序，第 j 个局部编号经母单元映射得到第 j 个全局编号。局部积分和组装用同一顺序解释侧矩阵与侧向量。</p>
+<p>同一条件覆盖多个侧时，每侧有独立条目。同一侧允许叠加自然项时，条目按不同定义分别保留。外向热流和对流由原定义辨别，母侧和迹编号提供共同的几何映射。 </p>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a07c17f61ea8cbfbdd365c8909933ae2c" name="a07c17f61ea8cbfbdd365c8909933ae2c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a07c17f61ea8cbfbdd365c8909933ae2c">&#9670;&#160;</a></span>definitionIndex()</h2>
 
@@ -143,9 +144,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>边界定义行；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.definitionIndex();</div>
-</div><!-- fragment --> </dd></dl>
+<p>查询原边界定义下标。 </p>
+<dl class="section return"><dt>Returns</dt><dd>原边界定义下标。 </dd></dl>
 
 </div>
 </div>
@@ -172,9 +172,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>拓扑侧行；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.facetIndex(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询绑定拓扑中的外侧下标。 </p>
+<dl class="section return"><dt>Returns</dt><dd>绑定拓扑中的外侧下标。 </dd></dl>
 
 </div>
 </div>
@@ -201,9 +200,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>有序全局迹DOF；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.globalDofs();</div>
-</div><!-- fragment --> </dd></dl>
+<p>查询与 <a class="el" href="classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a100ec6c8efa028f342f2bad255f27e6c" title="查询迹自由度在母单元中的局部编号。">parentLocalDofs()</a> 同序的全局编号。 </p>
+<dl class="section return"><dt>Returns</dt><dd>与 <a class="el" href="classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a100ec6c8efa028f342f2bad255f27e6c" title="查询迹自由度在母单元中的局部编号。">parentLocalDofs()</a> 同序的全局编号。 </dd></dl>
 
 </div>
 </div>
@@ -230,9 +228,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>迹到母局部序；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.parentLocalDofs();</div>
-</div><!-- fragment --> </dd></dl>
+<p>查询迹自由度在母单元中的局部编号。 </p>
+<dl class="section return"><dt>Returns</dt><dd>迹自由度在母单元中的局部编号。 </dd></dl>
 
 </div>
 </div>
@@ -259,15 +256,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>母单元侧；无参数无额外前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读值或借用引用。<div class="fragment"><div class="line"><span class="keyword">auto</span> value=obj.use(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>查询母单元引用和母局部侧号。 </p>
+<dl class="section return"><dt>Returns</dt><dd>母单元引用和母局部侧号。 </dd></dl>
 
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="a728b787175002c37f2a386678512bd24" name="a728b787175002c37f2a386678512bd24"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a728b787175002c37f2a386678512bd24">&#9670;&#160;</a></span>prepareConditions</h2>
+<a id="a5855849b6e326a9daf78ccb3cef9a757" name="a5855849b6e326a9daf78ccb3cef9a757"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5855849b6e326a9daf78ccb3cef9a757">&#9670;&#160;</a></span>prepareConditions</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -291,7 +287,7 @@ Friends</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="structemberfield_1_1problem_1_1PreparationOptions.html">PreparationOptions</a> &amp;&#160;</td>
-          <td class="paramname"><em>options</em> = <code>{}</code>&#160;</td>
+          <td class="paramname"><em>options</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -306,24 +302,36 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>准备完整离散条件。 </p>
+<p>在已绑定活动域上准备材料、体源、自然边界、规定温度及初温。 </p>
+<p>先检查几何阈值和资源上限，再检查指针、原网格身份、活动行顺序和元型。支持二维 Triangle3 与三维 Tet4 的连续 P1 空间。工厂复用绑定侧拓扑，在展开前核对单元数、全局自由度数、母侧使用数和各类关联访问数。</p>
+<dl class="section user"><dt>体条件与自然边界</dt><dd>材料保持与活动行一一对应。体源按活动行收集，行内的原定义下标排序去重，再写入偏移数组和索引数组。自然边界保留侧索引、母单元局部侧和同序局部及全局迹自由度，按侧下标、定义下标排序。规定温度与自然条件共用同一侧时报告冲突，多个自然条件只在 Add 策略下允许叠加。</dd></dl>
+<dl class="section user"><dt>约束、初值与结果发布</dt><dd>将规定温度归并到唯一自由度。瞬态条件还要求共享自由度的初值一致，并与起点规定温度相符。仅当所有检查通过且没有错误诊断时发布只读对象。调用者可查看失败报告后用修正的数据重新准备。</dd></dl>
+<dl class="section user"><dt>编号与预算</dt><dd></dd></dl>
+<p>材料、源和自然项分别使用活动行、定义下标和拓扑侧编号。比如第 i 个活动行的源索引区间为 [sourceOffsets()[i], sourceOffsets()[i + 1])，各索引回查绑定定义中的 sources_。自然项使用局部迹序作积分输入，以全局迹序作散入位置。</p>
+<p>准备先用关联总访问数限制候选规模，再调用规定温度及初温的独立构建接口。这两个接口各用传入的关联上限检查本次访问。诊断截断后仍会阻止失败候选发布。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">bound</td><td>绑定所有权。</td></tr>
-    <tr><td class="paramname">space</td><td>空间所有权。 </td></tr>
-    <tr><td class="paramname">options</td><td>正限额与合法策略。</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">bound</td><td>已绑定算例的共享所有权。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">space</td><td>同源温度空间的共享所有权。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">options</td><td>几何阈值、规模预算和诊断容量。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>原网格不经可变别名修改。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>不可变条件或限长诊断；非法策略invalid_argument，资源异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> c=<a class="code hl_friend" href="classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a728b787175002c37f2a386678512bd24">prepareConditions</a>(bound,space); </div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1NaturalBoundaryTerm_html_a728b787175002c37f2a386678512bd24"><div class="ttname"><a href="classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a728b787175002c37f2a386678512bd24">emberfield::problem::NaturalBoundaryTerm::prepareConditions</a></div><div class="ttdeci">friend ConditionPreparationResult prepareConditions(std::shared_ptr&lt; const BoundCase &gt;, std::shared_ptr&lt; const fem::FiniteElementSpace &gt;, const PreparationOptions &amp;)</div><div class="ttdoc">准备完整离散条件。</div><div class="ttdef"><b>Definition</b> Conditions.cu:223</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>使用期间保持原网格不变。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>本次诊断和成功时的完整条件对象。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>配置维数、阈值或计数不合法。 </td></tr>
+    <tr><td class="paramname">std::logic_error</td><td>已绑定的材料行或定义索引违反内部不变量。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="classemberfield_1_1problem_1_1PreparedConditions.html" title="持有同一活动温度空间上的全部热物理关联。">PreparedConditions</a> </dd></dl>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Conditions_8cuh_source.html">Conditions.cuh</a></li>
+<li>include/Backend/Case/<a class="el" href="Backend_2Case_2Conditions_8cuh_source.html">Conditions.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

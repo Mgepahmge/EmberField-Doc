@@ -89,13 +89,13 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>调用者对算例输出预算的逐字段覆盖；空值保留算例值。  
+<p>保存逐字段替换算例输出预算的可选值。  
  <a href="structemberfield_1_1problem_1_1OutputLimitOverrides.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:aaf368a950d16f63ff04284de0d7d462f" id="r_aaf368a950d16f63ff04284de0d7d462f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1OutputLimitOverrides.html#aaf368a950d16f63ff04284de0d7d462f">applyTo</a> (<a class="el" href="structemberfield_1_1problem_1_1OutputLimits.html">OutputLimits</a> &amp;limits) const noexcept</td></tr>
-<tr class="memdesc:aaf368a950d16f63ff04284de0d7d462f"><td class="mdescLeft">&#160;</td><td class="mdescRight">仅替换显式字段。  <br /></td></tr>
+<tr class="memdesc:aaf368a950d16f63ff04284de0d7d462f"><td class="mdescLeft">&#160;</td><td class="mdescRight">在目标预算原位应用显式覆盖项。  <br /></td></tr>
 <tr class="separator:aaf368a950d16f63ff04284de0d7d462f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -123,12 +123,9 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a63916b27e6ab394ed49547c20c360d29"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>调用者对算例输出预算的逐字段覆盖；空值保留算例值。 </p>
-<p>不覆盖批大小和物理输出设置；不表示进程总内存限制。 </p><div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1OutputLimitOverrides.html">OutputLimitOverrides</a> o; o.<a class="code hl_variable" href="structemberfield_1_1problem_1_1OutputLimitOverrides.html#a6b91dcc0b58f57386c711e3c8e226671">maxDeviceBytes_</a>=2147483648ULL; o.<a class="code hl_function" href="structemberfield_1_1problem_1_1OutputLimitOverrides.html#aaf368a950d16f63ff04284de0d7d462f">applyTo</a>(caseOutput.limits_); </div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1OutputLimitOverrides_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1OutputLimitOverrides.html">emberfield::problem::OutputLimitOverrides</a></div><div class="ttdoc">调用者对算例输出预算的逐字段覆盖；空值保留算例值。</div><div class="ttdef"><b>Definition</b> ResourceLimits.cuh:14</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1OutputLimitOverrides_html_a6b91dcc0b58f57386c711e3c8e226671"><div class="ttname"><a href="structemberfield_1_1problem_1_1OutputLimitOverrides.html#a6b91dcc0b58f57386c711e3c8e226671">emberfield::problem::OutputLimitOverrides::maxDeviceBytes_</a></div><div class="ttdeci">std::optional&lt; std::size_t &gt; maxDeviceBytes_</div><div class="ttdoc">后处理设备缓存字节上限。</div><div class="ttdef"><b>Definition</b> ResourceLimits.cuh:18</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1OutputLimitOverrides_html_aaf368a950d16f63ff04284de0d7d462f"><div class="ttname"><a href="structemberfield_1_1problem_1_1OutputLimitOverrides.html#aaf368a950d16f63ff04284de0d7d462f">emberfield::problem::OutputLimitOverrides::applyTo</a></div><div class="ttdeci">void applyTo(OutputLimits &amp;limits) const noexcept</div><div class="ttdoc">仅替换显式字段。</div><div class="ttdef"><b>Definition</b> ResourceLimits.cuh:25</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>保存逐字段替换算例输出预算的可选值。 </p>
+<p>有值的字段直接取代算例对应预算，可增大也可减小上限。空字段沿用算例值。各项分别约束顶点、单元、缓存、帧、监测或输出字节数。批大小、发布间隔和字段列表仍取对应的算例设置。 </p>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="aaf368a950d16f63ff04284de0d7d462f" name="aaf368a950d16f63ff04284de0d7d462f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aaf368a950d16f63ff04284de0d7d462f">&#9670;&#160;</a></span>applyTo()</h2>
 
@@ -153,16 +150,14 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>仅替换显式字段。 </p>
+<p>在目标预算原位应用显式覆盖项。 </p>
+<p>逐字段读取已配置的覆盖值，缺省字段保留目标旧值。零值也会写入，取值及与算例规模的相容性由后续文档校验处理。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">limits</td><td>目标输出预算。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">limits</td><td>提供现有预算并接收覆盖后的值。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>已提供的值为正。</dd></dl>
-<dl class="section note"><dt>Note</dt><dd>无返回值、不抛异常；目标在原位更新。 <div class="fragment"><div class="line">overrides.applyTo(output.limits_); </div>
-</div><!-- fragment --> </dd></dl>
 
 </div>
 </div>
@@ -280,7 +275,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Simulation_2Case_2ResourceLimits_8cuh_source.html">ResourceLimits.cuh</a></li>
+<li>include/Frontend/<a class="el" href="ResourceLimits_8cuh_source.html">ResourceLimits.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

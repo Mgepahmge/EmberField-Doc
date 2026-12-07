@@ -88,7 +88,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>文件读取的资源限额，可按算例规模显式提高。  
+<p>限制 MSH 输入字节数及解析数组的记录数。  
  <a href="structemberfield_1_1io_1_1MshLimits.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -101,11 +101,9 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a81b348dce14fbdc0311bb8113435f6cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>文件读取的资源限额，可按算例规模显式提高。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1io_1_1MshLimits.html">MshLimits</a> limits; limits.<a class="code hl_variable" href="structemberfield_1_1io_1_1MshLimits.html#a8987a9a4435d346b01784771243205c4">maxRecords_</a>=1000000; </div>
-<div class="ttc" id="astructemberfield_1_1io_1_1MshLimits_html"><div class="ttname"><a href="structemberfield_1_1io_1_1MshLimits.html">emberfield::io::MshLimits</a></div><div class="ttdoc">文件读取的资源限额，可按算例规模显式提高。</div><div class="ttdef"><b>Definition</b> Msh.cuh:18</div></div>
-<div class="ttc" id="astructemberfield_1_1io_1_1MshLimits_html_a8987a9a4435d346b01784771243205c4"><div class="ttname"><a href="structemberfield_1_1io_1_1MshLimits.html#a8987a9a4435d346b01784771243205c4">emberfield::io::MshLimits::maxRecords_</a></div><div class="ttdeci">std::size_t maxRecords_</div><div class="ttdoc">单数组最大记录数。</div><div class="ttdef"><b>Definition</b> Msh.cuh:19</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>限制 MSH 输入字节数及解析数组的记录数。 </p>
+<p>maxBytes_ 在缓冲输入时累计，maxRecords_ 用于检验文件声明的计数和受检数组规模。根据网格规模选择这两项，分别约束文件读入与记录展开。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a81b348dce14fbdc0311bb8113435f6cf" name="a81b348dce14fbdc0311bb8113435f6cf"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a81b348dce14fbdc0311bb8113435f6cf">&#9670;&#160;</a></span>maxBytes_</h2>
 
@@ -139,7 +137,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/IO/Mesh/<a class="el" href="Msh_8cuh_source.html">Msh.cuh</a></li>
+<li>include/Frontend/IO/Mesh/<a class="el" href="Msh_8cuh_source.html">Msh.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

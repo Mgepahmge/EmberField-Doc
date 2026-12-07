@@ -89,36 +89,48 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>不可变参考点权目录，权重已经包含参考长度、面积或体积。  
+<p>保存参考单纯形上同序的求积点与正权重。  
  <a href="classemberfield_1_1fem_1_1QuadratureRule.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a42c05ab78d536ed9734c4c511e0dba25" id="r_a42c05ab78d536ed9734c4c511e0dba25"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5">mesh::CellFamily</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1QuadratureRule.html#a42c05ab78d536ed9734c4c511e0dba25">family</a> () const noexcept</td></tr>
-<tr class="memdesc:a42c05ab78d536ed9734c4c511e0dba25"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询族；无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a42c05ab78d536ed9734c4c511e0dba25"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取规则适用的参考拓扑族。  <br /></td></tr>
 <tr class="separator:a42c05ab78d536ed9734c4c511e0dba25"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a927d79c6c207368c7ac66926fb91bb07" id="r_a927d79c6c207368c7ac66926fb91bb07"><td class="memItemLeft" align="right" valign="top">unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1QuadratureRule.html#a927d79c6c207368c7ac66926fb91bb07">exactDegree</a> () const noexcept</td></tr>
-<tr class="memdesc:a927d79c6c207368c7ac66926fb91bb07"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询真实精度；无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a927d79c6c207368c7ac66926fb91bb07"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取目录标记的多项式精度等级。  <br /></td></tr>
 <tr class="separator:a927d79c6c207368c7ac66926fb91bb07"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a17f1f20293c28d8a7c80676efecb2e1c" id="r_a17f1f20293c28d8a7c80676efecb2e1c"><td class="memItemLeft" align="right" valign="top">const auto &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1QuadratureRule.html#a17f1f20293c28d8a7c80676efecb2e1c">points</a> () const noexcept</td></tr>
-<tr class="memdesc:a17f1f20293c28d8a7c80676efecb2e1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询点；无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a17f1f20293c28d8a7c80676efecb2e1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用有序参考求积点。  <br /></td></tr>
 <tr class="separator:a17f1f20293c28d8a7c80676efecb2e1c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a25e945f7fe0e875cd1382cf5dd60a1c0" id="r_a25e945f7fe0e875cd1382cf5dd60a1c0"><td class="memItemLeft" align="right" valign="top">const auto &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1QuadratureRule.html#a25e945f7fe0e875cd1382cf5dd60a1c0">weights</a> () const noexcept</td></tr>
-<tr class="memdesc:a25e945f7fe0e875cd1382cf5dd60a1c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询正权重；无参数无前提。  <br /></td></tr>
+<tr class="memdesc:a25e945f7fe0e875cd1382cf5dd60a1c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用含参考域测度的正权重。  <br /></td></tr>
 <tr class="separator:a25e945f7fe0e875cd1382cf5dd60a1c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:a3a7a470b10415e5044c53f9abd70bd97" id="r_a3a7a470b10415e5044c53f9abd70bd97"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1fem_1_1QuadratureRule.html">QuadratureRule</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1QuadratureRule.html#a3a7a470b10415e5044c53f9abd70bd97">quadratureRule</a> (<a class="el" href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5">mesh::CellFamily</a>, unsigned)</td></tr>
-<tr class="memdesc:a3a7a470b10415e5044c53f9abd70bd97"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询完整规则。  <br /></td></tr>
-<tr class="separator:a3a7a470b10415e5044c53f9abd70bd97"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7e7fe7db895004357742a0b6c9c6cc2d" id="r_a7e7fe7db895004357742a0b6c9c6cc2d"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classemberfield_1_1fem_1_1QuadratureRule.html">QuadratureRule</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1fem_1_1QuadratureRule.html#a7e7fe7db895004357742a0b6c9c6cc2d">quadratureRule</a> (<a class="el" href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5">mesh::CellFamily</a> <a class="el" href="classemberfield_1_1fem_1_1QuadratureRule.html#a42c05ab78d536ed9734c4c511e0dba25">family</a>, unsigned degree)</td></tr>
+<tr class="memdesc:a7e7fe7db895004357742a0b6c9c6cc2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">从目录取得指定单纯形族和精度要求的参考求积规则。  <br /></td></tr>
+<tr class="separator:a7e7fe7db895004357742a0b6c9c6cc2d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>不可变参考点权目录，权重已经包含参考长度、面积或体积。 </p>
-<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; rule=<a class="code hl_friend" href="classemberfield_1_1fem_1_1QuadratureRule.html#a3a7a470b10415e5044c53f9abd70bd97">quadratureRule</a>(<a class="code hl_enumvalue" href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5ae029cf63d8d01a489974f9289b50dc80">mesh::CellFamily::Tetrahedron</a>,2); </div>
-<div class="ttc" id="aclassemberfield_1_1fem_1_1QuadratureRule_html_a3a7a470b10415e5044c53f9abd70bd97"><div class="ttname"><a href="classemberfield_1_1fem_1_1QuadratureRule.html#a3a7a470b10415e5044c53f9abd70bd97">emberfield::fem::QuadratureRule::quadratureRule</a></div><div class="ttdeci">friend const QuadratureRule &amp; quadratureRule(mesh::CellFamily, unsigned)</div><div class="ttdoc">查询完整规则。</div><div class="ttdef"><b>Definition</b> Quadrature.cu:8</div></div>
-<div class="ttc" id="anamespaceemberfield_1_1mesh_html_a991e9d640ee67963598a921162985ce5ae029cf63d8d01a489974f9289b50dc80"><div class="ttname"><a href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5ae029cf63d8d01a489974f9289b50dc80">emberfield::mesh::CellFamily::Tetrahedron</a></div><div class="ttdeci">@ Tetrahedron</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
+<div class="textblock"><p>保存参考单纯形上同序的求积点与正权重。 </p>
+<p>目录项由 quadratureRule 创建并复用。参考点按三个坐标分量保存， 未使用分量为零。权重和分别等于参考线段长度 1、参考三角形面积 1/2、 参考四面体体积 1/6，已计入参考域测度。</p>
+<dl class="section user"><dt>与物理积分的配合</dt><dd>对点序 q，points()[q] 和 <a class="el" href="classemberfield_1_1fem_1_1QuadratureRule.html#a25e945f7fe0e875cd1382cf5dd60a1c0" title="借用含参考域测度的正权重。">weights()</a>[q] 构成一对。调用方按单元族或侧族及所需多项式精度选取规则， 将点映射到物理域，在物理权重中乘入相应 Jacobian 尺度。 <a class="el" href="classemberfield_1_1fem_1_1QuadratureRule.html#a927d79c6c207368c7ac66926fb91bb07" title="读取目录标记的多项式精度等级。">exactDegree()</a> 返回目录登记的精度等级。借用目录项的数组可跨多次积分使用。</dd></dl>
+<dl class="section user"><dt>使用示例</dt><dd><div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>&amp; rule = <a class="code hl_friend" href="classemberfield_1_1fem_1_1QuadratureRule.html#a7e7fe7db895004357742a0b6c9c6cc2d">quadratureRule</a>(<a class="code hl_enumvalue" href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b">mesh::CellFamily::Triangle</a>, 2);</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>&amp; <a class="code hl_function" href="classemberfield_1_1fem_1_1QuadratureRule.html#a17f1f20293c28d8a7c80676efecb2e1c">points</a> = rule.points();</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span>&amp; <a class="code hl_function" href="classemberfield_1_1fem_1_1QuadratureRule.html#a25e945f7fe0e875cd1382cf5dd60a1c0">weights</a> = rule.weights();</div>
+<div class="line"><span class="keywordtype">double</span> referenceArea = 0.0;</div>
+<div class="line"><span class="keywordflow">for</span> (std::size_t q = 0; q &lt; <a class="code hl_function" href="classemberfield_1_1fem_1_1QuadratureRule.html#a17f1f20293c28d8a7c80676efecb2e1c">points</a>.size(); ++q) {</div>
+<div class="line">    referenceArea += <a class="code hl_function" href="classemberfield_1_1fem_1_1QuadratureRule.html#a25e945f7fe0e875cd1382cf5dd60a1c0">weights</a>[q];</div>
+<div class="line">}</div>
+<div class="line"><span class="comment">// 常数 1 在参考三角形上的积分为 0.5。</span></div>
+<div class="ttc" id="aclassemberfield_1_1fem_1_1QuadratureRule_html_a17f1f20293c28d8a7c80676efecb2e1c"><div class="ttname"><a href="classemberfield_1_1fem_1_1QuadratureRule.html#a17f1f20293c28d8a7c80676efecb2e1c">emberfield::fem::QuadratureRule::points</a></div><div class="ttdeci">const auto &amp; points() const noexcept</div><div class="ttdoc">借用有序参考求积点。</div><div class="ttdef"><b>Definition</b> Quadrature.cuh:68</div></div>
+<div class="ttc" id="aclassemberfield_1_1fem_1_1QuadratureRule_html_a25e945f7fe0e875cd1382cf5dd60a1c0"><div class="ttname"><a href="classemberfield_1_1fem_1_1QuadratureRule.html#a25e945f7fe0e875cd1382cf5dd60a1c0">emberfield::fem::QuadratureRule::weights</a></div><div class="ttdeci">const auto &amp; weights() const noexcept</div><div class="ttdoc">借用含参考域测度的正权重。</div><div class="ttdef"><b>Definition</b> Quadrature.cuh:73</div></div>
+<div class="ttc" id="aclassemberfield_1_1fem_1_1QuadratureRule_html_a7e7fe7db895004357742a0b6c9c6cc2d"><div class="ttname"><a href="classemberfield_1_1fem_1_1QuadratureRule.html#a7e7fe7db895004357742a0b6c9c6cc2d">emberfield::fem::QuadratureRule::quadratureRule</a></div><div class="ttdeci">friend const QuadratureRule &amp; quadratureRule(mesh::CellFamily family, unsigned degree)</div><div class="ttdoc">从目录取得指定单纯形族和精度要求的参考求积规则。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1mesh_html_a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b"><div class="ttname"><a href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b">emberfield::mesh::CellFamily::Triangle</a></div><div class="ttdeci">@ Triangle</div><div class="ttdoc">三角形。</div></div>
+</div><!-- fragment --> </dd></dl>
+</div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a927d79c6c207368c7ac66926fb91bb07" name="a927d79c6c207368c7ac66926fb91bb07"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a927d79c6c207368c7ac66926fb91bb07">&#9670;&#160;</a></span>exactDegree()</h2>
 
@@ -142,9 +154,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询真实精度；无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>总次数。<div class="fragment"><div class="line"><span class="keyword">auto</span> d=r.exactDegree(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>读取目录标记的多项式精度等级。 </p>
+<dl class="section return"><dt>Returns</dt><dd>规则的总次数精度等级，取 1 或 2。 </dd></dl>
 
 </div>
 </div>
@@ -171,9 +182,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询族；无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>参考族。<div class="fragment"><div class="line"><span class="keyword">auto</span> f=r.family(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>读取规则适用的参考拓扑族。 </p>
+<dl class="section return"><dt>Returns</dt><dd>目录记录的拓扑族。 </dd></dl>
 
 </div>
 </div>
@@ -200,9 +210,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询点；无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读数组。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; p=r.points(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用有序参考求积点。 </p>
+<dl class="section return"><dt>Returns</dt><dd>与权重同序的只读点数组。 </dd></dl>
 
 </div>
 </div>
@@ -229,15 +238,14 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询正权重；无参数无前提。 </p>
-<dl class="section return"><dt>Returns</dt><dd>只读数组。<div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; w=r.weights(); </div>
-</div><!-- fragment --> </dd></dl>
+<p>借用含参考域测度的正权重。 </p>
+<dl class="section return"><dt>Returns</dt><dd>与求积点同序的只读权重数组。 </dd></dl>
 
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Symbol Documentation</h2>
-<a id="a3a7a470b10415e5044c53f9abd70bd97" name="a3a7a470b10415e5044c53f9abd70bd97"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3a7a470b10415e5044c53f9abd70bd97">&#9670;&#160;</a></span>quadratureRule</h2>
+<a id="a7e7fe7db895004357742a0b6c9c6cc2d" name="a7e7fe7db895004357742a0b6c9c6cc2d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7e7fe7db895004357742a0b6c9c6cc2d">&#9670;&#160;</a></span>quadratureRule</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -270,23 +278,28 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>查询完整规则。 </p>
+<p>从目录取得指定单纯形族和精度要求的参考求积规则。 </p>
+<p>支持线段、三角形和四面体。请求总次数 0 或 1 时选择一次规则， 三个族均只使用一个点。请求总次数 2 时分别使用 2、3、4 个点。 调用者可按返回对象的 <a class="el" href="classemberfield_1_1fem_1_1QuadratureRule.html#a927d79c6c207368c7ac66926fb91bb07" title="读取目录标记的多项式精度等级。">exactDegree()</a> 读取目录保存的精度等级。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">family</td><td>参考拓扑族。</td></tr>
-    <tr><td class="paramname">degree</td><td>请求精确的总次数0..2。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">family</td><td>请求的参考拓扑族。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">degree</td><td>请求的多项式总次数，范围为 0 到 2。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>无。</dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>进程生命周期内的只读规则；未知族或degree&gt;2抛invalid_argument。 <div class="fragment"><div class="line"><span class="keyword">auto</span>&amp; r=<a class="code hl_friend" href="classemberfield_1_1fem_1_1QuadratureRule.html#a3a7a470b10415e5044c53f9abd70bd97">quadratureRule</a>(<a class="code hl_enumvalue" href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b">mesh::CellFamily::Triangle</a>,2); </div>
-<div class="ttc" id="anamespaceemberfield_1_1mesh_html_a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b"><div class="ttname"><a href="namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a5e5500cb2b82eb72d550de644bd1b64b">emberfield::mesh::CellFamily::Triangle</a></div><div class="ttdeci">@ Triangle</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>目录中进程生命周期内有效的只读规则引用。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>拓扑族或请求精度不受支持。 </td></tr>
+    <tr><td class="paramname">std::bad_alloc</td><td>初始化规则目录时分配失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/FEM/Element/<a class="el" href="Quadrature_8cuh_source.html">Quadrature.cuh</a></li>
+<li>include/Core/DataStructure/FEM/<a class="el" href="Quadrature_8cuh_source.html">Quadrature.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

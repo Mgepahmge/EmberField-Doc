@@ -88,38 +88,34 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>可复用常系数材料；热容量的两种表示互斥。  
+<p>保存可被多个活动区域引用的常系数热材料。  
  <a href="structemberfield_1_1problem_1_1Material.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a24fbe75fde92c7564fe57aa56ece55e3" id="r_a24fbe75fde92c7564fe57aa56ece55e3"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1Material.html#a24fbe75fde92c7564fe57aa56ece55e3">id_</a></td></tr>
-<tr class="memdesc:a24fbe75fde92c7564fe57aa56ece55e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">材料唯一id。  <br /></td></tr>
+<tr class="memdesc:a24fbe75fde92c7564fe57aa56ece55e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">算例材料库中的唯一标识。  <br /></td></tr>
 <tr class="separator:a24fbe75fde92c7564fe57aa56ece55e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af6bfb057d11d25c58b74976b42f84b06" id="r_af6bfb057d11d25c58b74976b42f84b06"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1Material.html#af6bfb057d11d25c58b74976b42f84b06">displayName_</a></td></tr>
 <tr class="memdesc:af6bfb057d11d25c58b74976b42f84b06"><td class="mdescLeft">&#160;</td><td class="mdescRight">可选显示名。  <br /></td></tr>
 <tr class="separator:af6bfb057d11d25c58b74976b42f84b06"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa942222c85f138612b832793a9ea280b" id="r_aa942222c85f138612b832793a9ea280b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1Material.html#aa942222c85f138612b832793a9ea280b">conductivity_</a> {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td></tr>
-<tr class="memdesc:aa942222c85f138612b832793a9ea280b"><td class="mdescLeft">&#160;</td><td class="mdescRight">导热率W/(m K)，严格正。  <br /></td></tr>
+<tr class="memdesc:aa942222c85f138612b832793a9ea280b"><td class="mdescLeft">&#160;</td><td class="mdescRight">导热率，单位 W/(m·K)，有效定义须严格为正。  <br /></td></tr>
 <tr class="separator:aa942222c85f138612b832793a9ea280b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a394d59cc586ee9c0b1557eddd4809485" id="r_a394d59cc586ee9c0b1557eddd4809485"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1Material.html#a394d59cc586ee9c0b1557eddd4809485">density_</a></td></tr>
-<tr class="memdesc:a394d59cc586ee9c0b1557eddd4809485"><td class="mdescLeft">&#160;</td><td class="mdescRight">密度kg/m³。  <br /></td></tr>
+<tr class="memdesc:a394d59cc586ee9c0b1557eddd4809485"><td class="mdescLeft">&#160;</td><td class="mdescRight">可选密度，单位 kg/m³，与 specificHeat_ 成对。  <br /></td></tr>
 <tr class="separator:a394d59cc586ee9c0b1557eddd4809485"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab5be03f311430d4ca7ad2554fcbe308d" id="r_ab5be03f311430d4ca7ad2554fcbe308d"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1Material.html#ab5be03f311430d4ca7ad2554fcbe308d">specificHeat_</a></td></tr>
-<tr class="memdesc:ab5be03f311430d4ca7ad2554fcbe308d"><td class="mdescLeft">&#160;</td><td class="mdescRight">比热J/(kg K)。  <br /></td></tr>
+<tr class="memdesc:ab5be03f311430d4ca7ad2554fcbe308d"><td class="mdescLeft">&#160;</td><td class="mdescRight">可选质量比热，单位 J/(kg·K)。  <br /></td></tr>
 <tr class="separator:ab5be03f311430d4ca7ad2554fcbe308d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaafea8f3d75277fddee9fc8f09ed32c2" id="r_aaafea8f3d75277fddee9fc8f09ed32c2"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1Material.html#aaafea8f3d75277fddee9fc8f09ed32c2">volumetricHeatCapacity_</a></td></tr>
-<tr class="memdesc:aaafea8f3d75277fddee9fc8f09ed32c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">体热容J/(m³ K)。  <br /></td></tr>
+<tr class="memdesc:aaafea8f3d75277fddee9fc8f09ed32c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">可选体热容，单位 J/(m³·K)，与密度和比热表示互斥。  <br /></td></tr>
 <tr class="separator:aaafea8f3d75277fddee9fc8f09ed32c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>可复用常系数材料；热容量的两种表示互斥。 </p>
-<div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1Material.html">Material</a> m; m.<a class="code hl_variable" href="structemberfield_1_1problem_1_1Material.html#a24fbe75fde92c7564fe57aa56ece55e3">id_</a>=<span class="stringliteral">&quot;steel&quot;</span>; m.<a class="code hl_variable" href="structemberfield_1_1problem_1_1Material.html#aa942222c85f138612b832793a9ea280b">conductivity_</a>=<a class="code hl_struct" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{15}; </div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1ConstantScalar_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ConstantScalar.html">emberfield::problem::ConstantScalar</a></div><div class="ttdoc">有限常量，单位由使用位置决定。</div><div class="ttdef"><b>Definition</b> ScalarField.cuh:10</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1Material_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1Material.html">emberfield::problem::Material</a></div><div class="ttdoc">可复用常系数材料；热容量的两种表示互斥。</div><div class="ttdef"><b>Definition</b> Definition.cuh:51</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1Material_html_a24fbe75fde92c7564fe57aa56ece55e3"><div class="ttname"><a href="structemberfield_1_1problem_1_1Material.html#a24fbe75fde92c7564fe57aa56ece55e3">emberfield::problem::Material::id_</a></div><div class="ttdeci">std::string id_</div><div class="ttdoc">材料唯一id。</div><div class="ttdef"><b>Definition</b> Definition.cuh:52</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1Material_html_aa942222c85f138612b832793a9ea280b"><div class="ttname"><a href="structemberfield_1_1problem_1_1Material.html#aa942222c85f138612b832793a9ea280b">emberfield::problem::Material::conductivity_</a></div><div class="ttdeci">ScalarField conductivity_</div><div class="ttdoc">导热率W/(m K)，严格正。</div><div class="ttdef"><b>Definition</b> Definition.cuh:54</div></div>
-</div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
+<div class="textblock"><p>保存可被多个活动区域引用的常系数热材料。 </p>
+<p>导热率必须是有限正常量，默认零值用于默认初始化，校验前须填写有效导热率。 热容量可直接提供体热容，或同时提供密度与比热，由二者乘积得到体热容。 两种表示互斥，已提供的系数均为有限正常量，乘积须保持有限且严格为正。 瞬态材料必须提供其中一种表示，稳态允许省略。材料与空间位置由 <a class="el" href="structemberfield_1_1problem_1_1MaterialAssignment.html" title="将活动域内的一个同维区域关联到既有材料标识。">MaterialAssignment</a> 关联。 </p>
+</div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="aa942222c85f138612b832793a9ea280b" name="aa942222c85f138612b832793a9ea280b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa942222c85f138612b832793a9ea280b">&#9670;&#160;</a></span>conductivity_</h2>
 
@@ -132,7 +128,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>导热率W/(m K)，严格正。 </p>
+<p>导热率，单位 W/(m·K)，有效定义须严格为正。 </p>
 
 </div>
 </div>
@@ -148,7 +144,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>密度kg/m³。 </p>
+<p>可选密度，单位 kg/m³，与 specificHeat_ 成对。 </p>
 
 </div>
 </div>
@@ -180,7 +176,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>材料唯一id。 </p>
+<p>算例材料库中的唯一标识。 </p>
 
 </div>
 </div>
@@ -196,7 +192,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>比热J/(kg K)。 </p>
+<p>可选质量比热，单位 J/(kg·K)。 </p>
 
 </div>
 </div>
@@ -212,12 +208,12 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>体热容J/(m³ K)。 </p>
+<p>可选体热容，单位 J/(m³·K)，与密度和比热表示互斥。 </p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>include/Simulation/Case/<a class="el" href="Definition_8cuh_source.html">Definition.cuh</a></li>
+<li>include/Core/DataStructure/Case/<a class="el" href="Definition_8cuh_source.html">Definition.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

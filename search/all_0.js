@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['20_20公共_20api_0',['CUDA/C++20 公共 API',['../md_docs_2user-guide.html#autotoc_md108',1,'']]]
+  ['_3a_3aemberfield_3a_3aassembly_3a_3aassemblyaccumulator_0',['AssemblyAccumulator',['../classemberfield_1_1assembly_1_1detail_1_1DeviceAssemblyPlan.html#abdc7d222bfb2ca3609fe4298b9f45ef6',1,'emberfield::assembly::detail::DeviceAssemblyPlan']]]
 ];
