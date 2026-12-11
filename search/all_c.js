@@ -4,7 +4,7 @@ var searchData=
   ['lastcyclevisits_1',['lastCycleVisits',['../classemberfield_1_1Amg.html#ad97ab4ec25956af3acef8a3c74861824',1,'emberfield::Amg']]],
   ['launchconvert_2',['launchConvert',['../namespaceemberfield_1_1operators_1_1aggregation_1_1detail.html#ae7f850dd486073cdfcb693e8a93b2314',1,'emberfield::operators::aggregation::detail']]],
   ['launchjacobi_3',['launchjacobi',['../namespaceemberfield_1_1operators_1_1detail.html#a4167676eed126a64b0c35565ae9941a4',1,'emberfield::operators::detail::launchJacobi(int n, float weight, const float *inverse, const float *rhs, const float *product, float *x, cudaStream_t stream)'],['../namespaceemberfield_1_1operators_1_1detail.html#ad4149ed58645bbe83678dc821cf69b97',1,'emberfield::operators::detail::launchJacobi(int n, double weight, const double *inverse, const double *rhs, const double *product, double *x, cudaStream_t stream)']]],
-  ['layout_4',['Project Layout',['../md_README_8en.html#autotoc_md12',1,'']]],
+  ['layout_4',['Project Layout',['../md_README_8en.html#autotoc_md13',1,'']]],
   ['layouts_5',['layouts',['../classemberfield_1_1field_1_1VisualizationGrid.html#a2d3679f691341f86deb61123bd85b5c0',1,'emberfield::field::VisualizationGrid']]],
   ['left_5f_6',['left_',['../structemberfield_1_1algorithms_1_1fem_1_1SimplexBox.html#a0499eb3a159d45281d2d0fbf1d5675b1',1,'emberfield::algorithms::fem::SimplexBox']]],
   ['legacydescriptor_7',['LegacyDescriptor',['../namespaceemberfield_1_1execution.html#a6da916dcbbf939763b2389269fa6960f',1,'emberfield::execution']]],

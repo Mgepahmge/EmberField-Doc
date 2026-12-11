@@ -91,6 +91,32 @@ $(function() {
 <li>提供算例配置、求解及结果导出接口，通过典型算例验证精度与性能。</li>
 </ul>
 <h1><a class="anchor" id="autotoc_md2"></a>
+求解算法</h1>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">算法   </th><th class="markdownTableHeadNone">类型   </th><th class="markdownTableHeadCenter">平滑器   </th><th class="markdownTableHeadCenter">预条件子   </th><th class="markdownTableHeadCenter">求解器    </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">共轭梯度法（CG / PCG）   </td><td class="markdownTableBodyNone">Krylov 子空间   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">❌   </td><td class="markdownTableBodyCenter">✅    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">稳定双共轭梯度法（BiCGStab）   </td><td class="markdownTableBodyNone">Krylov 子空间   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">❌   </td><td class="markdownTableBodyCenter">✅    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Richardson   </td><td class="markdownTableBodyNone">定常迭代   </td><td class="markdownTableBodyCenter">❌   </td><td class="markdownTableBodyCenter">❌   </td><td class="markdownTableBodyCenter">✅    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Jacobi   </td><td class="markdownTableBodyNone">定常迭代   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">❌    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">分块 SOR（正向 / 反向）   </td><td class="markdownTableBodyNone">定常迭代   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">❌    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">分块对称 SOR（SSOR）   </td><td class="markdownTableBodyNone">定常迭代   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">❌    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">分块 Cholesky   </td><td class="markdownTableBodyNone">直接分解   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">❌    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">对角缩放（Diagonal）   </td><td class="markdownTableBodyNone">对角近似   </td><td class="markdownTableBodyCenter">❌   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">❌    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">代数多重网格（AMG）   </td><td class="markdownTableBodyNone">多重网格   </td><td class="markdownTableBodyCenter">❌   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">❌    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">恒等操作（Identity）   </td><td class="markdownTableBodyNone">恒等映射   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">❌   </td></tr>
+</table>
+<h1><a class="anchor" id="autotoc_md3"></a>
 项目结构</h1>
 <div class="fragment"><div class="line">EmberField/</div>
 <div class="line">├── include/          # 公共头文件</div>
@@ -104,13 +130,17 @@ $(function() {
 <div class="line">├── CMakeLists.txt</div>
 <div class="line">├── README.md</div>
 <div class="line">└── LICENSE</div>
-</div><!-- fragment --><h1><a class="anchor" id="autotoc_md3"></a>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md4"></a>
 环境要求</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">依赖   </th><th class="markdownTableHeadNone">版本与兼容性要求   </th><th class="markdownTableHeadNone">用途与获取方式   </th><th class="markdownTableHeadNone">说明    </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">CUDA Toolkit 与 NVCC   </td><td class="markdownTableBodyNone"><b>12.0 或更新版本</b>   </td><td class="markdownTableBodyNone">构建必需；使用同一套 Toolkit 提供的 NVCC、CUDA Runtime、cuBLAS 和 cuSPARSE   </td><td class="markdownTableBodyNone">12.0 是 NVCC 最早支持 C++20 的版本；使用其他版本 NVCC 时，须自行查询对应版本的 HOST 编译器支持范围和驱动要求    </td></tr>
+<td class="markdownTableBodyNone">CUDA Toolkit 与 NVCC   </td><td class="markdownTableBodyNone"><b>12.0 或更新版本</b>   </td><td class="markdownTableBodyNone">构建必需；使用同一套 Toolkit 提供的 NVCC、CUDA Runtime、cuSPARSE 和 cuBLAS   </td><td class="markdownTableBodyNone">12.0 是 NVCC 最早支持 C++20 的版本；使用其他版本 NVCC 时，须自行查询对应版本的 HOST 编译器支持范围和驱动要求    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">cuSPARSE   </td><td class="markdownTableBodyNone">使用所选 CUDA Toolkit 内附版本   </td><td class="markdownTableBodyNone">稀疏线性代数基础运算   </td><td class="markdownTableBodyNone">包含在 CUDA Toolkit 中，无需另行安装    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">cuBLAS   </td><td class="markdownTableBodyNone">使用所选 CUDA Toolkit 内附版本   </td><td class="markdownTableBodyNone">线性代数基础运算   </td><td class="markdownTableBodyNone">包含在 CUDA Toolkit 中，无需另行安装    </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">GCC/G++（Linux）   </td><td class="markdownTableBodyNone">NVCC 12.0：**GCC/G++ 10 至 12.1**   </td><td class="markdownTableBodyNone">构建必需；GCC 与 G++ 使用匹配版本   </td><td class="markdownTableBodyNone">C++20 要求 GCC 10 起；12.2.1 为实验支持，建议选择正式支持的版本    </td></tr>
 <tr class="markdownTableRowOdd">
@@ -128,9 +158,11 @@ $(function() {
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">picojson   </td><td class="markdownTableBodyNone">使用源码内附版本   </td><td class="markdownTableBodyNone">JSON 解析；位于 <code>third-party/picojson/</code>   </td><td class="markdownTableBodyNone">随项目发布，无需另行安装    </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">CLI11   </td><td class="markdownTableBodyNone">**2.6.1**，源码内附   </td><td class="markdownTableBodyNone">命令行解析；位于 <code>third-party/CLI11/</code>   </td><td class="markdownTableBodyNone">随项目发布，无需另行安装   </td></tr>
+<td class="markdownTableBodyNone">CLI11   </td><td class="markdownTableBodyNone">**2.6.1**，源码内附   </td><td class="markdownTableBodyNone">命令行解析；位于 <code>third-party/CLI11/</code>   </td><td class="markdownTableBodyNone">随项目发布，无需另行安装    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">FTXUI   </td><td class="markdownTableBodyNone">仅 Linux，使用源码内附版本   </td><td class="markdownTableBodyNone">交互式终端界面；位于 <code>third-party/ftxui/</code>   </td><td class="markdownTableBodyNone">随项目发布，无需另行安装   </td></tr>
 </table>
-<h1><a class="anchor" id="autotoc_md4"></a>
+<h1><a class="anchor" id="autotoc_md5"></a>
 构建与运行</h1>
 <p>以下命令在项目根目录执行，使用 Bash 语法：</p>
 <div class="fragment"><div class="line">cmake -S . -B build -DCMAKE_BUILD_TYPE=Release</div>
@@ -145,26 +177,23 @@ $(function() {
 <div class="fragment"><div class="line">cmake -S . -B build \</div>
 <div class="line">  -DFETCHCONTENT_SOURCE_DIR_GOOGLETEST=/path/to/googletest</div>
 </div><!-- fragment --><p><code>emberfield &lt;算例.json&gt; [--output-root 路径] [--output 目录名]</code> 加载算例、求解并生成结果文件夹。<code>output-root</code> 默认是可执行文件所在目录，<code>output</code> 默认是算例配置文件名去掉扩展名；两者组合为最终输出目录，覆盖配置中的 <code>output.directory</code>。完整配置、资源策略及公共 API 见<a class="el" href="md_docs_2user__guide.html">用户手册</a>。</p>
-<h1><a class="anchor" id="autotoc_md5"></a>
+<h1><a class="anchor" id="autotoc_md6"></a>
 安装</h1>
 <div class="fragment"><div class="line">cmake --install build --prefix &quot;$PWD/install&quot;</div>
 </div><!-- fragment --><p>安装主程序、静态库、公共头文件、许可证及 CMake 包配置。其他 CUDA/C++20 项目可通过安装前缀查找并链接：</p>
 <div class="fragment"><div class="line">find_package(EmberField 0.1 CONFIG REQUIRED)</div>
 <div class="line">target_link_libraries(your_target PRIVATE EmberField::emberfield)</div>
 </div><!-- fragment --><p>配置使用方时传入 <code>-DCMAKE_PREFIX_PATH=/path/to/EmberField/install</code>。</p>
-<h1><a class="anchor" id="autotoc_md6"></a>
+<h1><a class="anchor" id="autotoc_md7"></a>
 文档</h1>
 <p>在线阅读：<a href="https://mgepahmge.github.io/EmberField-Doc/">EmberField 文档</a>。源码中的文档入口见 <a class="el" href="md_docs_2user__guide.html">用户手册</a>。</p>
 <p>安装 Doxygen 后，在项目根目录执行：</p>
 <div class="fragment"><div class="line">bash scripts/build-docs.sh</div>
 </div><!-- fragment --><p>生成的 HTML 入口为 <code>build/docs/html/index.html</code>。如果配置 CMake 时已找到 Doxygen，也可执行：</p>
 <div class="fragment"><div class="line">cmake --build build --target docs</div>
-</div><!-- fragment --><h1><a class="anchor" id="autotoc_md7"></a>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md8"></a>
 贡献</h1>
 <p>本项目用于个人本科毕业设计，原则上不接受任何外部贡献，包括代码、文档或其他形式的提交；请勿提交 Pull Request。</p>
-<h1><a class="anchor" id="autotoc_md8"></a>
-算法参考</h1>
-<p>Jacobi、AMG 与 BiCGStab 部分的算法组织参考作者 Mgepahmge 的非公开项目 **YHAMG-GPU**。该参考项目不作为公开依赖分发。</p>
 <h1><a class="anchor" id="autotoc_md9"></a>
 许可证</h1>
 <p>本项目采用 [MIT License](LICENSE)。第三方依赖遵循各自的许可证。 </p>

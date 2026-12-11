@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['运行摘要_20json_0',['运行摘要 JSON',['../md_docs_2result.html#autotoc_md37',1,'']]]
+  ['输出设置_0',['输出设置',['../md_docs_2case.html#autotoc_md27',1,'']]]
 ];

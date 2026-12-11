@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['结果文件_0',['结果文件',['../md_docs_2result.html',1,'']]]
+  ['算例配置_0',['算例配置',['../md_docs_2case.html',1,'']]]
 ];

@@ -87,10 +87,36 @@ Goals</h1>
 <ul>
 <li>Model steady-state and transient heat conduction with meshes, material properties, heat sources, and boundary conditions.</li>
 <li>Implement finite-element discretization, element matrices, GPU-accelerated global sparse assembly, and boundary-condition handling.</li>
-<li>Solve sparse linear systems and advance transient temperature fields in time.</li>
+<li>Solve sparse linear systems to compute steady-state temperature fields and use time stepping to compute transient temperature fields.</li>
 <li>Provide case configuration, solver execution, and result export interfaces, with representative accuracy and performance tests.</li>
 </ul>
 <h1><a class="anchor" id="autotoc_md12"></a>
+Solver Algorithms</h1>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Algorithm   </th><th class="markdownTableHeadNone">Type   </th><th class="markdownTableHeadCenter">Smoother   </th><th class="markdownTableHeadCenter">Preconditioner   </th><th class="markdownTableHeadCenter">Solver    </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Conjugate Gradient (CG / PCG)   </td><td class="markdownTableBodyNone">Krylov subspace   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">❌   </td><td class="markdownTableBodyCenter">✅    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Stabilized BiConjugate Gradient (BiCGStab)   </td><td class="markdownTableBodyNone">Krylov subspace   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">❌   </td><td class="markdownTableBodyCenter">✅    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Richardson   </td><td class="markdownTableBodyNone">Stationary iteration   </td><td class="markdownTableBodyCenter">❌   </td><td class="markdownTableBodyCenter">❌   </td><td class="markdownTableBodyCenter">✅    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Jacobi   </td><td class="markdownTableBodyNone">Stationary iteration   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">❌    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Block SOR (forward / backward)   </td><td class="markdownTableBodyNone">Stationary iteration   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">❌    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Block Symmetric SOR (SSOR)   </td><td class="markdownTableBodyNone">Stationary iteration   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">❌    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Block Cholesky   </td><td class="markdownTableBodyNone">Direct factorization   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">❌    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Diagonal Scaling   </td><td class="markdownTableBodyNone">Diagonal approximation   </td><td class="markdownTableBodyCenter">❌   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">❌    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Algebraic Multigrid (AMG)   </td><td class="markdownTableBodyNone">Multigrid   </td><td class="markdownTableBodyCenter">❌   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">❌    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Identity   </td><td class="markdownTableBodyNone">Identity mapping   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">✅   </td><td class="markdownTableBodyCenter">❌   </td></tr>
+</table>
+<h1><a class="anchor" id="autotoc_md13"></a>
 Project Layout</h1>
 <div class="fragment"><div class="line">EmberField/</div>
 <div class="line">├── include/          # Public headers</div>
@@ -104,13 +130,17 @@ Project Layout</h1>
 <div class="line">├── CMakeLists.txt</div>
 <div class="line">├── README.md</div>
 <div class="line">└── LICENSE</div>
-</div><!-- fragment --><h1><a class="anchor" id="autotoc_md13"></a>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md14"></a>
 Requirements</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Dependency   </th><th class="markdownTableHeadNone">Version and compatibility   </th><th class="markdownTableHeadNone">Purpose and availability   </th><th class="markdownTableHeadNone">Notes    </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">CUDA Toolkit and NVCC   </td><td class="markdownTableBodyNone"><b>12.0 or later</b>   </td><td class="markdownTableBodyNone">Required to build; use the same Toolkit for NVCC, CUDA Runtime, cuBLAS, and cuSPARSE   </td><td class="markdownTableBodyNone">NVCC 12.0 is the first release supporting C++20. For other NVCC versions, check their supported host compilers and driver requirements.    </td></tr>
+<td class="markdownTableBodyNone">CUDA Toolkit and NVCC   </td><td class="markdownTableBodyNone"><b>12.0 or later</b>   </td><td class="markdownTableBodyNone">Required to build; use the same Toolkit for NVCC, CUDA Runtime, cuSPARSE, and cuBLAS   </td><td class="markdownTableBodyNone">NVCC 12.0 is the first release supporting C++20. For other NVCC versions, check their supported host compilers and driver requirements.    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">cuSPARSE   </td><td class="markdownTableBodyNone">Version bundled with the selected CUDA Toolkit   </td><td class="markdownTableBodyNone">Basic sparse linear algebra operations   </td><td class="markdownTableBodyNone">Included in the CUDA Toolkit. No separate installation required.    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">cuBLAS   </td><td class="markdownTableBodyNone">Version bundled with the selected CUDA Toolkit   </td><td class="markdownTableBodyNone">Basic linear algebra operations   </td><td class="markdownTableBodyNone">Included in the CUDA Toolkit. No separate installation required.    </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">GCC/G++ (Linux)   </td><td class="markdownTableBodyNone">With NVCC 12.0: <b>GCC/G++ 10 through 12.1</b>   </td><td class="markdownTableBodyNone">Required to build; use matching GCC and G++ versions   </td><td class="markdownTableBodyNone">GCC 10 or later is needed for C++20. GCC 12.2.1 support is experimental; use an officially supported version.    </td></tr>
 <tr class="markdownTableRowOdd">
@@ -128,9 +158,11 @@ Requirements</h1>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">picojson   </td><td class="markdownTableBodyNone">Vendored source version   </td><td class="markdownTableBodyNone">JSON parser in third-party/picojson/   </td><td class="markdownTableBodyNone">No separate installation.    </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">CLI11   </td><td class="markdownTableBodyNone"><b>2.6.1</b>, vendored source   </td><td class="markdownTableBodyNone">Command-line parser in third-party/CLI11/   </td><td class="markdownTableBodyNone">No separate installation.   </td></tr>
+<td class="markdownTableBodyNone">CLI11   </td><td class="markdownTableBodyNone"><b>2.6.1</b>, vendored source   </td><td class="markdownTableBodyNone">Command-line parser in third-party/CLI11/   </td><td class="markdownTableBodyNone">No separate installation.    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">FTXUI   </td><td class="markdownTableBodyNone">Linux only, vendored source   </td><td class="markdownTableBodyNone">Interactive terminal interface in <code>third-party/ftxui/</code>   </td><td class="markdownTableBodyNone">Shipped with the project. No separate installation required.   </td></tr>
 </table>
-<h1><a class="anchor" id="autotoc_md14"></a>
+<h1><a class="anchor" id="autotoc_md15"></a>
 Build and Run</h1>
 <p>Run these Bash commands from the project root:</p>
 <div class="fragment"><div class="line">cmake -S . -B build -DCMAKE_BUILD_TYPE=Release</div>
@@ -144,27 +176,24 @@ Build and Run</h1>
 </div><!-- fragment --><p>Tests and examples are enabled by default. Disable them with -DBUILD_TESTING=OFF and -DEMBERFIELD_BUILD_EXAMPLES=OFF, respectively. The first automatic GoogleTest download needs Git and access to GitHub. For an offline build, provide a local source tree:</p>
 <div class="fragment"><div class="line">cmake -S . -B build \</div>
 <div class="line">  -DFETCHCONTENT_SOURCE_DIR_GOOGLETEST=/path/to/googletest</div>
-</div><!-- fragment --><p>The command <code>emberfield &lt;case.json&gt; [--output-root path] [--output folder]</code> loads and solves a case, then creates a result directory. By default, <code>output-root</code> is the executable's directory and <code>output</code> is the case file's stem. Together, these options override <code>output.directory</code> in the case configuration. See the <a class="el" href="md_docs_2user__guide.html">Chinese User Guide</a> for the complete input and output contract.</p>
-<h1><a class="anchor" id="autotoc_md15"></a>
+</div><!-- fragment --><p>The command <code>emberfield &lt;case.json&gt; [--output-root path] [--output folder]</code> loads and solves a case, then creates a result directory. By default, <code>output-root</code> is the executable's directory and <code>output</code> is the case file's stem. Together, these options override <code>output.directory</code> in the case configuration. See the <a class="el" href="md_docs_2user__guide.html">Chinese User Guide</a> for configuration details, resource policies, and the public API.</p>
+<h1><a class="anchor" id="autotoc_md16"></a>
 Install</h1>
 <div class="fragment"><div class="line">cmake --install build --prefix &quot;$PWD/install&quot;</div>
 </div><!-- fragment --><p>This installs the executable, static library, public headers, license, and CMake package configuration. Other CUDA/C++20 projects can link against it:</p>
 <div class="fragment"><div class="line">find_package(EmberField 0.1 CONFIG REQUIRED)</div>
 <div class="line">target_link_libraries(your_target PRIVATE EmberField::emberfield)</div>
 </div><!-- fragment --><p>Pass -DCMAKE_PREFIX_PATH=/path/to/EmberField/install when configuring a consumer.</p>
-<h1><a class="anchor" id="autotoc_md16"></a>
+<h1><a class="anchor" id="autotoc_md17"></a>
 Documentation</h1>
 <p>Read the <a href="https://mgepahmge.github.io/EmberField-Doc/">published EmberField documentation</a> or start from the <a class="el" href="md_docs_2user__guide.html">Chinese User Guide</a> in this repository.</p>
 <p>After installing Doxygen, run from the project root:</p>
 <div class="fragment"><div class="line">bash scripts/build-docs.sh</div>
 </div><!-- fragment --><p>The generated HTML entry point is build/docs/html/index.html. If Doxygen was found when configuring CMake, you can also run:</p>
 <div class="fragment"><div class="line">cmake --build build --target docs</div>
-</div><!-- fragment --><h1><a class="anchor" id="autotoc_md17"></a>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md18"></a>
 Contributions</h1>
 <p>This is an individual undergraduate thesis project. External contributions, including code and documentation, are generally not accepted; please do not open pull requests.</p>
-<h1><a class="anchor" id="autotoc_md18"></a>
-Algorithm Reference</h1>
-<p>The organization of the Jacobi, AMG, and BiCGStab algorithms draws on <b>YHAMG-GPU</b>, a non-public project by Mgepahmge. It is not distributed as a public dependency.</p>
 <h1><a class="anchor" id="autotoc_md19"></a>
 License</h1>
 <p>EmberField uses the [MIT License](LICENSE). Vendored dependencies retain their respective licenses. </p>

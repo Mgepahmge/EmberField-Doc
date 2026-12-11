@@ -1,6 +1,6 @@
 var indexSectionsWithContent =
 {
-  0: ":abcdefghijklmnopqrstuvwxyz~与分初区在字安完文材构标根环用监示算结网表许读贡资输运项",
+  0: ":abcdefghijklmnopqrstuvwxyz~与分初区在字安完文材构标根求环用监示算结网表许读贡资输运项",
   1: "abcdefghijklmnopqrstvw",
   2: "e",
   3: "abcdefgijklmnopqrstuvw",
