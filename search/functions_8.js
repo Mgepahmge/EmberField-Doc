@@ -2,7 +2,7 @@ var searchData=
 [
   ['identity_0',['identity',['../classemberfield_1_1Identity.html#aae68ace822c7a774e4913cc8bf895527',1,'emberfield::Identity::Identity(SmootherFactories factories)'],['../classemberfield_1_1Identity.html#aca4fedd81c6eeabc8507e6e858ce180e',1,'emberfield::Identity::Identity(Identity &amp;&amp;other) noexcept'],['../classemberfield_1_1Identity.html#ae6b88a9f25f749f9bdead85af99b45a7',1,'emberfield::Identity::Identity()=default']]],
   ['inclusivesum_1',['inclusiveSum',['../namespaceemberfield_1_1operators_1_1reduction.html#a8e302b7608534d5219f3b2298fe2bbfe',1,'emberfield::operators::reduction']]],
-  ['indexat_2',['indexAt',['../namespaceemberfield_1_1kernels_1_1local.html#aab757403ce13f79128f348bf47136198',1,'emberfield::kernels::local']]],
+  ['indexat_2',['indexAt',['../namespaceemberfield_1_1kernels_1_1sparse.html#a40830547c8a23d89e26d44f46788a28a',1,'emberfield::kernels::sparse']]],
   ['indexphysicalgroups_3',['indexPhysicalGroups',['../namespaceemberfield_1_1algorithms_1_1mesh.html#a68dce955c860f7da57a2900b4ce0630b',1,'emberfield::algorithms::mesh']]],
   ['initialschedulestate_4',['initialScheduleState',['../namespaceemberfield_1_1algorithms_1_1thermal.html#a68fb251eedf82c37d630830108cac502',1,'emberfield::algorithms::thermal']]],
   ['initialtemperature_5',['initialTemperature',['../classemberfield_1_1problem_1_1PreparedConditions.html#a818a8ffc32395ccf48ecace8f587d3a8',1,'emberfield::problem::PreparedConditions']]],

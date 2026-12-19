@@ -93,6 +93,7 @@ $(function() {
 <div class="textblock"><code>#include &lt;<a class="el" href="Scalar_8cuh_source.html">Core/DataStructure/Scalar.cuh</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="BlockAction_8cuh_source.html">Core/DataStructure/Solver/BlockAction.cuh</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="CsrMatrix_8cuh_source.html">Core/DataStructure/Storage/CsrMatrix.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="CsrIndex_8cuh_source.html">Core/Kernel/Sparse/CsrIndex.cuh</a>&gt;</code><br />
 <code>#include &lt;cmath&gt;</code><br />
 <code>#include &lt;cstdint&gt;</code><br />
 <code>#include &lt;cstring&gt;</code><br />
@@ -111,9 +112,6 @@ Namespaces</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:aab757403ce13f79128f348bf47136198" id="r_aab757403ce13f79128f348bf47136198"><td class="memItemLeft" align="right" valign="top">__device__ std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1local.html#aab757403ce13f79128f348bf47136198">emberfield::kernels::local::indexAt</a> (const void *p, std::size_t i, bool wide)</td></tr>
-<tr class="memdesc:aab757403ce13f79128f348bf47136198"><td class="mdescLeft">&#160;</td><td class="mdescRight">从原始设备缓冲读取一个 32 位或 64 位 CSR 索引。  <br /></td></tr>
-<tr class="separator:aab757403ce13f79128f348bf47136198"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aee8c1d49e76e71ce4c44fb365d60c16c" id="r_aee8c1d49e76e71ce4c44fb365d60c16c"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T&gt; </td></tr>
 <tr class="memitem:aee8c1d49e76e71ce4c44fb365d60c16c"><td class="memTemplItemLeft" align="right" valign="top">__global__ void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1local.html#aee8c1d49e76e71ce4c44fb365d60c16c">emberfield::kernels::local::diagonalKernel</a> (std::size_t n, const void *rp, const void *ci, const T *av, bool wide, T *inv, bool positive, int *status)</td></tr>
 <tr class="memdesc:aee8c1d49e76e71ce4c44fb365d60c16c"><td class="mdescLeft">&#160;</td><td class="mdescRight">提取各行对角倒数，并记录不适合局部预条件的行。  <br /></td></tr>

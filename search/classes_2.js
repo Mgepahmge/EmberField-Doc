@@ -41,12 +41,13 @@ var searchData=
   ['csrmatrix_3c_20double_20_3e_38',['CsrMatrix&lt; double &gt;',['../classemberfield_1_1CsrMatrix.html',1,'emberfield']]],
   ['csrmatrix_3c_20double_2c_20index_20_3e_39',['CsrMatrix&lt; double, Index &gt;',['../classemberfield_1_1CsrMatrix.html',1,'emberfield']]],
   ['csrmatrix_3c_20t_2c_20i_20_3e_40',['CsrMatrix&lt; T, I &gt;',['../classemberfield_1_1CsrMatrix.html',1,'emberfield']]],
-  ['cudabuffer_41',['CudaBuffer',['../classemberfield_1_1CudaBuffer.html',1,'emberfield']]],
-  ['cudabuffer_3c_20double_20_3e_42',['CudaBuffer&lt; double &gt;',['../classemberfield_1_1CudaBuffer.html',1,'emberfield']]],
-  ['cudabuffer_3c_20index_20_3e_43',['CudaBuffer&lt; Index &gt;',['../classemberfield_1_1CudaBuffer.html',1,'emberfield']]],
-  ['cudabuffer_3c_20int_20_3e_44',['CudaBuffer&lt; int &gt;',['../classemberfield_1_1CudaBuffer.html',1,'emberfield']]],
-  ['cudabuffer_3c_20std_3a_3abyte_20_3e_45',['CudaBuffer&lt; std::byte &gt;',['../classemberfield_1_1CudaBuffer.html',1,'emberfield']]],
-  ['cudabuffer_3c_20std_3a_3aint32_5ft_20_3e_46',['CudaBuffer&lt; std::int32_t &gt;',['../classemberfield_1_1CudaBuffer.html',1,'emberfield']]],
-  ['cudabuffer_3c_20std_3a_3asize_5ft_20_3e_47',['CudaBuffer&lt; std::size_t &gt;',['../classemberfield_1_1CudaBuffer.html',1,'emberfield']]],
-  ['cudaerror_48',['CudaError',['../classemberfield_1_1CudaError.html',1,'emberfield']]]
+  ['csrmatrix_3c_20t_2c_20int_20_3e_41',['CsrMatrix&lt; T, int &gt;',['../classemberfield_1_1CsrMatrix.html',1,'emberfield']]],
+  ['cudabuffer_42',['CudaBuffer',['../classemberfield_1_1CudaBuffer.html',1,'emberfield']]],
+  ['cudabuffer_3c_20double_20_3e_43',['CudaBuffer&lt; double &gt;',['../classemberfield_1_1CudaBuffer.html',1,'emberfield']]],
+  ['cudabuffer_3c_20index_20_3e_44',['CudaBuffer&lt; Index &gt;',['../classemberfield_1_1CudaBuffer.html',1,'emberfield']]],
+  ['cudabuffer_3c_20int_20_3e_45',['CudaBuffer&lt; int &gt;',['../classemberfield_1_1CudaBuffer.html',1,'emberfield']]],
+  ['cudabuffer_3c_20std_3a_3abyte_20_3e_46',['CudaBuffer&lt; std::byte &gt;',['../classemberfield_1_1CudaBuffer.html',1,'emberfield']]],
+  ['cudabuffer_3c_20std_3a_3aint32_5ft_20_3e_47',['CudaBuffer&lt; std::int32_t &gt;',['../classemberfield_1_1CudaBuffer.html',1,'emberfield']]],
+  ['cudabuffer_3c_20std_3a_3asize_5ft_20_3e_48',['CudaBuffer&lt; std::size_t &gt;',['../classemberfield_1_1CudaBuffer.html',1,'emberfield']]],
+  ['cudaerror_49',['CudaError',['../classemberfield_1_1CudaError.html',1,'emberfield']]]
 ];

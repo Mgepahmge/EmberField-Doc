@@ -82,7 +82,8 @@ $(function() {
 </div><!-- top -->
 <div class="header">
   <div class="summary">
-<a href="#nested-classes">Classes</a>  </div>
+<a href="#nested-classes">Classes</a> &#124;
+<a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">emberfield::kernels::sparse Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -92,7 +93,71 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1kernels_1_1sparse_1_1ScaledAbsoluteRowSum.html">ScaledAbsoluteRowSum</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">以设备函数对象提供对角缩放 CSR 的单行绝对值和。  <a href="structemberfield_1_1kernels_1_1sparse_1_1ScaledAbsoluteRowSum.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Functions</h2></td></tr>
+<tr class="memitem:a40830547c8a23d89e26d44f46788a28a" id="r_a40830547c8a23d89e26d44f46788a28a"><td class="memItemLeft" align="right" valign="top">__device__ std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1sparse.html#a40830547c8a23d89e26d44f46788a28a">indexAt</a> (const void *p, std::size_t i, bool wide)</td></tr>
+<tr class="memdesc:a40830547c8a23d89e26d44f46788a28a"><td class="mdescLeft">&#160;</td><td class="mdescRight">从原始设备缓冲读取一个 32 位或 64 位 CSR 索引。  <br /></td></tr>
+<tr class="separator:a40830547c8a23d89e26d44f46788a28a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Function Documentation</h2>
+<a id="a40830547c8a23d89e26d44f46788a28a" name="a40830547c8a23d89e26d44f46788a28a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40830547c8a23d89e26d44f46788a28a">&#9670;&#160;</a></span>indexAt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">__device__ std::size_t emberfield::kernels::sparse::indexAt </td>
+          <td>(</td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>p</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>i</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>wide</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>从原始设备缓冲读取一个 32 位或 64 位 CSR 索引。 </p>
+<p>从原始字节地址按 i 和索引宽度定位元素，复制到本地有符号整数， 再转为 std::size_t，用于设备侧数组寻址和索引比较。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">p</td><td>设备结构数组首地址。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">i</td><td>零基元素位置，以索引元素为单位。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">wide</td><td>为真时读取 std::int64_t，否则读取 std::int32_t。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>p 指向设备可读的有效数组，索引宽度与实际表示一致，i 在数组范围内。 </dd>
+<dd>
+待读值非负且能由 std::size_t 表示。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>转换为 std::size_t 的索引值。 </dd></dl>
+
+</div>
+</div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

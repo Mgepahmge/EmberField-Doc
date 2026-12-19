@@ -12,7 +12,7 @@ var searchData=
   ['inconsistentneighbors_9',['InconsistentNeighbors',['../namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959ae20bfb029ff1844b1fe7a21bbb60730f',1,'emberfield::fem']]],
   ['index_10',['index',['../namespaceemberfield_1_1assembly.html#ad1e72741d205e0a3005595ec76616a84',1,'emberfield::assembly::Index'],['../namespaceemberfield_1_1mesh.html#a2756e80362636963939bd21799e85aef',1,'emberfield::mesh::Index'],['../namespaceemberfield_1_1kernels_1_1assembly.html#a85e2fa2a55185b51ad2a4c2a98159742',1,'emberfield::kernels::assembly::Index'],['../namespaceemberfield_1_1operators_1_1assembly.html#a0bc182f9fadbb1a53f22bb4feadef60f',1,'emberfield::operators::assembly::Index']]],
   ['index_5f_11',['index_',['../structemberfield_1_1problem_1_1TimeStep.html#a998b2fdf356367591bb7fd4c6b642403',1,'emberfield::problem::TimeStep']]],
-  ['indexat_12',['indexAt',['../namespaceemberfield_1_1kernels_1_1local.html#aab757403ce13f79128f348bf47136198',1,'emberfield::kernels::local']]],
+  ['indexat_12',['indexAt',['../namespaceemberfield_1_1kernels_1_1sparse.html#a40830547c8a23d89e26d44f46788a28a',1,'emberfield::kernels::sparse']]],
   ['indexoverflow_13',['IndexOverflow',['../namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347af21df4b2f366ebd89535b28189920120',1,'emberfield::fem']]],
   ['indexphysicalgroups_14',['indexPhysicalGroups',['../namespaceemberfield_1_1algorithms_1_1mesh.html#a68dce955c860f7da57a2900b4ce0630b',1,'emberfield::algorithms::mesh']]],
   ['indices_5f_15',['indices_',['../structemberfield_1_1io_1_1HostCsr.html#a53edfe999356aa2a5e6c7fe394cf7865',1,'emberfield::io::HostCsr']]],

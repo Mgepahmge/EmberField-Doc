@@ -92,9 +92,6 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:aab757403ce13f79128f348bf47136198" id="r_aab757403ce13f79128f348bf47136198"><td class="memItemLeft" align="right" valign="top">__device__ std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1local.html#aab757403ce13f79128f348bf47136198">indexAt</a> (const void *p, std::size_t i, bool wide)</td></tr>
-<tr class="memdesc:aab757403ce13f79128f348bf47136198"><td class="mdescLeft">&#160;</td><td class="mdescRight">从原始设备缓冲读取一个 32 位或 64 位 CSR 索引。  <br /></td></tr>
-<tr class="separator:aab757403ce13f79128f348bf47136198"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aee8c1d49e76e71ce4c44fb365d60c16c" id="r_aee8c1d49e76e71ce4c44fb365d60c16c"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T&gt; </td></tr>
 <tr class="memitem:aee8c1d49e76e71ce4c44fb365d60c16c"><td class="memTemplItemLeft" align="right" valign="top">__global__ void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1local.html#aee8c1d49e76e71ce4c44fb365d60c16c">diagonalKernel</a> (std::size_t n, const void *rp, const void *ci, const T *av, bool wide, T *inv, bool positive, int *status)</td></tr>
 <tr class="memdesc:aee8c1d49e76e71ce4c44fb365d60c16c"><td class="mdescLeft">&#160;</td><td class="mdescRight">提取各行对角倒数，并记录不适合局部预条件的行。  <br /></td></tr>
@@ -476,52 +473,6 @@ template&lt;linalg::Scalar T&gt; </div>
   </dd>
 </dl>
 <dl class="section note"><dt>Note</dt><dd>调用方按依赖顺序提交后续操作，主机访问输出前须等待设备工作完成。 </dd></dl>
-
-</div>
-</div>
-<a id="aab757403ce13f79128f348bf47136198" name="aab757403ce13f79128f348bf47136198"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aab757403ce13f79128f348bf47136198">&#9670;&#160;</a></span>indexAt()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">__device__ std::size_t emberfield::kernels::local::indexAt </td>
-          <td>(</td>
-          <td class="paramtype">const void *&#160;</td>
-          <td class="paramname"><em>p</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">std::size_t&#160;</td>
-          <td class="paramname"><em>i</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool&#160;</td>
-          <td class="paramname"><em>wide</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>从原始设备缓冲读取一个 32 位或 64 位 CSR 索引。 </p>
-<p>按索引宽度移动 4 或 8 字节并复制到对应的有符号整数，再转换为 size_t。调用者保证索引非负且可由 size_t 表示。</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">p</td><td>设备结构数组首地址。 </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">i</td><td>要读取的元素位置。 </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">wide</td><td>为真时读取 int64_t，否则读取 int32_t。 </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>转换后的索引。 </dd></dl>
 
 </div>
 </div>

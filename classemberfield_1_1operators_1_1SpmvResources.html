@@ -93,9 +93,9 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a56999f8e613504dad77754f378012553" id="r_a56999f8e613504dad77754f378012553"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1operators_1_1SpmvResources.html#a56999f8e613504dad77754f378012553">SpmvResources</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix)</td></tr>
-<tr class="memdesc:a56999f8e613504dad77754f378012553"><td class="mdescLeft">&#160;</td><td class="mdescRight">为指定设备上的规范 CSR 创建可复用乘法资源。  <br /></td></tr>
-<tr class="separator:a56999f8e613504dad77754f378012553"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a074dbdb429f836ed1d5fd1a8e26bd597" id="r_a074dbdb429f836ed1d5fd1a8e26bd597"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1operators_1_1SpmvResources.html#a074dbdb429f836ed1d5fd1a8e26bd597">SpmvResources</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix, std::size_t *workspaceBudget=nullptr)</td></tr>
+<tr class="memdesc:a074dbdb429f836ed1d5fd1a8e26bd597"><td class="mdescLeft">&#160;</td><td class="mdescRight">为指定设备上的规范 CSR 创建可复用乘法资源。  <br /></td></tr>
+<tr class="separator:a074dbdb429f836ed1d5fd1a8e26bd597"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae2b880330d9a0fe2d3a05770549812a0" id="r_ae2b880330d9a0fe2d3a05770549812a0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1execution_1_1SparseView.html">execution::SparseView</a>&lt; T, I &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1operators_1_1SpmvResources.html#ae2b880330d9a0fe2d3a05770549812a0">view</a> () const noexcept</td></tr>
 <tr class="memdesc:ae2b880330d9a0fe2d3a05770549812a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">借出乘法原语使用的非拥有执行视图。  <br /></td></tr>
 <tr class="separator:ae2b880330d9a0fe2d3a05770549812a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -105,6 +105,7 @@ Public Member Functions</h2></td></tr>
 class emberfield::operators::SpmvResources&lt; T, I &gt;</div><p>持有对固定设备 CSR 重复执行 SpMV 所需的库资源。 </p>
 <p>构造建立可反复绑定向量地址的描述符和一次分配的工作区，矩阵由调用方持有。</p>
 <dl class="section user"><dt>准备及空模式</dt><dd>占位输入按矩阵列数分配，输出按行数分配。两者为库工作区查询提供有效地址。 行数、列数及存储条目数均为正时，资源绑定原 CSR 矩阵描述符及两份向量描述符， 查询并分配默认 SpMV 算法的暂存。任一规模为零时矩阵描述符保持为空， 乘法原语随后采用清零路径。</dd></dl>
+<dl class="section user"><dt>与上级资源预算配合</dt><dd>构造方可传入一份候选余额，为多个描述符组合累计计量库查询得到的显式工作区。 每份资源只在其工作区分配成功后扣除相应字节。占位向量和库对象的开销 由上级按各自的计量规则处理。两份资源可复用同一个主机余额变量， 但各自持有独立的 cuSPARSE 句柄、描述符和工作区。</dd></dl>
 <dl class="section user"><dt>生存期及串行调用</dt><dd>view 借出矩阵、句柄、描述符、工作区、设备编号及默认流。每个乘法调用重绑同一对 向量描述符。视图副本共享其可写状态，调用者须串行使用，确保矩阵地址和存储在 使用期间固定。部分构造失败时，已获得资源由各 RAII 成员释放。</dd></dl>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
@@ -119,13 +120,13 @@ class emberfield::operators::SpmvResources&lt; T, I &gt;</div><p>持有对固定
 <div class="line"><a class="code hl_function" href="namespaceemberfield_1_1operators.html#a354c7563af893d0718abcc95f29e3db7">emberfield::operators::multiply</a>(<a class="code hl_function" href="classemberfield_1_1operators_1_1SpmvResources.html#ae2b880330d9a0fe2d3a05770549812a0">view</a>, x, y);</div>
 <div class="line"><a class="code hl_function" href="namespaceemberfield_1_1operators.html#a354c7563af893d0718abcc95f29e3db7">emberfield::operators::multiply</a>(<a class="code hl_function" href="classemberfield_1_1operators_1_1SpmvResources.html#ae2b880330d9a0fe2d3a05770549812a0">view</a>, nextX, nextY);</div>
 <div class="line"><span class="comment">// 两次调用共用描述符和暂存，各自返回时结果已可用。</span></div>
-<div class="ttc" id="aclassemberfield_1_1operators_1_1SpmvResources_html"><div class="ttname"><a href="classemberfield_1_1operators_1_1SpmvResources.html">emberfield::operators::SpmvResources</a></div><div class="ttdoc">持有对固定设备 CSR 重复执行 SpMV 所需的库资源。</div><div class="ttdef"><b>Definition</b> SpmvResources.cuh:45</div></div>
-<div class="ttc" id="aclassemberfield_1_1operators_1_1SpmvResources_html_ae2b880330d9a0fe2d3a05770549812a0"><div class="ttname"><a href="classemberfield_1_1operators_1_1SpmvResources.html#ae2b880330d9a0fe2d3a05770549812a0">emberfield::operators::SpmvResources::view</a></div><div class="ttdeci">execution::SparseView&lt; T, I &gt; view() const noexcept</div><div class="ttdoc">借出乘法原语使用的非拥有执行视图。</div><div class="ttdef"><b>Definition</b> SpmvResources.cuh:82</div></div>
+<div class="ttc" id="aclassemberfield_1_1operators_1_1SpmvResources_html"><div class="ttname"><a href="classemberfield_1_1operators_1_1SpmvResources.html">emberfield::operators::SpmvResources</a></div><div class="ttdoc">持有对固定设备 CSR 重复执行 SpMV 所需的库资源。</div><div class="ttdef"><b>Definition</b> SpmvResources.cuh:51</div></div>
+<div class="ttc" id="aclassemberfield_1_1operators_1_1SpmvResources_html_ae2b880330d9a0fe2d3a05770549812a0"><div class="ttname"><a href="classemberfield_1_1operators_1_1SpmvResources.html#ae2b880330d9a0fe2d3a05770549812a0">emberfield::operators::SpmvResources::view</a></div><div class="ttdeci">execution::SparseView&lt; T, I &gt; view() const noexcept</div><div class="ttdoc">借出乘法原语使用的非拥有执行视图。</div><div class="ttdef"><b>Definition</b> SpmvResources.cuh:99</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1operators_html_a354c7563af893d0718abcc95f29e3db7"><div class="ttname"><a href="namespaceemberfield_1_1operators.html#a354c7563af893d0718abcc95f29e3db7">emberfield::operators::multiply</a></div><div class="ttdeci">void multiply(execution::SparseView&lt; T, I &gt; resource, const Vector&lt; T &gt; &amp;x, Vector&lt; T &gt; &amp;y)</div><div class="ttdoc">使用已准备的稀疏资源同步覆盖 y=A*x。</div><div class="ttdef"><b>Definition</b> Spmv.cuh:62</div></div>
 </div><!-- fragment --> </dd></dl>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a56999f8e613504dad77754f378012553" name="a56999f8e613504dad77754f378012553"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a56999f8e613504dad77754f378012553">&#9670;&#160;</a></span>SpmvResources()</h2>
+<a id="a074dbdb429f836ed1d5fd1a8e26bd597" name="a074dbdb429f836ed1d5fd1a8e26bd597"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a074dbdb429f836ed1d5fd1a8e26bd597">&#9670;&#160;</a></span>SpmvResources()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -139,8 +140,18 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
           <td class="memname"><a class="el" href="classemberfield_1_1operators_1_1SpmvResources.html">emberfield::operators::SpmvResources</a>&lt; T, I &gt;::SpmvResources </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;&#160;</td>
-          <td class="paramname"><em>matrix</em></td><td>)</td>
+          <td class="paramname"><em>matrix</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">std::size_t *&#160;</td>
+          <td class="paramname"><em>workspaceBudget</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
         </tr>
       </table>
   </td>
@@ -151,16 +162,18 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
 </div><div class="memdoc">
 
 <p>为指定设备上的规范 CSR 创建可复用乘法资源。 </p>
-<p>创建占位向量及 cuSPARSE 句柄，记录当前设备。 非空模式依次建立矩阵描述符、输入描述符和输出描述符，再借出视图查询工作区并分配。 空模式仍保留矩阵借用、占位向量及句柄。RAII 成员负责失败时的资源释放。</p>
+<p>创建占位向量及 cuSPARSE 句柄，记录当前设备。 非空模式依次建立矩阵描述符、输入描述符和输出描述符，再借出视图查询工作区并分配。 空模式仍保留矩阵借用、占位向量及句柄。RAII 成员负责失败时的资源释放。 传入有效余额时，查询取得的工作区容量超过余额即停止构造。分配成功后扣减余额， 空模式和空预算指针均无需扣减。预算指针只在构造期间使用。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>本对象借用的规范设备 CSR。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">workspaceBudget</td><td>可空的主机字节计数指针，仅用于本次显式 SpMV 暂存。 </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>当前设备为矩阵设备，矩阵及其存储在资源使用期间保持有效。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>查询得到的工作区容量超过给定预算，或占位向量字节数溢出。 </td></tr>
     <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>查询设备、分配或运行时操作失败。 </td></tr>
     <tr><td class="paramname">std::runtime_error</td><td>cuSPARSE 句柄、描述符或暂存查询失败。 </td></tr>
   </table>

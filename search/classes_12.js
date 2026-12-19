@@ -21,7 +21,8 @@ var searchData=
   ['sparseview_18',['SparseView',['../structemberfield_1_1execution_1_1SparseView.html',1,'emberfield::execution']]],
   ['spmvplan_19',['SpmvPlan',['../classemberfield_1_1linalg_1_1detail_1_1SpmvPlan.html',1,'emberfield::linalg::detail']]],
   ['spmvresources_20',['SpmvResources',['../classemberfield_1_1operators_1_1SpmvResources.html',1,'emberfield::operators']]],
-  ['steprecord_21',['StepRecord',['../structemberfield_1_1problem_1_1StepRecord.html',1,'emberfield::problem']]],
-  ['streamformat_22',['StreamFormat',['../classemberfield_1_1io_1_1detail_1_1StreamFormat.html',1,'emberfield::io::detail']]],
-  ['sum_23',['Sum',['../structemberfield_1_1kernels_1_1reduction_1_1Sum.html',1,'emberfield::kernels::reduction']]]
+  ['spmvresources_3c_20t_2c_20int_20_3e_21',['SpmvResources&lt; T, int &gt;',['../classemberfield_1_1operators_1_1SpmvResources.html',1,'emberfield::operators']]],
+  ['steprecord_22',['StepRecord',['../structemberfield_1_1problem_1_1StepRecord.html',1,'emberfield::problem']]],
+  ['streamformat_23',['StreamFormat',['../classemberfield_1_1io_1_1detail_1_1StreamFormat.html',1,'emberfield::io::detail']]],
+  ['sum_24',['Sum',['../structemberfield_1_1kernels_1_1reduction_1_1Sum.html',1,'emberfield::kernels::reduction']]]
 ];
