@@ -90,8 +90,7 @@ $(function() {
 
 <p>集中定义预条件子的参数。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="LocalRelaxationMethod_8cuh_source.html">Backend/Solver/Shared/LocalRelaxationMethod.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="Scalar_8cuh_source.html">Core/DataStructure/Scalar.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Scalar_8cuh_source.html">Core/DataStructure/Scalar.cuh</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="AmgCycle_8cuh_source.html">Core/DataStructure/Solver/AmgCycle.cuh</a>&gt;</code><br />
 <code>#include &lt;cstddef&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
@@ -103,8 +102,14 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1JacobiPreOptions.html">emberfield::JacobiPreOptions&lt; T &gt;</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置 <a class="el" href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。">Jacobi</a> 预条件子的主体校正。  <a href="structemberfield_1_1JacobiPreOptions.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BlockRelaxationPreOptions.html">emberfield::BlockRelaxationPreOptions&lt; T &gt;</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置分块、块内求解动作和候选资源预算。  <a href="structemberfield_1_1BlockRelaxationPreOptions.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BlockSorPreOptions.html">emberfield::BlockSorPreOptions&lt; T &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置分块 SOR 预条件校正。  <a href="structemberfield_1_1BlockSorPreOptions.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BlockSsorPreOptions.html">emberfield::BlockSsorPreOptions&lt; T &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置分块 SSOR 预条件校正。  <a href="structemberfield_1_1BlockSsorPreOptions.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BlockCholeskyPreOptions.html">emberfield::BlockCholeskyPreOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置分块 Cholesky 预条件校正。  <a href="structemberfield_1_1BlockCholeskyPreOptions.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1AmgPreOptions.html">emberfield::AmgPreOptions&lt; T &gt;</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存 AMG 的粗化策略、循环类型和细层平滑开关。  <a href="structemberfield_1_1AmgPreOptions.html#details">More...</a><br /></td></tr>

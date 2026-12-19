@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>EmberField: include/Backend/Solver/Smoother/BlockRelaxation.cuh File Reference</title>
+<title>EmberField: include/Backend/Solver/Smoother/BlockCholesky.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -84,22 +84,19 @@ $(function() {
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#namespaces">Namespaces</a>  </div>
-  <div class="headertitle"><div class="title">BlockRelaxation.cuh File Reference</div></div>
+  <div class="headertitle"><div class="title">BlockCholesky.cuh File Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>提供以完整残差驱动局部块校正的平滑器。  
+<p>提供分块 Cholesky 平滑器。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Preconditioner_2Options_8cuh_source.html">Backend/Solver/Preconditioner/Options.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="LocalRelaxation_8cuh_source.html">Backend/Solver/Shared/LocalRelaxation.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="LocalBlockSmoother_8cuh_source.html">Backend/Solver/Shared/LocalBlockSmoother.cuh</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="Smoother_2Options_8cuh_source.html">Backend/Solver/Smoother/Options.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="Smoother_8cuh_source.html">Backend/Solver/Smoother/Smoother.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="Core_2Algorithms_2Solver_2BlockRelaxation_8cuh_source.html">Core/Algorithms/Solver/BlockRelaxation.cuh</a>&gt;</code><br />
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1BlockRelaxationSmoother.html">emberfield::BlockRelaxationSmoother&lt; T, I &gt;</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">从已有近似解执行固定轮数的分块残差校正。  <a href="classemberfield_1_1BlockRelaxationSmoother.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1BlockCholeskySmoother.html">emberfield::BlockCholeskySmoother&lt; T, I &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">用已分解的主子矩阵校正完整残差并更新近似解。  <a href="classemberfield_1_1BlockCholeskySmoother.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
@@ -109,9 +106,9 @@ Namespaces</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>提供以完整残差驱动局部块校正的平滑器。 </p>
+<div class="textblock"><p>提供分块 Cholesky 平滑器。 </p>
 <dl class="section author"><dt>Author</dt><dd>Mgepahmge (<a href="https://github.com/Mgepahmge">https://github.com/Mgepahmge</a>) </dd></dl>
-<p>组件共享同一份规范 CSR 快照，用完整矩阵计划计算残差，用局部块计划求校正，并按阻尼将其累加到近似解。 </p>
+<p>此入口固定块内算法，由 Backend 共享组件管理矩阵快照、计划和工作区。 </p>
 </div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

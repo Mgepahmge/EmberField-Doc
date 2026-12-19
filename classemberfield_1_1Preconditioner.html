@@ -96,11 +96,14 @@ Inheritance diagram for emberfield::Preconditioner&lt; T, I &gt;:</div>
  <div class="center">
   <img src="classemberfield_1_1Preconditioner.png" usemap="#emberfield::Preconditioner_3C_20T_2C_20I_20_3E_map" alt=""/>
   <map id="emberfield::Preconditioner_3C_20T_2C_20I_20_3E_map" name="emberfield::Preconditioner_3C_20T_2C_20I_20_3E_map">
-<area href="classemberfield_1_1Amg.html" title="构建并复用 GPU 聚合层次，为外层迭代提供多重网格校正。" alt="emberfield::Amg&lt; T, I &gt;" shape="rect" coords="0,56,253,80"/>
-<area href="classemberfield_1_1BlockRelaxation.html" title="用独立局部块的松弛或三角求解构造块 Jacobi 型校正。" alt="emberfield::BlockRelaxation&lt; T, I &gt;" shape="rect" coords="263,56,516,80"/>
-<area href="classemberfield_1_1DiagonalPreconditioner.html" title="以规范矩阵的正对角倒数构造固定的逐项预条件缩放。" alt="emberfield::DiagonalPreconditioner&lt; T, I &gt;" shape="rect" coords="526,56,779,80"/>
-<area href="classemberfield_1_1Identity.html" title="经统一预条件接口返回与输入相同的校正向量。" alt="emberfield::Identity&lt; T, I &gt;" shape="rect" coords="789,56,1042,80"/>
-<area href="classemberfield_1_1JacobiPreconditioner.html" title="复用同一个带权 Jacobi 平滑器生成固定扫描次数的校正。" alt="emberfield::JacobiPreconditioner&lt; T, I &gt;" shape="rect" coords="1052,56,1305,80"/>
+<area href="classemberfield_1_1Amg.html" title="构建并复用 GPU 聚合层次，为外层迭代提供多重网格校正。" alt="emberfield::Amg&lt; T, I &gt;" shape="rect" coords="0,56,316,80"/>
+<area href="classemberfield_1_1DiagonalPreconditioner.html" title="以规范矩阵的正对角倒数构造固定的逐项预条件缩放。" alt="emberfield::DiagonalPreconditioner&lt; T, I &gt;" shape="rect" coords="326,56,642,80"/>
+<area href="classemberfield_1_1Identity.html" title="经统一预条件接口返回与输入相同的校正向量。" alt="emberfield::Identity&lt; T, I &gt;" shape="rect" coords="652,56,968,80"/>
+<area href="classemberfield_1_1JacobiPreconditioner.html" title="复用同一个带权 Jacobi 平滑器生成固定扫描次数的校正。" alt="emberfield::JacobiPreconditioner&lt; T, I &gt;" shape="rect" coords="978,56,1294,80"/>
+<area href="classemberfield_1_1iteration_1_1LocalBlockPreconditioner.html" title="用独立局部块的松弛或三角求解构造块 Jacobi 型校正。" alt="emberfield::iteration::LocalBlockPreconditioner&lt; T, I &gt;" shape="rect" coords="1304,56,1620,80"/>
+<area href="classemberfield_1_1BlockCholesky.html" title="用各块的 Cholesky 因子生成预条件校正。" alt="emberfield::BlockCholesky&lt; T, I &gt;" shape="rect" coords="978,112,1294,136"/>
+<area href="classemberfield_1_1BlockSor.html" title="用固定次数的单向分块 SOR 扫描生成预条件校正。" alt="emberfield::BlockSor&lt; T, I &gt;" shape="rect" coords="1304,112,1620,136"/>
+<area href="classemberfield_1_1BlockSsor.html" title="用分块 SSOR 的对称局部动作生成预条件校正。" alt="emberfield::BlockSsor&lt; T, I &gt;" shape="rect" coords="1630,112,1946,136"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -120,7 +123,7 @@ Public Member Functions</h2></td></tr>
 <div class="textblock"><div class="compoundTemplParams">template&lt;linalg::Scalar T, CsrIndex I = int&gt;<br />
 class emberfield::Preconditioner&lt; T, I &gt;</div><p>定义从输入残差或右端到预条件校正向量的多态接口。 </p>
 <p>调用方可直接创建具体实现并调用 <a class="el" href="classemberfield_1_1Preconditioner.html#a15279e3c7808968a0f693cdb68cf02b3" title="准备与矩阵绑定的预条件资源。">setup()</a>，也可把独占实例交给外层求解器，在求解器 准备系数矩阵时由其调用 <a class="el" href="classemberfield_1_1Preconditioner.html#a15279e3c7808968a0f693cdb68cf02b3" title="准备与矩阵绑定的预条件资源。">setup()</a>。后续 <a class="el" href="classemberfield_1_1Preconditioner.html#ae33b9b9cc388340733d9a693f2714dda" title="用已准备的状态生成校正并覆盖输出。">apply()</a> 复用已准备状态，覆盖调用方提供的输出。 同一实例上的准备与应用须串行。矩阵系数或结构改变后，应为新矩阵重新准备。</p>
-<dl class="section user"><dt>选择实现</dt><dd><a class="el" href="classemberfield_1_1Identity.html" title="经统一预条件接口返回与输入相同的校正向量。">Identity</a> 提供恒等映射，适合建立未预条件的基线。DiagonalPreconditioner 用正对角缩放。 <a class="el" href="classemberfield_1_1JacobiPreconditioner.html" title="复用同一个带权 Jacobi 平滑器生成固定扫描次数的校正。">JacobiPreconditioner</a> 在零初值上执行固定次数带权扫描。BlockRelaxation 按连续行块执行局部求解。 这四个单层实现共用 PreconditionerSmootherFactories，可独立配置前后平滑。Amg 通过多个层次传播校正， 提供自己的分层平滑配置。实际矩阵约束、准备成本与缓存由具体实现规定。 选用 PCG 时，调用方须保证整个预条件动作固定、线性且对称正定。</dd></dl>
+<dl class="section user"><dt>选择实现</dt><dd><a class="el" href="classemberfield_1_1Identity.html" title="经统一预条件接口返回与输入相同的校正向量。">Identity</a> 提供恒等映射，适合建立未预条件的基线。DiagonalPreconditioner 用正对角缩放。 <a class="el" href="classemberfield_1_1JacobiPreconditioner.html" title="复用同一个带权 Jacobi 平滑器生成固定扫描次数的校正。">JacobiPreconditioner</a> 在零初值上执行固定次数带权扫描。BlockSor、BlockSsor 和 <a class="el" href="classemberfield_1_1BlockCholesky.html" title="用各块的 Cholesky 因子生成预条件校正。">BlockCholesky</a> 分别按连续行块执行对应的局部动作。 这四个单层实现共用 PreconditionerSmootherFactories，可独立配置前后平滑。Amg 通过多个层次传播校正， 提供自己的分层平滑配置。实际矩阵约束、准备成本与缓存由具体实现规定。 选用 PCG 时，调用方须保证整个预条件动作固定、线性且对称正定。</dd></dl>
 <dl class="section user"><dt>调用方与实现的契约</dt><dd>调用方负责分配与矩阵阶数、设备匹配的向量并协调外部异步访问。校正覆盖输出元素， 与调用前的输出值无关。实现负责管理工作区、报告准备或执行失败，并各自说明 向量别名支持和失败后状态。异常应由外层调用方处理。</dd></dl>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
@@ -235,7 +238,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 <dl class="section pre"><dt>Precondition</dt><dd>setup 已成功。输入和输出与准备矩阵的阶数和设备一致，外部冲突访问已经结束。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>准备状态、向量验证及执行错误的异常类型见具体实现。 </dd></dl>
 
-<p>Implemented in <a class="el" href="classemberfield_1_1Amg.html#ae780567072bc4c203c6e953295b26837">emberfield::Amg&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1BlockRelaxation.html#a704a61f6bf40e403edc9a1b1955f1ab4">emberfield::BlockRelaxation&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1DiagonalPreconditioner.html#ab3664de62ac714b34f0ff9fc6e7a684e">emberfield::DiagonalPreconditioner&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Identity.html#a77345a69b864eae4b41419efd96a8844">emberfield::Identity&lt; T, I &gt;</a>, and <a class="el" href="classemberfield_1_1JacobiPreconditioner.html#aaaa96e582cd79685ad82a85ca2d24955">emberfield::JacobiPreconditioner&lt; T, I &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classemberfield_1_1Amg.html#ae780567072bc4c203c6e953295b26837">emberfield::Amg&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1DiagonalPreconditioner.html#ab3664de62ac714b34f0ff9fc6e7a684e">emberfield::DiagonalPreconditioner&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Identity.html#a77345a69b864eae4b41419efd96a8844">emberfield::Identity&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1JacobiPreconditioner.html#aaaa96e582cd79685ad82a85ca2d24955">emberfield::JacobiPreconditioner&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1iteration_1_1LocalBlockPreconditioner.html#a894894c9c660a8273bc30d5e49302889">emberfield::iteration::LocalBlockPreconditioner&lt; T, I &gt;</a>, and <a class="el" href="classemberfield_1_1iteration_1_1LocalBlockPreconditioner.html#a894894c9c660a8273bc30d5e49302889">emberfield::iteration::LocalBlockPreconditioner&lt; T, int &gt;</a>.</p>
 
 </div>
 </div>
@@ -276,7 +279,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 <dl class="section pre"><dt>Precondition</dt><dd>已完成矩阵的外部写入，同一实例正处于空闲状态。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>准备失败与旧状态是否可以复用，由具体实现规定。 </dd></dl>
 
-<p>Implemented in <a class="el" href="classemberfield_1_1Amg.html#a72a7dd9433d716f4083804e0fd681455">emberfield::Amg&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1BlockRelaxation.html#a99bba5829564319081d2014dedda01df">emberfield::BlockRelaxation&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1DiagonalPreconditioner.html#a888387187d9da2f32888b5817dbd6f39">emberfield::DiagonalPreconditioner&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Identity.html#a44a3d77fa5985bfd94b30e2826471a32">emberfield::Identity&lt; T, I &gt;</a>, and <a class="el" href="classemberfield_1_1JacobiPreconditioner.html#a6b3259d8f1301cefc79a0f5e344341e3">emberfield::JacobiPreconditioner&lt; T, I &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classemberfield_1_1Amg.html#a72a7dd9433d716f4083804e0fd681455">emberfield::Amg&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1DiagonalPreconditioner.html#a888387187d9da2f32888b5817dbd6f39">emberfield::DiagonalPreconditioner&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Identity.html#a44a3d77fa5985bfd94b30e2826471a32">emberfield::Identity&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1JacobiPreconditioner.html#a6b3259d8f1301cefc79a0f5e344341e3">emberfield::JacobiPreconditioner&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1iteration_1_1LocalBlockPreconditioner.html#ae676f4e13a1f82472df62a80f999e4c0">emberfield::iteration::LocalBlockPreconditioner&lt; T, I &gt;</a>, and <a class="el" href="classemberfield_1_1iteration_1_1LocalBlockPreconditioner.html#ae676f4e13a1f82472df62a80f999e4c0">emberfield::iteration::LocalBlockPreconditioner&lt; T, int &gt;</a>.</p>
 
 </div>
 </div>

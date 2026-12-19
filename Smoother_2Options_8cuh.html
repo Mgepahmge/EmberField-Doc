@@ -90,8 +90,7 @@ $(function() {
 
 <p>集中定义平滑器的参数。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="LocalRelaxationMethod_8cuh_source.html">Backend/Solver/Shared/LocalRelaxationMethod.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="Scalar_8cuh_source.html">Core/DataStructure/Scalar.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Scalar_8cuh_source.html">Core/DataStructure/Scalar.cuh</a>&gt;</code><br />
 <code>#include &lt;cstddef&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
@@ -102,8 +101,14 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1JacobiSmrOptions.html">emberfield::JacobiSmrOptions&lt; T &gt;</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">控制单次 <a class="el" href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。">Jacobi</a> 平滑调用内部的扫描次数和权重。  <a href="structemberfield_1_1JacobiSmrOptions.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BlockRelaxationSmrOptions.html">emberfield::BlockRelaxationSmrOptions&lt; T &gt;</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置块内求解、外层残差校正次数和阻尼。  <a href="structemberfield_1_1BlockRelaxationSmrOptions.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BlockSorSmrOptions.html">emberfield::BlockSorSmrOptions&lt; T &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置分块 SOR 平滑。  <a href="structemberfield_1_1BlockSorSmrOptions.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BlockSsorSmrOptions.html">emberfield::BlockSsorSmrOptions&lt; T &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置分块 SSOR 平滑。  <a href="structemberfield_1_1BlockSsorSmrOptions.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BlockCholeskySmrOptions.html">emberfield::BlockCholeskySmrOptions&lt; T &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置分块 Cholesky 平滑。  <a href="structemberfield_1_1BlockCholeskySmrOptions.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1CgSmrOptions.html">emberfield::CgSmrOptions&lt; T &gt;</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置每次 CG 平滑的预算及真实残差规则。  <a href="structemberfield_1_1CgSmrOptions.html#details">More...</a><br /></td></tr>

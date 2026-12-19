@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>EmberField: include/Backend/Solver/Preconditioner/BlockRelaxation.cuh File Reference</title>
+<title>EmberField: include/Backend/Solver/Shared/LocalBlockPreconditioner.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -77,29 +77,29 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_f4013d3eae64c9c1fb1596877551a6ac.html">Backend</a></li><li class="navelem"><a class="el" href="dir_7b8ad9b28073e0d7699cc8a5f331122b.html">Solver</a></li><li class="navelem"><a class="el" href="dir_10581845250b3aae72a09855ba3e09a0.html">Preconditioner</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_f4013d3eae64c9c1fb1596877551a6ac.html">Backend</a></li><li class="navelem"><a class="el" href="dir_7b8ad9b28073e0d7699cc8a5f331122b.html">Solver</a></li><li class="navelem"><a class="el" href="dir_c1b180338f036f31878f003eb2fab22a.html">Shared</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#namespaces">Namespaces</a>  </div>
-  <div class="headertitle"><div class="title">BlockRelaxation.cuh File Reference</div></div>
+  <div class="headertitle"><div class="title">LocalBlockPreconditioner.cuh File Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>提供按连续行分块的 GPU 局部预条件子。  
+<p>管理分块预条件子共享的准备状态和工作区。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Preconditioner_2Options_8cuh_source.html">Backend/Solver/Preconditioner/Options.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="Preconditioner_8cuh_source.html">Backend/Solver/Preconditioner/Preconditioner.cuh</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="Preconditioner_8cuh_source.html">Backend/Solver/Preconditioner/Preconditioner.cuh</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="LocalRelaxation_8cuh_source.html">Backend/Solver/Shared/LocalRelaxation.cuh</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="PreconditionerSmoothing_8cuh_source.html">Backend/Solver/Shared/PreconditionerSmoothing.cuh</a>&gt;</code><br />
-<code>#include &lt;cmath&gt;</code><br />
-</div><table class="memberdecls">
+</div>
+<p><a href="LocalBlockPreconditioner_8cuh_source.html">Go to the source code of this file.</a></p>
+<table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1BlockRelaxation.html">emberfield::BlockRelaxation&lt; T, I &gt;</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">用独立局部块的松弛或三角求解构造块 <a class="el" href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。">Jacobi</a> 型校正。  <a href="classemberfield_1_1BlockRelaxation.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1iteration_1_1LocalBlockPreconditioner.html">emberfield::iteration::LocalBlockPreconditioner&lt; T, I &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">用独立局部块的松弛或三角求解构造块 <a class="el" href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。">Jacobi</a> 型校正。  <a href="classemberfield_1_1iteration_1_1LocalBlockPreconditioner.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
@@ -107,11 +107,13 @@ Namespaces</h2></td></tr>
 <tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
 <tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:namespaceemberfield_1_1iteration" id="r_namespaceemberfield_1_1iteration"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1iteration.html">emberfield::iteration</a></td></tr>
+<tr class="memdesc:namespaceemberfield_1_1iteration"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查迭代求解所需的矩阵、尺寸和设备前置条件。 <br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>提供按连续行分块的 GPU 局部预条件子。 </p>
+<div class="textblock"><p>管理分块预条件子共享的准备状态和工作区。 </p>
 <dl class="section author"><dt>Author</dt><dd>Mgepahmge (<a href="https://github.com/Mgepahmge">https://github.com/Mgepahmge</a>) </dd></dl>
-<p>BlockRelaxationPreOptions 分别控制分块、局部动作和设备预算。BlockRelaxation 准备局部 CSR、可选因子及校正工作区，并在每次应用中复用。 </p>
 </div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

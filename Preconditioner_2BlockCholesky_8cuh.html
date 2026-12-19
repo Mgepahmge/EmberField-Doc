@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>EmberField: include/Core/Algorithms/Solver/BlockRelaxation.cuh File Reference</title>
+<title>EmberField: include/Backend/Solver/Preconditioner/BlockCholesky.cuh File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -77,45 +77,38 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_8213943ce0b792be39d34390845932ae.html">Core</a></li><li class="navelem"><a class="el" href="dir_3ddd6f1419a9df3f18974b1b0d9f3b83.html">Algorithms</a></li><li class="navelem"><a class="el" href="dir_0f7449fd43bf0a0bdb84c8ae92a6aac2.html">Solver</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_f4013d3eae64c9c1fb1596877551a6ac.html">Backend</a></li><li class="navelem"><a class="el" href="dir_7b8ad9b28073e0d7699cc8a5f331122b.html">Solver</a></li><li class="navelem"><a class="el" href="dir_10581845250b3aae72a09855ba3e09a0.html">Preconditioner</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
   <div class="summary">
-<a href="#namespaces">Namespaces</a> &#124;
-<a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">BlockRelaxation.cuh File Reference</div></div>
+<a href="#nested-classes">Classes</a> &#124;
+<a href="#namespaces">Namespaces</a>  </div>
+  <div class="headertitle"><div class="title">BlockCholesky.cuh File Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>执行固定次数的分块残差校正。  
+<p>提供分块 Cholesky 预条件子。  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;<a class="el" href="Scalar_8cuh_source.html">Core/DataStructure/Scalar.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="Vector_8cuh_source.html">Core/DataStructure/Storage/Vector.cuh</a>&gt;</code><br />
-</div>
-<p><a href="Core_2Algorithms_2Solver_2BlockRelaxation_8cuh_source.html">Go to the source code of this file.</a></p>
-<table class="memberdecls">
+<div class="textblock"><code>#include &lt;<a class="el" href="Preconditioner_2Options_8cuh_source.html">Backend/Solver/Preconditioner/Options.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="LocalBlockPreconditioner_8cuh_source.html">Backend/Solver/Shared/LocalBlockPreconditioner.cuh</a>&gt;</code><br />
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1BlockCholesky.html">emberfield::BlockCholesky&lt; T, I &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">用各块的 Cholesky 因子生成预条件校正。  <a href="classemberfield_1_1BlockCholesky.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:namespaceemberfield" id="r_namespaceemberfield"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield.html">emberfield</a></td></tr>
 <tr class="memdesc:namespaceemberfield"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供热传导有限元求解器的公共接口及其基础数据类型。 <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespaceemberfield_1_1algorithms" id="r_namespaceemberfield_1_1algorithms"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms.html">emberfield::algorithms</a></td></tr>
-<tr class="memdesc:namespaceemberfield_1_1algorithms"><td class="mdescLeft">&#160;</td><td class="mdescRight">定义按计算步骤组织、借用执行资源的算法。 <br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
-Functions</h2></td></tr>
-<tr class="memitem:a5aeca1336181a5131753e64d991cd310" id="r_a5aeca1336181a5131753e64d991cd310"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T, class Operations , class Local &gt; <br />
-requires requires(Operations&amp; op, Local&amp; local, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt;T&gt;&amp; in, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt;T&gt;&amp; out, T damping) { { op.residual(in, in, out) } -&gt; std::same_as&lt;void&gt;; { local.apply(in, out) } -&gt; std::same_as&lt;void&gt;; { op.axpy(damping, in, out) } -&gt; std::same_as&lt;void&gt;; }</td></tr>
-<tr class="memitem:a5aeca1336181a5131753e64d991cd310"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms.html#a5aeca1336181a5131753e64d991cd310">emberfield::algorithms::blockRelaxationSweeps</a> (int sweeps, T damping, Operations &amp;operations, Local &amp;local, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;residual, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;correction)</td></tr>
-<tr class="memdesc:a5aeca1336181a5131753e64d991cd310"><td class="mdescLeft">&#160;</td><td class="mdescRight">从给定初值出发执行固定次数的分块残差校正。  <br /></td></tr>
-<tr class="separator:a5aeca1336181a5131753e64d991cd310"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>执行固定次数的分块残差校正。 </p>
+<div class="textblock"><p>提供分块 Cholesky 预条件子。 </p>
 <dl class="section author"><dt>Author</dt><dd>Mgepahmge (<a href="https://github.com/Mgepahmge">https://github.com/Mgepahmge</a>) </dd></dl>
-<p>从给定初值求全局残差，借用局部近似逆得到校正，再按阻尼更新近似解。资源和停止策略由调用方管理，可在各多重网格层顺序复用。 </p>
+<p>此入口固定块内算法，由 Backend 共享组件管理矩阵快照、计划和工作区。 </p>
 </div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

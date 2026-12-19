@@ -166,17 +166,41 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BiCgStabSolverOptions.html">BiCgStabSolverOptions</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置右预条件 BiCGStab 的预算、停止阈值与递推刷新。  <a href="structemberfield_1_1BiCgStabSolverOptions.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1BlockRelaxation.html">BlockRelaxation</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">用独立局部块的松弛或三角求解构造块 <a class="el" href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。">Jacobi</a> 型校正。  <a href="classemberfield_1_1BlockRelaxation.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1BlockCholesky.html">BlockCholesky</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">用各块的 Cholesky 因子生成预条件校正。  <a href="classemberfield_1_1BlockCholesky.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BlockRelaxationPreOptions.html">BlockRelaxationPreOptions</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置分块、块内求解动作和候选资源预算。  <a href="structemberfield_1_1BlockRelaxationPreOptions.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BlockCholeskyPreOptions.html">BlockCholeskyPreOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置分块 Cholesky 预条件校正。  <a href="structemberfield_1_1BlockCholeskyPreOptions.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1BlockRelaxationSmoother.html">BlockRelaxationSmoother</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">从已有近似解执行固定轮数的分块残差校正。  <a href="classemberfield_1_1BlockRelaxationSmoother.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1BlockCholeskySmoother.html">BlockCholeskySmoother</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">用已分解的主子矩阵校正完整残差并更新近似解。  <a href="classemberfield_1_1BlockCholeskySmoother.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BlockRelaxationSmrOptions.html">BlockRelaxationSmrOptions</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置块内求解、外层残差校正次数和阻尼。  <a href="structemberfield_1_1BlockRelaxationSmrOptions.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BlockCholeskySmrOptions.html">BlockCholeskySmrOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置分块 Cholesky 平滑。  <a href="structemberfield_1_1BlockCholeskySmrOptions.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1BlockSor.html">BlockSor</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">用固定次数的单向分块 SOR 扫描生成预条件校正。  <a href="classemberfield_1_1BlockSor.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BlockSorPreOptions.html">BlockSorPreOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置分块 SOR 预条件校正。  <a href="structemberfield_1_1BlockSorPreOptions.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1BlockSorSmoother.html">BlockSorSmoother</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">以单向分块 SOR 校正逐轮更新已有近似解。  <a href="classemberfield_1_1BlockSorSmoother.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BlockSorSmrOptions.html">BlockSorSmrOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置分块 SOR 平滑。  <a href="structemberfield_1_1BlockSorSmrOptions.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1BlockSsor.html">BlockSsor</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">用分块 SSOR 的对称局部动作生成预条件校正。  <a href="classemberfield_1_1BlockSsor.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BlockSsorPreOptions.html">BlockSsorPreOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置分块 SSOR 预条件校正。  <a href="structemberfield_1_1BlockSsorPreOptions.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1BlockSsorSmoother.html">BlockSsorSmoother</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">以分块 SSOR 校正平滑完整系统的残差。  <a href="classemberfield_1_1BlockSsorSmoother.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1BlockSsorSmrOptions.html">BlockSsorSmrOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置分块 SSOR 平滑。  <a href="structemberfield_1_1BlockSsorSmrOptions.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1CgSmrOptions.html">CgSmrOptions</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置每次 CG 平滑的预算及真实残差规则。  <a href="structemberfield_1_1CgSmrOptions.html#details">More...</a><br /></td></tr>
@@ -468,7 +492,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 <div class="ttc" id="aclassemberfield_1_1CsrMatrix_html"><div class="ttname"><a href="classemberfield_1_1CsrMatrix.html">emberfield::CsrMatrix</a></div><div class="ttdoc">拥有零基压缩稀疏行布局的形状、结构与数值。</div><div class="ttdef"><b>Definition</b> CsrMatrix.cuh:64</div></div>
 <div class="ttc" id="aclassemberfield_1_1Vector_html"><div class="ttname"><a href="classemberfield_1_1Vector.html">emberfield::Vector</a></div><div class="ttdoc">拥有线性代数向量或工作向量所使用的连续一维存储。</div><div class="ttdef"><b>Definition</b> Vector.cuh:47</div></div>
 <div class="ttc" id="aclassemberfield_1_1iteration_1_1KrylovSmoothing_html"><div class="ttname"><a href="classemberfield_1_1iteration_1_1KrylovSmoothing.html">emberfield::iteration::KrylovSmoothing</a></div><div class="ttdoc">从给定近似解执行有界 CG 或 BiCGStab 更新。</div><div class="ttdef"><b>Definition</b> KrylovSmoothing.cuh:53</div></div>
-<div class="ttc" id="astructemberfield_1_1BiCgStabSmrOptions_html"><div class="ttname"><a href="structemberfield_1_1BiCgStabSmrOptions.html">emberfield::BiCgStabSmrOptions</a></div><div class="ttdoc">配置每次 BiCGStab 平滑的预算及真实残差规则。</div><div class="ttdef"><b>Definition</b> Options.cuh:76</div></div>
+<div class="ttc" id="astructemberfield_1_1BiCgStabSmrOptions_html"><div class="ttname"><a href="structemberfield_1_1BiCgStabSmrOptions.html">emberfield::BiCgStabSmrOptions</a></div><div class="ttdoc">配置每次 BiCGStab 平滑的预算及真实残差规则。</div><div class="ttdef"><b>Definition</b> Options.cuh:111</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -509,7 +533,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 <div class="line">    <span class="comment">// 后续阶段可从更新后的 x 继续。</span></div>
 <div class="line">}</div>
 <div class="ttc" id="aBackend_2Solver_2Smoother_2Cg_8cuh_html"><div class="ttname"><a href="Backend_2Solver_2Smoother_2Cg_8cuh.html">Cg.cuh</a></div><div class="ttdoc">提供有限预算的 CG 平滑器及其配置。</div></div>
-<div class="ttc" id="astructemberfield_1_1CgSmrOptions_html"><div class="ttname"><a href="structemberfield_1_1CgSmrOptions.html">emberfield::CgSmrOptions</a></div><div class="ttdoc">配置每次 CG 平滑的预算及真实残差规则。</div><div class="ttdef"><b>Definition</b> Options.cuh:60</div></div>
+<div class="ttc" id="astructemberfield_1_1CgSmrOptions_html"><div class="ttname"><a href="structemberfield_1_1CgSmrOptions.html">emberfield::CgSmrOptions</a></div><div class="ttdoc">配置每次 CG 平滑的预算及真实残差规则。</div><div class="ttdef"><b>Definition</b> Options.cuh:95</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
