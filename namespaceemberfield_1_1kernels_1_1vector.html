@@ -92,6 +92,10 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:aa6b501c780aae7e8c725c31ac9404fb4" id="r_aa6b501c780aae7e8c725c31ac9404fb4"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T&gt; </td></tr>
+<tr class="memitem:aa6b501c780aae7e8c725c31ac9404fb4"><td class="memTemplItemLeft" align="right" valign="top">__global__ void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1vector.html#aa6b501c780aae7e8c725c31ac9404fb4">chebyshevUpdate</a> (int n, T alpha, T beta, const T *input, const T *inverse, const T *product, T *direction, T *x)</td></tr>
+<tr class="memdesc:aa6b501c780aae7e8c725c31ac9404fb4"><td class="mdescLeft">&#160;</td><td class="mdescRight">以每个线程一个自由度的方式融合更新方向和近似解。  <br /></td></tr>
+<tr class="separator:aa6b501c780aae7e8c725c31ac9404fb4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3944dea4b36c737be99daa73497be38f" id="r_a3944dea4b36c737be99daa73497be38f"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T&gt; </td></tr>
 <tr class="memitem:a3944dea4b36c737be99daa73497be38f"><td class="memTemplItemLeft" align="right" valign="top">__global__ void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1vector.html#a3944dea4b36c737be99daa73497be38f">update</a> (int n, T w, const T *d, const T *b, const T *a, T *x)</td></tr>
 <tr class="memdesc:a3944dea4b36c737be99daa73497be38f"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用已计算的矩阵乘积执行一轮加权 <a class="el" href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。">Jacobi</a> 的逐点校正。  <br /></td></tr>
@@ -100,6 +104,102 @@ Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>执行迭代中使用的向量更新。 </p>
 </div><h2 class="groupheader">Function Documentation</h2>
+<a id="aa6b501c780aae7e8c725c31ac9404fb4" name="aa6b501c780aae7e8c725c31ac9404fb4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6b501c780aae7e8c725c31ac9404fb4">&#9670;&#160;</a></span>chebyshevUpdate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;linalg::Scalar T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">__global__ void emberfield::kernels::vector::chebyshevUpdate </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>n</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>alpha</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>beta</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const T *&#160;</td>
+          <td class="paramname"><em>input</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const T *&#160;</td>
+          <td class="paramname"><em>inverse</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const T *&#160;</td>
+          <td class="paramname"><em>product</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T *&#160;</td>
+          <td class="paramname"><em>direction</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T *&#160;</td>
+          <td class="paramname"><em>x</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>以每个线程一个自由度的方式融合更新方向和近似解。 </p>
+<p>若 inverse 非空，先计算 z_i = inverse_i*(input_i − product_i)。 此时 input 保存右端，product 保存更新前的 Ax。若 inverse 为空，直接取 z_i = input_i。 接着计算 p_i ← alpha*z_i + beta*p_i，并执行 x_i ← x_i + p_i。 beta 为零时旧方向无需初始化，首轮因此可直接覆盖方向工作区。</p>
+<dl class="section user"><dt>执行与存储</dt><dd>一维网格覆盖自由度，末块越界线程直接跳过。各线程只访问对应下标，无需线程间协作。 对角缩放路径在同一线程内消费残差分量，无需把单独的缩放残差向量写回设备内存。 启动者负责准备输入、保证流依赖和处理 CUDA 错误，数值有限性由上层按策略检查。</dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>设备向量及系数精度。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>向量长度。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">alpha</td><td>当前预条件残差的系数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">beta</td><td>旧方向的系数。为零时不读取旧方向。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">input</td><td>预条件残差，或对角缩放路径中的右端。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">inverse</td><td>可空逆对角，非空时启用对角缩放。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">product</td><td>对角缩放路径中的旧解乘积，其余情况为空。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">direction</td><td>旧方向及本轮更新。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">x</td><td>本轮近似解。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>n 为非负数，启动范围覆盖 n 项。有效数组在当前设备上且至少有 n 项。 </dd>
+<dd>
+inverse 与 product 成对提供或均为空。direction 和 x 相互独立且与输入不重叠。</dd></dl>
+<div class="fragment"><div class="line"><span class="comment">// n 为正，product 已保存旧解的矩阵乘积。首轮直接覆盖 direction。</span></div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> blocks = (<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(n) + 255u) / 256u;</div>
+<div class="line">chebyshevUpdate&lt;&lt;&lt;blocks, 256, 0, stream&gt;&gt;&gt;(n, alpha, 0.0, rhs, inverse, product, direction, x);</div>
+<div class="line"><span class="comment">// 示例使用 double 向量，调用方在消费输出前等待 stream 完成。</span></div>
+</div><!-- fragment --> 
+</div>
+</div>
 <a id="a3944dea4b36c737be99daa73497be38f" name="a3944dea4b36c737be99daa73497be38f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3944dea4b36c737be99daa73497be38f">&#9670;&#160;</a></span>update()</h2>
 

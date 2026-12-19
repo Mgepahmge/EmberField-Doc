@@ -82,6 +82,7 @@ $(function() {
 </div><!-- top -->
 <div class="header">
   <div class="summary">
+<a href="#namespaces">Namespaces</a> &#124;
 <a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">emberfield::operators::sparse Namespace Reference</div></div>
 </div><!--header-->
@@ -90,8 +91,18 @@ $(function() {
 <p>执行稀疏矩阵与向量运算。  
 <a href="namespaceemberfield_1_1operators_1_1sparse.html#details">More...</a></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:namespaceemberfield_1_1operators_1_1sparse_1_1detail" id="r_namespaceemberfield_1_1operators_1_1sparse_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1sparse_1_1detail.html">detail</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:a822f2ee4361f4e8fe5477c46fd4b2bed" id="r_a822f2ee4361f4e8fe5477c46fd4b2bed"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1sparse.html#a822f2ee4361f4e8fe5477c46fd4b2bed">scaledAbsoluteRowMaximum</a> (int rows, const void *offsets, bool wide, const float *values, const float *inverse)</td></tr>
+<tr class="separator:a822f2ee4361f4e8fe5477c46fd4b2bed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a791f9e96d520a92e7aadecbea2ebd4b4" id="r_a791f9e96d520a92e7aadecbea2ebd4b4"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1sparse.html#a791f9e96d520a92e7aadecbea2ebd4b4">scaledAbsoluteRowMaximum</a> (int rows, const void *offsets, bool wide, const double *values, const double *inverse)</td></tr>
+<tr class="memdesc:a791f9e96d520a92e7aadecbea2ebd4b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">从双精度设备系数规约 D⁻¹A 的最大绝对行和。  <br /></td></tr>
+<tr class="separator:a791f9e96d520a92e7aadecbea2ebd4b4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a066f47635dc75460f6515a1a4dc8581d" id="r_a066f47635dc75460f6515a1a4dc8581d"><td class="memTemplParams" colspan="2">template&lt;class... Args&gt; <br />
 requires std::invocable&lt;decltype(&amp;::cusparseSpMV_bufferSize), Args...&gt;</td></tr>
 <tr class="memitem:a066f47635dc75460f6515a1a4dc8581d"><td class="memTemplItemLeft" align="right" valign="top">cusparseStatus_t&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1sparse.html#a066f47635dc75460f6515a1a4dc8581d">spmvSize</a> (Args &amp;&amp;... args)</td></tr>
@@ -468,6 +479,145 @@ requires std::invocable&lt;decltype(&amp;::cusparseSpGEMM_workEstimation), Args.
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>cuSPARSE 状态。 </dd></dl>
+
+</div>
+</div>
+<a id="a791f9e96d520a92e7aadecbea2ebd4b4" name="a791f9e96d520a92e7aadecbea2ebd4b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a791f9e96d520a92e7aadecbea2ebd4b4">&#9670;&#160;</a></span>scaledAbsoluteRowMaximum() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double emberfield::operators::sparse::scaledAbsoluteRowMaximum </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>rows</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>offsets</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>wide</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>values</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>inverse</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>从双精度设备系数规约 D⁻¹A 的最大绝对行和。 </p>
+<p>规约和标量回读流程与单精度重载一致。wide 只选择偏移的表示方式， 规约元素数仍是 rows。输入数组在函数返回前保持有效。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">rows</td><td>正的矩阵阶数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">offsets</td><td>借用的规范设备 CSR 行偏移。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">wide</td><td>为 true 时解释为 64 位有符号偏移，否则为 32 位。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">values</td><td>借用的设备 CSR 数值。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">inverse</td><td>借用的设备正对角倒数。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>设备、数组和数值条件与单精度重载一致。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>主机端的双精度最大绝对行和。行和溢出时返回正无穷。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备分配、规约或回读失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a822f2ee4361f4e8fe5477c46fd4b2bed" name="a822f2ee4361f4e8fe5477c46fd4b2bed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a822f2ee4361f4e8fe5477c46fd4b2bed">&#9670;&#160;</a></span>scaledAbsoluteRowMaximum() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double emberfield::operators::sparse::scaledAbsoluteRowMaximum </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>rows</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>offsets</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>wide</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float *&#160;</td>
+          <td class="paramname"><em>values</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float *&#160;</td>
+          <td class="paramname"><em>inverse</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">   @brief 从单精度设备系数规约 D⁻¹A 的最大绝对行和。
+</pre><ul>
+<li><p class="startli">*</p>
+<p class="startli">通过 CUB 最大值规约消费惰性行和。每行对全部存储系数取绝对值、乘该行的逆对角， 以 double 累加。操作只分配规约临时空间和一个设备输出标量，回读该标量后返回。</p>
+</li>
+</ul>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">rows</td><td>正的矩阵阶数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">offsets</td><td>借用的规范设备 CSR 行偏移。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">wide</td><td>为 true 时解释为 64 位有符号偏移，否则为 32 位。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">values</td><td>借用的设备 CSR 数值。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">inverse</td><td>借用的设备正对角倒数。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>当前设备与输入相同。行偏移含 rows + 1 项并覆盖有效系数，逆对角含 rows 项。 </dd>
+<dd>
+所有输入已就绪，系数有限且逆对角为有限正数。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>主机端的双精度最大绝对行和。行和溢出时返回正无穷，由算法层处理。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备分配、规约或回读失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

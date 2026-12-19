@@ -118,6 +118,9 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1algorithms_1_1CgWorkspace.html">CgWorkspace</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">将 CG 的右端项、原地解和四个临时向量作为一个整体借给算法。  <a href="structemberfield_1_1algorithms_1_1CgWorkspace.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1algorithms_1_1ChebyshevRecurrence.html">ChebyshevRecurrence</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">为一次半迭代生成归一化的第一类 <a class="el" href="classemberfield_1_1Chebyshev.html" title="从调用方的初值执行按真实残差停止的预条件 Chebyshev 半迭代。">Chebyshev</a> 系数。  <a href="classemberfield_1_1algorithms_1_1ChebyshevRecurrence.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="concepts" name="concepts"></a>
 Concepts</h2></td></tr>
@@ -151,6 +154,24 @@ requires KrylovOperations&lt;Operations, T&gt; &amp;&amp; PreconditionAction&lt;
 <tr class="memitem:a3ebb46cd88b8e3197faaeeb33555ef9c"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1SolveResult.html">SolveResult</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms.html#a3ebb46cd88b8e3197faaeeb33555ef9c">cg</a> (int maxIterations, T relativeTolerance, T absoluteTolerance, int residualRefreshInterval, Operations &amp;operations, Precondition &amp;precondition, <a class="el" href="structemberfield_1_1algorithms_1_1CgWorkspace.html">CgWorkspace</a>&lt; T &gt; s, Observer &amp;observe)</td></tr>
 <tr class="memdesc:a3ebb46cd88b8e3197faaeeb33555ef9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">在借用的向量上执行预条件共轭梯度迭代。  <br /></td></tr>
 <tr class="separator:a3ebb46cd88b8e3197faaeeb33555ef9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af91dbf3f1cb54a7af374ef2d899f9452" id="r_af91dbf3f1cb54a7af374ef2d899f9452"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T&gt; </td></tr>
+<tr class="memitem:af91dbf3f1cb54a7af374ef2d899f9452"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms.html#af91dbf3f1cb54a7af374ef2d899f9452">validateChebyshevInterval</a> (T lower, T upper)</td></tr>
+<tr class="memdesc:af91dbf3f1cb54a7af374ef2d899f9452"><td class="mdescLeft">&#160;</td><td class="mdescRight">校验谱区间端点及递推系数的表示范围。  <br /></td></tr>
+<tr class="separator:af91dbf3f1cb54a7af374ef2d899f9452"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a76f7b0cd6260ce8943c8acf5849acf37" id="r_a76f7b0cd6260ce8943c8acf5849acf37"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T, CsrIndex I&gt; </td></tr>
+<tr class="memitem:a76f7b0cd6260ce8943c8acf5849acf37"><td class="memTemplItemLeft" align="right" valign="top">std::pair&lt; T, T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms.html#a76f7b0cd6260ce8943c8acf5849acf37">estimateChebyshevSmoothingInterval</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;matrix, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;inverse, T fraction)</td></tr>
+<tr class="memdesc:a76f7b0cd6260ce8943c8acf5849acf37"><td class="mdescLeft">&#160;</td><td class="mdescRight">为对角缩放 <a class="el" href="classemberfield_1_1Chebyshev.html" title="从调用方的初值执行按真实残差停止的预条件 Chebyshev 半迭代。">Chebyshev</a> 平滑选择目标谱段。  <br /></td></tr>
+<tr class="separator:a76f7b0cd6260ce8943c8acf5849acf37"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a423b1751f281d172157ad361517980" id="r_a3a423b1751f281d172157ad361517980"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T, class O &gt; <br />
+requires requires(O&amp; op, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt;T&gt;&amp; in, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt;T&gt;&amp; out, T weight) { { op.multiply(in, out) } -&gt; std::same_as&lt;void&gt;; { op.chebyshevUpdate(weight, weight, in, out, out, &amp;in, &amp;in) } -&gt; std::same_as&lt;void&gt;; }</td></tr>
+<tr class="memitem:a3a423b1751f281d172157ad361517980"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms.html#a3a423b1751f281d172157ad361517980">chebyshevSmooth</a> (int sweeps, T lower, T upper, O &amp;ops, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;inverse, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;product, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;direction)</td></tr>
+<tr class="memdesc:a3a423b1751f281d172157ad361517980"><td class="mdescLeft">&#160;</td><td class="mdescRight">用逆对角缩放的 <a class="el" href="classemberfield_1_1Chebyshev.html" title="从调用方的初值执行按真实残差停止的预条件 Chebyshev 半迭代。">Chebyshev</a> 半迭代更新已有近似解。  <br /></td></tr>
+<tr class="separator:a3a423b1751f281d172157ad361517980"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afdbe10739ec87259b192b64ec3fea86c" id="r_afdbe10739ec87259b192b64ec3fea86c"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T, KrylovOperations&lt; T &gt; O, PreconditionAction&lt; T &gt; P, IterationSink&lt; T &gt; Notify&gt; <br />
+requires requires(O&amp; op, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt;T&gt;&amp; in, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt;T&gt;&amp; out, T weight) { { op.chebyshevUpdate(weight, weight, in, out, out) } -&gt; std::same_as&lt;void&gt;; }</td></tr>
+<tr class="memitem:afdbe10739ec87259b192b64ec3fea86c"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1SolveResult.html">SolveResult</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms.html#afdbe10739ec87259b192b64ec3fea86c">chebyshev</a> (int maxIterations, T rtol, T atol, T lower, T upper, O &amp;ops, P &amp;precondition, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;residual, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;correction, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;direction, Notify &amp;notify)</td></tr>
+<tr class="memdesc:afdbe10739ec87259b192b64ec3fea86c"><td class="mdescLeft">&#160;</td><td class="mdescRight">用固定预条件动作执行 <a class="el" href="classemberfield_1_1Chebyshev.html" title="从调用方的初值执行按真实残差停止的预条件 Chebyshev 半迭代。">Chebyshev</a> 迭代，按真实残差判断终止。  <br /></td></tr>
+<tr class="separator:afdbe10739ec87259b192b64ec3fea86c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4484171b99fb8fca91a2e86834e00afe" id="r_a4484171b99fb8fca91a2e86834e00afe"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T, class O &gt; <br />
 requires JacobiOperations&lt;O, T&gt;</td></tr>
 <tr class="memitem:a4484171b99fb8fca91a2e86834e00afe"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms.html#a4484171b99fb8fca91a2e86834e00afe">jacobi</a> (int sweeps, T weight, O &amp;operations, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;inverse, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;product)</td></tr>
@@ -479,6 +500,321 @@ requires KrylovOperations&lt;Operations, T&gt; &amp;&amp; PreconditionAction&lt;
 
 </div>
 </div>
+<a id="afdbe10739ec87259b192b64ec3fea86c" name="afdbe10739ec87259b192b64ec3fea86c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afdbe10739ec87259b192b64ec3fea86c">&#9670;&#160;</a></span>chebyshev()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;linalg::Scalar T, KrylovOperations&lt; T &gt; O, PreconditionAction&lt; T &gt; P, IterationSink&lt; T &gt; Notify&gt; <br />
+requires requires(O&amp; op, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt;T&gt;&amp; in, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt;T&gt;&amp; out, T weight) { { op.chebyshevUpdate(weight, weight, in, out, out) } -&gt; std::same_as&lt;void&gt;; }</div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structemberfield_1_1SolveResult.html">SolveResult</a>&lt; T &gt; emberfield::algorithms::chebyshev </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>maxIterations</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>rtol</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>atol</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>lower</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>upper</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">O &amp;&#160;</td>
+          <td class="paramname"><em>ops</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">P &amp;&#160;</td>
+          <td class="paramname"><em>precondition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramname"><em>rhs</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramname"><em>residual</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramname"><em>correction</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramname"><em>direction</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Notify &amp;&#160;</td>
+          <td class="paramname"><em>notify</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>用固定预条件动作执行 <a class="el" href="classemberfield_1_1Chebyshev.html" title="从调用方的初值执行按真实残差停止的预条件 Chebyshev 半迭代。">Chebyshev</a> 迭代，按真实残差判断终止。 </p>
+<p>先计算真实残差 r = b − Ax 与停止阈值 max(atol, rtol*||b||₂)。每轮向已准备的预条件 动作传入 r 得到 z = Br，然后计算新方向 p ← alpha*z + beta*p 并累加到 x。 更新后从新解重算真实残差。每轮除预条件应用外需要一次融合更新、一次残差计算和一次范数规约。 工作向量在迭代之间复用，算法层借用这些向量和预条件动作。</p>
+<dl class="section user"><dt>谱条件</dt><dd>B 在本次调用期间须为固定线性动作。区间针对 BA，使用独立求解入口时应覆盖其完整正谱。 典型场景中 A 和 B 均为对称正定矩阵。谱覆盖、正定性和预条件算子与原矩阵的一致性由调用方保证。</dd></dl>
+<dl class="section user"><dt>终止和事件</dt><dd>初值达标或迭代预算为零时只评估初值。右端或残差范数非有限时报告 NonFinite， 否则按真实残差是否达标报告 Converged 或 MaxIterations。 按初始、每轮完成、终止的顺序同步发送事件，事件残差均为原系统的真实残差二范数。</dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>实数精度。 </td></tr>
+    <tr><td class="paramname">O</td><td>提供残差、范数及融合更新的运算对象。 </td></tr>
+    <tr><td class="paramname">P</td><td>固定的线性预条件动作。 </td></tr>
+    <tr><td class="paramname">Notify</td><td>同步迭代观察回调。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">maxIterations</td><td>迭代预算，零仅检查初值。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rtol</td><td>有限相对容差，取 [0, 1)，与右端二范数相乘。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">atol</td><td>有限非负绝对容差，与残差二范数同量纲。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">lower</td><td>有效正谱下界。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">upper</td><td>有效正谱上界。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ops</td><td>矩阵操作。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">precondition</td><td>对同一矩阵准备好的预条件子。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rhs</td><td>右端。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">x</td><td>初值和终止解。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">residual</td><td>退出时的真实残差。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">correction</td><td>最后一次预条件应用生成的 Br。未执行迭代时保持原样。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">direction</td><td>最后一轮校正方向。未执行迭代时保持原样。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">notify</td><td>同步且不抛出异常的迭代观察回调。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>参数已校验。各向量独立、等长同设备，输入向量的外部写入已完成。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>终态、完成轮数、真实残差二范数及相对残差。右端范数不大于零时相对残差字段沿用绝对残差。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>借用操作异常直接传播，解与缓存可能已更新。</dd></dl>
+<div class="fragment"><div class="line"><span class="comment">// operations 和 precondition 已为同一系统准备，区间覆盖 BA 的谱。</span></div>
+<div class="line"><span class="keyword">auto</span> observe = [](<span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1IterationInfo.html">emberfield::IterationInfo&lt;double&gt;</a>&amp;) <span class="keyword">noexcept</span> {};</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> report = <a class="code hl_function" href="namespaceemberfield_1_1algorithms.html#afdbe10739ec87259b192b64ec3fea86c">emberfield::algorithms::chebyshev</a>(</div>
+<div class="line">    200, 1e-8, 0.0, lower, upper, operations, precondition, rhs, x, residual, correction, direction, observe);</div>
+<div class="line"><span class="keywordflow">if</span> (report.status_ == <a class="code hl_enumvalue" href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec">emberfield::SolveStatus::Converged</a>) {</div>
+<div class="line">    <span class="comment">// 使用满足真实残差容差的解。</span></div>
+<div class="line">}</div>
+<div class="ttc" id="anamespaceemberfield_1_1algorithms_html_afdbe10739ec87259b192b64ec3fea86c"><div class="ttname"><a href="namespaceemberfield_1_1algorithms.html#afdbe10739ec87259b192b64ec3fea86c">emberfield::algorithms::chebyshev</a></div><div class="ttdeci">SolveResult&lt; T &gt; chebyshev(int maxIterations, T rtol, T atol, T lower, T upper, O &amp;ops, P &amp;precondition, const Vector&lt; T &gt; &amp;rhs, Vector&lt; T &gt; &amp;x, Vector&lt; T &gt; &amp;residual, Vector&lt; T &gt; &amp;correction, Vector&lt; T &gt; &amp;direction, Notify &amp;notify)</div><div class="ttdoc">用固定预条件动作执行 Chebyshev 迭代，按真实残差判断终止。</div><div class="ttdef"><b>Definition</b> Chebyshev.cuh:257</div></div>
+<div class="ttc" id="astructemberfield_1_1IterationInfo_html"><div class="ttname"><a href="structemberfield_1_1IterationInfo.html">emberfield::IterationInfo</a></div><div class="ttdoc">表示一次观察回调携带的标量快照。</div><div class="ttdef"><b>Definition</b> IterationObserver.cuh:46</div></div>
+</div><!-- fragment --> 
+</div>
+</div>
+<a id="a3a423b1751f281d172157ad361517980" name="a3a423b1751f281d172157ad361517980"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a423b1751f281d172157ad361517980">&#9670;&#160;</a></span>chebyshevSmooth()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;linalg::Scalar T, class O &gt; <br />
+requires requires(O&amp; op, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt;T&gt;&amp; in, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt;T&gt;&amp; out, T weight) { { op.multiply(in, out) } -&gt; std::same_as&lt;void&gt;; { op.chebyshevUpdate(weight, weight, in, out, out, &amp;in, &amp;in) } -&gt; std::same_as&lt;void&gt;; }</div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void emberfield::algorithms::chebyshevSmooth </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>sweeps</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>lower</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>upper</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">O &amp;&#160;</td>
+          <td class="paramname"><em>ops</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramname"><em>inverse</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramname"><em>rhs</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramname"><em>product</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramname"><em>direction</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>用逆对角缩放的 <a class="el" href="classemberfield_1_1Chebyshev.html" title="从调用方的初值执行按真实残差停止的预条件 Chebyshev 半迭代。">Chebyshev</a> 半迭代更新已有近似解。 </p>
+<p>每轮用旧近似解求 Ax，以逆对角缩放残差得到 z = D⁻¹(b − Ax)， 再执行 p ← alpha*z + beta*p 和 x ← x + p。方向更新和解累加与残差缩放在同一个逐点原语中完成。 第一轮 beta 为零，直接覆盖旧方向。再次调用时沿用传入的 x，并重新启动系数递推。</p>
+<dl class="section user"><dt>谱区间与工作量</dt><dd>端点对应 D⁻¹A 的目标谱段。对称正定系统中，D⁻¹A 与对称缩放矩阵 D⁻¹ᐟ²AD⁻¹ᐟ² 相似。 多重网格平滑可用高端谱段衰减相应误差模态，低端误差留给粗层修正。 每轮执行一次 SpMV 和一次线性复杂度的逐点更新，复用乘积与方向两个向量。 轮次固定，借用操作负责设备执行，本入口不进行残差范数规约或有限性检查。</dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>实数精度。 </td></tr>
+    <tr><td class="paramname">O</td><td>借用的乘法与向量更新接口。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">sweeps</td><td>固定轮数。非正时各向量保持原样。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">lower</td><td>预条件后算子的谱段下界。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">upper</td><td>预条件后算子的谱段上界。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ops</td><td>已绑定矩阵的设备操作。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">inverse</td><td>正对角倒数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rhs</td><td>右端项。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">x</td><td>初值和更新解。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">product</td><td>至少执行一轮时保存最后一轮更新前的 Ax。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">direction</td><td>至少执行一轮时保存最后一轮校正方向。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>区间已校验，inverse 与 ops 对应同一矩阵。各向量等长同设备且存储独立。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>借用操作异常直接传播，解与工作区可能已部分更新。</dd></dl>
+<div class="fragment"><div class="line"><span class="comment">// operations 和 inverse 已针对同一矩阵准备，x 保存初值。</span></div>
+<div class="line"><a class="code hl_function" href="namespaceemberfield_1_1algorithms.html#a3a423b1751f281d172157ad361517980">emberfield::algorithms::chebyshevSmooth</a>(3, lower, upper, operations, inverse, rhs, x, product, direction);</div>
+<div class="line"><span class="comment">// x 保存三轮平滑后的近似解。</span></div>
+<div class="ttc" id="anamespaceemberfield_1_1algorithms_html_a3a423b1751f281d172157ad361517980"><div class="ttname"><a href="namespaceemberfield_1_1algorithms.html#a3a423b1751f281d172157ad361517980">emberfield::algorithms::chebyshevSmooth</a></div><div class="ttdeci">void chebyshevSmooth(int sweeps, T lower, T upper, O &amp;ops, const Vector&lt; T &gt; &amp;inverse, const Vector&lt; T &gt; &amp;rhs, Vector&lt; T &gt; &amp;x, Vector&lt; T &gt; &amp;product, Vector&lt; T &gt; &amp;direction)</div><div class="ttdoc">用逆对角缩放的 Chebyshev 半迭代更新已有近似解。</div><div class="ttdef"><b>Definition</b> Chebyshev.cuh:195</div></div>
+</div><!-- fragment --> 
+</div>
+</div>
+<a id="a76f7b0cd6260ce8943c8acf5849acf37" name="a76f7b0cd6260ce8943c8acf5849acf37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a76f7b0cd6260ce8943c8acf5849acf37">&#9670;&#160;</a></span>estimateChebyshevSmoothingInterval()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">std::pair&lt; T, T &gt; emberfield::algorithms::estimateChebyshevSmoothingInterval </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; T, I &gt; &amp;&#160;</td>
+          <td class="paramname"><em>matrix</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramname"><em>inverse</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>fraction</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>为对角缩放 <a class="el" href="classemberfield_1_1Chebyshev.html" title="从调用方的初值执行按真实残差停止的预条件 Chebyshev 半迭代。">Chebyshev</a> 平滑选择目标谱段。 </p>
+<p>设 D 为 A 的正对角部分。设备规约计算 D⁻¹A 的无穷范数， 即 \(\max_i\sum_j |a_{ij}|/d_i\)。精确算术下它界定谱半径。主机给规约结果增加 1% 的浮点计算余量，转为 T 后作为上端点，再乘 fraction 得到下端点。下端点控制多项式的目标谱段， 矩阵的最小特征值无需参与计算。行和上界可能偏宽，影响固定阶数下的衰减效果。</p>
+<dl class="section user"><dt>复杂度与调用边界</dt><dd>对 n 行、m 个存储系数的矩阵，设备工作量为 O(n + m)，主机只回读一个规约标量。 临时设备工作区由运算入口释放，调用方可缓存返回区间并与同一矩阵的乘法计划配套复用。 本入口校验行数的表示范围和结果区间。矩阵形状、数据有效性及比例范围由调用方保证。</dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>矩阵与区间的实数精度。 </td></tr>
+    <tr><td class="paramname">I</td><td>CSR 索引类型。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>有限且非空的规范 CSR 方阵。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">inverse</td><td>与矩阵行一一对应的正对角倒数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">fraction</td><td>下端点相对于上界的比例，取 (0, 1)。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>已选择矩阵设备，规范 CSR 与同设备逆对角已准备完毕且无并发写入。fraction 有限且位于 (0, 1)。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>按下端点、上端点顺序存放的有效区间。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::length_error</td><td>行数超出设备规约计数范围。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>区间端点或递推系数无法用 T 表示。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备分配、规约或标量回读失败。</td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="fragment"><div class="line"><span class="comment">// matrix 已规范化，inverse 是在同一设备上准备好的正对角倒数。</span></div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> [lower, upper] =</div>
+<div class="line">    <a class="code hl_function" href="namespaceemberfield_1_1algorithms.html#a76f7b0cd6260ce8943c8acf5849acf37">emberfield::algorithms::estimateChebyshevSmoothingInterval</a>(matrix, inverse, 0.1);</div>
+<div class="line"><a class="code hl_function" href="namespaceemberfield_1_1algorithms.html#a3a423b1751f281d172157ad361517980">emberfield::algorithms::chebyshevSmooth</a>(3, lower, upper, operations, inverse, rhs, x, product, direction);</div>
+<div class="ttc" id="anamespaceemberfield_1_1algorithms_html_a76f7b0cd6260ce8943c8acf5849acf37"><div class="ttname"><a href="namespaceemberfield_1_1algorithms.html#a76f7b0cd6260ce8943c8acf5849acf37">emberfield::algorithms::estimateChebyshevSmoothingInterval</a></div><div class="ttdeci">std::pair&lt; T, T &gt; estimateChebyshevSmoothingInterval(const CsrMatrix&lt; T, I &gt; &amp;matrix, const Vector&lt; T &gt; &amp;inverse, T fraction)</div><div class="ttdoc">为对角缩放 Chebyshev 平滑选择目标谱段。</div><div class="ttdef"><b>Definition</b> Chebyshev.cuh:139</div></div>
+</div><!-- fragment --> 
+</div>
+</div>
 <a id="a4484171b99fb8fca91a2e86834e00afe" name="a4484171b99fb8fca91a2e86834e00afe"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4484171b99fb8fca91a2e86834e00afe">&#9670;&#160;</a></span>jacobi()</h2>
 
@@ -688,7 +1024,6 @@ template&lt;linalg::Scalar T, KrylovOperations&lt; T &gt; Operations, Preconditi
 <div class="line">    <span class="comment">// 消费当前近似解。</span></div>
 <div class="line">}</div>
 <div class="ttc" id="anamespaceemberfield_1_1algorithms_html_ab290fd20cd678250dd577c814e8a8a47"><div class="ttname"><a href="namespaceemberfield_1_1algorithms.html#ab290fd20cd678250dd577c814e8a8a47">emberfield::algorithms::richardson</a></div><div class="ttdeci">SolveResult&lt; T &gt; richardson(int maxIterations, T relativeTolerance, T absoluteTolerance, T omega, Operations &amp;ops, Precondition &amp;precondition, const Vector&lt; T &gt; &amp;rhs, Vector&lt; T &gt; &amp;x, Vector&lt; T &gt; &amp;residual, Vector&lt; T &gt; &amp;correction, Notify &amp;notify)</div><div class="ttdoc">以固定松弛系数和逐轮真实残差执行预条件 Richardson。</div><div class="ttdef"><b>Definition</b> Richardson.cuh:62</div></div>
-<div class="ttc" id="astructemberfield_1_1IterationInfo_html"><div class="ttname"><a href="structemberfield_1_1IterationInfo.html">emberfield::IterationInfo</a></div><div class="ttdoc">表示一次观察回调携带的标量快照。</div><div class="ttdef"><b>Definition</b> IterationObserver.cuh:46</div></div>
 </div><!-- fragment --> 
 </div>
 </div>
@@ -797,6 +1132,58 @@ requires std::invocable&lt;Correct&amp;, const <a class="el" href="classemberfie
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>非空阶段已准备，对应次数为正。向量等长、同设备、互不别名。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>借用操作抛出的异常直接传播，工作向量可能已部分更新。 </dd></dl>
+
+</div>
+</div>
+<a id="af91dbf3f1cb54a7af374ef2d899f9452" name="af91dbf3f1cb54a7af374ef2d899f9452"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af91dbf3f1cb54a7af374ef2d899f9452">&#9670;&#160;</a></span>validateChebyshevInterval()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;linalg::Scalar T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void emberfield::algorithms::validateChebyshevInterval </td>
+          <td>(</td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>lower</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>upper</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>校验谱区间端点及递推系数的表示范围。 </p>
+<p>两个端点须有限且满足 0 &lt; lower &lt;= upper。检查 2/c 是否有限，其中 c 为谱区间中点。 在精确算术下归一化残差系数的上界为 2，因而此检查可拒绝中点过小的区间。 区间是否覆盖所需谱段由调用方判断。端点重合时仍适用相同的参数检查。</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>区间端点的实数精度。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">lower</td><td>正谱下界。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">upper</td><td>不小于下界的谱上界。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>端点无效或系数不可表示。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

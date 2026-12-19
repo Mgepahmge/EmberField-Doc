@@ -110,6 +110,12 @@ requires std::same_as&lt;S, cudaError_t&gt; || std::same_as&lt;S, cusparseStatus
 <tr class="memitem:ad4149ed58645bbe83678dc821cf69b97" id="r_ad4149ed58645bbe83678dc821cf69b97"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1detail.html#ad4149ed58645bbe83678dc821cf69b97">launchJacobi</a> (int n, double weight, const double *inverse, const double *rhs, const double *product, double *x, cudaStream_t stream)</td></tr>
 <tr class="memdesc:ad4149ed58645bbe83678dc821cf69b97"><td class="mdescLeft">&#160;</td><td class="mdescRight">在指定流启动并等待 <a class="el" href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。">Jacobi</a> 逐点校正。  <br /></td></tr>
 <tr class="separator:ad4149ed58645bbe83678dc821cf69b97"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a56b13de25de5e2edc24f339769db3891" id="r_a56b13de25de5e2edc24f339769db3891"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1detail.html#a56b13de25de5e2edc24f339769db3891">launchChebyshevUpdate</a> (int n, float alpha, float beta, const float *input, const float *inverse, const float *product, float *direction, float *x, cudaStream_t stream)</td></tr>
+<tr class="memdesc:a56b13de25de5e2edc24f339769db3891"><td class="mdescLeft">&#160;</td><td class="mdescRight">在关联流上启动并等待 float 精度的 <a class="el" href="classemberfield_1_1Chebyshev.html" title="从调用方的初值执行按真实残差停止的预条件 Chebyshev 半迭代。">Chebyshev</a> 逐点更新。  <br /></td></tr>
+<tr class="separator:a56b13de25de5e2edc24f339769db3891"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0a1fc5878496713709ece383010e6fed" id="r_a0a1fc5878496713709ece383010e6fed"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1detail.html#a0a1fc5878496713709ece383010e6fed">launchChebyshevUpdate</a> (int n, double alpha, double beta, const double *input, const double *inverse, const double *product, double *direction, double *x, cudaStream_t stream)</td></tr>
+<tr class="memdesc:a0a1fc5878496713709ece383010e6fed"><td class="mdescLeft">&#160;</td><td class="mdescRight">在关联流上启动并等待 double 精度的 <a class="el" href="classemberfield_1_1Chebyshev.html" title="从调用方的初值执行按真实残差停止的预条件 Chebyshev 半迭代。">Chebyshev</a> 逐点更新。  <br /></td></tr>
+<tr class="separator:a0a1fc5878496713709ece383010e6fed"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>封装库调用所需的内部辅助操作。 </p>
@@ -149,6 +155,194 @@ requires std::same_as&lt;S, cudaError_t&gt; || std::same_as&lt;S, cusparseStatus
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">std::runtime_error</td><td>状态非零，异常含状态整数。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0a1fc5878496713709ece383010e6fed" name="a0a1fc5878496713709ece383010e6fed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a1fc5878496713709ece383010e6fed">&#9670;&#160;</a></span>launchChebyshevUpdate() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void emberfield::operators::detail::launchChebyshevUpdate </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>n</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>alpha</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>beta</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>input</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>inverse</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>product</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *&#160;</td>
+          <td class="paramname"><em>direction</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">cudaStream_t&#160;</td>
+          <td class="paramname"><em>stream</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>在关联流上启动并等待 double 精度的 <a class="el" href="classemberfield_1_1Chebyshev.html" title="从调用方的初值执行按真实残差停止的预条件 Chebyshev 半迭代。">Chebyshev</a> 逐点更新。 </p>
+<p>每块 256 个线程。先检查启动状态，再同步同一条流，使调用方可立即消费方向和解。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>正的自由度数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">alpha</td><td>预条件残差系数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">beta</td><td>旧方向系数。为零时不读取旧方向。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">input</td><td>预条件残差或对角缩放路径中的右端。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">inverse</td><td>可空逆对角。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">product</td><td>旧解乘积，与 inverse 成对提供或均为空。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">direction</td><td>校正方向。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">x</td><td>原位更新的近似解。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">stream</td><td>与输入依赖一致的流。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>参与计算的数组均为当前设备上的连续存储且至少有 n 项，写入数组互不重叠且与只读数组独立。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>启动或同步失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a56b13de25de5e2edc24f339769db3891" name="a56b13de25de5e2edc24f339769db3891"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a56b13de25de5e2edc24f339769db3891">&#9670;&#160;</a></span>launchChebyshevUpdate() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void emberfield::operators::detail::launchChebyshevUpdate </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>n</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>alpha</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>beta</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float *&#160;</td>
+          <td class="paramname"><em>input</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float *&#160;</td>
+          <td class="paramname"><em>inverse</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float *&#160;</td>
+          <td class="paramname"><em>product</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float *&#160;</td>
+          <td class="paramname"><em>direction</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float *&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">cudaStream_t&#160;</td>
+          <td class="paramname"><em>stream</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>在关联流上启动并等待 float 精度的 <a class="el" href="classemberfield_1_1Chebyshev.html" title="从调用方的初值执行按真实残差停止的预条件 Chebyshev 半迭代。">Chebyshev</a> 逐点更新。 </p>
+<p>每块 256 个线程。先检查启动状态，再同步同一条流，使调用方可立即消费方向和解。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>正的自由度数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">alpha</td><td>预条件残差系数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">beta</td><td>旧方向系数。为零时不读取旧方向。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">input</td><td>预条件残差或对角缩放路径中的右端。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">inverse</td><td>可空逆对角。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">product</td><td>旧解乘积，与 inverse 成对提供或均为空。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">direction</td><td>校正方向。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">x</td><td>原位更新的近似解。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">stream</td><td>与输入依赖一致的流。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>参与计算的数组均为当前设备上的连续存储且至少有 n 项，写入数组互不重叠且与只读数组独立。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>启动或同步失败。 </td></tr>
   </table>
   </dd>
 </dl>

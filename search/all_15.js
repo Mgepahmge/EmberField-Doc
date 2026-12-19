@@ -12,10 +12,11 @@ var searchData=
   ['upload_9',['upload',['../classemberfield_1_1thermal_1_1detail_1_1GpuBatchAccess.html#a230a16b408b88e2b25d262045f281235',1,'emberfield::thermal::detail::GpuBatchAccess']]],
   ['uploadcellbatch_10',['uploadCellBatch',['../namespaceemberfield_1_1thermal.html#ae7762b36ced108612562626e4d136a0e',1,'emberfield::thermal']]],
   ['uploadfacetbatch_11',['uploadFacetBatch',['../namespaceemberfield_1_1thermal.html#ac132d97f07bef784d96a25a69380c35f',1,'emberfield::thermal']]],
-  ['use_12',['use',['../classemberfield_1_1fem_1_1FacetIntegrationData.html#afef84d3f9f4219de010d9aaabd13018a',1,'emberfield::fem::FacetIntegrationData::use()'],['../classemberfield_1_1fem_1_1FacetGeometry.html#a92bdbdcab5eb7a764ce60ab6d372d291',1,'emberfield::fem::FacetGeometry::use()'],['../classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a30258a91691a3ff571e93bfb136096b6',1,'emberfield::problem::NaturalBoundaryTerm::use()']]],
-  ['use_5f_13',['use_',['../structemberfield_1_1algorithms_1_1mesh_1_1FacetRecord.html#a31b25bf92c66f7417266ce1dfad42d21',1,'emberfield::algorithms::mesh::FacetRecord::use_'],['../structemberfield_1_1algorithms_1_1thermal_1_1PrescribedTemperature.html#aa354e4ed360e9c5f9e4fa05ca47c829e',1,'emberfield::algorithms::thermal::PrescribedTemperature::use_']]],
-  ['user_5fguide_2emd_14',['user_guide.md',['../user__guide_8md.html',1,'']]],
-  ['uses_5f_15',['uses_',['../structemberfield_1_1mesh_1_1Facet.html#acb54cf0d199f9d306c14d8dfe03e9d18',1,'emberfield::mesh::Facet']]],
-  ['utf8path_2ecuh_16',['Utf8Path.cuh',['../Utf8Path_8cuh.html',1,'']]],
-  ['utilities_2ecuh_17',['Utilities.cuh',['../Utilities_8cuh.html',1,'']]]
+  ['uppereigenvalue_5f_12',['uppereigenvalue_',['../structemberfield_1_1ChebyshevSmrOptions.html#a09ac7fa511f33d5214daa857787aae46',1,'emberfield::ChebyshevSmrOptions::upperEigenvalue_'],['../structemberfield_1_1ChebyshevPreOptions.html#a59c1b105817a1effb93cfed9018de16d',1,'emberfield::ChebyshevPreOptions::upperEigenvalue_'],['../structemberfield_1_1ChebyshevSolverOptions.html#a63612d1c637d4707c287bf921bc8547b',1,'emberfield::ChebyshevSolverOptions::upperEigenvalue_']]],
+  ['use_13',['use',['../classemberfield_1_1fem_1_1FacetGeometry.html#a92bdbdcab5eb7a764ce60ab6d372d291',1,'emberfield::fem::FacetGeometry::use()'],['../classemberfield_1_1fem_1_1FacetIntegrationData.html#afef84d3f9f4219de010d9aaabd13018a',1,'emberfield::fem::FacetIntegrationData::use()'],['../classemberfield_1_1problem_1_1NaturalBoundaryTerm.html#a30258a91691a3ff571e93bfb136096b6',1,'emberfield::problem::NaturalBoundaryTerm::use()']]],
+  ['use_5f_14',['use_',['../structemberfield_1_1algorithms_1_1thermal_1_1PrescribedTemperature.html#aa354e4ed360e9c5f9e4fa05ca47c829e',1,'emberfield::algorithms::thermal::PrescribedTemperature::use_'],['../structemberfield_1_1algorithms_1_1mesh_1_1FacetRecord.html#a31b25bf92c66f7417266ce1dfad42d21',1,'emberfield::algorithms::mesh::FacetRecord::use_']]],
+  ['user_5fguide_2emd_15',['user_guide.md',['../user__guide_8md.html',1,'']]],
+  ['uses_5f_16',['uses_',['../structemberfield_1_1mesh_1_1Facet.html#acb54cf0d199f9d306c14d8dfe03e9d18',1,'emberfield::mesh::Facet']]],
+  ['utf8path_2ecuh_17',['Utf8Path.cuh',['../Utf8Path_8cuh.html',1,'']]],
+  ['utilities_2ecuh_18',['Utilities.cuh',['../Utilities_8cuh.html',1,'']]]
 ];

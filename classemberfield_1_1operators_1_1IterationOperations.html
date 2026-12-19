@@ -123,6 +123,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ad42bf5a056e7d193428db8f98f746a5b" id="r_ad42bf5a056e7d193428db8f98f746a5b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1operators_1_1IterationOperations.html#ad42bf5a056e7d193428db8f98f746a5b">jacobi</a> (T weight, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;inverse, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;product, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x)</td></tr>
 <tr class="memdesc:ad42bf5a056e7d193428db8f98f746a5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用预计算乘积执行一轮加权 <a class="el" href="classemberfield_1_1Jacobi.html" title="用固定次数的带权 Jacobi 扫描更新已有近似解。">Jacobi</a> 校正。  <br /></td></tr>
 <tr class="separator:ad42bf5a056e7d193428db8f98f746a5b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a64b04514145ecd7d012e4ddb42305815" id="r_a64b04514145ecd7d012e4ddb42305815"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1operators_1_1IterationOperations.html#a64b04514145ecd7d012e4ddb42305815">chebyshevUpdate</a> (T alpha, T beta, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;input, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;direction, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; *inverse=nullptr, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; *product=nullptr)</td></tr>
+<tr class="memdesc:a64b04514145ecd7d012e4ddb42305815"><td class="mdescLeft">&#160;</td><td class="mdescRight">在一次设备遍历中更新 <a class="el" href="classemberfield_1_1Chebyshev.html" title="从调用方的初值执行按真实残差停止的预条件 Chebyshev 半迭代。">Chebyshev</a> 方向与解。  <br /></td></tr>
+<tr class="separator:a64b04514145ecd7d012e4ddb42305815"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;linalg::Scalar T, CsrIndex I = int&gt;<br />
@@ -136,8 +139,8 @@ class emberfield::operators::IterationOperations&lt; T, I &gt;</div><p>在已有
 <div class="line">operations.residual(rhs, x, <a class="code hl_function" href="classemberfield_1_1operators_1_1IterationOperations.html#ab39721d157fbad2ab0111956623e850a">residual</a>);</div>
 <div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> residualNorm = operations.norm(<a class="code hl_function" href="classemberfield_1_1operators_1_1IterationOperations.html#ab39721d157fbad2ab0111956623e850a">residual</a>);</div>
 <div class="line"><span class="comment">// residualNorm 可用于上层收敛判断。</span></div>
-<div class="ttc" id="aclassemberfield_1_1operators_1_1IterationOperations_html"><div class="ttname"><a href="classemberfield_1_1operators_1_1IterationOperations.html">emberfield::operators::IterationOperations</a></div><div class="ttdoc">在已有 SpMV 资源及 BLAS 句柄上执行迭代所需的矩阵和向量原语。</div><div class="ttdef"><b>Definition</b> Iteration.cuh:83</div></div>
-<div class="ttc" id="aclassemberfield_1_1operators_1_1IterationOperations_html_ab39721d157fbad2ab0111956623e850a"><div class="ttname"><a href="classemberfield_1_1operators_1_1IterationOperations.html#ab39721d157fbad2ab0111956623e850a">emberfield::operators::IterationOperations::residual</a></div><div class="ttdeci">void residual(const Vector&lt; T &gt; &amp;rhs, const Vector&lt; T &gt; &amp;x, Vector&lt; T &gt; &amp;out)</div><div class="ttdoc">用当前近似解直接重算真实残差。</div><div class="ttdef"><b>Definition</b> Iteration.cuh:124</div></div>
+<div class="ttc" id="aclassemberfield_1_1operators_1_1IterationOperations_html"><div class="ttname"><a href="classemberfield_1_1operators_1_1IterationOperations.html">emberfield::operators::IterationOperations</a></div><div class="ttdoc">在已有 SpMV 资源及 BLAS 句柄上执行迭代所需的矩阵和向量原语。</div><div class="ttdef"><b>Definition</b> Iteration.cuh:121</div></div>
+<div class="ttc" id="aclassemberfield_1_1operators_1_1IterationOperations_html_ab39721d157fbad2ab0111956623e850a"><div class="ttname"><a href="classemberfield_1_1operators_1_1IterationOperations.html#ab39721d157fbad2ab0111956623e850a">emberfield::operators::IterationOperations::residual</a></div><div class="ttdeci">void residual(const Vector&lt; T &gt; &amp;rhs, const Vector&lt; T &gt; &amp;x, Vector&lt; T &gt; &amp;out)</div><div class="ttdoc">用当前近似解直接重算真实残差。</div><div class="ttdef"><b>Definition</b> Iteration.cuh:162</div></div>
 </div><!-- fragment --></dd></dl>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
@@ -243,6 +246,99 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
     <tr><td class="paramname">std::invalid_argument</td><td>向量布局或形状不匹配。 </td></tr>
     <tr><td class="paramname">std::length_error</td><td>超出库计数范围。 </td></tr>
     <tr><td class="paramname">std::runtime_error</td><td>库或设备执行失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a64b04514145ecd7d012e4ddb42305815" name="a64b04514145ecd7d012e4ddb42305815"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64b04514145ecd7d012e4ddb42305815">&#9670;&#160;</a></span>chebyshevUpdate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classemberfield_1_1operators_1_1IterationOperations.html">emberfield::operators::IterationOperations</a>&lt; T, I &gt;::chebyshevUpdate </td>
+          <td>(</td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>alpha</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>beta</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramname"><em>input</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramname"><em>direction</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; *&#160;</td>
+          <td class="paramname"><em>inverse</em> = <code>nullptr</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; *&#160;</td>
+          <td class="paramname"><em>product</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>在一次设备遍历中更新 <a class="el" href="classemberfield_1_1Chebyshev.html" title="从调用方的初值执行按真实残差停止的预条件 Chebyshev 半迭代。">Chebyshev</a> 方向与解。 </p>
+<p>inverse 与 product 同时提供时，由右端和旧解乘积计算 z = D⁻¹(b − Ax)。 两者为空时，input 保存外部预条件动作得到的 z。随后以一次设备遍历执行 direction ← alpha*z + beta*direction 和 x ← x + direction。beta 为零时覆盖方向。</p>
+<dl class="section user"><dt>调度与检查</dt><dd>检查向量形状、存储类型和设备归属。检查通过后，空向量直接返回。 非空批次切换到绑定设备，在计划关联流提交更新并等待完成，随后恢复调用前的设备。 复用借用计划和调用方传入的向量。若执行失败，方向与解可能已被部分写入。</dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">alpha</td><td>本轮预条件残差系数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">beta</td><td>旧方向系数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">input</td><td>预条件残差或本轮右端。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">direction</td><td>当前校正方向。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">x</td><td>当前近似解。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">inverse</td><td>可选逆对角。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">product</td><td>可选的旧解矩阵乘积，与 inverse 成对提供。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>非空向量为已绑定设备上的全局存储，读写数组互不重叠。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>向量尺寸、设备或存储不符合要求，或可选参数未成对提供。 </td></tr>
+    <tr><td class="paramname">std::length_error</td><td>向量长度超出启动计数支持范围。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>CUDA 启动或同步失败。 </td></tr>
   </table>
   </dd>
 </dl>
