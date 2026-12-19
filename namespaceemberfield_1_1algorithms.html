@@ -124,6 +124,9 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1algorithms_1_1ChebyshevRecurrence.html">ChebyshevRecurrence</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">为一次半迭代生成归一化的第一类 <a class="el" href="classemberfield_1_1Chebyshev.html" title="从调用方的初值执行按真实残差停止的预条件 Chebyshev 半迭代。">Chebyshev</a> 系数。  <a href="classemberfield_1_1algorithms_1_1ChebyshevRecurrence.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1algorithms_1_1GmresWorkspace.html">GmresWorkspace</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用一次重启周期的设备向量及小型最小二乘工作区。  <a href="structemberfield_1_1algorithms_1_1GmresWorkspace.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="concepts" name="concepts"></a>
 Concepts</h2></td></tr>
@@ -175,6 +178,11 @@ requires requires(O&amp; op, const <a class="el" href="classemberfield_1_1Vector
 <tr class="memitem:afdbe10739ec87259b192b64ec3fea86c"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1SolveResult.html">SolveResult</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms.html#afdbe10739ec87259b192b64ec3fea86c">chebyshev</a> (int maxIterations, T rtol, T atol, T lower, T upper, O &amp;ops, P &amp;precondition, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;residual, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;correction, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;direction, Notify &amp;notify)</td></tr>
 <tr class="memdesc:afdbe10739ec87259b192b64ec3fea86c"><td class="mdescLeft">&#160;</td><td class="mdescRight">用固定预条件动作执行 <a class="el" href="classemberfield_1_1Chebyshev.html" title="从调用方的初值执行按真实残差停止的预条件 Chebyshev 半迭代。">Chebyshev</a> 迭代，按真实残差判断终止。  <br /></td></tr>
 <tr class="separator:afdbe10739ec87259b192b64ec3fea86c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab03ca7eca1ff9e5e106384ddfe856fc9" id="r_ab03ca7eca1ff9e5e106384ddfe856fc9"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T, class Operations , class Precondition , class Observer &gt; <br />
+requires KrylovOperations&lt;Operations, T&gt; &amp;&amp; PreconditionAction&lt;Precondition, T&gt; &amp;&amp; IterationSink&lt;Observer, T&gt;</td></tr>
+<tr class="memitem:ab03ca7eca1ff9e5e106384ddfe856fc9"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1SolveResult.html">SolveResult</a>&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms.html#ab03ca7eca1ff9e5e106384ddfe856fc9">gmres</a> (int maxIterations, T relativeTolerance, T absoluteTolerance, Operations &amp;operations, Precondition &amp;precondition, <a class="el" href="structemberfield_1_1algorithms_1_1GmresWorkspace.html">GmresWorkspace</a>&lt; T &gt; s, Observer &amp;observe)</td></tr>
+<tr class="memdesc:ab03ca7eca1ff9e5e106384ddfe856fc9"><td class="mdescLeft">&#160;</td><td class="mdescRight">以重启 GMRES 最小化原系统残差并写回近似解。  <br /></td></tr>
+<tr class="separator:ab03ca7eca1ff9e5e106384ddfe856fc9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4484171b99fb8fca91a2e86834e00afe" id="r_a4484171b99fb8fca91a2e86834e00afe"><td class="memTemplParams" colspan="2">template&lt;linalg::Scalar T, class O &gt; <br />
 requires JacobiOperations&lt;O, T&gt;</td></tr>
 <tr class="memitem:a4484171b99fb8fca91a2e86834e00afe"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms.html#a4484171b99fb8fca91a2e86834e00afe">jacobi</a> (int sweeps, T weight, O &amp;operations, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;inverse, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;rhs, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;x, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; T &gt; &amp;product)</td></tr>
@@ -816,6 +824,107 @@ template&lt;linalg::Scalar T, CsrIndex I&gt; </div>
 <div class="line"><a class="code hl_function" href="namespaceemberfield_1_1algorithms.html#a3a423b1751f281d172157ad361517980">emberfield::algorithms::chebyshevSmooth</a>(3, lower, upper, operations, inverse, rhs, x, product, direction);</div>
 <div class="ttc" id="anamespaceemberfield_1_1algorithms_html_a76f7b0cd6260ce8943c8acf5849acf37"><div class="ttname"><a href="namespaceemberfield_1_1algorithms.html#a76f7b0cd6260ce8943c8acf5849acf37">emberfield::algorithms::estimateChebyshevSmoothingInterval</a></div><div class="ttdeci">std::pair&lt; T, T &gt; estimateChebyshevSmoothingInterval(const CsrMatrix&lt; T, I &gt; &amp;matrix, const Vector&lt; T &gt; &amp;inverse, T fraction)</div><div class="ttdoc">为对角缩放 Chebyshev 平滑选择目标谱段。</div><div class="ttdef"><b>Definition</b> Chebyshev.cuh:139</div></div>
 </div><!-- fragment --> 
+</div>
+</div>
+<a id="ab03ca7eca1ff9e5e106384ddfe856fc9" name="ab03ca7eca1ff9e5e106384ddfe856fc9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab03ca7eca1ff9e5e106384ddfe856fc9">&#9670;&#160;</a></span>gmres()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;linalg::Scalar T, class Operations , class Precondition , class Observer &gt; <br />
+requires KrylovOperations&lt;Operations, T&gt; &amp;&amp; PreconditionAction&lt;Precondition, T&gt; &amp;&amp; IterationSink&lt;Observer, T&gt;</div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structemberfield_1_1SolveResult.html">SolveResult</a>&lt; T &gt; emberfield::algorithms::gmres </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>maxIterations</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>relativeTolerance</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>absoluteTolerance</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Operations &amp;&#160;</td>
+          <td class="paramname"><em>operations</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Precondition &amp;&#160;</td>
+          <td class="paramname"><em>precondition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structemberfield_1_1algorithms_1_1GmresWorkspace.html">GmresWorkspace</a>&lt; T &gt;&#160;</td>
+          <td class="paramname"><em>s</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Observer &amp;&#160;</td>
+          <td class="paramname"><em>observe</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>以重启 GMRES 最小化原系统残差并写回近似解。 </p>
+<p>初始残差为 r = b − Ax，停止阈值为 max(atol, rtol × ||b||₂)。 初值达标或总预算为零时直接返回。每个周期以 r / ||r||₂ 开始， 实际步数上限取工作区容量与剩余总预算的较小值。</p>
+<dl class="section user"><dt>Arnoldi 扩展与最小二乘更新</dt><dd><ol type="1">
+<li>对当前基向量应用右预条件，再以原矩阵乘预条件输出，得到 w = A B v_j。</li>
+<li>以当前各列 v_i 为基执行两遍经典 Gram–Schmidt。每遍先计算一组点积， 再扣除同一组投影，并更新本列的 Hessenberg 系数。两遍结束后的 ||w||₂ 是本列次对角量。</li>
+<li>将此前的 Givens 旋转作用于本列，再用当前对角和次对角量建立新旋转。旋转后 最小二乘右端的末端分量绝对值给出残差估计。若本周期继续，将 w 归一化为新基向量。</li>
+<li>周期结束时，用已接受的上三角部分回代得到 y，将原基组合 Vy 交给 B，再更新 x。 固定线性契约使 B(Vy) 等于预条件后各列的同系数组合。</li>
+</ol>
+</dd></dl>
+<dl class="section user"><dt>重启与真实残差</dt><dd>残差估计达到阈值、周期长度用尽或新方向相关时结束当前周期。若已有可用列， 形成校正后重新计算 b − Ax，只有该范数达标才返回 Converged。估计达标而真实残差仍超限时， 若仍可继续，则用真实残差重启。总预算用尽且超限时返回 MaxIterations。</dd></dl>
+<p>方向相关阈值取机器精度乘以未正交化方向的范数。旋转后的新对角量低于或等于该阈值时， 当前列不参加回代。次对角量低于或等于阈值但新对角有效时，当前列仍参与解更新。 相关导致无法继续且真实残差超限时返回 Breakdown。遇到非有限递推量时可提前返回 NonFinite，报告对应已提交的近似解。一次已进入但中断的 Arnoldi 步仍计入总步数。</p>
+<dl class="section user"><dt>观察与代价</dt><dd>初始和最终事件使用真实残差。周期内继续扩展时报告递推估计，周期结束时报告更新后的 真实残差。每步使用一次预条件动作、一次 SpMV 以及随列数增长的点积和向量更新。 形成周期校正需要额外的预条件应用和真实残差计算。算法复用工作区，在调用中无长期资源转移。</dd></dl>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>向量和主机工作区的实数精度。 </td></tr>
+    <tr><td class="paramname">Operations</td><td>绑定原系统矩阵的 Krylov 运算类型。 </td></tr>
+    <tr><td class="paramname">Precondition</td><td>已针对原系统准备的固定线性预条件动作。 </td></tr>
+    <tr><td class="paramname">Observer</td><td>同步观察接口。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">maxIterations</td><td>总 Arnoldi 步数预算，零表示只检查初值。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">relativeTolerance</td><td>非负且小于 1 的有限相对容差。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">absoluteTolerance</td><td>非负且有限的绝对容差。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">operations</td><td>借用的矩阵和向量运算。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">precondition</td><td>借用的右预条件动作。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">s</td><td>借用的输入、原位解、设备工作向量及主机小系统暂存。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">observe</td><td>同步的无异常回调，报告初始、迭代及终止事件。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>调用方已校验参数范围。有正迭代预算时，basis_.size() - 1 在正 int 范围内， 主机缓冲容量符合 <a class="el" href="structemberfield_1_1algorithms_1_1GmresWorkspace.html" title="借用一次重启周期的设备向量及小型最小二乘工作区。">GmresWorkspace</a> 的布局要求。 </dd>
+<dd>
+实际使用的设备向量与矩阵契合，等阶、同设备、使用 Global 存储且互不重叠。 预条件动作与矩阵同源且固定线性。调用期间不得并发改写借用资源。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>终止状态、尝试步数和最终真实残差。零右端时相对残差字段使用绝对残差。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>借用运算或预条件动作抛出的异常直接传播，工作区可能已经部分更新。 </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structemberfield_1_1algorithms_1_1GmresWorkspace.html" title="借用一次重启周期的设备向量及小型最小二乘工作区。">emberfield::algorithms::GmresWorkspace</a> </dd></dl>
+
 </div>
 </div>
 <a id="a4484171b99fb8fca91a2e86834e00afe" name="a4484171b99fb8fca91a2e86834e00afe"></a>

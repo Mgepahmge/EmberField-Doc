@@ -99,8 +99,9 @@ Inheritance diagram for emberfield::Solver&lt; T, I &gt;:</div>
   <map id="emberfield::Solver_3C_20T_2C_20I_20_3E_map" name="emberfield::Solver_3C_20T_2C_20I_20_3E_map">
 <area href="classemberfield_1_1BiCgStab.html" title="用独占预条件组件及复用的设备资源执行BiCGStab。" alt="emberfield::BiCgStab&lt; T, I &gt;" shape="rect" coords="0,56,184,80"/>
 <area href="classemberfield_1_1Chebyshev.html" title="从调用方的初值执行按真实残差停止的预条件 Chebyshev 半迭代。" alt="emberfield::Chebyshev&lt; T, I &gt;" shape="rect" coords="194,56,378,80"/>
-<area href="classemberfield_1_1Pcg.html" title="用独占预条件组件及复用的设备资源执行PCG。" alt="emberfield::Pcg&lt; T, I &gt;" shape="rect" coords="388,56,572,80"/>
-<area href="classemberfield_1_1Richardson.html" title="用独占预条件组件及复用的设备资源执行预条件 Richardson。" alt="emberfield::Richardson&lt; T, I &gt;" shape="rect" coords="582,56,766,80"/>
+<area href="classemberfield_1_1Gmres.html" title="以重启 GMRES 求解一般实数 CSR 线性系统。" alt="emberfield::Gmres&lt; T, I &gt;" shape="rect" coords="388,56,572,80"/>
+<area href="classemberfield_1_1Pcg.html" title="用独占预条件组件及复用的设备资源执行PCG。" alt="emberfield::Pcg&lt; T, I &gt;" shape="rect" coords="582,56,766,80"/>
+<area href="classemberfield_1_1Richardson.html" title="用独占预条件组件及复用的设备资源执行预条件 Richardson。" alt="emberfield::Richardson&lt; T, I &gt;" shape="rect" coords="776,56,960,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -350,7 +351,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 <dl class="section pre"><dt>Precondition</dt><dd>已成功 setup。向量与矩阵的阶数和设备一致，外部冲突访问已完成。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>含终止原因、轮数和最终真实残差的求解报告。 </dd></dl>
 
-<p>Implemented in <a class="el" href="classemberfield_1_1BiCgStab.html#a1cb48cdfeb096af7eb71b5f5a6de1cfd">emberfield::BiCgStab&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Chebyshev.html#ad0005085c57a76f944907cee3a61f8a1">emberfield::Chebyshev&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Pcg.html#a124e4c4de0a78bd1a82d90755b7e5328">emberfield::Pcg&lt; T, I &gt;</a>, and <a class="el" href="classemberfield_1_1Richardson.html#abed9c81c705efa2c1da370b8f98a4d96">emberfield::Richardson&lt; T, I &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classemberfield_1_1BiCgStab.html#a1cb48cdfeb096af7eb71b5f5a6de1cfd">emberfield::BiCgStab&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Chebyshev.html#ad0005085c57a76f944907cee3a61f8a1">emberfield::Chebyshev&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Gmres.html#ad517c7c65ad8cff3ad8fe4258715213a">emberfield::Gmres&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Pcg.html#a124e4c4de0a78bd1a82d90755b7e5328">emberfield::Pcg&lt; T, I &gt;</a>, and <a class="el" href="classemberfield_1_1Richardson.html#abed9c81c705efa2c1da370b8f98a4d96">emberfield::Richardson&lt; T, I &gt;</a>.</p>
 
 </div>
 </div>
@@ -527,7 +528,7 @@ template&lt;linalg::Scalar T, CsrIndex I = int&gt; </div>
 <dl class="section pre"><dt>Precondition</dt><dd>外部矩阵写入已完成，求解器空闲。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>CG、BiCGStab 和 <a class="el" href="classemberfield_1_1Richardson.html" title="用独占预条件组件及复用的设备资源执行预条件 Richardson。">Richardson</a> 在重新准备开始时释放旧迭代状态。 </dd></dl>
 
-<p>Implemented in <a class="el" href="classemberfield_1_1BiCgStab.html#a3cec64a952e6dbc2b98f48960279fe9b">emberfield::BiCgStab&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Chebyshev.html#a915a5cef05c157025f6831403e9c990f">emberfield::Chebyshev&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Pcg.html#a2a1830ea96de6e452bce0e9dc8e2149f">emberfield::Pcg&lt; T, I &gt;</a>, and <a class="el" href="classemberfield_1_1Richardson.html#ae8ca0f83bd87713505f8d92f0aaae042">emberfield::Richardson&lt; T, I &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classemberfield_1_1BiCgStab.html#a3cec64a952e6dbc2b98f48960279fe9b">emberfield::BiCgStab&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Chebyshev.html#a915a5cef05c157025f6831403e9c990f">emberfield::Chebyshev&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Gmres.html#a180bc6ca953c64c73734d6c3130f1a9b">emberfield::Gmres&lt; T, I &gt;</a>, <a class="el" href="classemberfield_1_1Pcg.html#a2a1830ea96de6e452bce0e9dc8e2149f">emberfield::Pcg&lt; T, I &gt;</a>, and <a class="el" href="classemberfield_1_1Richardson.html#ae8ca0f83bd87713505f8d92f0aaae042">emberfield::Richardson&lt; T, I &gt;</a>.</p>
 
 </div>
 </div>
