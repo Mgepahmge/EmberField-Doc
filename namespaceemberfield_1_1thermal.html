@@ -143,6 +143,15 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1LocalVector.html">LocalVector</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有一个单元或边界侧的主机局部向量。  <a href="classemberfield_1_1thermal_1_1LocalVector.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1MaterialElementBatchOutput.html">MaterialElementBatchOutput</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用连续布局的设备输出数组。  <a href="structemberfield_1_1thermal_1_1MaterialElementBatchOutput.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1MaterialElementBatchView.html">MaterialElementBatchView</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用同类 P1 单元的设备求积表和物性样本。  <a href="structemberfield_1_1thermal_1_1MaterialElementBatchView.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1MaterialElementStatus.html">MaterialElementStatus</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存一个单元的结果状态及失败点。  <a href="structemberfield_1_1thermal_1_1MaterialElementStatus.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">MaterialPointSample</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存一个积分点的候选温度、物性和首个失败的诊断信息。  <a href="structemberfield_1_1thermal_1_1MaterialPointSample.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -186,6 +195,17 @@ Enumerations</h2></td></tr>
  }</td></tr>
 <tr class="memdesc:adafb9c4d4e5e773b7ab2e09b8de10db6"><td class="mdescLeft">&#160;</td><td class="mdescRight">标记焓差求积的完成或失败原因。  <a href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6">More...</a><br /></td></tr>
 <tr class="separator:adafb9c4d4e5e773b7ab2e09b8de10db6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ee3e1a5db6d2025b818686264c111be" id="r_a5ee3e1a5db6d2025b818686264c111be"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a5ee3e1a5db6d2025b818686264c111be">MaterialElementCode</a> { <br />
+&#160;&#160;<a class="el" href="namespaceemberfield_1_1thermal.html#a5ee3e1a5db6d2025b818686264c111bea444bcb3a3fcf8389296c49467f27e1d6">ok</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#a5ee3e1a5db6d2025b818686264c111bea3e3fbad0271627c6b2841c1a42b6dd3b">invalidScale</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#a5ee3e1a5db6d2025b818686264c111bea2ad2b920a591e6e892065bee54271c02">invalidSample</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#a5ee3e1a5db6d2025b818686264c111bea1c8c86de8577ab0ed29aab58a03469ab">numericalOverflow</a>
+, <br />
+&#160;&#160;<a class="el" href="namespaceemberfield_1_1thermal.html#a5ee3e1a5db6d2025b818686264c111beaad0aea45c0ba86eaa3e93f7ebacf623e">numericalUnderflow</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:a5ee3e1a5db6d2025b818686264c111be"><td class="mdescLeft">&#160;</td><td class="mdescRight">表示一个单元的积分是否成功。  <a href="namespaceemberfield_1_1thermal.html#a5ee3e1a5db6d2025b818686264c111be">More...</a><br /></td></tr>
+<tr class="separator:a5ee3e1a5db6d2025b818686264c111be"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a985c8c7decd87e7aff18d1ffa9c888d7" id="r_a985c8c7decd87e7aff18d1ffa9c888d7"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a985c8c7decd87e7aff18d1ffa9c888d7">PointTemperatureStatus</a> { <a class="el" href="namespaceemberfield_1_1thermal.html#a985c8c7decd87e7aff18d1ffa9c888d7a444bcb3a3fcf8389296c49467f27e1d6">ok</a>
 , <a class="el" href="namespaceemberfield_1_1thermal.html#a985c8c7decd87e7aff18d1ffa9c888d7a954738fc7ba1798d921ea2cbe34de374">invalidStencil</a>
 , <a class="el" href="namespaceemberfield_1_1thermal.html#a985c8c7decd87e7aff18d1ffa9c888d7a32a7f0fe3d47129bc91643c487fd3e11">nonFinite</a>
@@ -420,6 +440,43 @@ Functions</h2></td></tr>
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a86d45c59c3657c3d2a99466d573634dda1a66ab62bfc858b7bcf9e01aa9cd1841" name="a86d45c59c3657c3d2a99466d573634dda1a66ab62bfc858b7bcf9e01aa9cd1841"></a>Cell&#160;</td><td class="fielddoc"><p>体单元批次。 </p>
 </td></tr>
 <tr><td class="fieldname"><a id="a86d45c59c3657c3d2a99466d573634dda0b16659cd14eb8ec2cc6869c9c0f6f7e" name="a86d45c59c3657c3d2a99466d573634dda0b16659cd14eb8ec2cc6869c9c0f6f7e"></a>Facet&#160;</td><td class="fielddoc"><p>边界面批次。 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="a5ee3e1a5db6d2025b818686264c111be" name="a5ee3e1a5db6d2025b818686264c111be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ee3e1a5db6d2025b818686264c111be">&#9670;&#160;</a></span>MaterialElementCode</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespaceemberfield_1_1thermal.html#a5ee3e1a5db6d2025b818686264c111be">emberfield::thermal::MaterialElementCode</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>表示一个单元的积分是否成功。 </p>
+<p>这些状态描述已经进入积分流程的单元。批次形状、主机输出长度及 CUDA 调用错误由相应接口抛出异常。调用方依据状态读取本次单元输出，或定位失败的输入。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a5ee3e1a5db6d2025b818686264c111bea444bcb3a3fcf8389296c49467f27e1d6" name="a5ee3e1a5db6d2025b818686264c111bea444bcb3a3fcf8389296c49467f27e1d6"></a>ok&#160;</td><td class="fielddoc"><p>所请求的全部局部贡献可使用。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a5ee3e1a5db6d2025b818686264c111bea3e3fbad0271627c6b2841c1a42b6dd3b" name="a5ee3e1a5db6d2025b818686264c111bea3e3fbad0271627c6b2841c1a42b6dd3b"></a>invalidScale&#160;</td><td class="fielddoc"><p>厚度非法或三维尺度不为 1。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a5ee3e1a5db6d2025b818686264c111bea2ad2b920a591e6e892065bee54271c02" name="a5ee3e1a5db6d2025b818686264c111bea2ad2b920a591e6e892065bee54271c02"></a>invalidSample&#160;</td><td class="fielddoc"><p>材料取样失败，或样本数值不满足本次积分契约。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a5ee3e1a5db6d2025b818686264c111bea1c8c86de8577ab0ed29aab58a03469ab" name="a5ee3e1a5db6d2025b818686264c111bea1c8c86de8577ab0ed29aab58a03469ab"></a>numericalOverflow&#160;</td><td class="fielddoc"><p>至少一个局部乘加非有限。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a5ee3e1a5db6d2025b818686264c111beaad0aea45c0ba86eaa3e93f7ebacf623e" name="a5ee3e1a5db6d2025b818686264c111beaad0aea45c0ba86eaa3e93f7ebacf623e"></a>numericalUnderflow&#160;</td><td class="fielddoc"><p>要求非零的矩阵贡献全部消失。 </p>
 </td></tr>
 </table>
 

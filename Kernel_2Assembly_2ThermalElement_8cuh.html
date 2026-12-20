@@ -92,7 +92,9 @@ $(function() {
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;<a class="el" href="Scalar_8cuh_source.html">Core/DataStructure/Scalar.cuh</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="CudaBuffer_8cuh_source.html">Core/DataStructure/Storage/CudaBuffer.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="MaterialElement_8cuh_source.html">Core/DataStructure/Thermal/MaterialElement.cuh</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="Samples_8cuh_source.html">Core/DataStructure/Thermal/Samples.cuh</a>&gt;</code><br />
+<code>#include &lt;cfloat&gt;</code><br />
 <code>#include &lt;cmath&gt;</code><br />
 <code>#include &lt;cstdint&gt;</code><br />
 </div><table class="memberdecls">
@@ -116,9 +118,18 @@ Functions</h2></td></tr>
 <tr class="memitem:a909da84a25276d087250057e18fdb387" id="r_a909da84a25276d087250057e18fdb387"><td class="memItemLeft" align="right" valign="top">__device__ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1element.html#a909da84a25276d087250057e18fdb387">emberfield::kernels::element::finite</a> (double x, int &amp;error)</td></tr>
 <tr class="memdesc:a909da84a25276d087250057e18fdb387"><td class="mdescLeft">&#160;</td><td class="mdescRight">记录局部热积分中出现的非有限值。  <br /></td></tr>
 <tr class="separator:a909da84a25276d087250057e18fdb387"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af0bf06985b7201f5a87631ec708c0577" id="r_af0bf06985b7201f5a87631ec708c0577"><td class="memItemLeft" align="right" valign="top">__device__ int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1element.html#af0bf06985b7201f5a87631ec708c0577">emberfield::kernels::element::accumulateElement</a> (std::size_t e, unsigned n, unsigned qCount, unsigned d, int op, const double *weights, const double *values, const double *gradients, const double *coefficient, const double *ambient, const double *scales, const <a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">MaterialPointSample</a> *materialSamples, double *matrix, double *load)</td></tr>
+<tr class="memdesc:af0bf06985b7201f5a87631ec708c0577"><td class="mdescLeft">&#160;</td><td class="mdescRight">将一个单元的积分累加到线程私有矩阵和载荷。  <br /></td></tr>
+<tr class="separator:af0bf06985b7201f5a87631ec708c0577"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7e8c1acdbc2c615f0951022054063d4d" id="r_a7e8c1acdbc2c615f0951022054063d4d"><td class="memItemLeft" align="right" valign="top">__global__ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1element.html#a7e8c1acdbc2c615f0951022054063d4d">emberfield::kernels::element::elementKernel</a> (std::size_t count, unsigned n, unsigned qCount, unsigned d, int op, const double *weights, const double *values, const double *gradients, const double *coefficient, const double *ambient, const double *scales, double *matrices, double *loads, int *errors)</td></tr>
 <tr class="memdesc:a7e8c1acdbc2c615f0951022054063d4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">分批计算热单元矩阵及局部载荷，并逐实体报告数值状态。  <br /></td></tr>
 <tr class="separator:a7e8c1acdbc2c615f0951022054063d4d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee85b714e537d7ef62256ada99194c9a" id="r_aee85b714e537d7ef62256ada99194c9a"><td class="memItemLeft" align="right" valign="top">__host__ __device__ std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1element.html#aee85b714e537d7ef62256ada99194c9a">emberfield::kernels::element::firstInvalidMaterialPoint</a> (const <a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">MaterialPointSample</a> *samples, std::size_t count, bool transient)</td></tr>
+<tr class="memdesc:aee85b714e537d7ef62256ada99194c9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">定位首个不可用于单元积分的物性样本。  <br /></td></tr>
+<tr class="separator:aee85b714e537d7ef62256ada99194c9a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a16f3d6aa2d1910c7d68cb2ac21ccb3c4" id="r_a16f3d6aa2d1910c7d68cb2ac21ccb3c4"><td class="memItemLeft" align="right" valign="top">__global__ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1element.html#a16f3d6aa2d1910c7d68cb2ac21ccb3c4">emberfield::kernels::element::materialElementKernel</a> (<a class="el" href="structemberfield_1_1thermal_1_1MaterialElementBatchView.html">MaterialElementBatchView</a> batch, <a class="el" href="structemberfield_1_1thermal_1_1MaterialElementBatchOutput.html">MaterialElementBatchOutput</a> out)</td></tr>
+<tr class="memdesc:a16f3d6aa2d1910c7d68cb2ac21ccb3c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">从驻留设备的积分点物性样本生成单元矩阵和焓差向量。  <br /></td></tr>
+<tr class="separator:a16f3d6aa2d1910c7d68cb2ac21ccb3c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0f8a65d262ccbe55f5ff6230d7cd08a4" id="r_a0f8a65d262ccbe55f5ff6230d7cd08a4"><td class="memItemLeft" align="right" valign="top">__global__ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1element.html#a0f8a65d262ccbe55f5ff6230d7cd08a4">emberfield::kernels::element::addKernel</a> (std::size_t count, unsigned n, const double *a, const double *b, double *out, int *errors)</td></tr>
 <tr class="memdesc:a0f8a65d262ccbe55f5ff6230d7cd08a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">对同一实体批中的两组载荷逐局部自由度相加。  <br /></td></tr>
 <tr class="separator:a0f8a65d262ccbe55f5ff6230d7cd08a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -126,7 +137,7 @@ Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>实现设备批量热积分和局部载荷相加 kernel。 </p>
 <dl class="section author"><dt>Author</dt><dd>Mgepahmge (<a href="https://github.com/Mgepahmge">https://github.com/Mgepahmge</a>) </dd></dl>
-<p>elementKernel 对均质批次执行体积分或侧积分，每个实体的矩阵、载荷和数值状态分别写出。 带权贡献通过 scaledProduct 计算，addKernel 用于合并局部自由度顺序一致的载荷。 调用方提供设备积分表和结果存储，并在计算完成后解释逐实体状态。 </p>
+<p>elementKernel 对均质批次执行体积分或侧积分，每个实体的矩阵、载荷和数值状态分别写出。 带权贡献通过 scaledProduct 计算，addKernel 用于合并局部自由度顺序一致的载荷。 调用方提供设备积分表和结果存储，并在计算完成后解释逐实体状态。 materialElementKernel 直接读取变物性样本，复用相同的积分计算，并按单元提交全部贡献。 </p>
 </div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

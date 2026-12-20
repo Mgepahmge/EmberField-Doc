@@ -98,9 +98,18 @@ Functions</h2></td></tr>
 <tr class="memitem:a909da84a25276d087250057e18fdb387" id="r_a909da84a25276d087250057e18fdb387"><td class="memItemLeft" align="right" valign="top">__device__ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1element.html#a909da84a25276d087250057e18fdb387">finite</a> (double x, int &amp;error)</td></tr>
 <tr class="memdesc:a909da84a25276d087250057e18fdb387"><td class="mdescLeft">&#160;</td><td class="mdescRight">记录局部热积分中出现的非有限值。  <br /></td></tr>
 <tr class="separator:a909da84a25276d087250057e18fdb387"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af0bf06985b7201f5a87631ec708c0577" id="r_af0bf06985b7201f5a87631ec708c0577"><td class="memItemLeft" align="right" valign="top">__device__ int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1element.html#af0bf06985b7201f5a87631ec708c0577">accumulateElement</a> (std::size_t e, unsigned n, unsigned qCount, unsigned d, int op, const double *weights, const double *values, const double *gradients, const double *coefficient, const double *ambient, const double *scales, const <a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">MaterialPointSample</a> *materialSamples, double *matrix, double *load)</td></tr>
+<tr class="memdesc:af0bf06985b7201f5a87631ec708c0577"><td class="mdescLeft">&#160;</td><td class="mdescRight">将一个单元的积分累加到线程私有矩阵和载荷。  <br /></td></tr>
+<tr class="separator:af0bf06985b7201f5a87631ec708c0577"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7e8c1acdbc2c615f0951022054063d4d" id="r_a7e8c1acdbc2c615f0951022054063d4d"><td class="memItemLeft" align="right" valign="top">__global__ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1element.html#a7e8c1acdbc2c615f0951022054063d4d">elementKernel</a> (std::size_t count, unsigned n, unsigned qCount, unsigned d, int op, const double *weights, const double *values, const double *gradients, const double *coefficient, const double *ambient, const double *scales, double *matrices, double *loads, int *errors)</td></tr>
 <tr class="memdesc:a7e8c1acdbc2c615f0951022054063d4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">分批计算热单元矩阵及局部载荷，并逐实体报告数值状态。  <br /></td></tr>
 <tr class="separator:a7e8c1acdbc2c615f0951022054063d4d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee85b714e537d7ef62256ada99194c9a" id="r_aee85b714e537d7ef62256ada99194c9a"><td class="memItemLeft" align="right" valign="top">__host__ __device__ std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1element.html#aee85b714e537d7ef62256ada99194c9a">firstInvalidMaterialPoint</a> (const <a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">MaterialPointSample</a> *samples, std::size_t count, bool transient)</td></tr>
+<tr class="memdesc:aee85b714e537d7ef62256ada99194c9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">定位首个不可用于单元积分的物性样本。  <br /></td></tr>
+<tr class="separator:aee85b714e537d7ef62256ada99194c9a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a16f3d6aa2d1910c7d68cb2ac21ccb3c4" id="r_a16f3d6aa2d1910c7d68cb2ac21ccb3c4"><td class="memItemLeft" align="right" valign="top">__global__ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1element.html#a16f3d6aa2d1910c7d68cb2ac21ccb3c4">materialElementKernel</a> (<a class="el" href="structemberfield_1_1thermal_1_1MaterialElementBatchView.html">MaterialElementBatchView</a> batch, <a class="el" href="structemberfield_1_1thermal_1_1MaterialElementBatchOutput.html">MaterialElementBatchOutput</a> out)</td></tr>
+<tr class="memdesc:a16f3d6aa2d1910c7d68cb2ac21ccb3c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">从驻留设备的积分点物性样本生成单元矩阵和焓差向量。  <br /></td></tr>
+<tr class="separator:a16f3d6aa2d1910c7d68cb2ac21ccb3c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0f8a65d262ccbe55f5ff6230d7cd08a4" id="r_a0f8a65d262ccbe55f5ff6230d7cd08a4"><td class="memItemLeft" align="right" valign="top">__global__ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1element.html#a0f8a65d262ccbe55f5ff6230d7cd08a4">addKernel</a> (std::size_t count, unsigned n, const double *a, const double *b, double *out, int *errors)</td></tr>
 <tr class="memdesc:a0f8a65d262ccbe55f5ff6230d7cd08a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">对同一实体批中的两组载荷逐局部自由度相加。  <br /></td></tr>
 <tr class="separator:a0f8a65d262ccbe55f5ff6230d7cd08a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -108,6 +117,136 @@ Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>计算热单元矩阵和载荷所需的批量积分。 </p>
 </div><h2 class="groupheader">Function Documentation</h2>
+<a id="af0bf06985b7201f5a87631ec708c0577" name="af0bf06985b7201f5a87631ec708c0577"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0bf06985b7201f5a87631ec708c0577">&#9670;&#160;</a></span>accumulateElement()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">__device__ int emberfield::kernels::element::accumulateElement </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>e</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned&#160;</td>
+          <td class="paramname"><em>n</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned&#160;</td>
+          <td class="paramname"><em>qCount</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned&#160;</td>
+          <td class="paramname"><em>d</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>op</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>weights</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>values</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>gradients</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>coefficient</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>ambient</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>scales</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">MaterialPointSample</a> *&#160;</td>
+          <td class="paramname"><em>materialSamples</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *&#160;</td>
+          <td class="paramname"><em>matrix</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *&#160;</td>
+          <td class="paramname"><em>load</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>将一个单元的积分累加到线程私有矩阵和载荷。 </p>
+<p>普通路径借用标量系数数组。物性路径在设备上直接从已有样本读取导热率、 有效体积热容或有向焓差，三个量共用相同的积分和数值检查。 调用前须将所需的局部累加数组置零。矩阵只累加上三角，由外层决定写回时机。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">e</td><td>批内单元或侧下标。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>局部自由度数，范围为 1 到 4。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">qCount</td><td>每实体的积分点数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">d</td><td>物理维数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">op</td><td>热积分编号，物性样本路径仅使用导热、容量和有符号体积分。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">weights</td><td>物理积分权重。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">values</td><td>对应各点的基函数值，导热分支不读取。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">gradients</td><td>对应各点的物理梯度，仅导热分支读取。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">coefficient</td><td>逐点标量系数，materialSamples 有效时可为空。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">ambient</td><td>逐点环境温度，仅对流分支读取。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">scales</td><td>逐实体截面尺度。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">materialSamples</td><td>逐点物性样本，普通标量路径传空。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">matrix</td><td>已清零的局部矩阵，运算不产生矩阵时可为空。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">load</td><td>已清零的局部向量，运算不产生向量时可为空。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Return values</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">0</td><td>局部贡献通过检查。 </td></tr>
+    <tr><td class="paramname">1</td><td>出现非有限乘加。 </td></tr>
+    <tr><td class="paramname">2</td><td>要求非零的矩阵贡献全部消失。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="a0f8a65d262ccbe55f5ff6230d7cd08a4" name="a0f8a65d262ccbe55f5ff6230d7cd08a4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0f8a65d262ccbe55f5ff6230d7cd08a4">&#9670;&#160;</a></span>addKernel()</h2>
 
@@ -349,6 +488,99 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="aee85b714e537d7ef62256ada99194c9a" name="aee85b714e537d7ef62256ada99194c9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee85b714e537d7ef62256ada99194c9a">&#9670;&#160;</a></span>firstInvalidMaterialPoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">__host__ __device__ std::size_t emberfield::kernels::element::firstInvalidMaterialPoint </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">MaterialPointSample</a> *&#160;</td>
+          <td class="paramname"><em>samples</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>count</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>transient</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>定位首个不可用于单元积分的物性样本。 </p>
+<p>稳态只检查取样状态及正有限导热率。瞬态还要求焓差求积成功、 有效热容为正有限值，且焓差有限。降温产生的负焓差及同温的零焓差均有效。 返回 count 时全段有效。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">samples</td><td>当前执行端可读的同一单元的逐点样本。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">count</td><td>样本数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">transient</td><td>是否要求有效热容和焓差。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>第一个非法样本的局部下标，全部通过时返回 count。 </dd></dl>
+
+</div>
+</div>
+<a id="a16f3d6aa2d1910c7d68cb2ac21ccb3c4" name="a16f3d6aa2d1910c7d68cb2ac21ccb3c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a16f3d6aa2d1910c7d68cb2ac21ccb3c4">&#9670;&#160;</a></span>materialElementKernel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">__global__ void emberfield::kernels::element::materialElementKernel </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structemberfield_1_1thermal_1_1MaterialElementBatchView.html">MaterialElementBatchView</a>&#160;</td>
+          <td class="paramname"><em>batch</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structemberfield_1_1thermal_1_1MaterialElementBatchOutput.html">MaterialElementBatchOutput</a>&#160;</td>
+          <td class="paramname"><em>out</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>从驻留设备的积分点物性样本生成单元矩阵和焓差向量。 </p>
+<p>每线程处理独立单元。检查厚度及全部样本后，使用通用积分原语计算 导热矩阵，瞬态再计算容量矩阵和有向焓差向量。全部计算通过后统一写回本单元， 并按行主序镜像矩阵上三角。失败时只写状态，保留已有的数值输出。</p>
+<dl class="section user"><dt>工作区与成本</dt><dd>单元内的导热矩阵、容量矩阵和蓄热向量在私有数组中分别累计。 一个线程依次处理其网格步幅下标，无需与其他线程共享中间量。 对 n 个局部自由度、Q 个积分点和 d 维梯度，导热耗时量级为 O(Q*n²*d)， 瞬态另包含 O(Q*n²) 的容量积分和 O(Q*n) 的焓差积分。</dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">batch</td><td>已校验的设备批次。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">out</td><td>独立的设备输出数组。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="a504796262565d1c8aadaeeb7e33ed56f" name="a504796262565d1c8aadaeeb7e33ed56f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a504796262565d1c8aadaeeb7e33ed56f">&#9670;&#160;</a></span>scaledProduct()</h2>
 
@@ -407,7 +639,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>恢复尺度后的 double 乘积。</dd></dl>
 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keywordtype">double</span> contribution = <a class="code hl_function" href="namespaceemberfield_1_1kernels_1_1element.html#a504796262565d1c8aadaeeb7e33ed56f">scaledProduct</a>(sectionScale, weight, <a class="code hl_enumvalue" href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6fa10002e09208240742432da5c80258d5a">conductivity</a>, gradientA, gradientB);</div>
-<div class="ttc" id="anamespaceemberfield_1_1kernels_1_1element_html_a504796262565d1c8aadaeeb7e33ed56f"><div class="ttname"><a href="namespaceemberfield_1_1kernels_1_1element.html#a504796262565d1c8aadaeeb7e33ed56f">emberfield::kernels::element::scaledProduct</a></div><div class="ttdeci">__device__ double scaledProduct(double a, double b, double c, double d=1, double e=1)</div><div class="ttdoc">通过尾数与指数分离计算最多五个因子的乘积。</div><div class="ttdef"><b>Definition</b> ThermalElement.cuh:44</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1kernels_1_1element_html_a504796262565d1c8aadaeeb7e33ed56f"><div class="ttname"><a href="namespaceemberfield_1_1kernels_1_1element.html#a504796262565d1c8aadaeeb7e33ed56f">emberfield::kernels::element::scaledProduct</a></div><div class="ttdeci">__device__ double scaledProduct(double a, double b, double c, double d=1, double e=1)</div><div class="ttdoc">通过尾数与指数分离计算最多五个因子的乘积。</div><div class="ttdef"><b>Definition</b> ThermalElement.cuh:47</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1thermal_html_aade4bc7946bf58a68bcc9733a849db6fa10002e09208240742432da5c80258d5a"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6fa10002e09208240742432da5c80258d5a">emberfield::thermal::MaterialSampleField::conductivity</a></div><div class="ttdeci">@ conductivity</div><div class="ttdoc">导热率温区、表达式或正值检查失败。</div></div>
 </div><!-- fragment --> 
 </div>

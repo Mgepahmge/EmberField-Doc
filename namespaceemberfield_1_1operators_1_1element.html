@@ -95,6 +95,12 @@ Functions</h2></td></tr>
 <tr class="memitem:a2a4325243ccaa4d8f07ebb5e7fcc781d" id="r_a2a4325243ccaa4d8f07ebb5e7fcc781d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1element.html#a2a4325243ccaa4d8f07ebb5e7fcc781d">addKernel</a> (std::size_t count, unsigned n, const double *a, const double *b, double *out, int *errors)</td></tr>
 <tr class="memdesc:a2a4325243ccaa4d8f07ebb5e7fcc781d"><td class="mdescLeft">&#160;</td><td class="mdescRight">逐实体累加两份布局相同的局部载荷。  <br /></td></tr>
 <tr class="separator:a2a4325243ccaa4d8f07ebb5e7fcc781d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a26e59ed5db0f2ae05ebd875abcce1294" id="r_a26e59ed5db0f2ae05ebd875abcce1294"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1element.html#a26e59ed5db0f2ae05ebd875abcce1294">firstInvalidMaterialPoint</a> (std::span&lt; const MaterialPointSample &gt; samples, bool transient)</td></tr>
+<tr class="memdesc:a26e59ed5db0f2ae05ebd875abcce1294"><td class="mdescLeft">&#160;</td><td class="mdescRight">在主机检查一段物性样本，返回首个失败点或样本总数。  <br /></td></tr>
+<tr class="separator:a26e59ed5db0f2ae05ebd875abcce1294"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4769df4b178600a0ff5456cf2f5cf554" id="r_a4769df4b178600a0ff5456cf2f5cf554"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1element.html#a4769df4b178600a0ff5456cf2f5cf554">integrateMaterialElementsBatch</a> (const MaterialElementBatchView &amp;batch, const MaterialElementBatchOutput &amp;out)</td></tr>
+<tr class="memdesc:a4769df4b178600a0ff5456cf2f5cf554"><td class="mdescLeft">&#160;</td><td class="mdescRight">从设备物性样本同步生成一批单元贡献。  <br /></td></tr>
+<tr class="separator:a4769df4b178600a0ff5456cf2f5cf554"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="a2a4325243ccaa4d8f07ebb5e7fcc781d" name="a2a4325243ccaa4d8f07ebb5e7fcc781d"></a>
@@ -286,6 +292,109 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>调用方已检查物理系数、求积规则和数组容量，设备输入与写入区互不交叠。 </dd></dl>
+
+</div>
+</div>
+<a id="a26e59ed5db0f2ae05ebd875abcce1294" name="a26e59ed5db0f2ae05ebd875abcce1294"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26e59ed5db0f2ae05ebd875abcce1294">&#9670;&#160;</a></span>firstInvalidMaterialPoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t emberfield::operators::element::firstInvalidMaterialPoint </td>
+          <td>(</td>
+          <td class="paramtype">std::span&lt; const MaterialPointSample &gt;&#160;</td>
+          <td class="paramname"><em>samples</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>transient</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>在主机检查一段物性样本，返回首个失败点或样本总数。 </p>
+<p>按局部求积顺序检查取样状态和导热率。瞬态同时检查焓差求积状态、 有效热容及焓差的可用性。检查规则与设备批量积分一致。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">samples</td><td>按同一单元的求积顺序保存的主机样本。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">transient</td><td>是否检查有效热容和焓差。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>失败点的局部下标，无失败时返回 samples.size()。 </dd></dl>
+
+</div>
+</div>
+<a id="a4769df4b178600a0ff5456cf2f5cf554" name="a4769df4b178600a0ff5456cf2f5cf554"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4769df4b178600a0ff5456cf2f5cf554">&#9670;&#160;</a></span>integrateMaterialElementsBatch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void emberfield::operators::element::integrateMaterialElementsBatch </td>
+          <td>(</td>
+          <td class="paramtype">const MaterialElementBatchView &amp;&#160;</td>
+          <td class="paramname"><em>batch</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const MaterialElementBatchOutput &amp;&#160;</td>
+          <td class="paramname"><em>out</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>从设备物性样本同步生成一批单元贡献。 </p>
+<p>直接读取取样模块产生的设备数组。几何表与材料样本必须按同一批单元 及局部积分点顺序排列。稳态只写导热矩阵，瞬态同时生成一致容量矩阵和有向蓄热向量。</p>
+<dl class="section user"><dt>启动、生命周期与状态</dt><dd>非空批在主机侧检查维数、形状、精度阶、索引范围及必需指针，然后在当前设备 的默认流上提交一次网格步幅核函数。入口检查启动并同步该流。数组、材料样本和 结果均驻留设备，空批直接返回。调用方负责实际存储容量和指针归属。</dd></dl>
+<p>每个单元独立检查截面尺度、物性样本和积分结果。成功单元写回全部所需贡献。 失败单元仅覆盖本次状态，调用方须在后续散布或残差计算前检查这些状态。 invalidSample 时可用失败点下标查询原输入记录，取得该点的物性字段和底层状态。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">batch</td><td>预先验证的同类 P1 单元积分表与材料样本。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">out</td><td>独立的设备矩阵、向量与状态数组。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>非空批对所有必需数组提供足够存储。借用的数据在当前设备有效且已对默认流可见， 输出之间以及输入与输出之间均不重叠。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>批次形状或必需指针非法。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备启动或同步失败，输出可能不完整。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section user"><dt>使用示例</dt><dd>batch 借用已准备的几何表和同序瞬态样本。下列设备数组由调用方分配。 <div class="fragment"><div class="line"><span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1thermal_1_1MaterialElementBatchOutput.html">emberfield::thermal::MaterialElementBatchOutput</a> output{</div>
+<div class="line">    deviceConductivity, deviceCapacity, deviceStorage, deviceStatus.deviceData()</div>
+<div class="line">};</div>
+<div class="line"><a class="code hl_function" href="namespaceemberfield_1_1operators_1_1element.html#a4769df4b178600a0ff5456cf2f5cf554">emberfield::operators::element::integrateMaterialElementsBatch</a>(batch, output);</div>
+<div class="line">std::vector&lt;emberfield::thermal::MaterialElementStatus&gt; status(batch.count_);</div>
+<div class="line">deviceStatus.copyToHost(status);</div>
+<div class="line"><span class="keywordflow">for</span> (std::size_t e = 0; e &lt; status.size(); ++e) {</div>
+<div class="line">    <span class="keywordflow">if</span> (status[e].code_ != <a class="code hl_enumvalue" href="namespaceemberfield_1_1thermal.html#a5ee3e1a5db6d2025b818686264c111bea444bcb3a3fcf8389296c49467f27e1d6">emberfield::thermal::MaterialElementCode::ok</a>) {</div>
+<div class="line">        reportElementFailure(e, status[e]);</div>
+<div class="line">        <span class="keywordflow">return</span>;</div>
+<div class="line">    }</div>
+<div class="line">}</div>
+<div class="ttc" id="anamespaceemberfield_1_1operators_1_1element_html_a4769df4b178600a0ff5456cf2f5cf554"><div class="ttname"><a href="namespaceemberfield_1_1operators_1_1element.html#a4769df4b178600a0ff5456cf2f5cf554">emberfield::operators::element::integrateMaterialElementsBatch</a></div><div class="ttdeci">void integrateMaterialElementsBatch(const MaterialElementBatchView &amp;batch, const MaterialElementBatchOutput &amp;out)</div><div class="ttdoc">从设备物性样本同步生成一批单元贡献。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_a5ee3e1a5db6d2025b818686264c111bea444bcb3a3fcf8389296c49467f27e1d6"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a5ee3e1a5db6d2025b818686264c111bea444bcb3a3fcf8389296c49467f27e1d6">emberfield::thermal::MaterialElementCode::ok</a></div><div class="ttdeci">@ ok</div><div class="ttdoc">所请求的全部局部贡献可使用。</div></div>
+<div class="ttc" id="astructemberfield_1_1thermal_1_1MaterialElementBatchOutput_html"><div class="ttname"><a href="structemberfield_1_1thermal_1_1MaterialElementBatchOutput.html">emberfield::thermal::MaterialElementBatchOutput</a></div><div class="ttdoc">借用连续布局的设备输出数组。</div><div class="ttdef"><b>Definition</b> MaterialElement.cuh:94</div></div>
+</div><!-- fragment --> deviceStatus 是由调用方持有的设备状态缓冲，reportElementFailure 由调用方实现。 检查通过后，三个数值输出可以继续在设备上消费。稳态调用将容量和蓄热输出同时设为空指针。 </dd></dl>
 
 </div>
 </div>

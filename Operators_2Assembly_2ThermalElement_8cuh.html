@@ -92,6 +92,7 @@ $(function() {
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;<a class="el" href="Scalar_8cuh_source.html">Core/DataStructure/Scalar.cuh</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="CudaBuffer_8cuh_source.html">Core/DataStructure/Storage/CudaBuffer.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="MaterialElement_8cuh_source.html">Core/DataStructure/Thermal/MaterialElement.cuh</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="Samples_8cuh_source.html">Core/DataStructure/Thermal/Samples.cuh</a>&gt;</code><br />
 <code>#include &lt;cmath&gt;</code><br />
 <code>#include &lt;cstdint&gt;</code><br />
@@ -114,11 +115,17 @@ Functions</h2></td></tr>
 <tr class="memitem:a2a4325243ccaa4d8f07ebb5e7fcc781d" id="r_a2a4325243ccaa4d8f07ebb5e7fcc781d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1element.html#a2a4325243ccaa4d8f07ebb5e7fcc781d">emberfield::operators::element::addKernel</a> (std::size_t count, unsigned n, const double *a, const double *b, double *out, int *errors)</td></tr>
 <tr class="memdesc:a2a4325243ccaa4d8f07ebb5e7fcc781d"><td class="mdescLeft">&#160;</td><td class="mdescRight">逐实体累加两份布局相同的局部载荷。  <br /></td></tr>
 <tr class="separator:a2a4325243ccaa4d8f07ebb5e7fcc781d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a26e59ed5db0f2ae05ebd875abcce1294" id="r_a26e59ed5db0f2ae05ebd875abcce1294"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1element.html#a26e59ed5db0f2ae05ebd875abcce1294">emberfield::operators::element::firstInvalidMaterialPoint</a> (std::span&lt; const MaterialPointSample &gt; samples, bool transient)</td></tr>
+<tr class="memdesc:a26e59ed5db0f2ae05ebd875abcce1294"><td class="mdescLeft">&#160;</td><td class="mdescRight">在主机检查一段物性样本，返回首个失败点或样本总数。  <br /></td></tr>
+<tr class="separator:a26e59ed5db0f2ae05ebd875abcce1294"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4769df4b178600a0ff5456cf2f5cf554" id="r_a4769df4b178600a0ff5456cf2f5cf554"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1element.html#a4769df4b178600a0ff5456cf2f5cf554">emberfield::operators::element::integrateMaterialElementsBatch</a> (const MaterialElementBatchView &amp;batch, const MaterialElementBatchOutput &amp;out)</td></tr>
+<tr class="memdesc:a4769df4b178600a0ff5456cf2f5cf554"><td class="mdescLeft">&#160;</td><td class="mdescRight">从设备物性样本同步生成一批单元贡献。  <br /></td></tr>
+<tr class="separator:a4769df4b178600a0ff5456cf2f5cf554"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>启动热有限元积分及局部载荷加法 kernel。 </p>
 <dl class="section author"><dt>Author</dt><dd>Mgepahmge (<a href="https://github.com/Mgepahmge">https://github.com/Mgepahmge</a>) </dd></dl>
-<p>原语借用已经对齐的设备表、系数和输出数组，按批次大小分配启动网格。数值错误按实体写入状态，调用方在读取前负责同步。 </p>
+<p>原语借用已经对齐的设备表、系数和输出数组，按批次大小分配启动网格。数值错误按实体写入状态，调用方在读取前负责同步。 变物性批次直接借用设备物性样本，并在返回前同步默认流。 </p>
 </div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

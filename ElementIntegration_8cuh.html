@@ -91,6 +91,7 @@ $(function() {
 <p>计算单元导热、容量、源及自然边界局部贡献。  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;<a class="el" href="IntegrationView_8cuh_source.html">Core/DataStructure/Thermal/IntegrationView.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="MaterialElement_8cuh_source.html">Core/DataStructure/Thermal/MaterialElement.cuh</a>&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
@@ -106,6 +107,9 @@ Namespaces</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:a5cb3902b2acef49f0cd02c548959d32d" id="r_a5cb3902b2acef49f0cd02c548959d32d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1thermal_1_1MaterialElementStatus.html">emberfield::thermal::MaterialElementStatus</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a5cb3902b2acef49f0cd02c548959d32d">emberfield::algorithms::thermal::integrateMaterialElement</a> (<a class="el" href="structemberfield_1_1thermal_1_1IntegrationView.html">emberfield::thermal::IntegrationView</a> integration, std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">emberfield::thermal::MaterialPointSample</a> &gt; samples, double sectionScale, std::span&lt; double &gt; conductivity, std::span&lt; double &gt; capacity={}, std::span&lt; double &gt; storage={})</td></tr>
+<tr class="memdesc:a5cb3902b2acef49f0cd02c548959d32d"><td class="mdescLeft">&#160;</td><td class="mdescRight">从一个 P1 单元的积分点物性样本生成局部矩阵和焓差向量。  <br /></td></tr>
+<tr class="separator:a5cb3902b2acef49f0cd02c548959d32d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0a32dd15710276c60e03581234d77071" id="r_a0a32dd15710276c60e03581234d77071"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a0a32dd15710276c60e03581234d77071">emberfield::algorithms::thermal::integrateConductivity</a> (<a class="el" href="structemberfield_1_1thermal_1_1IntegrationView.html">emberfield::thermal::IntegrationView</a> t, std::span&lt; const double &gt; k, double s, std::span&lt; double &gt; out)</td></tr>
 <tr class="memdesc:a0a32dd15710276c60e03581234d77071"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算单元导热刚度矩阵。  <br /></td></tr>
 <tr class="separator:a0a32dd15710276c60e03581234d77071"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -128,7 +132,7 @@ Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>计算单元导热、容量、源及自然边界局部贡献。 </p>
 <dl class="section author"><dt>Author</dt><dd>Mgepahmge (<a href="https://github.com/Mgepahmge">https://github.com/Mgepahmge</a>) </dd></dl>
-<p>积分按借用表的点、权重、基值或梯度累积，体项和侧项统一使用截面因子。对流输出同时写入局部矩阵与环境温度载荷，数值越界给出所属母元或侧。 </p>
+<p>积分按借用表的点、权重、基值或梯度累积，体项和侧项统一使用截面因子。 变物性入口从同序材料样本生成冻结导热矩阵、一致容量矩阵和有向蓄热向量。 对流入口同时计算局部矩阵与环境温度载荷。 </p>
 </div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
