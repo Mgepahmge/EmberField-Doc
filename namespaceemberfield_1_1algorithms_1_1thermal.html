@@ -167,6 +167,9 @@ requires std::invocable&lt;CellRow&amp;, std::size_t&gt; &amp;&amp; std::invocab
 <tr class="memitem:a4f6ca2cec066eb697312492dd31c8ecd"><td class="memTemplItemLeft" align="right" valign="top">auto&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a4f6ca2cec066eb697312492dd31c8ecd">integrateVolumeLoads</a> (std::size_t count, std::size_t points, std::span&lt; const std::size_t &gt; offsets, std::span&lt; const std::size_t &gt; indices, CellRow rowAt, SourceValue sourceValue, Integrate integrate, Add add)</td></tr>
 <tr class="memdesc:a4f6ca2cec066eb697312492dd31c8ecd"><td class="mdescLeft">&#160;</td><td class="mdescRight">按源定义关联的顺序生成并累加体载荷批次。  <br /></td></tr>
 <tr class="separator:a4f6ca2cec066eb697312492dd31c8ecd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a06c860add87349df94f31e7d7cd9996e" id="r_a06c860add87349df94f31e7d7cd9996e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a06c860add87349df94f31e7d7cd9996e">evaluateMaterialElementBatch</a> (const <a class="el" href="structemberfield_1_1thermal_1_1TemperatureSample.html">emberfield::thermal::TemperatureSample</a> *points, const std::size_t *materials, const <a class="el" href="structemberfield_1_1thermal_1_1MaterialSamplingLaw.html">emberfield::thermal::MaterialSamplingLaw</a> *laws, std::size_t lawCount, const double *nodes, std::size_t nodeCount, const <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> *history, double tolerance, <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> *temperatures, <a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">emberfield::thermal::MaterialPointSample</a> *samples, const <a class="el" href="structemberfield_1_1thermal_1_1MaterialElementBatchView.html">emberfield::thermal::MaterialElementBatchView</a> &amp;batch, const <a class="el" href="structemberfield_1_1thermal_1_1MaterialElementBatchOutput.html">emberfield::thermal::MaterialElementBatchOutput</a> &amp;output)</td></tr>
+<tr class="memdesc:a06c860add87349df94f31e7d7cd9996e"><td class="mdescLeft">&#160;</td><td class="mdescRight">依次插值候选温度、取样物性并积分局部贡献。  <br /></td></tr>
+<tr class="separator:a06c860add87349df94f31e7d7cd9996e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9b7f926c5c920d3b0fcd7bbb4b384021" id="r_a9b7f926c5c920d3b0fcd7bbb4b384021"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a9b7f926c5c920d3b0fcd7bbb4b384021">combineCandidateSpatial</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; double, std::int64_t &gt; &amp;conductivity, const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; double, std::int64_t &gt; &amp;convection, <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; double, std::int64_t &gt; &amp;spatial)</td></tr>
 <tr class="memdesc:a9b7f926c5c920d3b0fcd7bbb4b384021"><td class="mdescLeft">&#160;</td><td class="mdescRight">在固定稀疏模式中写入导热与对流矩阵之和。  <br /></td></tr>
 <tr class="separator:a9b7f926c5c920d3b0fcd7bbb4b384021"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1583,6 +1586,129 @@ E)，输出可与名义网格重叠，由候选时间步统一处理。</p>
 <div class="ttc" id="anamespaceemberfield_1_1algorithms_1_1thermal_html_a300ea91485d02cc735791a8381b7f83a"><div class="ttname"><a href="namespaceemberfield_1_1algorithms_1_1thermal.html#a300ea91485d02cc735791a8381b7f83a">emberfield::algorithms::thermal::evaluateDiscretePower</a></div><div class="ttdeci">void evaluateDiscretePower(HeatBalanceOperations *spatial, HeatBalanceOperations *capacity, const Vector&lt; double &gt; &amp;temperature, const Vector&lt; double &gt; &amp;load, const Vector&lt; double &gt; *previous, std::optional&lt; double &gt; dt, bool initial, std::span&lt; const std::uint64_t &gt; constrainedDofs, problem::HeatBalanceReport &amp;report)</div><div class="ttdoc">从未消元离散热方程评估储能、储能功率与温度反力。</div></div>
 <div class="ttc" id="astructemberfield_1_1problem_1_1HeatBalanceReport_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1HeatBalanceReport.html">emberfield::problem::HeatBalanceReport</a></div><div class="ttdoc">保存一个状态的储能、功率分解和热平衡判定。</div><div class="ttdef"><b>Definition</b> Results.cuh:39</div></div>
 </div><!-- fragment --> 
+</div>
+</div>
+<a id="a06c860add87349df94f31e7d7cd9996e" name="a06c860add87349df94f31e7d7cd9996e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a06c860add87349df94f31e7d7cd9996e">&#9670;&#160;</a></span>evaluateMaterialElementBatch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void emberfield::algorithms::thermal::evaluateMaterialElementBatch </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1TemperatureSample.html">emberfield::thermal::TemperatureSample</a> *&#160;</td>
+          <td class="paramname"><em>points</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::size_t *&#160;</td>
+          <td class="paramname"><em>materials</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1MaterialSamplingLaw.html">emberfield::thermal::MaterialSamplingLaw</a> *&#160;</td>
+          <td class="paramname"><em>laws</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>lawCount</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>nodes</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>nodeCount</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> *&#160;</td>
+          <td class="paramname"><em>history</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>tolerance</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> *&#160;</td>
+          <td class="paramname"><em>temperatures</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">emberfield::thermal::MaterialPointSample</a> *&#160;</td>
+          <td class="paramname"><em>samples</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1MaterialElementBatchView.html">emberfield::thermal::MaterialElementBatchView</a> &amp;&#160;</td>
+          <td class="paramname"><em>batch</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1MaterialElementBatchOutput.html">emberfield::thermal::MaterialElementBatchOutput</a> &amp;&#160;</td>
+          <td class="paramname"><em>output</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>依次插值候选温度、取样物性并积分局部贡献。 </p>
+<p>令 B 为单元数、Q 为每单元求积点数。点数据按 e*Q+q 排列， 其中 e 为批内单元下标，q 为局部点下标。插值描述、材料下标、温度、物性 样本以及几何表须使用同一排列。</p>
+<dl class="section user"><dt>计算顺序</dt><dd><ol type="1">
+<li>使用每点的全局自由度和形函数值，把本轮节点温度插值到 temperatures。</li>
+<li>读取当前温度和材料表，写出各点导热率。瞬态借用已有的 history， 沿旧步到当前温度求焓差及有效体积热容。</li>
+<li>按 batch 的填表顺序积分，稳态写导热矩阵，瞬态另写一致容量矩阵和焓差向量。</li>
+</ol>
+</dd></dl>
+<dl class="section user"><dt>输出与失败</dt><dd>三个原语使用当前设备的默认流，并适时同步。结果正常返回时仍位于设备。 插值与取样错误随样本传到积分状态。积分失败的单元只覆盖状态，不提交数值贡献。 调用方须验证逐单元状态后再读取数值结果。</dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">points</td><td>与 batch 积分表同序的插值描述。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">materials</td><td>与 points 同序的材料下标。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">laws</td><td>共享设备材料表。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">lawCount</td><td>材料数量。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">nodes</td><td>候选节点温度，单位 K。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">nodeCount</td><td>节点温度长度。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">history</td><td>同序旧步积分点温度，稳态为空。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">tolerance</td><td>瞬态单点焓差绝对预算，单位 J/m³，稳态忽略。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">temperatures</td><td>候选积分点温度工作区。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">samples</td><td>本轮物性样本。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">batch</td><td>借用几何表及 samples 同一地址的单元积分视图。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">output</td><td>逐单元数值贡献及状态。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>所有数组在当前设备可读或可写，输入对默认流可见。 点级缓冲覆盖 B*Q 项，单元级缓冲与 batch 形状匹配。 samples 是 batch.samples_ 指向的缓冲，其余写入区彼此独立且与输入分离。 history 非空时，瞬态的两个输出均有效且 tolerance 正有限。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>单元积分入口发现批次形状或必需指针非法。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>CUDA 启动或同步失败，可能已写入部分工作区。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
 </div>
 </div>
 <a id="a7162695269b5b4e9848627b170a170fe" name="a7162695269b5b4e9848627b170a170fe"></a>

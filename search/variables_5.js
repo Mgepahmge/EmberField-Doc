@@ -13,7 +13,7 @@ var searchData=
   ['file_5f_10',['file_',['../structemberfield_1_1io_1_1PvdEntry.html#a85953e820c55e97281f06ff7ac521ba8',1,'emberfield::io::PvdEntry']]],
   ['finerows_5f_11',['fineRows_',['../structemberfield_1_1algorithms_1_1multigrid_1_1AggregateTransfer.html#a37052e1d4f63e912d914b91dc9c476b3',1,'emberfield::algorithms::multigrid::AggregateTransfer']]],
   ['first_5f_12',['first_',['../structemberfield_1_1algorithms_1_1fem_1_1SimplexBox.html#a03194f2cc4701e69cc34be5c99219808',1,'emberfield::algorithms::fem::SimplexBox']]],
-  ['firstcell_5f_13',['firstCell_',['../structemberfield_1_1systems_1_1CandidateElementBatch.html#a0b218af56320e1e8f0a519e566fb7b6f',1,'emberfield::systems::CandidateElementBatch']]],
+  ['firstcell_5f_13',['firstcell_',['../structemberfield_1_1systems_1_1CandidateElementBatch.html#a0b218af56320e1e8f0a519e566fb7b6f',1,'emberfield::systems::CandidateElementBatch::firstCell_'],['../structemberfield_1_1systems_1_1CandidateSampleBatch.html#a8ef740c31d96533e0506b9de0391d4f7',1,'emberfield::systems::CandidateSampleBatch::firstCell_']]],
   ['fixed_5f_14',['fixed_',['../structemberfield_1_1algorithms_1_1thermal_1_1BoundaryPowerQuadrature.html#a029000a4dbc4ee287c503b20fd9b5753',1,'emberfield::algorithms::thermal::BoundaryPowerQuadrature']]],
   ['flux_5f_15',['flux_',['../structemberfield_1_1problem_1_1FluxBoundary.html#a63aa3e18262b7642c5e89d2077657146',1,'emberfield::problem::FluxBoundary::flux_'],['../structemberfield_1_1thermal_1_1P1CellValue.html#a8f2ef555f3b46295a920e22b3d50a3d5',1,'emberfield::thermal::P1CellValue::flux_']]],
   ['format_5f_16',['format_',['../structemberfield_1_1io_1_1MeshSource.html#a95137e7f57ff205989996a8f1ef98c17',1,'emberfield::io::MeshSource']]],

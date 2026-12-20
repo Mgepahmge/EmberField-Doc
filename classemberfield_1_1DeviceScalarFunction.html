@@ -106,6 +106,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a2fb66f5a0ef3282b0fe33462e2aced5f" id="r_a2fb66f5a0ef3282b0fe33462e2aced5f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1DeviceScalarFunction.html#a2fb66f5a0ef3282b0fe33462e2aced5f">DeviceScalarFunction</a> (const <a class="el" href="classemberfield_1_1DeviceScalarFunction.html">DeviceScalarFunction</a> &amp;)=delete</td></tr>
 <tr class="memdesc:a2fb66f5a0ef3282b0fe33462e2aced5f"><td class="mdescLeft">&#160;</td><td class="mdescRight">禁止从已有所有者复制构造设备函数。  <br /></td></tr>
 <tr class="separator:a2fb66f5a0ef3282b0fe33462e2aced5f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaaf48a1ab3e736885d7b1cb0631c9102" id="r_aaaf48a1ab3e736885d7b1cb0631c9102"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1DeviceScalarFunction.html#aaaf48a1ab3e736885d7b1cb0631c9102">DeviceScalarFunction</a> (<a class="el" href="classemberfield_1_1DeviceScalarFunction.html">DeviceScalarFunction</a> &amp;&amp;other) noexcept=default</td></tr>
+<tr class="memdesc:aaaf48a1ab3e736885d7b1cb0631c9102"><td class="mdescLeft">&#160;</td><td class="mdescRight">转移设备程序所有权，保留底层数组地址。  <br /></td></tr>
+<tr class="separator:aaaf48a1ab3e736885d7b1cb0631c9102"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adc2e11b8b382c9a6df830fbe12855bb7" id="r_adc2e11b8b382c9a6df830fbe12855bb7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1DeviceScalarFunction.html">DeviceScalarFunction</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1DeviceScalarFunction.html#adc2e11b8b382c9a6df830fbe12855bb7">operator=</a> (const <a class="el" href="classemberfield_1_1DeviceScalarFunction.html">DeviceScalarFunction</a> &amp;)=delete</td></tr>
 <tr class="memdesc:adc2e11b8b382c9a6df830fbe12855bb7"><td class="mdescLeft">&#160;</td><td class="mdescRight">禁止用另一实例覆盖当前设备程序。  <br /></td></tr>
 <tr class="separator:adc2e11b8b382c9a6df830fbe12855bb7"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -145,7 +148,7 @@ Friends</h2></td></tr>
 <a class="el" href="namespaceemberfield_1_1expression.html#abae9d491b3a20f3bfa8763e99e7adee2" title="按分段规则选取公式并求出标量值。">emberfield::expression::evaluate</a> </dd></dl>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a2fb66f5a0ef3282b0fe33462e2aced5f" name="a2fb66f5a0ef3282b0fe33462e2aced5f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2fb66f5a0ef3282b0fe33462e2aced5f">&#9670;&#160;</a></span>DeviceScalarFunction()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fb66f5a0ef3282b0fe33462e2aced5f">&#9670;&#160;</a></span>DeviceScalarFunction() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -169,6 +172,40 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 
 <p>禁止从已有所有者复制构造设备函数。 </p>
+
+</div>
+</div>
+<a id="aaaf48a1ab3e736885d7b1cb0631c9102" name="aaaf48a1ab3e736885d7b1cb0631c9102"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaaf48a1ab3e736885d7b1cb0631c9102">&#9670;&#160;</a></span>DeviceScalarFunction() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">emberfield::DeviceScalarFunction::DeviceScalarFunction </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1DeviceScalarFunction.html">DeviceScalarFunction</a> &amp;&amp;&#160;</td>
+          <td class="paramname"><em>other</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">default</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>转移设备程序所有权，保留底层数组地址。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">other</td><td>源所有者。转移后仅可析构，原视图的生命周期由新所有者延续。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -328,7 +365,7 @@ Friends</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Backend/Expression/<a class="el" href="ScalarFunction_8cuh.html">ScalarFunction.cuh</a></li>
+<li>include/Backend/Expression/<a class="el" href="ScalarFunction_8cuh_source.html">ScalarFunction.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->
