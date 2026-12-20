@@ -95,6 +95,18 @@ Functions</h2></td></tr>
 <tr class="memitem:aa081f9e6cf2c7f4f235e4318ca41cf05" id="r_aa081f9e6cf2c7f4f235e4318ca41cf05"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1thermal.html#aa081f9e6cf2c7f4f235e4318ca41cf05">integrateEnthalpyBatch</a> (const <a class="el" href="structemberfield_1_1thermal_1_1HeatCapacityLaw.html">emberfield::thermal::HeatCapacityLaw</a> *laws, const <a class="el" href="structemberfield_1_1thermal_1_1EnthalpyInput.html">emberfield::thermal::EnthalpyInput</a> *inputs, <a class="el" href="structemberfield_1_1thermal_1_1EnthalpyResult.html">emberfield::thermal::EnthalpyResult</a> *results, std::size_t count)</td></tr>
 <tr class="memdesc:aa081f9e6cf2c7f4f235e4318ca41cf05"><td class="mdescLeft">&#160;</td><td class="mdescRight">在当前 CUDA 设备同步计算一批积分点的焓差。  <br /></td></tr>
 <tr class="separator:aa081f9e6cf2c7f4f235e4318ca41cf05"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abc9506f34e3b0db74231f0724a611e86" id="r_abc9506f34e3b0db74231f0724a611e86"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1thermal.html#abc9506f34e3b0db74231f0724a611e86">interpolateMaterialTemperature</a> (const <a class="el" href="structemberfield_1_1thermal_1_1TemperatureSample.html">emberfield::thermal::TemperatureSample</a> &amp;point, const double *nodalTemperatures, std::size_t nodeCount)</td></tr>
+<tr class="memdesc:abc9506f34e3b0db74231f0724a611e86"><td class="mdescLeft">&#160;</td><td class="mdescRight">在调用线程插值一个积分点温度。  <br /></td></tr>
+<tr class="separator:abc9506f34e3b0db74231f0724a611e86"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a178cb2cc0095174aac1990484883f1db" id="r_a178cb2cc0095174aac1990484883f1db"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">emberfield::thermal::MaterialPointSample</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1thermal.html#a178cb2cc0095174aac1990484883f1db">sampleMaterialPoint</a> (const <a class="el" href="structemberfield_1_1thermal_1_1MaterialSamplingLaw.html">emberfield::thermal::MaterialSamplingLaw</a> *laws, std::size_t lawCount, std::size_t material, <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> candidate, const <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> *previous, double absoluteTolerance)</td></tr>
+<tr class="memdesc:a178cb2cc0095174aac1990484883f1db"><td class="mdescLeft">&#160;</td><td class="mdescRight">在调用线程计算一个积分点的材料属性。  <br /></td></tr>
+<tr class="separator:a178cb2cc0095174aac1990484883f1db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1ab9e6a36f9fc120fa155c5f5eb60827" id="r_a1ab9e6a36f9fc120fa155c5f5eb60827"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1thermal.html#a1ab9e6a36f9fc120fa155c5f5eb60827">interpolateMaterialTemperaturesBatch</a> (const <a class="el" href="structemberfield_1_1thermal_1_1TemperatureSample.html">emberfield::thermal::TemperatureSample</a> *points, const double *nodalTemperatures, std::size_t nodeCount, <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> *results, std::size_t count)</td></tr>
+<tr class="memdesc:a1ab9e6a36f9fc120fa155c5f5eb60827"><td class="mdescLeft">&#160;</td><td class="mdescRight">在当前 CUDA 设备生成一批积分点温度缓存。  <br /></td></tr>
+<tr class="separator:a1ab9e6a36f9fc120fa155c5f5eb60827"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a949425eb596cb2c945c7731ca44f10d8" id="r_a949425eb596cb2c945c7731ca44f10d8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1thermal.html#a949425eb596cb2c945c7731ca44f10d8">sampleMaterialPointsBatch</a> (const <a class="el" href="structemberfield_1_1thermal_1_1MaterialSamplingLaw.html">emberfield::thermal::MaterialSamplingLaw</a> *laws, std::size_t lawCount, const std::size_t *materials, const <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> *candidate, const <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> *previous, double absoluteTolerance, <a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">emberfield::thermal::MaterialPointSample</a> *results, std::size_t count)</td></tr>
+<tr class="memdesc:a949425eb596cb2c945c7731ca44f10d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">在当前 CUDA 设备计算一批积分点材料属性。  <br /></td></tr>
+<tr class="separator:a949425eb596cb2c945c7731ca44f10d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="a392aa7c5233e0a47cc12822d770fed7a" name="a392aa7c5233e0a47cc12822d770fed7a"></a>
@@ -225,6 +237,281 @@ Functions</h2></td></tr>
 <div class="ttc" id="astructemberfield_1_1thermal_1_1EnthalpyResult_html"><div class="ttname"><a href="structemberfield_1_1thermal_1_1EnthalpyResult.html">emberfield::thermal::EnthalpyResult</a></div><div class="ttdoc">保存有效体积热容、焓差以及用于上层诊断的信息。</div><div class="ttdef"><b>Definition</b> Enthalpy.cuh:113</div></div>
 <div class="ttc" id="astructemberfield_1_1thermal_1_1HeatCapacityLaw_html"><div class="ttname"><a href="structemberfield_1_1thermal_1_1HeatCapacityLaw.html">emberfield::thermal::HeatCapacityLaw</a></div><div class="ttdoc">借用一个已准备的热容公式及其有效温区。</div><div class="ttdef"><b>Definition</b> Enthalpy.cuh:52</div></div>
 </div><!-- fragment --> 示例中的 reportMaterialFailure 由调用方提供。deviceLaw 借用的表达式存储 至少应保留至 integrateEnthalpyBatch 返回。 </dd></dl>
+
+</div>
+</div>
+<a id="abc9506f34e3b0db74231f0724a611e86" name="abc9506f34e3b0db74231f0724a611e86"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc9506f34e3b0db74231f0724a611e86">&#9670;&#160;</a></span>interpolateMaterialTemperature()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> emberfield::operators::thermal::interpolateMaterialTemperature </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1TemperatureSample.html">emberfield::thermal::TemperatureSample</a> &amp;&#160;</td>
+          <td class="paramname"><em>point</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>nodalTemperatures</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>nodeCount</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>在调用线程插值一个积分点温度。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">point</td><td>已准备的插值描述。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">nodalTemperatures</td><td>主机节点温度数组。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">nodeCount</td><td>节点数量。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>温度和插值状态。 </dd></dl>
+
+</div>
+</div>
+<a id="a1ab9e6a36f9fc120fa155c5f5eb60827" name="a1ab9e6a36f9fc120fa155c5f5eb60827"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ab9e6a36f9fc120fa155c5f5eb60827">&#9670;&#160;</a></span>interpolateMaterialTemperaturesBatch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void emberfield::operators::thermal::interpolateMaterialTemperaturesBatch </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1TemperatureSample.html">emberfield::thermal::TemperatureSample</a> *&#160;</td>
+          <td class="paramname"><em>points</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>nodalTemperatures</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>nodeCount</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> *&#160;</td>
+          <td class="paramname"><em>results</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>count</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>在当前 CUDA 设备生成一批积分点温度缓存。 </p>
+<p>默认流同步后，输出可直接传给设备物性取样。旧步与候选温度可以 写入不同的输出缓冲，从而在多轮取样中只更新候选温度。该入口本身不读取材料 热容，因此稳态和瞬态使用同一套温度缓存生成流程。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">points</td><td>count 条设备插值描述。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">nodalTemperatures</td><td>节点温度设备数组，单位 K。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">nodeCount</td><td>节点温度数组长度。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">results</td><td>count 条设备温度记录，与 points 同序。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">count</td><td>积分点数，为零时直接返回。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>数组在当前设备可读或可写，输入已对默认流可见，输出与输入独立。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>启动或同步失败，输出可能不完整。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a178cb2cc0095174aac1990484883f1db" name="a178cb2cc0095174aac1990484883f1db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a178cb2cc0095174aac1990484883f1db">&#9670;&#160;</a></span>sampleMaterialPoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">emberfield::thermal::MaterialPointSample</a> emberfield::operators::thermal::sampleMaterialPoint </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1MaterialSamplingLaw.html">emberfield::thermal::MaterialSamplingLaw</a> *&#160;</td>
+          <td class="paramname"><em>laws</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>lawCount</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>material</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a>&#160;</td>
+          <td class="paramname"><em>candidate</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> *&#160;</td>
+          <td class="paramname"><em>previous</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>absoluteTolerance</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>在调用线程计算一个积分点的材料属性。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">laws</td><td>主机材料表，包含已准备的主机程序视图。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">lawCount</td><td>材料数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">material</td><td>该点的材料下标。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">candidate</td><td>候选温度记录。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">previous</td><td>旧步温度记录，稳态为空。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">absoluteTolerance</td><td>焓差预算，单位 J/m³，稳态忽略。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>材料样本与逐点诊断。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>previous 为空并不计算任何热容。非空时只计算 MaterialSamplingLaw 选中的一种热容表示。 </dd></dl>
+
+</div>
+</div>
+<a id="a949425eb596cb2c945c7731ca44f10d8" name="a949425eb596cb2c945c7731ca44f10d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a949425eb596cb2c945c7731ca44f10d8">&#9670;&#160;</a></span>sampleMaterialPointsBatch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void emberfield::operators::thermal::sampleMaterialPointsBatch </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1MaterialSamplingLaw.html">emberfield::thermal::MaterialSamplingLaw</a> *&#160;</td>
+          <td class="paramname"><em>laws</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>lawCount</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::size_t *&#160;</td>
+          <td class="paramname"><em>materials</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> *&#160;</td>
+          <td class="paramname"><em>candidate</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> *&#160;</td>
+          <td class="paramname"><em>previous</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>absoluteTolerance</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">emberfield::thermal::MaterialPointSample</a> *&#160;</td>
+          <td class="paramname"><em>results</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>count</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>在当前 CUDA 设备计算一批积分点材料属性。 </p>
+<p>材料表在多个点之间共享，每点通过索引选材。在默认流上同步返回， 输出仍驻留在设备。数值失败写入各点状态，其他点继续计算。调用方须检查状态后使用样本。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">laws</td><td>含已上传程序视图的共享设备材料表。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">lawCount</td><td>材料表长度。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">materials</td><td>count 个逐点材料下标。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">candidate</td><td>count 条候选积分点温度记录。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">previous</td><td>count 条旧步积分点温度记录，稳态为空指针。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">absoluteTolerance</td><td>各点统一的焓差绝对预算，单位 J/m³，稳态忽略。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">results</td><td>count 条结果，按输入顺序覆盖。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">count</td><td>积分点数，为零时直接返回。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>数组及借用的公式存储在当前设备有效，输入内容对默认流可见，输出与输入独立。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>启动或同步失败，输出可能不完整。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>previous 为空时为稳态语义。previous 非空时为瞬态语义， 每个材料独立选择一种容量表示。同批的不同材料可以采用不同表示。</dd></dl>
+<dl class="section user"><dt>使用示例</dt><dd>假设设备指针已准备且指向当前设备，各数组按同一批空间积分点排序。 瞬态物理步开始时准备一次 previous，后续每轮只需更新 candidate。 <div class="fragment"><div class="line"><span class="keyword">using namespace </span><a class="code hl_namespace" href="namespaceemberfield_1_1operators_1_1thermal.html">emberfield::operators::thermal</a>;</div>
+<div class="line"><a class="code hl_function" href="namespaceemberfield_1_1operators_1_1thermal.html#a1ab9e6a36f9fc120fa155c5f5eb60827">interpolateMaterialTemperaturesBatch</a>(points, oldNodes, nodeCount, previous, pointCount);</div>
+<div class="line"><a class="code hl_function" href="namespaceemberfield_1_1operators_1_1thermal.html#a1ab9e6a36f9fc120fa155c5f5eb60827">interpolateMaterialTemperaturesBatch</a>(points, currentNodes, nodeCount, candidate, pointCount);</div>
+<div class="line"><a class="code hl_function" href="namespaceemberfield_1_1operators_1_1thermal.html#a949425eb596cb2c945c7731ca44f10d8">sampleMaterialPointsBatch</a>(laws, lawCount, materialIds, candidate, previous,</div>
+<div class="line">                          absoluteTolerance, results, pointCount);</div>
+<div class="ttc" id="anamespaceemberfield_1_1operators_1_1thermal_html"><div class="ttname"><a href="namespaceemberfield_1_1operators_1_1thermal.html">emberfield::operators::thermal</a></div><div class="ttdef"><b>Definition</b> Enthalpy.cuh:12</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1operators_1_1thermal_html_a1ab9e6a36f9fc120fa155c5f5eb60827"><div class="ttname"><a href="namespaceemberfield_1_1operators_1_1thermal.html#a1ab9e6a36f9fc120fa155c5f5eb60827">emberfield::operators::thermal::interpolateMaterialTemperaturesBatch</a></div><div class="ttdeci">void interpolateMaterialTemperaturesBatch(const emberfield::thermal::TemperatureSample *points, const double *nodalTemperatures, std::size_t nodeCount, emberfield::thermal::PointTemperature *results, std::size_t count)</div><div class="ttdoc">在当前 CUDA 设备生成一批积分点温度缓存。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1operators_1_1thermal_html_a949425eb596cb2c945c7731ca44f10d8"><div class="ttname"><a href="namespaceemberfield_1_1operators_1_1thermal.html#a949425eb596cb2c945c7731ca44f10d8">emberfield::operators::thermal::sampleMaterialPointsBatch</a></div><div class="ttdeci">void sampleMaterialPointsBatch(const emberfield::thermal::MaterialSamplingLaw *laws, std::size_t lawCount, const std::size_t *materials, const emberfield::thermal::PointTemperature *candidate, const emberfield::thermal::PointTemperature *previous, double absoluteTolerance, emberfield::thermal::MaterialPointSample *results, std::size_t count)</div><div class="ttdoc">在当前 CUDA 设备计算一批积分点材料属性。</div></div>
+</div><!-- fragment --> 稳态直接插值 candidate，并以 nullptr 传入 previous。调用方保留设备材料表及其 程序存储，直到取样返回，并在后续设备计算或主机回读时检查逐点状态。 </dd></dl>
 
 </div>
 </div>

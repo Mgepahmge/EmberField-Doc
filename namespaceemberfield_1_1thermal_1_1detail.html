@@ -128,6 +128,12 @@ Functions</h2></td></tr>
 <tr class="memitem:ae5278d210980b29fec6bb3698875e7bf" id="r_ae5278d210980b29fec6bb3698875e7bf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Kernel_2Thermal_2Enthalpy_8cuh.html#a6b6788a0e1952726c0f4bce28f86cc14">EMBERFIELD_ENTHALPY_HD</a> <a class="el" href="structemberfield_1_1thermal_1_1EnthalpyResult.html">EnthalpyResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal_1_1detail.html#ae5278d210980b29fec6bb3698875e7bf">computeEnthalpy</a> (const <a class="el" href="structemberfield_1_1thermal_1_1HeatCapacityLaw.html">HeatCapacityLaw</a> &amp;law, <a class="el" href="structemberfield_1_1thermal_1_1EnthalpyInput.html">EnthalpyInput</a> input)</td></tr>
 <tr class="memdesc:ae5278d210980b29fec6bb3698875e7bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">以有序分段和有界深度优先栈计算带符号焓差。  <br /></td></tr>
 <tr class="separator:ae5278d210980b29fec6bb3698875e7bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5affdc067f79397559022356bb63a849" id="r_a5affdc067f79397559022356bb63a849"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Kernel_2Thermal_2MaterialSampling_8cuh.html#ae0960c6b9d43a31e9021848e8c752090">EMBERFIELD_MATERIAL_HD</a> <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">PointTemperature</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal_1_1detail.html#a5affdc067f79397559022356bb63a849">interpolateMaterialTemperature</a> (const <a class="el" href="structemberfield_1_1thermal_1_1TemperatureSample.html">TemperatureSample</a> &amp;point, const double *nodalTemperatures, std::size_t nodeCount)</td></tr>
+<tr class="memdesc:a5affdc067f79397559022356bb63a849"><td class="mdescLeft">&#160;</td><td class="mdescRight">按有限元基函数值从节点恢复一个积分点的温度。  <br /></td></tr>
+<tr class="separator:a5affdc067f79397559022356bb63a849"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af695269d91db91466879ab22c796571a" id="r_af695269d91db91466879ab22c796571a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Kernel_2Thermal_2MaterialSampling_8cuh.html#ae0960c6b9d43a31e9021848e8c752090">EMBERFIELD_MATERIAL_HD</a> <a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">MaterialPointSample</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal_1_1detail.html#af695269d91db91466879ab22c796571a">sampleMaterialPoint</a> (const <a class="el" href="structemberfield_1_1thermal_1_1MaterialSamplingLaw.html">MaterialSamplingLaw</a> *laws, std::size_t lawCount, std::size_t <a class="el" href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6faeec34d804c9ce6c89cff596be555e6a4">material</a>, <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">PointTemperature</a> candidate, const <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">PointTemperature</a> *previous, double absoluteTolerance)</td></tr>
+<tr class="memdesc:af695269d91db91466879ab22c796571a"><td class="mdescLeft">&#160;</td><td class="mdescRight">对一个积分点计算导热率以及可选的焓差与有效体积热容。  <br /></td></tr>
+<tr class="separator:af695269d91db91466879ab22c796571a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a71bd79833650b48081f61d7b82eb5b5c" id="r_a71bd79833650b48081f61d7b82eb5b5c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal_1_1detail.html#a71bd79833650b48081f61d7b82eb5b5c">cudaCheck</a> (cudaError_t status, const char *operation)</td></tr>
 <tr class="memdesc:a71bd79833650b48081f61d7b82eb5b5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查CUDA操作。  <br /></td></tr>
 <tr class="separator:a71bd79833650b48081f61d7b82eb5b5c"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -316,6 +322,60 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a5affdc067f79397559022356bb63a849" name="a5affdc067f79397559022356bb63a849"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5affdc067f79397559022356bb63a849">&#9670;&#160;</a></span>interpolateMaterialTemperature()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="Kernel_2Thermal_2MaterialSampling_8cuh.html#ae0960c6b9d43a31e9021848e8c752090">EMBERFIELD_MATERIAL_HD</a> <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">PointTemperature</a> emberfield::thermal::detail::interpolateMaterialTemperature </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1TemperatureSample.html">TemperatureSample</a> &amp;&#160;</td>
+          <td class="paramname"><em>point</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>nodalTemperatures</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>nodeCount</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>按有限元基函数值从节点恢复一个积分点的温度。 </p>
+<p>在索引读取前检查范围，同时检查基函数非负有限且和接近 1。 输入可使用 P1 三角形或四面体的重心权重。顺序累加权重及乘积， 读取到非有限温度即返回 nonFinite。全部有效项处理完毕后检查权重和， 容许偏差为 128 倍双精度机器精度，再检查插值结果是否有限。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">point</td><td>自由度和无量纲插值权重。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">nodalTemperatures</td><td>同一地址空间内的全局节点温度，单位 K。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">nodeCount</td><td>节点温度数组长度。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>温度值与逐点插值状态。 </dd></dl>
+
+</div>
+</div>
 <a id="a69336b3e0e00ebe32a88bf3439253ab2" name="a69336b3e0e00ebe32a88bf3439253ab2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a69336b3e0e00ebe32a88bf3439253ab2">&#9670;&#160;</a></span>product()</h2>
 
@@ -438,6 +498,81 @@ Variables</h2></td></tr>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="af695269d91db91466879ab22c796571a" name="af695269d91db91466879ab22c796571a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af695269d91db91466879ab22c796571a">&#9670;&#160;</a></span>sampleMaterialPoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="Kernel_2Thermal_2MaterialSampling_8cuh.html#ae0960c6b9d43a31e9021848e8c752090">EMBERFIELD_MATERIAL_HD</a> <a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">MaterialPointSample</a> emberfield::thermal::detail::sampleMaterialPoint </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1MaterialSamplingLaw.html">MaterialSamplingLaw</a> *&#160;</td>
+          <td class="paramname"><em>laws</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>lawCount</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>material</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">PointTemperature</a>&#160;</td>
+          <td class="paramname"><em>candidate</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">PointTemperature</a> *&#160;</td>
+          <td class="paramname"><em>previous</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>absoluteTolerance</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>对一个积分点计算导热率以及可选的焓差与有效体积热容。 </p>
+<p>先核对材料索引和所请求的温度，再检查候选温度的导热率。 previous 为空时立即完成稳态样本，不读取 capacity_。previous 非空时， 以旧步缓存与候选温度作为焓差求积端点，capacityRepresentation_ 只选择 C_v(T) 或 rho*c_p(T) 之一。诊断保留失败字段及底层状态，调用方按空间 积分点下标辨识来源。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">laws</td><td>材料表，底层程序位于执行端可读的地址空间。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">lawCount</td><td>材料数量。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">material</td><td>积分点的材料下标。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">candidate</td><td>候选温度缓存。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">previous</td><td>旧步温度缓存，空指针表示稳态，非空表示瞬态。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">absoluteTolerance</td><td>单点焓差绝对误差预算，单位 J/m³。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>点样本。仅当 failedField_ 为 none 时使用物性数值。 </dd></dl>
 
 </div>
 </div>

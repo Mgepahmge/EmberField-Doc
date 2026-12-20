@@ -198,6 +198,12 @@ requires std::invocable&lt;CellDofs&amp;, std::size_t&gt; &amp;&amp; std::invoca
 <tr class="memitem:abc8bdb59b923568c0fb23608b06f64c6" id="r_abc8bdb59b923568c0fb23608b06f64c6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1thermal_1_1EnthalpyResult.html">emberfield::thermal::EnthalpyResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#abc8bdb59b923568c0fb23608b06f64c6">integrateEnthalpy</a> (const <a class="el" href="structemberfield_1_1thermal_1_1HeatCapacityLaw.html">emberfield::thermal::HeatCapacityLaw</a> &amp;law, const <a class="el" href="structemberfield_1_1thermal_1_1EnthalpyInput.html">emberfield::thermal::EnthalpyInput</a> &amp;input)</td></tr>
 <tr class="memdesc:abc8bdb59b923568c0fb23608b06f64c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算一对温度之间的体积焓差和有效平均热容。  <br /></td></tr>
 <tr class="separator:abc8bdb59b923568c0fb23608b06f64c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9d97c98e27ffc5d5bca3606924c1f994" id="r_a9d97c98e27ffc5d5bca3606924c1f994"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a9d97c98e27ffc5d5bca3606924c1f994">interpolateMaterialTemperatures</a> (std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1TemperatureSample.html">emberfield::thermal::TemperatureSample</a> &gt; points, std::span&lt; const double &gt; nodalTemperatures, std::span&lt; <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> &gt; results)</td></tr>
+<tr class="memdesc:a9d97c98e27ffc5d5bca3606924c1f994"><td class="mdescLeft">&#160;</td><td class="mdescRight">将节点温度插值到体求积点，保留每个点的有效性。  <br /></td></tr>
+<tr class="separator:a9d97c98e27ffc5d5bca3606924c1f994"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ad3ed233b7e683a594098de0e151a38" id="r_a2ad3ed233b7e683a594098de0e151a38"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a2ad3ed233b7e683a594098de0e151a38">sampleMaterialPoints</a> (std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1MaterialSamplingLaw.html">emberfield::thermal::MaterialSamplingLaw</a> &gt; laws, std::span&lt; const std::size_t &gt; materials, std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> &gt; candidate, std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> &gt; previous, double absoluteTolerance, std::span&lt; <a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">emberfield::thermal::MaterialPointSample</a> &gt; results)</td></tr>
+<tr class="memdesc:a2ad3ed233b7e683a594098de0e151a38"><td class="mdescLeft">&#160;</td><td class="mdescRight">用候选温度与可选旧步温度缓存生成积分点材料样本。  <br /></td></tr>
+<tr class="separator:a2ad3ed233b7e683a594098de0e151a38"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afc40caeed2283b67b74aae3f4e47e0e7" id="r_afc40caeed2283b67b74aae3f4e47e0e7"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structemberfield_1_1thermal_1_1P1CellValue.html">P1CellValue</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#afc40caeed2283b67b74aae3f4e47e0e7">evaluateP1Gradient</a> (std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1P1CellSample.html">P1CellSample</a> &gt; cells, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;t)</td></tr>
 <tr class="memdesc:afc40caeed2283b67b74aae3f4e47e0e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">由节点温度重建一批线性单纯形单元场。  <br /></td></tr>
 <tr class="separator:afc40caeed2283b67b74aae3f4e47e0e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -2370,6 +2376,59 @@ requires std::invocable&lt;CellRow&amp;, std::size_t&gt; &amp;&amp; std::invocab
 </div><!-- fragment --> 
 </div>
 </div>
+<a id="a9d97c98e27ffc5d5bca3606924c1f994" name="a9d97c98e27ffc5d5bca3606924c1f994"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d97c98e27ffc5d5bca3606924c1f994">&#9670;&#160;</a></span>interpolateMaterialTemperatures()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void emberfield::algorithms::thermal::interpolateMaterialTemperatures </td>
+          <td>(</td>
+          <td class="paramtype">std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1TemperatureSample.html">emberfield::thermal::TemperatureSample</a> &gt;&#160;</td>
+          <td class="paramname"><em>points</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::span&lt; const double &gt;&#160;</td>
+          <td class="paramname"><em>nodalTemperatures</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::span&lt; <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> &gt;&#160;</td>
+          <td class="paramname"><em>results</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>将节点温度插值到体求积点，保留每个点的有效性。 </p>
+<p>每个积分点按对应 P1 基函数值作加权和。描述可以从单元自由度及 对应积分点的基函数表建立，调用方保持其与材料列表和后续组装的次序一致。 旧步缓存可在整个候选物理步复用，候选缓存可以原地重算。</p>
+<p>每个描述读取前 1 至 4 项，索引须落在节点温度数组内，权重非负且有限， 权重和与 1 的绝对差至多为双精度机器精度的 128 倍。单点输入非法时写入该点状态， 批次继续计算。输出温度须通过状态检查后再交给取样。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">points</td><td>按积分点次序排列的自由度与基函数值。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">nodalTemperatures</td><td>主机节点温度，单位 K。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">results</td><td>主机温度缓存，每个点写入温度及状态。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输出与输入独立。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>points 与 results 长度不同，输出未写入。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="a5cdefef4550b17b205c7873aeae3b81e" name="a5cdefef4550b17b205c7873aeae3b81e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5cdefef4550b17b205c7873aeae3b81e">&#9670;&#160;</a></span>interpolateTemperature()</h2>
 
@@ -3187,6 +3246,96 @@ P)，随后线性扫描提案。返回 false 时仍可能形成完整的候选�
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a2ad3ed233b7e683a594098de0e151a38" name="a2ad3ed233b7e683a594098de0e151a38"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ad3ed233b7e683a594098de0e151a38">&#9670;&#160;</a></span>sampleMaterialPoints()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void emberfield::algorithms::thermal::sampleMaterialPoints </td>
+          <td>(</td>
+          <td class="paramtype">std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1MaterialSamplingLaw.html">emberfield::thermal::MaterialSamplingLaw</a> &gt;&#160;</td>
+          <td class="paramname"><em>laws</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::span&lt; const std::size_t &gt;&#160;</td>
+          <td class="paramname"><em>materials</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> &gt;&#160;</td>
+          <td class="paramname"><em>candidate</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">emberfield::thermal::PointTemperature</a> &gt;&#160;</td>
+          <td class="paramname"><em>previous</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>absoluteTolerance</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::span&lt; <a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">emberfield::thermal::MaterialPointSample</a> &gt;&#160;</td>
+          <td class="paramname"><em>results</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>用候选温度与可选旧步温度缓存生成积分点材料样本。 </p>
+<p>稳态使用空的 previous，仅计算导热率，capacity_ 可以保持零初始化。 瞬态传入同序旧步缓存，根据每种材料的 capacityRepresentation_ 二选一地 积分 C_v(T) 或 rho*c_p(T)。返回的温度、导热率、有效体积热容及焓差 供后续组装、残差或热流计算复用。旧步缓存只作为焓差起点，候选温度仍以 candidate 中的记录为准。</p>
+<dl class="section user"><dt>失败路径</dt><dd>批次形状非法时在计算前报错。各点独立返回材料下标、温度、导热率或 热容的诊断。瞬态先检查候选及旧步温度记录，再检查导热率和焓差。 调用方由数组下标关联空间积分点，并在使用数值前检查 failedField_。</dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">laws</td><td>共享材料表，所有实际使用的表达式视图均引用主机程序。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">materials</td><td>每个积分点引用的材料下标，与温度缓存同序。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">candidate</td><td>候选温度缓存，单位 K。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">previous</td><td>旧步温度缓存，稳态为空。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">absoluteTolerance</td><td>单点焓差绝对预算，瞬态须为正有限的 J/m³。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">results</td><td>与 candidate 等长的逐点输出。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>输出与输入及程序存储独立，所有借用在调用期间有效。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>逐点数组长度不匹配，输出未写入。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>previous 为空是稳态语义。非空 previous 是瞬态语义，不能用空 previous 代替零焓差，也不能同时要求 C_v 和 c_p 参与同一材料点。</dd></dl>
+<dl class="section user"><dt>使用示例</dt><dd>oldPoints 在候选物理步开始时插值一次。稳态调用 sampleMaterialPoints 时传入空 previous。 瞬态每轮用同一组积分点描述更新 currentPoints，容量表示由 laws 预先选定。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a9d97c98e27ffc5d5bca3606924c1f994">emberfield::algorithms::thermal::interpolateMaterialTemperatures</a>(points, oldNodes, oldPoints);</div>
+<div class="line"><a class="code hl_function" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a9d97c98e27ffc5d5bca3606924c1f994">emberfield::algorithms::thermal::interpolateMaterialTemperatures</a>(points, currentNodes, currentPoints);</div>
+<div class="line"><a class="code hl_function" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a2ad3ed233b7e683a594098de0e151a38">emberfield::algorithms::thermal::sampleMaterialPoints</a>(</div>
+<div class="line">    laws, materials, currentPoints, oldPoints, absoluteTolerance, samples);</div>
+<div class="line"><span class="keywordflow">for</span> (std::size_t i = 0; i &lt; samples.size(); ++i) {</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; sample = samples[i];</div>
+<div class="line">    <span class="keywordflow">if</span> (sample.failedField_ != <a class="code hl_enumvalue" href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6fa334c4a4c42fdb79d7ebc3e73b517e6f8">emberfield::thermal::MaterialSampleField::none</a>) {</div>
+<div class="line">        reportSampleFailure(i, materials[i], sample);</div>
+<div class="line">        <span class="keywordflow">return</span>;</div>
+<div class="line">    }</div>
+<div class="line">}</div>
+<div class="ttc" id="anamespaceemberfield_1_1algorithms_1_1thermal_html_a2ad3ed233b7e683a594098de0e151a38"><div class="ttname"><a href="namespaceemberfield_1_1algorithms_1_1thermal.html#a2ad3ed233b7e683a594098de0e151a38">emberfield::algorithms::thermal::sampleMaterialPoints</a></div><div class="ttdeci">void sampleMaterialPoints(std::span&lt; const emberfield::thermal::MaterialSamplingLaw &gt; laws, std::span&lt; const std::size_t &gt; materials, std::span&lt; const emberfield::thermal::PointTemperature &gt; candidate, std::span&lt; const emberfield::thermal::PointTemperature &gt; previous, double absoluteTolerance, std::span&lt; emberfield::thermal::MaterialPointSample &gt; results)</div><div class="ttdoc">用候选温度与可选旧步温度缓存生成积分点材料样本。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1algorithms_1_1thermal_html_a9d97c98e27ffc5d5bca3606924c1f994"><div class="ttname"><a href="namespaceemberfield_1_1algorithms_1_1thermal.html#a9d97c98e27ffc5d5bca3606924c1f994">emberfield::algorithms::thermal::interpolateMaterialTemperatures</a></div><div class="ttdeci">void interpolateMaterialTemperatures(std::span&lt; const emberfield::thermal::TemperatureSample &gt; points, std::span&lt; const double &gt; nodalTemperatures, std::span&lt; emberfield::thermal::PointTemperature &gt; results)</div><div class="ttdoc">将节点温度插值到体求积点，保留每个点的有效性。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_aade4bc7946bf58a68bcc9733a849db6fa334c4a4c42fdb79d7ebc3e73b517e6f8"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6fa334c4a4c42fdb79d7ebc3e73b517e6f8">emberfield::thermal::MaterialSampleField::none</a></div><div class="ttdeci">@ none</div><div class="ttdoc">本点取样成功。</div></div>
+</div><!-- fragment --> 示例中的数组已分配并按空间积分点对齐。reportSampleFailure 由调用方定义， 可依据样本中的失败字段读取对应的底层状态。 </dd></dl>
 
 </div>
 </div>

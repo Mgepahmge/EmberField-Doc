@@ -104,6 +104,9 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html">BoundaryPowerSample</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">按常数项与节点温度权重表示单个自然边界侧的外向功率。  <a href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1ConductivityLaw.html">ConductivityLaw</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用导热率公式及其闭合有效温区。  <a href="structemberfield_1_1thermal_1_1ConductivityLaw.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1ConvectionContribution.html">ConvectionContribution</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有同一次侧积分生成的对流矩阵和环境载荷。  <a href="classemberfield_1_1thermal_1_1ConvectionContribution.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -140,11 +143,20 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1LocalVector.html">LocalVector</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有一个单元或边界侧的主机局部向量。  <a href="classemberfield_1_1thermal_1_1LocalVector.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1MaterialPointSample.html">MaterialPointSample</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存一个积分点的候选温度、物性和首个失败的诊断信息。  <a href="structemberfield_1_1thermal_1_1MaterialPointSample.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1MaterialSamplingLaw.html">MaterialSamplingLaw</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">关联同一种材料的导热率定律及瞬态热容定律。  <a href="structemberfield_1_1thermal_1_1MaterialSamplingLaw.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1P1CellSample.html">P1CellSample</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">提供重建一个线性三角形或四面体温度场所需的几何、编号及物性。  <a href="structemberfield_1_1thermal_1_1P1CellSample.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1P1CellValue.html">P1CellValue</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存一个 P1 单元的温度梯度、热流密度和体积分。  <a href="structemberfield_1_1thermal_1_1P1CellValue.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1PointTemperature.html">PointTemperature</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存一次插值得到的积分点温度和诊断状态。  <a href="structemberfield_1_1thermal_1_1PointTemperature.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1RegionStatistics.html">RegionStatistics</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存选定单元集合上的温度极值和可相加的体积积分。  <a href="structemberfield_1_1thermal_1_1RegionStatistics.html#details">More...</a><br /></td></tr>
@@ -174,10 +186,45 @@ Enumerations</h2></td></tr>
  }</td></tr>
 <tr class="memdesc:adafb9c4d4e5e773b7ab2e09b8de10db6"><td class="mdescLeft">&#160;</td><td class="mdescRight">标记焓差求积的完成或失败原因。  <a href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6">More...</a><br /></td></tr>
 <tr class="separator:adafb9c4d4e5e773b7ab2e09b8de10db6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a985c8c7decd87e7aff18d1ffa9c888d7" id="r_a985c8c7decd87e7aff18d1ffa9c888d7"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a985c8c7decd87e7aff18d1ffa9c888d7">PointTemperatureStatus</a> { <a class="el" href="namespaceemberfield_1_1thermal.html#a985c8c7decd87e7aff18d1ffa9c888d7a444bcb3a3fcf8389296c49467f27e1d6">ok</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#a985c8c7decd87e7aff18d1ffa9c888d7a954738fc7ba1798d921ea2cbe34de374">invalidStencil</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#a985c8c7decd87e7aff18d1ffa9c888d7a32a7f0fe3d47129bc91643c487fd3e11">nonFinite</a>
+ }</td></tr>
+<tr class="memdesc:a985c8c7decd87e7aff18d1ffa9c888d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">描述节点到积分点插值的结果。  <a href="namespaceemberfield_1_1thermal.html#a985c8c7decd87e7aff18d1ffa9c888d7">More...</a><br /></td></tr>
+<tr class="separator:a985c8c7decd87e7aff18d1ffa9c888d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aade4bc7946bf58a68bcc9733a849db6f" id="r_aade4bc7946bf58a68bcc9733a849db6f"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6f">MaterialSampleField</a> { <br />
+&#160;&#160;<a class="el" href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6fa334c4a4c42fdb79d7ebc3e73b517e6f8">none</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6faeec34d804c9ce6c89cff596be555e6a4">material</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6fa29d4c63558267c52a68467268561765c">candidateTemperature</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6fa460d95d6d82b05962c97c889fb9bf723">previousTemperature</a>
+, <br />
+&#160;&#160;<a class="el" href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6fa10002e09208240742432da5c80258d5a">conductivity</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6fa429f158714eb905d45e510183c4b229a">volumetricHeatCapacity</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6fa0605de5200d8e77da4cde0ebf45ef93e">specificHeat</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:aade4bc7946bf58a68bcc9733a849db6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">指明材料取样中首个出错的输入或物性字段。  <a href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6f">More...</a><br /></td></tr>
+<tr class="separator:aade4bc7946bf58a68bcc9733a849db6f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aedf5acf146f6efa188bfe1527d1532de" id="r_aedf5acf146f6efa188bfe1527d1532de"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#aedf5acf146f6efa188bfe1527d1532de">CapacityRepresentation</a> { <a class="el" href="namespaceemberfield_1_1thermal.html#aedf5acf146f6efa188bfe1527d1532dea73308b64b7f54ef79a2e055b86944f4b">volumetric</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#aedf5acf146f6efa188bfe1527d1532dea2067d966684a2ac6af99feb1da26dc25">specific</a>
+ }</td></tr>
+<tr class="memdesc:aedf5acf146f6efa188bfe1527d1532de"><td class="mdescLeft">&#160;</td><td class="mdescRight">记录焓差所用原始热容字段。  <a href="namespaceemberfield_1_1thermal.html#aedf5acf146f6efa188bfe1527d1532de">More...</a><br /></td></tr>
+<tr class="separator:aedf5acf146f6efa188bfe1527d1532de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a97d9383120a6f5ee599e728b87856ed0" id="r_a97d9383120a6f5ee599e728b87856ed0"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a97d9383120a6f5ee599e728b87856ed0">ConductivitySampleStatus</a> { <br />
+&#160;&#160;<a class="el" href="namespaceemberfield_1_1thermal.html#a97d9383120a6f5ee599e728b87856ed0a444bcb3a3fcf8389296c49467f27e1d6">ok</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#a97d9383120a6f5ee599e728b87856ed0af3dca37364c9d23dc08cd99c953179f3">invalidRange</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#a97d9383120a6f5ee599e728b87856ed0a6a96d374c6aceddbd9951fdfa303b0da">temperatureOutOfRange</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#a97d9383120a6f5ee599e728b87856ed0af0c7ca2ee5f9e5d7682d3fca1b44c95a">expressionError</a>
+, <br />
+&#160;&#160;<a class="el" href="namespaceemberfield_1_1thermal.html#a97d9383120a6f5ee599e728b87856ed0affda8e1f7bdebc610d6ab3077c666004">nonPositive</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:a97d9383120a6f5ee599e728b87856ed0"><td class="mdescLeft">&#160;</td><td class="mdescRight">区分导热率取样的温区、表达式与物性错误。  <a href="namespaceemberfield_1_1thermal.html#a97d9383120a6f5ee599e728b87856ed0">More...</a><br /></td></tr>
+<tr class="separator:a97d9383120a6f5ee599e728b87856ed0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:aee4ef634118308eadf789bacdebf4aa7" id="r_aee4ef634118308eadf789bacdebf4aa7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1LocalMatrix.html">LocalMatrix</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#aee4ef634118308eadf789bacdebf4aa7">integrateConductivity</a> (const <a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html">fem::CellIntegrationData</a> &amp;data, std::span&lt; const double &gt; conductivity, double sectionScale)</td></tr>
+<tr class="memitem:aee4ef634118308eadf789bacdebf4aa7" id="r_aee4ef634118308eadf789bacdebf4aa7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1LocalMatrix.html">LocalMatrix</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#aee4ef634118308eadf789bacdebf4aa7">integrateConductivity</a> (const <a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html">fem::CellIntegrationData</a> &amp;data, std::span&lt; const double &gt; <a class="el" href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6fa10002e09208240742432da5c80258d5a">conductivity</a>, double sectionScale)</td></tr>
 <tr class="memdesc:aee4ef634118308eadf789bacdebf4aa7"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算导热刚度。  <br /></td></tr>
 <tr class="separator:aee4ef634118308eadf789bacdebf4aa7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7d2bca73f52e7e26e2f1bd3630371e4f" id="r_a7d2bca73f52e7e26e2f1bd3630371e4f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1LocalMatrix.html">LocalMatrix</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a7d2bca73f52e7e26e2f1bd3630371e4f">integrateCapacity</a> (const <a class="el" href="classemberfield_1_1fem_1_1CellIntegrationData.html">fem::CellIntegrationData</a> &amp;data, std::span&lt; const double &gt; volumetricCapacity, double sectionScale)</td></tr>
@@ -198,7 +245,7 @@ Functions</h2></td></tr>
 <tr class="memitem:ac132d97f07bef784d96a25a69380c35f" id="r_ac132d97f07bef784d96a25a69380c35f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#ac132d97f07bef784d96a25a69380c35f">uploadFacetBatch</a> (std::span&lt; const <a class="el" href="classemberfield_1_1fem_1_1FacetIntegrationData.html">fem::FacetIntegrationData</a> &gt; tables, <a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">GpuBatchLimits</a> limits={})</td></tr>
 <tr class="memdesc:ac132d97f07bef784d96a25a69380c35f"><td class="mdescLeft">&#160;</td><td class="mdescRight">上传同形状的边界迹积分表。  <br /></td></tr>
 <tr class="separator:ac132d97f07bef784d96a25a69380c35f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aebbdff2a403505cbaebe14e3d4ece068" id="r_aebbdff2a403505cbaebe14e3d4ece068"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html">GpuLocalMatrixBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#aebbdff2a403505cbaebe14e3d4ece068">integrateConductivityBatch</a> (const <a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, std::span&lt; const double &gt; conductivity, std::span&lt; const double &gt; sectionScales)</td></tr>
+<tr class="memitem:aebbdff2a403505cbaebe14e3d4ece068" id="r_aebbdff2a403505cbaebe14e3d4ece068"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html">GpuLocalMatrixBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#aebbdff2a403505cbaebe14e3d4ece068">integrateConductivityBatch</a> (const <a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, std::span&lt; const double &gt; <a class="el" href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6fa10002e09208240742432da5c80258d5a">conductivity</a>, std::span&lt; const double &gt; sectionScales)</td></tr>
 <tr class="memdesc:aebbdff2a403505cbaebe14e3d4ece068"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算 GPU 批量导热刚度。  <br /></td></tr>
 <tr class="separator:aebbdff2a403505cbaebe14e3d4ece068"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afb6675a800fa8b243c3d3c9d57bc5703" id="r_afb6675a800fa8b243c3d3c9d57bc5703"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalMatrixBatch.html">GpuLocalMatrixBatch</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#afb6675a800fa8b243c3d3c9d57bc5703">integrateCapacityBatch</a> (const <a class="el" href="classemberfield_1_1thermal_1_1GpuElementBatch.html">GpuElementBatch</a> &amp;batch, std::span&lt; const double &gt; volumetricCapacity, std::span&lt; const double &gt; sectionScales)</td></tr>
@@ -219,7 +266,7 @@ Functions</h2></td></tr>
 <tr class="memitem:aa4c37375b87d9fd9d33497c71ed7d2e3" id="r_aa4c37375b87d9fd9d33497c71ed7d2e3"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structemberfield_1_1thermal_1_1P1CellValue.html">P1CellValue</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#aa4c37375b87d9fd9d33497c71ed7d2e3">evaluateP1Gradient</a> (std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1P1CellSample.html">P1CellSample</a> &gt; cells, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;temperature)</td></tr>
 <tr class="memdesc:aa4c37375b87d9fd9d33497c71ed7d2e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">重建 P1 单元温度梯度及积分量。  <br /></td></tr>
 <tr class="separator:aa4c37375b87d9fd9d33497c71ed7d2e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8420c8c8ce2c25c809dd91377dac7a54" id="r_a8420c8c8ce2c25c809dd91377dac7a54"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::array&lt; double, 3 &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a8420c8c8ce2c25c809dd91377dac7a54">applyFourierLaw</a> (std::span&lt; const std::array&lt; double, 3 &gt; &gt; gradients, std::span&lt; const double &gt; conductivity)</td></tr>
+<tr class="memitem:a8420c8c8ce2c25c809dd91377dac7a54" id="r_a8420c8c8ce2c25c809dd91377dac7a54"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::array&lt; double, 3 &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#a8420c8c8ce2c25c809dd91377dac7a54">applyFourierLaw</a> (std::span&lt; const std::array&lt; double, 3 &gt; &gt; gradients, std::span&lt; const double &gt; <a class="el" href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6fa10002e09208240742432da5c80258d5a">conductivity</a>)</td></tr>
 <tr class="memdesc:a8420c8c8ce2c25c809dd91377dac7a54"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算各向同性 Fourier 热流密度。  <br /></td></tr>
 <tr class="separator:a8420c8c8ce2c25c809dd91377dac7a54"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afc4942f36cd789eaf7f92304c8538e75" id="r_afc4942f36cd789eaf7f92304c8538e75"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#afc4942f36cd789eaf7f92304c8538e75">integrateBoundaryPowerBatch</a> (std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1BoundaryPowerSample.html">BoundaryPowerSample</a> &gt; samples, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;temperature)</td></tr>
@@ -238,6 +285,73 @@ Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>提供局部热积分、GPU 批计算及热场后处理接口。 </p>
 </div><h2 class="groupheader">Enumeration Type Documentation</h2>
+<a id="aedf5acf146f6efa188bfe1527d1532de" name="aedf5acf146f6efa188bfe1527d1532de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aedf5acf146f6efa188bfe1527d1532de">&#9670;&#160;</a></span>CapacityRepresentation</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespaceemberfield_1_1thermal.html#aedf5acf146f6efa188bfe1527d1532de">emberfield::thermal::CapacityRepresentation</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>记录焓差所用原始热容字段。 </p>
+<p>该枚举是瞬态取样的选择，不表示两个热容字段同时参与计算。 稳态取样不会读取此枚举或 capacity_。瞬态必须在材料配置阶段选定一种 表示，并保证对应的表达式和换算因子已经准备好。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aedf5acf146f6efa188bfe1527d1532dea73308b64b7f54ef79a2e055b86944f4b" name="aedf5acf146f6efa188bfe1527d1532dea73308b64b7f54ef79a2e055b86944f4b"></a>volumetric&#160;</td><td class="fielddoc"><p>直接使用 Cv，换算乘数取 1。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="aedf5acf146f6efa188bfe1527d1532dea2067d966684a2ac6af99feb1da26dc25" name="aedf5acf146f6efa188bfe1527d1532dea2067d966684a2ac6af99feb1da26dc25"></a>specific&#160;</td><td class="fielddoc"><p>使用 cp，换算乘数为常量密度。 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="a97d9383120a6f5ee599e728b87856ed0" name="a97d9383120a6f5ee599e728b87856ed0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a97d9383120a6f5ee599e728b87856ed0">&#9670;&#160;</a></span>ConductivitySampleStatus</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespaceemberfield_1_1thermal.html#a97d9383120a6f5ee599e728b87856ed0">emberfield::thermal::ConductivitySampleStatus</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>区分导热率取样的温区、表达式与物性错误。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a97d9383120a6f5ee599e728b87856ed0a444bcb3a3fcf8389296c49467f27e1d6" name="a97d9383120a6f5ee599e728b87856ed0a444bcb3a3fcf8389296c49467f27e1d6"></a>ok&#160;</td><td class="fielddoc"><p>导热率取样成功或尚未执行。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a97d9383120a6f5ee599e728b87856ed0af3dca37364c9d23dc08cd99c953179f3" name="a97d9383120a6f5ee599e728b87856ed0af3dca37364c9d23dc08cd99c953179f3"></a>invalidRange&#160;</td><td class="fielddoc"><p>材料导热率温区端点非法。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a97d9383120a6f5ee599e728b87856ed0a6a96d374c6aceddbd9951fdfa303b0da" name="a97d9383120a6f5ee599e728b87856ed0a6a96d374c6aceddbd9951fdfa303b0da"></a>temperatureOutOfRange&#160;</td><td class="fielddoc"><p>候选温度超出导热率有效范围。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a97d9383120a6f5ee599e728b87856ed0af0c7ca2ee5f9e5d7682d3fca1b44c95a" name="a97d9383120a6f5ee599e728b87856ed0af0c7ca2ee5f9e5d7682d3fca1b44c95a"></a>expressionError&#160;</td><td class="fielddoc"><p>导热率公式无法求出有限实数。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a97d9383120a6f5ee599e728b87856ed0affda8e1f7bdebc610d6ab3077c666004" name="a97d9383120a6f5ee599e728b87856ed0affda8e1f7bdebc610d6ab3077c666004"></a>nonPositive&#160;</td><td class="fielddoc"><p>导热率小于或等于零。 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
 <a id="adafb9c4d4e5e773b7ab2e09b8de10db6" name="adafb9c4d4e5e773b7ab2e09b8de10db6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adafb9c4d4e5e773b7ab2e09b8de10db6">&#9670;&#160;</a></span>EnthalpyStatus</h2>
 
@@ -306,6 +420,78 @@ Functions</h2></td></tr>
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a86d45c59c3657c3d2a99466d573634dda1a66ab62bfc858b7bcf9e01aa9cd1841" name="a86d45c59c3657c3d2a99466d573634dda1a66ab62bfc858b7bcf9e01aa9cd1841"></a>Cell&#160;</td><td class="fielddoc"><p>体单元批次。 </p>
 </td></tr>
 <tr><td class="fieldname"><a id="a86d45c59c3657c3d2a99466d573634dda0b16659cd14eb8ec2cc6869c9c0f6f7e" name="a86d45c59c3657c3d2a99466d573634dda0b16659cd14eb8ec2cc6869c9c0f6f7e"></a>Facet&#160;</td><td class="fielddoc"><p>边界面批次。 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="aade4bc7946bf58a68bcc9733a849db6f" name="aade4bc7946bf58a68bcc9733a849db6f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aade4bc7946bf58a68bcc9733a849db6f">&#9670;&#160;</a></span>MaterialSampleField</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6f">emberfield::thermal::MaterialSampleField</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>指明材料取样中首个出错的输入或物性字段。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aade4bc7946bf58a68bcc9733a849db6fa334c4a4c42fdb79d7ebc3e73b517e6f8" name="aade4bc7946bf58a68bcc9733a849db6fa334c4a4c42fdb79d7ebc3e73b517e6f8"></a>none&#160;</td><td class="fielddoc"><p>本点取样成功。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="aade4bc7946bf58a68bcc9733a849db6faeec34d804c9ce6c89cff596be555e6a4" name="aade4bc7946bf58a68bcc9733a849db6faeec34d804c9ce6c89cff596be555e6a4"></a>material&#160;</td><td class="fielddoc"><p>积分点引用的材料索引越界。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="aade4bc7946bf58a68bcc9733a849db6fa29d4c63558267c52a68467268561765c" name="aade4bc7946bf58a68bcc9733a849db6fa29d4c63558267c52a68467268561765c"></a>candidateTemperature&#160;</td><td class="fielddoc"><p>候选温度插值失败或非有限。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="aade4bc7946bf58a68bcc9733a849db6fa460d95d6d82b05962c97c889fb9bf723" name="aade4bc7946bf58a68bcc9733a849db6fa460d95d6d82b05962c97c889fb9bf723"></a>previousTemperature&#160;</td><td class="fielddoc"><p>旧步温度插值失败或非有限。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="aade4bc7946bf58a68bcc9733a849db6fa10002e09208240742432da5c80258d5a" name="aade4bc7946bf58a68bcc9733a849db6fa10002e09208240742432da5c80258d5a"></a>conductivity&#160;</td><td class="fielddoc"><p>导热率温区、表达式或正值检查失败。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="aade4bc7946bf58a68bcc9733a849db6fa429f158714eb905d45e510183c4b229a" name="aade4bc7946bf58a68bcc9733a849db6fa429f158714eb905d45e510183c4b229a"></a>volumetricHeatCapacity&#160;</td><td class="fielddoc"><p>体积热容的焓差求积失败。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="aade4bc7946bf58a68bcc9733a849db6fa0605de5200d8e77da4cde0ebf45ef93e" name="aade4bc7946bf58a68bcc9733a849db6fa0605de5200d8e77da4cde0ebf45ef93e"></a>specificHeat&#160;</td><td class="fielddoc"><p>质量比热或乘密度后的焓差求积失败。 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="a985c8c7decd87e7aff18d1ffa9c888d7" name="a985c8c7decd87e7aff18d1ffa9c888d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a985c8c7decd87e7aff18d1ffa9c888d7">&#9670;&#160;</a></span>PointTemperatureStatus</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespaceemberfield_1_1thermal.html#a985c8c7decd87e7aff18d1ffa9c888d7">emberfield::thermal::PointTemperatureStatus</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>描述节点到积分点插值的结果。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a985c8c7decd87e7aff18d1ffa9c888d7a444bcb3a3fcf8389296c49467f27e1d6" name="a985c8c7decd87e7aff18d1ffa9c888d7a444bcb3a3fcf8389296c49467f27e1d6"></a>ok&#160;</td><td class="fielddoc"><p>插值得到有限温度。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a985c8c7decd87e7aff18d1ffa9c888d7a954738fc7ba1798d921ea2cbe34de374" name="a985c8c7decd87e7aff18d1ffa9c888d7a954738fc7ba1798d921ea2cbe34de374"></a>invalidStencil&#160;</td><td class="fielddoc"><p>自由度数量、下标或基函数值不符合插值契约。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a985c8c7decd87e7aff18d1ffa9c888d7a32a7f0fe3d47129bc91643c487fd3e11" name="a985c8c7decd87e7aff18d1ffa9c888d7a32a7f0fe3d47129bc91643c487fd3e11"></a>nonFinite&#160;</td><td class="fielddoc"><p>有效节点温度或插值结果非有限。 </p>
 </td></tr>
 </table>
 

@@ -10,12 +10,14 @@ var searchData=
   ['solvability_7',['Solvability',['../namespaceemberfield_1_1problem.html#a82cdfeb65789a8d28692040370eecf3ea035fbab87ac360dd0fb83fcdd6177dc9',1,'emberfield::problem']]],
   ['solveaccepted_8',['SolveAccepted',['../namespaceemberfield_1_1problem.html#abcfac3f3e7a59f382370b9edfbf8ac2aa247008ae58d2f0eabdd5de807d3db105',1,'emberfield::problem']]],
   ['solving_9',['Solving',['../namespaceemberfield_1_1problem.html#a8c8f3a0c1af47c38e95c3b585f23a569a3b6e51cc6847c35d1451962a7927bb8b',1,'emberfield::problem']]],
-  ['springgreen_10',['SpringGreen',['../namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bea15f6c548bb8353c5d3723be54cb331c0',1,'emberfield']]],
-  ['ssor_11',['ssor',['../namespaceemberfield.html#a01722e347f3e5b9d101daf2414c92b49a07e96aa4428e9ea3d0ce9314f13e248e',1,'emberfield::Ssor'],['../namespaceemberfield_1_1preconditioner_1_1detail.html#ab39be63f6d1606c7f013974402ac08d9a07e96aa4428e9ea3d0ce9314f13e248e',1,'emberfield::preconditioner::detail::Ssor']]],
-  ['stage_12',['Stage',['../namespaceemberfield_1_1problem.html#abcfac3f3e7a59f382370b9edfbf8ac2aa64c6da2436465d11573858d46056b95d',1,'emberfield::problem']]],
-  ['steady_13',['Steady',['../namespaceemberfield_1_1problem.html#a5a0594b6d7eb60dfe95beb83accddd28a9ede786e1e3175585aacb6d383a09aaf',1,'emberfield::problem']]],
-  ['stepcommitted_14',['StepCommitted',['../namespaceemberfield_1_1problem.html#abcfac3f3e7a59f382370b9edfbf8ac2aa198e6c3ee7dab10bb4e27e144830ed91',1,'emberfield::problem']]],
-  ['stepstarted_15',['StepStarted',['../namespaceemberfield_1_1problem.html#abcfac3f3e7a59f382370b9edfbf8ac2aa236c567dda3391704d88426d2210f522',1,'emberfield::problem']]],
-  ['storedenergy_16',['StoredEnergy',['../namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543ac8aea1ef471838e1b955669e3a5af5f7',1,'emberfield::problem']]],
-  ['subtract_17',['subtract',['../namespaceemberfield_1_1expression.html#a2bd18e60bb1045ab3555f5d28dc71f99a97f415c180230ce76bafa74bc058ef5f',1,'emberfield::expression']]]
+  ['specific_10',['specific',['../namespaceemberfield_1_1thermal.html#aedf5acf146f6efa188bfe1527d1532dea2067d966684a2ac6af99feb1da26dc25',1,'emberfield::thermal']]],
+  ['specificheat_11',['specificHeat',['../namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6fa0605de5200d8e77da4cde0ebf45ef93e',1,'emberfield::thermal']]],
+  ['springgreen_12',['SpringGreen',['../namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bea15f6c548bb8353c5d3723be54cb331c0',1,'emberfield']]],
+  ['ssor_13',['ssor',['../namespaceemberfield.html#a01722e347f3e5b9d101daf2414c92b49a07e96aa4428e9ea3d0ce9314f13e248e',1,'emberfield::Ssor'],['../namespaceemberfield_1_1preconditioner_1_1detail.html#ab39be63f6d1606c7f013974402ac08d9a07e96aa4428e9ea3d0ce9314f13e248e',1,'emberfield::preconditioner::detail::Ssor']]],
+  ['stage_14',['Stage',['../namespaceemberfield_1_1problem.html#abcfac3f3e7a59f382370b9edfbf8ac2aa64c6da2436465d11573858d46056b95d',1,'emberfield::problem']]],
+  ['steady_15',['Steady',['../namespaceemberfield_1_1problem.html#a5a0594b6d7eb60dfe95beb83accddd28a9ede786e1e3175585aacb6d383a09aaf',1,'emberfield::problem']]],
+  ['stepcommitted_16',['StepCommitted',['../namespaceemberfield_1_1problem.html#abcfac3f3e7a59f382370b9edfbf8ac2aa198e6c3ee7dab10bb4e27e144830ed91',1,'emberfield::problem']]],
+  ['stepstarted_17',['StepStarted',['../namespaceemberfield_1_1problem.html#abcfac3f3e7a59f382370b9edfbf8ac2aa236c567dda3391704d88426d2210f522',1,'emberfield::problem']]],
+  ['storedenergy_18',['StoredEnergy',['../namespaceemberfield_1_1problem.html#a98f2ad19d6448ba65d4c59f4b497d543ac8aea1ef471838e1b955669e3a5af5f7',1,'emberfield::problem']]],
+  ['subtract_19',['subtract',['../namespaceemberfield_1_1expression.html#a2bd18e60bb1045ab3555f5d28dc71f99a97f415c180230ce76bafa74bc058ef5f',1,'emberfield::expression']]]
 ];
