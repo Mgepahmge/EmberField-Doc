@@ -414,7 +414,7 @@ Functions</h2></td></tr>
 
 <p>从文件读取算例，以文件父目录解释文档内的相对引用。 </p>
 <p>首先把调用方给出的路径转为绝对路径。相对的 path 从进程工作目录查找。二进制打开后，将文件名作为来源标识、父目录作为基准交给 <a class="el" href="namespaceemberfield_1_1io.html#a1c45e56e44c65a7ca99d664038e5e8df" title="从输入流当前位置读取完整算例 JSON，应用输出覆盖并校验。">readCase()</a>。这样同一配置中的网格路径和输出目录始终相对于配置文件解释。</p>
-<p>无法确定绝对路径或打开文件时，返回带 IO_ERROR 的结果。文件内容有问题时使用流接口的诊断。成功文档可交给网格加载和 Backend 准备流程。</p>
+<p>无法确定绝对路径或打开文件时，返回带 IO_ERROR 的结果。文件内容有问题时使用流接口的诊断。成功文档可交给网格加载和 Backend 准备流程。 合法的材料函数随文档一并返回，求解路径由 Backend 准备阶段确定。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">path</td><td>算例 JSON 文件的本机路径。 </td></tr>
@@ -524,7 +524,7 @@ Functions</h2></td></tr>
 <div class="ttc" id="aCase_8cuh_html"><div class="ttname"><a href="Case_8cuh.html">Case.cuh</a></div><div class="ttdoc">将严格 UTF-8 JSON 读取为带来源位置的热算例文档。</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1io_html_a363bd61ef5c39e8e9ca66d0df2c5a3f6"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a363bd61ef5c39e8e9ca66d0df2c5a3f6">emberfield::io::loadResourceLimits</a></div><div class="ttdeci">problem::ResourceLimits loadResourceLimits(const std::filesystem::path &amp;path)</div><div class="ttdoc">从文件加载资源限额，适用于运行算例前构造预算。</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1io_html_a4e49c785a81abbdc5d08094210261421"><div class="ttname"><a href="namespaceemberfield_1_1io.html#a4e49c785a81abbdc5d08094210261421">emberfield::io::loadCase</a></div><div class="ttdeci">CaseReadResult loadCase(const std::filesystem::path &amp;path, problem::CaseLimits limits={}, const problem::OutputLimitOverrides &amp;outputLimits={})</div><div class="ttdoc">从文件读取算例，以文件父目录解释文档内的相对引用。</div></div>
-<div class="ttc" id="astructemberfield_1_1io_1_1CaseReadResult_html"><div class="ttname"><a href="structemberfield_1_1io_1_1CaseReadResult.html">emberfield::io::CaseReadResult</a></div><div class="ttdoc">保存算例文档、诊断和 JSON Pointer 来源映射。</div><div class="ttdef"><b>Definition</b> Case.cuh:41</div></div>
+<div class="ttc" id="astructemberfield_1_1io_1_1CaseReadResult_html"><div class="ttname"><a href="structemberfield_1_1io_1_1CaseReadResult.html">emberfield::io::CaseReadResult</a></div><div class="ttdoc">保存算例文档、诊断和 JSON Pointer 来源映射。</div><div class="ttdef"><b>Definition</b> Case.cuh:42</div></div>
 </div><!-- fragment --> 
 </div>
 </div>
@@ -722,6 +722,8 @@ Functions</h2></td></tr>
 <p>从输入流当前位置读取完整算例 JSON，应用输出覆盖并校验。 </p>
 <p>先核对资源限额和绝对基目录，再按字节限额读到流末尾。词法预检检查 UTF-8 和数字拼写，拒绝超出有符号 64 位范围的整数字面量，避免标识符经双精度回退失真。受限解析记录 JSON Pointer 对应的位置，并检查重复键、字符串、值数量及嵌套深度。根值后只允许空白。</p>
 <dl class="section user"><dt>字段转换与路径</dt><dd>把 JSON 转成算例、网格来源和发布选项，拒绝未知字段及不适用的字段类型。随后逐字段应用外部输出预算覆盖。瞬态省略帧间隔时取 1，省略初始帧开关时取 true。相对网格路径和输出目录以 baseDirectory 为基准执行词法归一化。该步骤可处理尚未创建的路径，网格加载由后续调用完成。</dd></dl>
+<dl class="section user"><dt>材料函数解码</dt><dd>导热系数、质量比热和体积热容读取为表达式对象。先检查形参及默认公式字段、 区间二元组与公式数组的配对和无穷端点标记，再调用表达式编译入口校验区间关系、 公式语法与容量并折叠常量。结果持有源文本及程序，可以独立于输入流使用。 密度继续按常量字段读取，体热源和边界继续使用各自的标量场格式。</dd></dl>
+<p>语法或物理定义有误时，诊断路径指向相应材料字段，并关联 JSON 来源位置。 定义合法的分段或依赖温度的公式可以随文档返回。Backend 热准备按活动材料 与分析类型判断求解能力，调用方应继续检查该阶段的结果。</p>
 <dl class="section user"><dt>诊断和结果</dt><dd>联合校验检查物理定义及文档设置。输入错误通过诊断返回，词法、语法和字段错误可附带位置。仅通过校验时填充文档，调用方应先检查 definition_ 再读取路径或传递定义。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -966,6 +968,7 @@ Functions</h2></td></tr>
 
 <p>将算例文档序列化为带缩进的 JSON 文本。 </p>
 <p>先检查物理定义，再将物理字段、路径、发布编码和预算转换为协议字段。路径以通用分隔符的 UTF-8 表示写出，保留文档中的相对或绝对形式。若将带相对路径的文本保存到其他目录，应按该文件的新基准准备路径。</p>
+<dl class="section user"><dt>材料字段回写</dt><dd>导热系数、质量比热和体积热容统一写成表达式对象。已准备的函数保留原形参、默认公式 及各段公式，并按原顺序写出成对的区间与公式数组。无限端点写成对应的字符串标记； 无显式分段时省略两个数组。直接由内存 API 设置的常量写作形参名 T 和可恢复原数值的默认公式。 合法的变物性定义同样可以序列化，回写过程依据文档校验结果。</dd></dl>
 <p>瞬态写出帧计划，缺省初始帧和间隔分别写为 true 和 1。计数及其他经过整数编码的字段受有符号 64 位范围限制。结果以文本值返回，文件写入由调用方执行。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">

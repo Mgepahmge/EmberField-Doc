@@ -93,8 +93,8 @@ $(function() {
 <div class="line">        { op.multiply(in, out) } -&gt; std::same_as&lt;void&gt;;</div>
 <div class="line">        { op.jacobi(weight, in, in, in, out) } -&gt; std::same_as&lt;void&gt;;</div>
 <div class="line">    }</div>
-<div class="ttc" id="aconceptemberfield_1_1algorithms_1_1JacobiOperations_html"><div class="ttname"><a href="conceptemberfield_1_1algorithms_1_1JacobiOperations.html">emberfield::algorithms::JacobiOperations</a></div><div class="ttdoc">约束加权 Jacobi 所需的矩阵乘法和逐点更新接口。</div><div class="ttdef"><b>Definition</b> Jacobi.cuh:25</div></div>
-<div class="ttc" id="aconceptemberfield_1_1linalg_1_1Scalar_html"><div class="ttname"><a href="conceptemberfield_1_1linalg_1_1Scalar.html">emberfield::linalg::Scalar</a></div><div class="ttdoc">限定矩阵、向量和求解器模板的计算精度。</div><div class="ttdef"><b>Definition</b> Scalar.cuh:20</div></div>
+<div class="ttc" id="aconceptemberfield_1_1algorithms_1_1JacobiOperations_html"><div class="ttname"><a href="conceptemberfield_1_1algorithms_1_1JacobiOperations.html">emberfield::algorithms::JacobiOperations</a></div><div class="ttdoc">约束加权 Jacobi 所需的矩阵乘法和逐点更新接口。</div><div class="ttdef"><b>Definition</b> Jacobi.cuh:26</div></div>
+<div class="ttc" id="aconceptemberfield_1_1linalg_1_1Scalar_html"><div class="ttname"><a href="conceptemberfield_1_1linalg_1_1Scalar.html">emberfield::linalg::Scalar</a></div><div class="ttdoc">限定矩阵、向量和求解器模板的计算精度。</div><div class="ttdef"><b>Definition</b> Scalar.cuh:21</div></div>
 </div><!-- fragment --><a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>约束加权 Jacobi 所需的矩阵乘法和逐点更新接口。 </p>
 <p>multiply 将输入向量的矩阵乘积写入独立工作区。jacobi 以权重、逆对角、右端及乘积作为输入，对当前解执行逐点校正。两个操作均返回 void，并允许执行对象更新其内部资源状态。调用者负责保证两者使用一致的矩阵、设备与向量长度。</p>

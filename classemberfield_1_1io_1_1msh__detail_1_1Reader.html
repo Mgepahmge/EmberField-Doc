@@ -153,7 +153,7 @@ Public Attributes</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>有界读取器；仅在格式声明的数值区读取二进制。 </p>
 <div class="fragment"><div class="line"><a class="code hl_class" href="classemberfield_1_1io_1_1msh__detail_1_1Reader.html">Reader</a> reader(bytes,limits);</div>
-<div class="ttc" id="aclassemberfield_1_1io_1_1msh__detail_1_1Reader_html"><div class="ttname"><a href="classemberfield_1_1io_1_1msh__detail_1_1Reader.html">emberfield::io::msh_detail::Reader</a></div><div class="ttdoc">有界读取器；仅在格式声明的数值区读取二进制。</div><div class="ttdef"><b>Definition</b> NumericStreams.cuh:40</div></div>
+<div class="ttc" id="aclassemberfield_1_1io_1_1msh__detail_1_1Reader_html"><div class="ttname"><a href="classemberfield_1_1io_1_1msh__detail_1_1Reader.html">emberfield::io::msh_detail::Reader</a></div><div class="ttdoc">有界读取器；仅在格式声明的数值区读取二进制。</div><div class="ttdef"><b>Definition</b> NumericStreams.cuh:41</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a24a0b290188984b3c81299964def7284" name="a24a0b290188984b3c81299964def7284"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a24a0b290188984b3c81299964def7284">&#9670;&#160;</a></span>Reader()</h2>
@@ -267,7 +267,7 @@ Public Attributes</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>宿主size_t。 <div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1io_1_1msh__detail_1_1Reader.html#a562df1ed50ee07dd80621bb9ca153557">count</a>=r.count(r.size());</div>
-<div class="ttc" id="aclassemberfield_1_1io_1_1msh__detail_1_1Reader_html_a562df1ed50ee07dd80621bb9ca153557"><div class="ttname"><a href="classemberfield_1_1io_1_1msh__detail_1_1Reader.html#a562df1ed50ee07dd80621bb9ca153557">emberfield::io::msh_detail::Reader::count</a></div><div class="ttdeci">Index count()</div><div class="ttdoc">读取size_t列表长度。</div><div class="ttdef"><b>Definition</b> NumericStreams.cuh:229</div></div>
+<div class="ttc" id="aclassemberfield_1_1io_1_1msh__detail_1_1Reader_html_a562df1ed50ee07dd80621bb9ca153557"><div class="ttname"><a href="classemberfield_1_1io_1_1msh__detail_1_1Reader.html#a562df1ed50ee07dd80621bb9ca153557">emberfield::io::msh_detail::Reader::count</a></div><div class="ttdeci">Index count()</div><div class="ttdoc">读取size_t列表长度。</div><div class="ttdef"><b>Definition</b> NumericStreams.cuh:239</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -335,7 +335,7 @@ Public Attributes</h2></td></tr>
 <p>读取并去除CR的完整文本行，无参数。 </p>
 <dl class="section pre"><dt>Precondition</dt><dd>流有效。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>文本；截断抛异常。 <div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1io_1_1msh__detail_1_1Reader.html#a7c6228e793c97b5f03b55f870029369c">line</a>=r.line();</div>
-<div class="ttc" id="aclassemberfield_1_1io_1_1msh__detail_1_1Reader_html_a7c6228e793c97b5f03b55f870029369c"><div class="ttname"><a href="classemberfield_1_1io_1_1msh__detail_1_1Reader.html#a7c6228e793c97b5f03b55f870029369c">emberfield::io::msh_detail::Reader::line</a></div><div class="ttdeci">std::string line()</div><div class="ttdoc">读取并去除CR的完整文本行，无参数。</div><div class="ttdef"><b>Definition</b> NumericStreams.cuh:68</div></div>
+<div class="ttc" id="aclassemberfield_1_1io_1_1msh__detail_1_1Reader_html_a7c6228e793c97b5f03b55f870029369c"><div class="ttname"><a href="classemberfield_1_1io_1_1msh__detail_1_1Reader.html#a7c6228e793c97b5f03b55f870029369c">emberfield::io::msh_detail::Reader::line</a></div><div class="ttdeci">std::string line()</div><div class="ttdoc">读取并去除CR的完整文本行，无参数。</div><div class="ttdef"><b>Definition</b> NumericStreams.cuh:71</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -366,7 +366,7 @@ Public Attributes</h2></td></tr>
 <p>跳过段间空白并读取标记。 </p>
 <dl class="section pre"><dt>Precondition</dt><dd>段外调用。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>段标记或EOF空串。 <div class="fragment"><div class="line"><span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1io_1_1msh__detail_1_1Reader.html#a64931c5803bfa72aac56cb96295e7d56">marker</a>=r.marker();</div>
-<div class="ttc" id="aclassemberfield_1_1io_1_1msh__detail_1_1Reader_html_a64931c5803bfa72aac56cb96295e7d56"><div class="ttname"><a href="classemberfield_1_1io_1_1msh__detail_1_1Reader.html#a64931c5803bfa72aac56cb96295e7d56">emberfield::io::msh_detail::Reader::marker</a></div><div class="ttdeci">std::string marker()</div><div class="ttdoc">跳过段间空白并读取标记。</div><div class="ttdef"><b>Definition</b> NumericStreams.cuh:86</div></div>
+<div class="ttc" id="aclassemberfield_1_1io_1_1msh__detail_1_1Reader_html_a64931c5803bfa72aac56cb96295e7d56"><div class="ttname"><a href="classemberfield_1_1io_1_1msh__detail_1_1Reader.html#a64931c5803bfa72aac56cb96295e7d56">emberfield::io::msh_detail::Reader::marker</a></div><div class="ttdeci">std::string marker()</div><div class="ttdoc">跳过段间空白并读取标记。</div><div class="ttdef"><b>Definition</b> NumericStreams.cuh:90</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

@@ -114,11 +114,14 @@ Functions</h2></td></tr>
 <tr class="memitem:a3969af7878e7e32eefee11248b70f059" id="r_a3969af7878e7e32eefee11248b70f059"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem_1_1detail.html#a3969af7878e7e32eefee11248b70f059">temperature</a> (const <a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> &amp;field)</td></tr>
 <tr class="memdesc:a3969af7878e7e32eefee11248b70f059"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取有限非负温度并规范化零。  <br /></td></tr>
 <tr class="separator:a3969af7878e7e32eefee11248b70f059"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a21e4cbecead054fbb09ecd23255b3a03" id="r_a21e4cbecead054fbb09ecd23255b3a03"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem_1_1detail.html#a21e4cbecead054fbb09ecd23255b3a03">requireMaterialConstant</a> (const <a class="el" href="namespaceemberfield_1_1problem.html#af84446a21c252b250abe6aaa64256685">MaterialField</a> &amp;field)</td></tr>
+<tr class="memdesc:a21e4cbecead054fbb09ecd23255b3a03"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取在算例加载时已解析并折叠的材料常量，或直接读取内存常量。  <br /></td></tr>
+<tr class="separator:a21e4cbecead054fbb09ecd23255b3a03"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a43df8d75b0353b894260f06c1fd10098" id="r_a43df8d75b0353b894260f06c1fd10098"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem_1_1detail.html#a43df8d75b0353b894260f06c1fd10098">thermalSectionScale</a> (const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &amp;p)</td></tr>
 <tr class="memdesc:a43df8d75b0353b894260f06c1fd10098"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取唯一厚度因子。  <br /></td></tr>
 <tr class="separator:a43df8d75b0353b894260f06c1fd10098"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a915fee7b6e688d233b3967bdf37deef7" id="r_a915fee7b6e688d233b3967bdf37deef7"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem_1_1detail.html#a915fee7b6e688d233b3967bdf37deef7">thermalCapacity</a> (const <a class="el" href="structemberfield_1_1problem_1_1Material.html">Material</a> &amp;m, <a class="el" href="structemberfield_1_1mesh_1_1CellRef.html">mesh::CellRef</a> cell)</td></tr>
-<tr class="memdesc:a915fee7b6e688d233b3967bdf37deef7"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取材料有效体热容。  <br /></td></tr>
+<tr class="memdesc:a915fee7b6e688d233b3967bdf37deef7"><td class="mdescLeft">&#160;</td><td class="mdescRight">从常物性材料计算有效体积热容。  <br /></td></tr>
 <tr class="separator:a915fee7b6e688d233b3967bdf37deef7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
@@ -184,7 +187,7 @@ Functions</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>是否可增加；失败不改used。 <div class="fragment"><div class="line"><span class="keywordflow">if</span> (!<a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#a360f60b4f1fa33b927912d3776cbf4ee">consume</a>(n, count, limit, d)) {</div>
 <div class="line">    <span class="keywordflow">return</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a360f60b4f1fa33b927912d3776cbf4ee"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a360f60b4f1fa33b927912d3776cbf4ee">emberfield::problem::detail::consume</a></div><div class="ttdeci">bool consume(std::size_t &amp;used, std::size_t count, std::size_t limit, Diagnostics &amp;d)</div><div class="ttdoc">消费受限计数。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:91</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a360f60b4f1fa33b927912d3776cbf4ee"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a360f60b4f1fa33b927912d3776cbf4ee">emberfield::problem::detail::consume</a></div><div class="ttdeci">bool consume(std::size_t &amp;used, std::size_t count, std::size_t limit, Diagnostics &amp;d)</div><div class="ttdoc">消费受限计数。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:94</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -242,7 +245,7 @@ Functions</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>是否通过本次核对。 <div class="fragment"><div class="line"><span class="keywordflow">if</span> (!<a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#a6dde5bd9d8e1835ca8a16b75f0755508">context</a>(b, s, d)) {</div>
 <div class="line">    <span class="keywordflow">return</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a6dde5bd9d8e1835ca8a16b75f0755508"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a6dde5bd9d8e1835ca8a16b75f0755508">emberfield::problem::detail::context</a></div><div class="ttdeci">bool context(const BoundCase &amp;b, const fem::FiniteElementSpace &amp;s, Diagnostics &amp;d)</div><div class="ttdoc">校验bound与space的精确关联。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:46</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a6dde5bd9d8e1835ca8a16b75f0755508"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a6dde5bd9d8e1835ca8a16b75f0755508">emberfield::problem::detail::context</a></div><div class="ttdeci">bool context(const BoundCase &amp;b, const fem::FiniteElementSpace &amp;s, Diagnostics &amp;d)</div><div class="ttdoc">校验bound与space的精确关联。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:48</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -291,7 +294,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>dof有效。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>节点tag或空。 <div class="fragment"><div class="line"><span class="keyword">auto</span> tag = <a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#ae58a6641ac3bf706bbaa40a71005b7ff">dofTag</a>(s, i);</div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_ae58a6641ac3bf706bbaa40a71005b7ff"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#ae58a6641ac3bf706bbaa40a71005b7ff">emberfield::problem::detail::dofTag</a></div><div class="ttdeci">std::optional&lt; std::uint64_t &gt; dofTag(const fem::FiniteElementSpace &amp;s, fem::DofIndex dof)</div><div class="ttdoc">获得DOF原始tag。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:109</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_ae58a6641ac3bf706bbaa40a71005b7ff"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#ae58a6641ac3bf706bbaa40a71005b7ff">emberfield::problem::detail::dofTag</a></div><div class="ttdeci">std::optional&lt; std::uint64_t &gt; dofTag(const fem::FiniteElementSpace &amp;s, fem::DofIndex dof)</div><div class="ttdoc">获得DOF原始tag。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:113</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -361,8 +364,51 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>追加无返回，系统异常传播。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#aac1c6a0d584fa4208034567977d656a3">issue</a>(d, <span class="stringliteral">&quot;CONTEXT&quot;</span>, <span class="stringliteral">&quot;空间错配&quot;</span>);</div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_aac1c6a0d584fa4208034567977d656a3"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#aac1c6a0d584fa4208034567977d656a3">emberfield::problem::detail::issue</a></div><div class="ttdeci">void issue(Diagnostics &amp;d, std::string code, std::string message, std::string id={}, std::optional&lt; std::uint64_t &gt; tag={})</div><div class="ttdoc">添加准备错误。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:29</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_aac1c6a0d584fa4208034567977d656a3"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#aac1c6a0d584fa4208034567977d656a3">emberfield::problem::detail::issue</a></div><div class="ttdeci">void issue(Diagnostics &amp;d, std::string code, std::string message, std::string id={}, std::optional&lt; std::uint64_t &gt; tag={})</div><div class="ttdoc">添加准备错误。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:30</div></div>
 </div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="a21e4cbecead054fbb09ecd23255b3a03" name="a21e4cbecead054fbb09ecd23255b3a03"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a21e4cbecead054fbb09ecd23255b3a03">&#9670;&#160;</a></span>requireMaterialConstant()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double emberfield::problem::detail::requireMaterialConstant </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceemberfield_1_1problem.html#af84446a21c252b250abe6aaa64256685">MaterialField</a> &amp;&#160;</td>
+          <td class="paramname"><em>field</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>读取在算例加载时已解析并折叠的材料常量，或直接读取内存常量。 </p>
+<p>复用 materialConstant，直接读取内存常量或已折叠的默认公式。调用之前已完成 物理范围校验和材料分派。异常表示调用点破坏了常物性路径的输入约定。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">field</td><td>当前分析使用的导热系数、质量比热或体积热容。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>定义及物理范围已通过校验，字段具有全域常量。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>供组装或后处理使用的数值，单位与字段一致。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>字段无法提供全域常量。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -399,7 +445,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>已经静态校验。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>温度；若内部不变量被破坏则logic_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> t = <a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#a3969af7878e7e32eefee11248b70f059">temperature</a>(field);</div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a3969af7878e7e32eefee11248b70f059"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a3969af7878e7e32eefee11248b70f059">emberfield::problem::detail::temperature</a></div><div class="ttdeci">double temperature(const ScalarField &amp;field)</div><div class="ttdoc">读取有限非负温度并规范化零。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:122</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a3969af7878e7e32eefee11248b70f059"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a3969af7878e7e32eefee11248b70f059">emberfield::problem::detail::temperature</a></div><div class="ttdeci">double temperature(const ScalarField &amp;field)</div><div class="ttdoc">读取有限非负温度并规范化零。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:127</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -438,18 +484,26 @@ Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>读取材料有效体热容。 </p>
+<p>从常物性材料计算有效体积热容。 </p>
+<p>优先读取直接给定的体积热容。采用密度和质量比热形式时读取两个常量， 以 long double 计算乘积，再转换为积分和后处理使用的 double。最终检查转换后的数值 是否有限且严格为正。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">m</td><td>已验证材料。 </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">cell</td><td>单元。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m</td><td>已校验的材料，须提供一种完整的热容表示。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">cell</td><td>本次取值对应的活动单元，用于定位数值错误。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>热容形式合法。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>正有限cV；乘积范围失败EvaluationError。 <div class="fragment"><div class="line"><span class="keyword">auto</span> c = <a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#a915fee7b6e688d233b3967bdf37deef7">thermalCapacity</a>(material, cell);</div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a915fee7b6e688d233b3967bdf37deef7"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a915fee7b6e688d233b3967bdf37deef7">emberfield::problem::detail::thermalCapacity</a></div><div class="ttdeci">double thermalCapacity(const Material &amp;m, mesh::CellRef cell)</div><div class="ttdoc">读取材料有效体热容。</div><div class="ttdef"><b>Definition</b> ThermalSampling.cuh:35</div></div>
-</div><!-- fragment --> </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>调用来自已准备的常物性瞬态路径。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>有限且严格为正的体积热容，单位 J/(m³·K)。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>所用热容参数无法提供全域常量。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>结果转换为 double 后为零、非有限或非正。 <div class="fragment"><div class="line"><span class="keyword">auto</span> c = <a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#a915fee7b6e688d233b3967bdf37deef7">thermalCapacity</a>(material, cell);</div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a915fee7b6e688d233b3967bdf37deef7"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a915fee7b6e688d233b3967bdf37deef7">emberfield::problem::detail::thermalCapacity</a></div><div class="ttdeci">double thermalCapacity(const Material &amp;m, mesh::CellRef cell)</div><div class="ttdoc">从常物性材料计算有效体积热容。</div><div class="ttdef"><b>Definition</b> ThermalSampling.cuh:62</div></div>
+</div><!-- fragment --> </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -486,7 +540,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>已准备。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>二维米制厚度或三维1。 <div class="fragment"><div class="line"><span class="keyword">auto</span> s = <a class="code hl_function" href="namespaceemberfield_1_1problem_1_1detail.html#a43df8d75b0353b894260f06c1fd10098">thermalSectionScale</a>(p);</div>
-<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a43df8d75b0353b894260f06c1fd10098"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a43df8d75b0353b894260f06c1fd10098">emberfield::problem::detail::thermalSectionScale</a></div><div class="ttdeci">double thermalSectionScale(const PreparedThermalCase &amp;p)</div><div class="ttdoc">读取唯一厚度因子。</div><div class="ttdef"><b>Definition</b> ThermalSampling.cuh:21</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a43df8d75b0353b894260f06c1fd10098"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a43df8d75b0353b894260f06c1fd10098">emberfield::problem::detail::thermalSectionScale</a></div><div class="ttdeci">double thermalSectionScale(const PreparedThermalCase &amp;p)</div><div class="ttdoc">读取唯一厚度因子。</div><div class="ttdef"><b>Definition</b> ThermalSampling.cuh:40</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

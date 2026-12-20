@@ -107,11 +107,14 @@ Functions</h2></td></tr>
 <tr class="memitem:a10868034ed0121b498cef6844d678f14" id="r_a10868034ed0121b498cef6844d678f14"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1expression_1_1Program.html">Program</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1expression.html#a10868034ed0121b498cef6844d678f14">emberfield::expression::compile</a> (std::string_view <a class="el" href="namespaceemberfield_1_1expression.html#a2bd18e60bb1045ab3555f5d28dc71f99a03cde060e90acdd58ff9f0a4d785d43b">argument</a>, std::string_view fallback, std::span&lt; const <a class="el" href="structemberfield_1_1expression_1_1SegmentDefinition.html">SegmentDefinition</a> &gt; segments)</td></tr>
 <tr class="memdesc:a10868034ed0121b498cef6844d678f14"><td class="mdescLeft">&#160;</td><td class="mdescRight">验证分段定义并将全部公式转换成可执行程序。  <br /></td></tr>
 <tr class="separator:a10868034ed0121b498cef6844d678f14"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aec233e5ca80f7c38102332358f3bf755" id="r_aec233e5ca80f7c38102332358f3bf755"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1expression_1_1PreparedFunction.html">PreparedFunction</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1expression.html#aec233e5ca80f7c38102332358f3bf755">emberfield::expression::compileFunction</a> (<a class="el" href="structemberfield_1_1expression_1_1FunctionDefinition.html">FunctionDefinition</a> definition)</td></tr>
+<tr class="memdesc:aec233e5ca80f7c38102332358f3bf755"><td class="mdescLeft">&#160;</td><td class="mdescRight">编译分段函数并保留用于回写的源定义。  <br /></td></tr>
+<tr class="separator:aec233e5ca80f7c38102332358f3bf755"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>解析标量表达式并准备分段求值程序。 </p>
 <dl class="section author"><dt>Author</dt><dd>Mgepahmge (<a href="https://github.com/Mgepahmge">https://github.com/Mgepahmge</a>) </dd></dl>
-<p>本文件提供算法层的主机准备入口。compile 将默认公式和显式分段转换为 后缀指令或预计算数值，校验分段的不变量，并提取可供上层调度使用的有限端点。 返回的 Program 自行持有全部数据，可供主机求值或由调用方上传到设备。</p>
+<p>本文件提供算法层的主机准备入口。compile 将默认公式和显式分段转换为 后缀指令或预计算数值，校验分段的不变量，并提取可供上层调度使用的有限端点。 返回的 Program 自行持有全部数据，可供主机求值或由调用方上传到设备。 compileFunction 适用于需要同时保留原文本和程序的场景，例如算例读写往返。</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="structemberfield_1_1expression_1_1Program.html" title="持有已解析程序及其调度元数据的主机存储。">emberfield::expression::Program</a> </dd></dl>
 </div></div><!-- contents -->
 <!-- start footer part -->

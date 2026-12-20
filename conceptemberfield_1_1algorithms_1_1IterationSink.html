@@ -92,8 +92,8 @@ $(function() {
 <div class="line"><span class="keyword">concept </span><a class="code hl_concept" href="conceptemberfield_1_1algorithms_1_1IterationSink.html">emberfield::algorithms::IterationSink</a> =  <a class="code hl_concept" href="conceptemberfield_1_1linalg_1_1Scalar.html">linalg::Scalar&lt;T&gt;</a> &amp;&amp; <span class="keyword">requires</span>(O&amp; observer, <span class="keyword">const</span> IterationInfo&lt;T&gt;&amp; info) {</div>
 <div class="line">        { observer(info) } <span class="keyword">noexcept</span> -&gt; std::same_as&lt;void&gt;;</div>
 <div class="line">    }</div>
-<div class="ttc" id="aconceptemberfield_1_1algorithms_1_1IterationSink_html"><div class="ttname"><a href="conceptemberfield_1_1algorithms_1_1IterationSink.html">emberfield::algorithms::IterationSink</a></div><div class="ttdoc">约束接收迭代状态的无异常观察回调。</div><div class="ttdef"><b>Definition</b> KrylovContracts.cuh:67</div></div>
-<div class="ttc" id="aconceptemberfield_1_1linalg_1_1Scalar_html"><div class="ttname"><a href="conceptemberfield_1_1linalg_1_1Scalar.html">emberfield::linalg::Scalar</a></div><div class="ttdoc">限定矩阵、向量和求解器模板的计算精度。</div><div class="ttdef"><b>Definition</b> Scalar.cuh:20</div></div>
+<div class="ttc" id="aconceptemberfield_1_1algorithms_1_1IterationSink_html"><div class="ttname"><a href="conceptemberfield_1_1algorithms_1_1IterationSink.html">emberfield::algorithms::IterationSink</a></div><div class="ttdoc">约束接收迭代状态的无异常观察回调。</div><div class="ttdef"><b>Definition</b> KrylovContracts.cuh:68</div></div>
+<div class="ttc" id="aconceptemberfield_1_1linalg_1_1Scalar_html"><div class="ttname"><a href="conceptemberfield_1_1linalg_1_1Scalar.html">emberfield::linalg::Scalar</a></div><div class="ttdoc">限定矩阵、向量和求解器模板的计算精度。</div><div class="ttdef"><b>Definition</b> Scalar.cuh:21</div></div>
 </div><!-- fragment --><a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>约束接收迭代状态的无异常观察回调。 </p>
 <p>回调通过常量引用读取 IterationInfo&lt;T&gt;，可用于进度呈现或记录迭代统计。调用表达式必须满足 noexcept 并返回 void。若需要跨调用保留状态，应复制快照中的数据。</p>

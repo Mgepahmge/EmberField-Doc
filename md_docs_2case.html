@@ -148,8 +148,8 @@ $(function() {
 <div class="line">}</div>
 </div><!-- fragment --><h1><a class="anchor" id="autotoc_md24"></a>
 标量值</h1>
-<p>常量写作 <code>{"kind": "constant", "value": 300}</code>，两个字段均必填。温度使用绝对温度 K，数值非负。体源和外向通量允许负值。</p>
-<p>瞬态体源、规定温度、外向通量、换热系数和环境温度也接受时间表。材料物性和初始温度使用常量。</p>
+<p>密度、体热源、边界参数和初始温度的常量写作 <code>{"kind": "constant", "value": 300}</code>，两个字段均必填。温度使用绝对温度 K，数值非负。体源和外向通量允许负值。</p>
+<p>瞬态体源、规定温度、外向通量、换热系数和环境温度也接受时间表。密度和初始温度只接受常量。</p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">时间表字段   </th><th class="markdownTableHeadNone">要求与含义    </th></tr>
@@ -192,6 +192,31 @@ $(function() {
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><code>boundaries[]</code>   </td><td class="markdownTableBodyNone"><code>id</code>、<code>region</code>、<code>kind</code>   </td><td class="markdownTableBodyNone">均必填。同一列表内 ID 唯一，专有字段按类型填写。   </td></tr>
 </table>
+<h2><a class="anchor" id="autotoc_md26"></a>
+材料函数</h2>
+<p><code>conductivity</code>、<code>specificHeat</code> 和 <code>volumetricHeatCapacity</code> 使用表达式对象。形参代表局部绝对温度，单位 K，返回数值采用该材料字段的单位。常物性也使用这一格式，例如 <code>{"argument": "T", "default": "12 + 2 * 3"}</code> 表示常量 18。</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">字段   </th><th class="markdownTableHeadNone">类型   </th><th class="markdownTableHeadNone">要求    </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>argument</code>   </td><td class="markdownTableBodyNone">字符串   </td><td class="markdownTableBodyNone">必填，仅由 ASCII 字母组成，区分大小写。内置函数和常数的名称保留。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>intervals</code>   </td><td class="markdownTableBodyNone">二元组数组   </td><td class="markdownTableBodyNone">可省略，等价于空数组。区间左闭右开，左端点须小于右端点。按左端点递增且互不重叠，可相邻或留空隙。端点通常为有限数字。仅首段左端和末段右端可分别写字符串 <code>"-inf"</code> 和 <code>"+inf"</code>。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>expressions</code>   </td><td class="markdownTableBodyNone">字符串数组   </td><td class="markdownTableBodyNone">可省略，等价于空数组。数量须与区间一致，按下标对应。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>default</code>   </td><td class="markdownTableBodyNone">字符串   </td><td class="markdownTableBodyNone">必填。未命中任何区间时使用，可以引用形参。   </td></tr>
+</table>
+<p>表达式支持十进制数和科学计数法、括号、一元正负号、<code>+</code>、<code>-</code>、<code>*</code>、<code>/</code>、<code>^</code>，以及常数 <code>pi</code> 和 <code>e</code>。函数包括 <code>sin</code>、<code>cos</code>、<code>tan</code>、<code>log</code>、<code>exp</code>、<code>sqrt</code>、<code>abs</code>、<code>min</code>、<code>max</code>。三角函数使用弧度，<code>log</code> 为自然对数，<code>min</code> 和 <code>max</code> 各接收两个实参。乘方右结合，优先于左侧的一元正负号。每条公式最多 1024 字节，语法嵌套和求值栈也受容量限制。</p>
+<div class="fragment"><div class="line">{</div>
+<div class="line">  &quot;argument&quot;: &quot;T&quot;,</div>
+<div class="line">  &quot;intervals&quot;: [[300, 500]],</div>
+<div class="line">  &quot;expressions&quot;: [&quot;15 + 0.02 * (T - 300)&quot;],</div>
+<div class="line">  &quot;default&quot;: &quot;15&quot;</div>
+<div class="line">}</div>
+</div><!-- fragment --><p>示例在 400 K 取 17，在右端点 500 K 使用默认公式取 15。加载时会解析并校验全部材料公式。无分段且默认公式可折叠为常量时，求解直接使用该数值。若活动材料在本次分析用到的参数包含分段或引用温度，算例仍可加载和写回，准备求解时会报告 <code>TEMPERATURE_DEPENDENT_MATERIAL_UNSUPPORTED</code>。稳态只按导热率分派，瞬态还检查实际使用的热容量。</p>
+<h2><a class="anchor" id="autotoc_md27"></a>
+边界条件</h2>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">边界 <code>kind</code>   </th><th class="markdownTableHeadNone">必填专有字段   </th><th class="markdownTableHeadNone">值与单位    </th></tr>
@@ -203,7 +228,7 @@ $(function() {
 <td class="markdownTableBodyNone"><code>convection</code>   </td><td class="markdownTableBodyNone"><code>coefficient</code>、<code>ambientTemperature</code>   </td><td class="markdownTableBodyNone">换热系数为非负 W/(m² K)，环境温度为非负 K。   </td></tr>
 </table>
 <p><code>boundaryPolicy.defaultBoundary</code> 仅接受 <code>adiabatic</code>，未指定的外侧默认绝热。<code>boundaryPolicy.naturalOverlap</code> 默认为 <code>error</code>，也可选 <code>add</code>，使同侧的通量和对流贡献可以叠加。同侧的规定温度与自然边界互斥。共享温度自由度上的规定温度必须在整个运行区间相容。</p>
-<h1><a class="anchor" id="autotoc_md26"></a>
+<h1><a class="anchor" id="autotoc_md28"></a>
 初态、时间与求解选项</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -244,7 +269,7 @@ $(function() {
 <td class="markdownTableBodyNone"><code>blockCholesky</code>   </td><td class="markdownTableBodyNone"><code>blockSize=32</code>、<code>maxDeviceBytes=536870912</code>   </td><td class="markdownTableBodyNone">要求矩阵数值对称且局部主子块正定。   </td></tr>
 </table>
 <p><code>blockSize</code> 为 1 至 128，<code>omega</code> 在开区间 (0, 2) 内，<code>localSweeps</code> 为正整数且不超过 <code>INT_MAX</code>。<code>maxDeviceBytes</code> 是局部预条件子自身的设备预算，单位字节。</p>
-<h1><a class="anchor" id="autotoc_md27"></a>
+<h1><a class="anchor" id="autotoc_md29"></a>
 输出设置</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -277,7 +302,7 @@ $(function() {
 <td class="markdownTableBodyNone"><code>output.limits</code>   </td><td class="markdownTableBodyNone">默认资源预算   </td><td class="markdownTableBodyNone">所有字段为正整数。包含 <code>maxPoints</code>、<code>maxCells</code>、<code>maxHostBytes</code>、<code>maxDeviceBytes</code>、<code>maxFrames</code>、<code>maxMonitors</code>、<code>maxOutputBytes</code> 及 <code>batchCells</code>。其中 <code>batchCells</code> 默认 <code>4096</code>，表示设备后处理批大小。   </td></tr>
 </table>
 <p>输出资源预算的默认值及覆盖规则见 <a class="el" href="md_docs_2limits.html">资源限制配置</a>。生成文件及字段见 <a class="el" href="md_docs_2result.html">结果文件</a>。</p>
-<h2><a class="anchor" id="autotoc_md28"></a>
+<h2><a class="anchor" id="autotoc_md30"></a>
 监测项</h2>
 <p>各项均填唯一 <code>id</code> 和 <code>kind</code>。</p>
 <table class="markdownTable">
@@ -290,7 +315,7 @@ $(function() {
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><code>region</code>   </td><td class="markdownTableBodyNone"><code>region</code>、<code>statistics</code>   </td><td class="markdownTableBodyNone">两者必填。统计量数组非空且不重复，支持 <code>temperatureMin</code>、<code>temperatureMax</code>、<code>temperatureMean</code> 及仅瞬态可用的 <code>storedEnergy</code>。平均温度按体积加权。   </td></tr>
 </table>
-<h1><a class="anchor" id="autotoc_md29"></a>
+<h1><a class="anchor" id="autotoc_md31"></a>
 完整算例</h1>
 <p>以下瞬态配置可与仓库的 <code>example/cases/plate.msh</code> 放在同一目录。网格中的二维组 11 是板体，线组 24 是左侧。示例将左侧温度从 300 K 提升到 304 K，并记录板体平均温度和储热量。</p>
 <div class="fragment"><div class="line">{</div>
@@ -306,8 +331,8 @@ $(function() {
 <div class="line">  &quot;materials&quot;: [</div>
 <div class="line">    {</div>
 <div class="line">      &quot;id&quot;: &quot;solid&quot;,</div>
-<div class="line">      &quot;conductivity&quot;: {&quot;kind&quot;: &quot;constant&quot;, &quot;value&quot;: 15},</div>
-<div class="line">      &quot;volumetricHeatCapacity&quot;: {&quot;kind&quot;: &quot;constant&quot;, &quot;value&quot;: 3900000}</div>
+<div class="line">      &quot;conductivity&quot;: {&quot;argument&quot;: &quot;T&quot;, &quot;default&quot;: &quot;15&quot;},</div>
+<div class="line">      &quot;volumetricHeatCapacity&quot;: {&quot;argument&quot;: &quot;T&quot;, &quot;default&quot;: &quot;3900000&quot;}</div>
 <div class="line">    }</div>
 <div class="line">  ],</div>
 <div class="line">  &quot;materialAssignments&quot;: [</div>

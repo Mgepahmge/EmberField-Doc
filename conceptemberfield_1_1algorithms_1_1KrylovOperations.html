@@ -99,8 +99,8 @@ $(function() {
 <div class="line">            { op.dot(input, input) } -&gt; std::same_as&lt;T&gt;;</div>
 <div class="line">            { op.norm(input) } -&gt; std::same_as&lt;T&gt;;</div>
 <div class="line">        }</div>
-<div class="ttc" id="aconceptemberfield_1_1algorithms_1_1KrylovOperations_html"><div class="ttname"><a href="conceptemberfield_1_1algorithms_1_1KrylovOperations.html">emberfield::algorithms::KrylovOperations</a></div><div class="ttdoc">定义 CG 与 BiCGStab 等迭代算法借用的计算原语接口。</div><div class="ttdef"><b>Definition</b> KrylovContracts.cuh:31</div></div>
-<div class="ttc" id="aconceptemberfield_1_1linalg_1_1Scalar_html"><div class="ttname"><a href="conceptemberfield_1_1linalg_1_1Scalar.html">emberfield::linalg::Scalar</a></div><div class="ttdoc">限定矩阵、向量和求解器模板的计算精度。</div><div class="ttdef"><b>Definition</b> Scalar.cuh:20</div></div>
+<div class="ttc" id="aconceptemberfield_1_1algorithms_1_1KrylovOperations_html"><div class="ttname"><a href="conceptemberfield_1_1algorithms_1_1KrylovOperations.html">emberfield::algorithms::KrylovOperations</a></div><div class="ttdoc">定义 CG 与 BiCGStab 等迭代算法借用的计算原语接口。</div><div class="ttdef"><b>Definition</b> KrylovContracts.cuh:32</div></div>
+<div class="ttc" id="aconceptemberfield_1_1linalg_1_1Scalar_html"><div class="ttname"><a href="conceptemberfield_1_1linalg_1_1Scalar.html">emberfield::linalg::Scalar</a></div><div class="ttdoc">限定矩阵、向量和求解器模板的计算精度。</div><div class="ttdef"><b>Definition</b> Scalar.cuh:21</div></div>
 </div><!-- fragment --><a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>定义 CG 与 BiCGStab 等迭代算法借用的计算原语接口。 </p>
 <p>copy 复制输入，multiply 计算绑定矩阵的乘积，residual 计算 b-Ax，axpy 计算 y←y+αx，scale 原位缩放向量。dot 与 norm 分别返回内积和欧氏范数，结果以 T 表示，供主机端迭代公式和终止判断使用。</p>

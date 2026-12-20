@@ -151,10 +151,10 @@ Public Member Functions</h2></td></tr>
 <div class="line">    <span class="keywordflow">return</span> result;</div>
 <div class="line">}</div>
 <div class="ttc" id="aclassemberfield_1_1Vector_html"><div class="ttname"><a href="classemberfield_1_1Vector.html">emberfield::Vector</a></div><div class="ttdoc">拥有线性代数向量或工作向量所使用的连续一维存储。</div><div class="ttdef"><b>Definition</b> Vector.cuh:47</div></div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html">emberfield::problem::AssembledThermalModel</a></div><div class="ttdoc">持有施加规定温度前的设备矩阵和全局热载荷。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:115</div></div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html_a40ada931c0e06da6d9251860b3b12b9d"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a40ada931c0e06da6d9251860b3b12b9d">emberfield::problem::AssembledThermalModel::plan</a></div><div class="ttdeci">const std::shared_ptr&lt; const ThermalAssemblyPlan &gt; &amp; plan() const noexcept</div><div class="ttdoc">查询模型的符号来源。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:121</div></div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1ThermalPostprocessPlan_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html">emberfield::problem::ThermalPostprocessPlan</a></div><div class="ttdoc">持有可重复使用的热结果几何、监测映射和设备工作区。</div><div class="ttdef"><b>Definition</b> Postprocess.cuh:47</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1ThermalFields_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ThermalFields.html">emberfield::problem::ThermalFields</a></div><div class="ttdoc">汇总一次温度场后处理调用的结果。</div><div class="ttdef"><b>Definition</b> Results.cuh:68</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html">emberfield::problem::AssembledThermalModel</a></div><div class="ttdoc">持有施加规定温度前的设备矩阵和全局热载荷。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:121</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html_a40ada931c0e06da6d9251860b3b12b9d"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a40ada931c0e06da6d9251860b3b12b9d">emberfield::problem::AssembledThermalModel::plan</a></div><div class="ttdeci">const std::shared_ptr&lt; const ThermalAssemblyPlan &gt; &amp; plan() const noexcept</div><div class="ttdoc">查询模型的符号来源。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:127</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1ThermalPostprocessPlan_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html">emberfield::problem::ThermalPostprocessPlan</a></div><div class="ttdoc">持有可重复使用的热结果几何、监测映射和设备工作区。</div><div class="ttdef"><b>Definition</b> Postprocess.cuh:49</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1ThermalFields_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ThermalFields.html">emberfield::problem::ThermalFields</a></div><div class="ttdoc">汇总一次温度场后处理调用的结果。</div><div class="ttdef"><b>Definition</b> Results.cuh:72</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ad3af60edf7eab38e2868b53e57b8d161" name="ad3af60edf7eab38e2868b53e57b8d161"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad3af60edf7eab38e2868b53e57b8d161">&#9670;&#160;</a></span>ThermalPostprocessPlan() <span class="overload">[1/3]</span></h2>
@@ -181,7 +181,7 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>根据算例输出请求构建监测和场计算的长期资源。 </p>
-<p>核对活动点数、单元数、几何、边界缓存和批工作区预算。建立米制可视化网格，准备活动单元及外侧数据。节点监测验证标签属于活动域，坐标监测定位到活动闭包，区域监测解析选择器并取活动域交集。定位成功后可针对同一算例复用这些映射。</p>
+<p>核对活动点数、单元数、几何、边界缓存和批工作区预算。建立米制可视化网格，准备活动单元及外侧数据。节点监测验证标签属于活动域，坐标监测定位到活动闭包，区域监测解析选择器并取活动域交集。定位成功后可针对同一算例复用这些映射。 沿活动行的材料映射读取常量导热系数，供后续计算热流密度。瞬态还按与组装相同的规则 取得体积热容，供储热项计算。构造阶段将这些数值存入单元样本，后续计算复用该样本。</p>
 <dl class="section user"><dt>建立位置与工作区</dt><dd></dd></dl>
 <p>点和节点监测在构造时确定关联和权重，区域监测预先保存活动行。预算检查覆盖主机数据、自然边界缓存和批工作区，避免在每帧重新查找网格成员。构造失败时通过异常报告预算、几何或监测位置问题。</p>
 <dl class="params"><dt>Parameters</dt><dd>

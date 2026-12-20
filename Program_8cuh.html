@@ -93,6 +93,8 @@ $(function() {
 <p>定义标量表达式的主机程序及设备借用表示。  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;cstddef&gt;</code><br />
+<code>#include &lt;optional&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
 <code>#include &lt;string_view&gt;</code><br />
 <code>#include &lt;type_traits&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
@@ -121,6 +123,15 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1expression_1_1Program.html">emberfield::expression::Program</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有已解析程序及其调度元数据的主机存储。  <a href="structemberfield_1_1expression_1_1Program.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1expression_1_1OwnedSegmentDefinition.html">emberfield::expression::OwnedSegmentDefinition</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存一段可序列化的左闭右开公式定义。  <a href="structemberfield_1_1expression_1_1OwnedSegmentDefinition.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1expression_1_1FunctionDefinition.html">emberfield::expression::FunctionDefinition</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有一元分段函数的源定义。  <a href="structemberfield_1_1expression_1_1FunctionDefinition.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1expression_1_1PreparedFunction.html">emberfield::expression::PreparedFunction</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">将源定义与由它编译的主机程序成对保存。  <a href="classemberfield_1_1expression_1_1PreparedFunction.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
@@ -187,7 +198,7 @@ Variables</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>定义标量表达式的主机程序及设备借用表示。 </p>
 <dl class="section author"><dt>Author</dt><dd>Mgepahmge (<a href="https://github.com/Mgepahmge">https://github.com/Mgepahmge</a>) </dd></dl>
-<p>Program 持有准备后的指令、分段和有限端点。ProgramView 以指针、数量和按值保存的 默认公式描述真正参与求值的数据。两种执行端使用同一指令格式和 Result，调用方负责为 相应地址空间准备存储，并在整个求值期间维持其有效性。 </p>
+<p>Program 持有准备后的指令、分段和有限端点。ProgramView 以指针、数量和按值保存的 默认公式描述真正参与求值的数据。两种执行端使用同一指令格式和 Result，调用方负责为 相应地址空间准备存储，并在整个求值期间维持其有效性。 FunctionDefinition 保存可回写的源文本，PreparedFunction 将它与编译所得的主机程序一起持有。 </p>
 </div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

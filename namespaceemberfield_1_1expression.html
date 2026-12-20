@@ -105,8 +105,17 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1expression_1_1CodeRange.html">CodeRange</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">定位程序中的指令段或保存直接返回的常量。  <a href="structemberfield_1_1expression_1_1CodeRange.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1expression_1_1FunctionDefinition.html">FunctionDefinition</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有一元分段函数的源定义。  <a href="structemberfield_1_1expression_1_1FunctionDefinition.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1expression_1_1Instruction.html">Instruction</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">存放一个操作码和可选的字面量。  <a href="structemberfield_1_1expression_1_1Instruction.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1expression_1_1OwnedSegmentDefinition.html">OwnedSegmentDefinition</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存一段可序列化的左闭右开公式定义。  <a href="structemberfield_1_1expression_1_1OwnedSegmentDefinition.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1expression_1_1PreparedFunction.html">PreparedFunction</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">将源定义与由它编译的主机程序成对保存。  <a href="classemberfield_1_1expression_1_1PreparedFunction.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1expression_1_1Program.html">Program</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有已解析程序及其调度元数据的主机存储。  <a href="structemberfield_1_1expression_1_1Program.html#details">More...</a><br /></td></tr>
@@ -169,6 +178,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a10868034ed0121b498cef6844d678f14" id="r_a10868034ed0121b498cef6844d678f14"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1expression_1_1Program.html">Program</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1expression.html#a10868034ed0121b498cef6844d678f14">compile</a> (std::string_view <a class="el" href="namespaceemberfield_1_1expression.html#a2bd18e60bb1045ab3555f5d28dc71f99a03cde060e90acdd58ff9f0a4d785d43b">argument</a>, std::string_view fallback, std::span&lt; const <a class="el" href="structemberfield_1_1expression_1_1SegmentDefinition.html">SegmentDefinition</a> &gt; segments)</td></tr>
 <tr class="memdesc:a10868034ed0121b498cef6844d678f14"><td class="mdescLeft">&#160;</td><td class="mdescRight">验证分段定义并将全部公式转换成可执行程序。  <br /></td></tr>
 <tr class="separator:a10868034ed0121b498cef6844d678f14"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aec233e5ca80f7c38102332358f3bf755" id="r_aec233e5ca80f7c38102332358f3bf755"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1expression_1_1PreparedFunction.html">PreparedFunction</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1expression.html#aec233e5ca80f7c38102332358f3bf755">compileFunction</a> (<a class="el" href="structemberfield_1_1expression_1_1FunctionDefinition.html">FunctionDefinition</a> definition)</td></tr>
+<tr class="memdesc:aec233e5ca80f7c38102332358f3bf755"><td class="mdescLeft">&#160;</td><td class="mdescRight">编译分段函数并保留用于回写的源定义。  <br /></td></tr>
+<tr class="separator:aec233e5ca80f7c38102332358f3bf755"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac41f54bc3132ef2ff7f909070f5ba64c" id="r_ac41f54bc3132ef2ff7f909070f5ba64c"><td class="memItemLeft" align="right" valign="top">__global__ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1expression.html#ac41f54bc3132ef2ff7f909070f5ba64c">evaluateBatchKernel</a> (<a class="el" href="structemberfield_1_1expression_1_1ProgramView.html">ProgramView</a> program, const double *input, <a class="el" href="structemberfield_1_1expression_1_1Result.html">Result</a> *output, std::size_t count)</td></tr>
 <tr class="memdesc:ac41f54bc3132ef2ff7f909070f5ba64c"><td class="mdescLeft">&#160;</td><td class="mdescRight">按网格步幅求值，逐项写入状态和结果。  <br /></td></tr>
 <tr class="separator:ac41f54bc3132ef2ff7f909070f5ba64c"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -412,6 +424,45 @@ Variables</h2></td></tr>
   </dd>
 </dl>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="namespaceemberfield_1_1expression.html#abae9d491b3a20f3bfa8763e99e7adee2" title="按分段规则选取公式并求出标量值。">emberfield::expression::evaluate</a> </dd></dl>
+
+</div>
+</div>
+<a id="aec233e5ca80f7c38102332358f3bf755" name="aec233e5ca80f7c38102332358f3bf755"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec233e5ca80f7c38102332358f3bf755">&#9670;&#160;</a></span>compileFunction()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classemberfield_1_1expression_1_1PreparedFunction.html">PreparedFunction</a> emberfield::expression::compileFunction </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structemberfield_1_1expression_1_1FunctionDefinition.html">FunctionDefinition</a>&#160;</td>
+          <td class="paramname"><em>definition</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>编译分段函数并保留用于回写的源定义。 </p>
+<p>先按源定义的顺序生成借用各段文本的临时 <a class="el" href="structemberfield_1_1expression_1_1SegmentDefinition.html" title="描述一条从左端点包含到右端点排除的公式。">SegmentDefinition</a> 数组，再调用 compile。该入口统一检查形参、区间、公式语法和容量，并生成折叠后的指令、 默认公式及有限断点。程序准备成功后，将输入定义移入结果，保留原形参、区间和公式。</p>
+<dl class="section user"><dt>所有权与失败</dt><dd>输入按值传递。调用方可传入现有定义的副本，也可移交即将用完的定义。临时字符串视图 仅在编译期间使用。返回对象独立拥有输入文本和生成的程序，供重复求值或按原公式回写。 若编译抛出异常，本次调用的局部数据随异常展开释放，无部分结果返回。</dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">definition</td><td>拥有形参名、必填默认公式及可选有序分段的定义，遵循 compile 的语法和区间约束。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>一一对应的源定义及主机程序。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>形参、公式、区间或容量违反 compile 的约束。 </td></tr>
+    <tr><td class="paramname">std::domain_error</td><td>无显式分段且默认公式不依赖形参，但常量求值失败。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespaceemberfield_1_1expression.html#a10868034ed0121b498cef6844d678f14" title="验证分段定义并将全部公式转换成可执行程序。">emberfield::expression::compile</a> </dd>
+<dd>
+<a class="el" href="classemberfield_1_1expression_1_1PreparedFunction.html" title="将源定义与由它编译的主机程序成对保存。">emberfield::expression::PreparedFunction</a> </dd></dl>
 
 </div>
 </div>

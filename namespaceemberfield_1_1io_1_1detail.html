@@ -151,7 +151,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>无返回值，失败ios_base::failure。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1io_1_1detail.html#aac4d33d97e2f68904bf44ed73d561e3c">checked</a>(stream);</div>
-<div class="ttc" id="anamespaceemberfield_1_1io_1_1detail_html_aac4d33d97e2f68904bf44ed73d561e3c"><div class="ttname"><a href="namespaceemberfield_1_1io_1_1detail.html#aac4d33d97e2f68904bf44ed73d561e3c">emberfield::io::detail::checked</a></div><div class="ttdeci">void checked(const std::ostream &amp;stream)</div><div class="ttdoc">检查流。</div><div class="ttdef"><b>Definition</b> Encoding.cuh:121</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_1_1detail_html_aac4d33d97e2f68904bf44ed73d561e3c"><div class="ttname"><a href="namespaceemberfield_1_1io_1_1detail.html#aac4d33d97e2f68904bf44ed73d561e3c">emberfield::io::detail::checked</a></div><div class="ttdeci">void checked(const std::ostream &amp;stream)</div><div class="ttdoc">检查流。</div><div class="ttdef"><b>Definition</b> Encoding.cuh:125</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -189,7 +189,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>文本已由调用者验证，不含NUL。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>拥有原生路径字符的值；转换异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> path = <a class="code hl_function" href="namespaceemberfield_1_1io_1_1detail.html#a5296a3cf4baa4c2d610b549bae89c3ac">pathFromUtf8</a>(<span class="stringliteral">&quot;mesh.msh&quot;</span>);</div>
-<div class="ttc" id="anamespaceemberfield_1_1io_1_1detail_html_a5296a3cf4baa4c2d610b549bae89c3ac"><div class="ttname"><a href="namespaceemberfield_1_1io_1_1detail.html#a5296a3cf4baa4c2d610b549bae89c3ac">emberfield::io::detail::pathFromUtf8</a></div><div class="ttdeci">std::filesystem::path pathFromUtf8(std::string_view text)</div><div class="ttdoc">将UTF-8协议或命令行文本解码为原生路径。</div><div class="ttdef"><b>Definition</b> Utf8Path.cuh:30</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_1_1detail_html_a5296a3cf4baa4c2d610b549bae89c3ac"><div class="ttname"><a href="namespaceemberfield_1_1io_1_1detail.html#a5296a3cf4baa4c2d610b549bae89c3ac">emberfield::io::detail::pathFromUtf8</a></div><div class="ttdeci">std::filesystem::path pathFromUtf8(std::string_view text)</div><div class="ttdoc">将UTF-8协议或命令行文本解码为原生路径。</div><div class="ttdef"><b>Definition</b> Utf8Path.cuh:31</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -227,7 +227,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>拥有UTF-8字节的字符串；转换异常传播。 <div class="fragment"><div class="line"><span class="keyword">auto</span> text = <a class="code hl_function" href="namespaceemberfield_1_1io_1_1detail.html#ac01dffb4120f9b99cd054caf96d1d1a1">pathUtf8</a>(path);</div>
-<div class="ttc" id="anamespaceemberfield_1_1io_1_1detail_html_ac01dffb4120f9b99cd054caf96d1d1a1"><div class="ttname"><a href="namespaceemberfield_1_1io_1_1detail.html#ac01dffb4120f9b99cd054caf96d1d1a1">emberfield::io::detail::pathUtf8</a></div><div class="ttdeci">std::string pathUtf8(const std::filesystem::path &amp;path)</div><div class="ttdoc">将原生路径编码为使用通用分隔符的UTF-8文本。</div><div class="ttdef"><b>Definition</b> Utf8Path.cuh:42</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_1_1detail_html_ac01dffb4120f9b99cd054caf96d1d1a1"><div class="ttname"><a href="namespaceemberfield_1_1io_1_1detail.html#ac01dffb4120f9b99cd054caf96d1d1a1">emberfield::io::detail::pathUtf8</a></div><div class="ttdeci">std::string pathUtf8(const std::filesystem::path &amp;path)</div><div class="ttdoc">将原生路径编码为使用通用分隔符的UTF-8文本。</div><div class="ttdef"><b>Definition</b> Utf8Path.cuh:44</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>
@@ -265,7 +265,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>无。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>转义文本，非法字符抛invalid_argument。 <div class="fragment"><div class="line"><span class="keyword">auto</span> x=<a class="code hl_function" href="namespaceemberfield_1_1io_1_1detail.html#a389ce9af19e32181c5993f10694ccf13">xml</a>(<span class="stringliteral">&quot;a&amp;b&quot;</span>);</div>
-<div class="ttc" id="anamespaceemberfield_1_1io_1_1detail_html_a389ce9af19e32181c5993f10694ccf13"><div class="ttname"><a href="namespaceemberfield_1_1io_1_1detail.html#a389ce9af19e32181c5993f10694ccf13">emberfield::io::detail::xml</a></div><div class="ttdeci">std::string xml(std::string_view value)</div><div class="ttdoc">XML属性转义。</div><div class="ttdef"><b>Definition</b> Encoding.cuh:77</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1io_1_1detail_html_a389ce9af19e32181c5993f10694ccf13"><div class="ttname"><a href="namespaceemberfield_1_1io_1_1detail.html#a389ce9af19e32181c5993f10694ccf13">emberfield::io::detail::xml</a></div><div class="ttdeci">std::string xml(std::string_view value)</div><div class="ttdoc">XML属性转义。</div><div class="ttdef"><b>Definition</b> Encoding.cuh:80</div></div>
 </div><!-- fragment --> </dd></dl>
 
 </div>

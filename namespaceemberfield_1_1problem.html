@@ -205,7 +205,7 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存线性方法、预条件子、容差和数值初猜策略。  <a href="structemberfield_1_1problem_1_1LinearOptions.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1Material.html">Material</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存可被多个活动区域引用的常系数热材料。  <a href="structemberfield_1_1problem_1_1Material.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存可被多个活动区域引用的热材料及其绝对温度关系。  <a href="structemberfield_1_1problem_1_1Material.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1MaterialAssignment.html">MaterialAssignment</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">将活动域内的一个同维区域关联到既有材料标识。  <a href="structemberfield_1_1problem_1_1MaterialAssignment.html#details">More...</a><br /></td></tr>
@@ -354,6 +354,9 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
+<tr class="memitem:af84446a21c252b250abe6aaa64256685" id="r_af84446a21c252b250abe6aaa64256685"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#af84446a21c252b250abe6aaa64256685">MaterialField</a> = std::variant&lt; <a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>, <a class="el" href="classemberfield_1_1expression_1_1PreparedFunction.html">expression::PreparedFunction</a> &gt;</td></tr>
+<tr class="memdesc:af84446a21c252b250abe6aaa64256685"><td class="mdescLeft">&#160;</td><td class="mdescRight">表示直接给定的常量或已准备的材料温度函数。  <br /></td></tr>
+<tr class="separator:af84446a21c252b250abe6aaa64256685"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9d2189128e431baeda4befe3e685a098" id="r_a9d2189128e431baeda4befe3e685a098"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a9d2189128e431baeda4befe3e685a098">BoundaryValue</a> = std::variant&lt; <a class="el" href="structemberfield_1_1problem_1_1TemperatureBoundary.html">TemperatureBoundary</a>, <a class="el" href="structemberfield_1_1problem_1_1FluxBoundary.html">FluxBoundary</a>, <a class="el" href="structemberfield_1_1problem_1_1ConvectionBoundary.html">ConvectionBoundary</a> &gt;</td></tr>
 <tr class="memdesc:a9d2189128e431baeda4befe3e685a098"><td class="mdescLeft">&#160;</td><td class="mdescRight">条件参数联合。  <br /></td></tr>
 <tr class="separator:a9d2189128e431baeda4befe3e685a098"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -578,9 +581,15 @@ Functions</h2></td></tr>
 <tr class="memitem:a23bb3e0df957ec290c4078966766a572" id="r_a23bb3e0df957ec290c4078966766a572"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1Diagnostics.html">Diagnostics</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a23bb3e0df957ec290c4078966766a572">validateCase</a> (const <a class="el" href="structemberfield_1_1problem_1_1CaseDefinition.html">CaseDefinition</a> &amp;definition, <a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">CaseLimits</a> limits={})</td></tr>
 <tr class="memdesc:a23bb3e0df957ec290c4078966766a572"><td class="mdescLeft">&#160;</td><td class="mdescRight">汇总绑定前能够确定的算例定义错误。  <br /></td></tr>
 <tr class="separator:a23bb3e0df957ec290c4078966766a572"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab5a2e73dd7355cee5e7c557e554ef6d2" id="r_ab5a2e73dd7355cee5e7c557e554ef6d2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#ab5a2e73dd7355cee5e7c557e554ef6d2">usesTemperatureDependentMaterial</a> (const <a class="el" href="structemberfield_1_1problem_1_1Material.html">Material</a> &amp;material, <a class="el" href="namespaceemberfield_1_1problem.html#a5a0594b6d7eb60dfe95beb83accddd28">AnalysisType</a> analysis) noexcept</td></tr>
+<tr class="memdesc:ab5a2e73dd7355cee5e7c557e554ef6d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断一种材料在指定分析中是否需要走变物性路径。  <br /></td></tr>
+<tr class="separator:ab5a2e73dd7355cee5e7c557e554ef6d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afeafd66937f78d4422abc01046c6855b" id="r_afeafd66937f78d4422abc01046c6855b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#afeafd66937f78d4422abc01046c6855b">validateLimits</a> (const <a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">CaseLimits</a> &amp;limits)</td></tr>
 <tr class="memdesc:afeafd66937f78d4422abc01046c6855b"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查字节、值记录、字符串字节、嵌套深度、选择树深度和诊断数六项限额。  <br /></td></tr>
 <tr class="separator:afeafd66937f78d4422abc01046c6855b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6dfc2536cf6481810a20c2483fed178e" id="r_a6dfc2536cf6481810a20c2483fed178e"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a6dfc2536cf6481810a20c2483fed178e">materialConstant</a> (const <a class="el" href="namespaceemberfield_1_1problem.html#af84446a21c252b250abe6aaa64256685">MaterialField</a> &amp;field) noexcept</td></tr>
+<tr class="memdesc:a6dfc2536cf6481810a20c2483fed178e"><td class="mdescLeft">&#160;</td><td class="mdescRight">提取热材料的全域常量。  <br /></td></tr>
+<tr class="separator:a6dfc2536cf6481810a20c2483fed178e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aef0226a3fa61cc3da6f5e236ca37fcc9" id="r_aef0226a3fa61cc3da6f5e236ca37fcc9"><td class="memItemLeft" align="right" valign="top">std::string_view&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#aef0226a3fa61cc3da6f5e236ca37fcc9">preconditionerName</a> (<a class="el" href="namespaceemberfield_1_1problem.html#a99b5872b3435e7b99642530850d7b6e9">PreconditionerKind</a> kind)</td></tr>
 <tr class="memdesc:aef0226a3fa61cc3da6f5e236ca37fcc9"><td class="mdescLeft">&#160;</td><td class="mdescRight">返回固定线性预条件动作的协议标识。  <br /></td></tr>
 <tr class="separator:aef0226a3fa61cc3da6f5e236ca37fcc9"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -652,6 +661,23 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>物理组维度与标签。 </p>
+
+</div>
+</div>
+<a id="af84446a21c252b250abe6aaa64256685" name="af84446a21c252b250abe6aaa64256685"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af84446a21c252b250abe6aaa64256685">&#9670;&#160;</a></span>MaterialField</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="namespaceemberfield_1_1problem.html#af84446a21c252b250abe6aaa64256685">emberfield::problem::MaterialField</a> = typedef std::variant&lt;<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>, <a class="el" href="classemberfield_1_1expression_1_1PreparedFunction.html">expression::PreparedFunction</a>&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>表示直接给定的常量或已准备的材料温度函数。 </p>
+<p><a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html" title="保存一个与时间无关的物理值，默认值为零，单位由使用字段决定。">ConstantScalar</a> 用于直接构造内存算例，PreparedFunction 同时保存公式和程序。 函数形参表示局部绝对温度，单位 K。返回值采用所在材料字段的单位。 两种形式都可通过 materialConstant 查询全域常量。 </p>
 
 </div>
 </div>
@@ -1785,8 +1811,8 @@ Functions</h2></td></tr>
 <div class="line"> </div>
 <div class="line">    <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1problem.html#a585653b167df9a8962decbfca41b90eb">emberfield::problem::buildThermalSteadySystem</a>(model);</div>
 <div class="line">}</div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html">emberfield::problem::AssembledThermalModel</a></div><div class="ttdoc">持有施加规定温度前的设备矩阵和全局热载荷。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:115</div></div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html_aafa243b7f71689fe726016673770d9dd"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html#aafa243b7f71689fe726016673770d9dd">emberfield::problem::AssembledThermalModel::capacity</a></div><div class="ttdeci">const std::optional&lt; assembly::Matrix &gt; &amp; capacity() const</div><div class="ttdoc">查询模型的容量项。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:143</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html">emberfield::problem::AssembledThermalModel</a></div><div class="ttdoc">持有施加规定温度前的设备矩阵和全局热载荷。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:121</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html_aafa243b7f71689fe726016673770d9dd"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html#aafa243b7f71689fe726016673770d9dd">emberfield::problem::AssembledThermalModel::capacity</a></div><div class="ttdeci">const std::optional&lt; assembly::Matrix &gt; &amp; capacity() const</div><div class="ttdoc">查询模型的容量项。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:152</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html_a585653b167df9a8962decbfca41b90eb"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a585653b167df9a8962decbfca41b90eb">emberfield::problem::buildThermalSteadySystem</a></div><div class="ttdeci">systems::LinearSystem buildThermalSteadySystem(const AssembledThermalModel &amp;model)</div><div class="ttdoc">构造已施加规定温度的稳态系统。</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html_a6bfc93ed85cd4eb1eec7365b015568de"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a6bfc93ed85cd4eb1eec7365b015568de">emberfield::problem::checkThermalSolvability</a></div><div class="ttdeci">SolvabilityReport checkThermalSolvability(const AssembledThermalModel &amp;model, double relativeTolerance=128 *std::numeric_limits&lt; double &gt;::epsilon(), double absoluteTolerance=0)</div><div class="ttdoc">检查常量热模型每个连通分量的锚定与载荷相容性。</div></div>
 </div><!-- fragment --><dl class="params"><dt>Parameters</dt><dd>
@@ -2206,10 +2232,10 @@ Functions</h2></td></tr>
 <div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; convection = std::get&lt;ConvectionContribution&gt;(term);</div>
 <div class="line">    <span class="keywordflow">return</span> convection.load().entries();</div>
 <div class="line">}</div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1EvaluatedThermalState_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">emberfield::problem::EvaluatedThermalState</a></div><div class="ttdoc">拥有时刻参数和计划来源。</div><div class="ttdef"><b>Definition</b> Temporal.cuh:82</div></div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1PreparedThermalCase_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1PreparedThermalCase.html">emberfield::problem::PreparedThermalCase</a></div><div class="ttdoc">共同持有原活动域上的仿射几何和热物理关联。</div><div class="ttdef"><b>Definition</b> Preparation.cuh:173</div></div>
-<div class="ttc" id="aclassemberfield_1_1thermal_1_1ConvectionContribution_html"><div class="ttname"><a href="classemberfield_1_1thermal_1_1ConvectionContribution.html">emberfield::thermal::ConvectionContribution</a></div><div class="ttdoc">持有同一次侧积分生成的对流矩阵和环境载荷。</div><div class="ttdef"><b>Definition</b> ElementOperations.cuh:124</div></div>
-<div class="ttc" id="aclassemberfield_1_1thermal_1_1LocalVector_html"><div class="ttname"><a href="classemberfield_1_1thermal_1_1LocalVector.html">emberfield::thermal::LocalVector</a></div><div class="ttdoc">拥有一个单元或边界侧的主机局部向量。</div><div class="ttdef"><b>Definition</b> ElementOperations.cuh:69</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1EvaluatedThermalState_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">emberfield::problem::EvaluatedThermalState</a></div><div class="ttdoc">拥有时刻参数和计划来源。</div><div class="ttdef"><b>Definition</b> Temporal.cuh:85</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1PreparedThermalCase_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1PreparedThermalCase.html">emberfield::problem::PreparedThermalCase</a></div><div class="ttdoc">共同持有原活动域上的仿射几何和热物理关联。</div><div class="ttdef"><b>Definition</b> Preparation.cuh:189</div></div>
+<div class="ttc" id="aclassemberfield_1_1thermal_1_1ConvectionContribution_html"><div class="ttname"><a href="classemberfield_1_1thermal_1_1ConvectionContribution.html">emberfield::thermal::ConvectionContribution</a></div><div class="ttdoc">持有同一次侧积分生成的对流矩阵和环境载荷。</div><div class="ttdef"><b>Definition</b> ElementOperations.cuh:135</div></div>
+<div class="ttc" id="aclassemberfield_1_1thermal_1_1LocalVector_html"><div class="ttname"><a href="classemberfield_1_1thermal_1_1LocalVector.html">emberfield::thermal::LocalVector</a></div><div class="ttdoc">拥有一个单元或边界侧的主机局部向量。</div><div class="ttdef"><b>Definition</b> ElementOperations.cuh:75</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html_a345e5fe271cceacd2f3e731ef348469f"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a345e5fe271cceacd2f3e731ef348469f">emberfield::problem::evaluateBoundaryTerm</a></div><div class="ttdeci">std::variant&lt; thermal::LocalVector, thermal::ConvectionContribution &gt; evaluateBoundaryTerm(const PreparedThermalCase &amp;prepared, std::size_t naturalTermIndex, const EvaluatedThermalState *state=nullptr)</div><div class="ttdoc">积分一条自然边界在一个活动外侧上的局部贡献。</div></div>
 </div><!-- fragment --> 
 </div>
@@ -2253,10 +2279,10 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>批量生成导热刚度、瞬态容量和体源载荷。 </p>
-<p>先检查快照身份和批预算。二维按每实体 18 个标量、三维按 48 个标量预检平坦数组容量，再按请求顺序构造二次物理积分表并上传。每个单元的导热样本取其材料，瞬态另外提取体热容。二维贡献乘厚度，三维使用单位尺度。</p>
+<p>先检查快照身份和批预算。二维按每实体 18 个标量、三维按 48 个标量预检平坦数组容量，再按请求顺序构造二次物理积分表并上传。沿单元的材料映射从主机 读取直接给定或已折叠的导热系数。瞬态还按材料的热容表示读取或计算体积热容。 二维贡献乘厚度，三维使用单位尺度。</p>
 <p>沿单元的压缩源关联取常量值或对应快照值，积分并在设备端累加。空源行形成零载荷。输出保持输入顺序，矩阵和向量的局部编号与该活动行的空间映射一致。</p>
 <dl class="section user"><dt>主机准备与设备结果</dt><dd></dd></dl>
-<p>活动行可以由上层按需选择，工厂按请求序依次取得物理积分表及每个实体的积分点样本。导热系数和体热容在单个单元内按常量填充，源的各项分别按源定义索引取值。设备批仅保有数值和来源序列，调用者据 cellRows() 关联全局模板。若使用通用组装的连续模板散入接口，批选择也应为相应的连续活动行。</p>
+<p>活动行可以由上层按需选择，工厂按请求序依次取得物理积分表及每个实体的积分点样本。 材料系数在同一单元内按常量填充，设备只接收数值样本。源的各项分别按源定义索引取值。 设备批仅保有数值和来源序列，调用者据 cellRows() 关联全局模板。若使用通用组装的连续模板散入接口，批选择也应为相应的连续活动行。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">prepared</td><td>借用的联合准备对象。 </td></tr>
@@ -2314,7 +2340,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>对指定活动行积分导热刚度、瞬态容量与体源载荷。 </p>
-<p>先检查可选快照是否来自同一个准备对象，再构造该活动行的二次物理积分表。沿材料映射读取导热系数并形成局部刚度。瞬态还读取体热容或以密度和比热的乘积求得体热容，生成一致容量矩阵。二维各贡献乘以算例厚度，三维采用单位尺度。</p>
+<p>先检查可选快照是否来自同一个准备对象，再构造该活动行的二次物理积分表。 沿材料映射读取直接给定或已折叠的导热系数，将该单元内各积分点填为相同数值，再形成局部刚度。 瞬态还读取体积热容，或计算常量密度与比热的乘积，生成一致容量矩阵。 二维各贡献乘以算例厚度，三维采用单位尺度。</p>
 <p>沿该活动行的体源索引段逐项采样、积分和受检累加。快照按原源定义下标提供时刻值。无快照时，逐个读取该行的常量源。没有源的行仍返回与局部自由度数等长的零载荷。结果按母单元的局部自由度排列，调用方可使用同一行的全局映射进一步组装。</p>
 <dl class="section user"><dt>结果布局及物理尺度</dt><dd></dd></dl>
 <p>导热项用物理梯度积分，容量与体源用形函数值积分。二维按已缩放的面积乘米制厚度，三维直接按体积尺度。局部导热矩阵与一致容量矩阵采用相同的行列顺序，源载荷与该行的局部自由度逐一对应。各源依原定义索引累加以保留来源顺序。</p>
@@ -2425,6 +2451,42 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a6dfc2536cf6481810a20c2483fed178e" name="a6dfc2536cf6481810a20c2483fed178e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6dfc2536cf6481810a20c2483fed178e">&#9670;&#160;</a></span>materialConstant()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; double &gt; emberfield::problem::materialConstant </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceemberfield_1_1problem.html#af84446a21c252b250abe6aaa64256685">MaterialField</a> &amp;&#160;</td>
+          <td class="paramname"><em>field</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>提取热材料的全域常量。 </p>
+<p>直接读取 <a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html" title="保存一个与时间无关的物理值，默认值为零，单位由使用字段决定。">ConstantScalar</a> 的值，或查询已编译程序中零指令的默认公式。 查询不执行公式和区间查找。材料数值的有限性与正值范围由定义校验保证。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">field</td><td>内存常量或已编译的温度函数。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>按值返回给定常量或无分段的折叠常量。存在分段、默认式仍需执行， 或变体当前没有有效成员时返回空。 </dd></dl>
+
+</div>
+</div>
 <a id="abce9adc880ab63dedc1793c4a2ea2c53" name="abce9adc880ab63dedc1793c4a2ea2c53"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abce9adc880ab63dedc1793c4a2ea2c53">&#9670;&#160;</a></span>outputFieldName()</h2>
 
@@ -2526,7 +2588,7 @@ Functions</h2></td></tr>
 <p>从内存定义和网格准备后续计算共用的热上下文。 </p>
 <p>按绑定、空间编号和联合准备的顺序执行，每个阶段使用自身预算并留下独立诊断。上游阶段未发布对象时，立即返回已有报告。联合准备成功时发布共享对象，供会话形成符号计划和数值模型。</p>
 <dl class="section user"><dt>诊断消费</dt><dd></dd></dl>
-<p>依次保存 binding、space 和 preparation 下的报告。若出现数据错误，最后一项通常是阻止进入下一阶段的报告。调用方可将每条诊断连同阶段交给日志、界面或其他内存消费者。prepared_ 为非空时可把结果交给 CaseSession、符号计划或独立取样入口。</p>
+<p>依次保存 binding、space 和 preparation 下的报告。若出现数据错误，最后一项通常是阻止进入下一阶段的报告。调用方可将每条诊断连同阶段交给日志、界面或其他内存消费者。prepared_ 为非空时可把结果交给 CaseSession、符号计划或独立取样入口。 材料表达式可通过绑定检查。若活动材料在本次分析中需要变物性求解，preparation 报告 TEMPERATURE_DEPENDENT_MATERIAL_UNSUPPORTED，prepared_ 为空。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">definition</td><td>内存定义，成功绑定会保存快照。 </td></tr>
@@ -2640,7 +2702,9 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>联合准备同一温度空间上的仿射几何和热物理条件。 </p>
-<p>验证选项后检查输入指针、网格对象身份、活动行顺序、分析维数和连续 P1 元型。超出单元或全局自由度预算时提前返回。几何阶段共享原空间及绑定的活动侧拓扑，按定义缩放为米制坐标，并检查仿射映射的数值质量。几何求值失败转换为诊断，能定位时附原网格单元标签。</p>
+<p>验证选项后检查输入指针、网格对象身份、活动行顺序、分析维数和连续 P1 元型。超出单元或全局自由度预算时提前返回。</p>
+<dl class="section user"><dt>材料路径分派</dt><dd>预检通过后，沿活动行对应的材料索引检查导热系数。瞬态还检查实际采用的热容表示， 因此稳态中未使用的变物性热容不会阻止准备。常物性继续进入几何、积分规则及条件准备。 当前变物性路径在第一处需要变物性的活动材料上返回 TEMPERATURE_DEPENDENT_MATERIAL_UNSUPPORTED，诊断携带材料路径和标识。 此时三个阶段均为 NotRun，结果不包含 PreparedThermalCase。</dd></dl>
+<dl class="section user"><dt>几何与条件准备</dt><dd>几何阶段共享原空间及绑定的活动侧拓扑，按定义缩放为米制坐标，并检查仿射映射的数值质量。 几何求值失败转换为诊断，能定位时附原网格单元标签。</dd></dl>
 <p>即使几何求值失败，仍核对固定二次体、侧积分规则目录并尝试准备条件。积分兼容阶段只核对规则精度，具体单元与侧的积分在局部积分或组装时进行。条件阶段检查材料、源、自然侧、规定温度及适用的瞬态初值。</p>
 <p>成功对象持有几何及条件，两者使用同一空间。只在几何和条件均成功且聚合诊断无错误时发布。调用方可查询三个阶段状态，区分提前退出与进入阶段后的失败。</p>
 <dl class="section user"><dt>阶段状态的使用</dt><dd></dd></dl>
@@ -2743,13 +2807,13 @@ Functions</h2></td></tr>
 <div class="line">        <span class="keyword">const</span> <span class="keyword">auto</span> membership = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#a6867b81777678b028c8128f62473d235">emberfield::problem::buildPhysicalMembership</a>(mesh, limits.<a class="code hl_variable" href="structemberfield_1_1problem_1_1CaseLimits.html#a0a177af647d5b7ad312b94ca0a1150e1">maxValues_</a>);</div>
 <div class="line">    <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1problem.html#ac9b847bad12f26f7e4f30b18de435936">emberfield::problem::resolveRegion</a>(selector, membership, limits);</div>
 <div class="line">}</div>
-<div class="ttc" id="aclassemberfield_1_1mesh_1_1Mesh_html"><div class="ttname"><a href="classemberfield_1_1mesh_1_1Mesh.html">emberfield::mesh::Mesh</a></div><div class="ttdoc">接管宿主网格并提供经结构校验的节点标签和单元连接查询。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:276</div></div>
+<div class="ttc" id="aclassemberfield_1_1mesh_1_1Mesh_html"><div class="ttname"><a href="classemberfield_1_1mesh_1_1Mesh.html">emberfield::mesh::Mesh</a></div><div class="ttdoc">接管宿主网格并提供经结构校验的节点标签和单元连接查询。</div><div class="ttdef"><b>Definition</b> Mesh.cuh:289</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html_a6867b81777678b028c8128f62473d235"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a6867b81777678b028c8128f62473d235">emberfield::problem::buildPhysicalMembership</a></div><div class="ttdeci">PhysicalMembership buildPhysicalMembership(const mesh::Mesh &amp;mesh, std::size_t maxEntries=1000000)</div><div class="ttdoc">为网格建立按维数和标签定位的物理组成员索引。</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html_ac9b847bad12f26f7e4f30b18de435936"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#ac9b847bad12f26f7e4f30b18de435936">emberfield::problem::resolveRegion</a></div><div class="ttdeci">RegionResult resolveRegion(const RegionSelector &amp;selector, const PhysicalMembership &amp;index, CaseLimits limits={})</div><div class="ttdoc">将物理组选择树求值为同维单元集合。</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1CaseLimits_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseLimits.html">emberfield::problem::CaseLimits</a></div><div class="ttdoc">配置读取与语义校验使用的输入预算。</div><div class="ttdef"><b>Definition</b> Diagnostics.cuh:55</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1CaseLimits_html_a0a177af647d5b7ad312b94ca0a1150e1"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseLimits.html#a0a177af647d5b7ad312b94ca0a1150e1">emberfield::problem::CaseLimits::maxValues_</a></div><div class="ttdeci">std::size_t maxValues_</div><div class="ttdoc">最大JSON值或程序化定义记录数。</div><div class="ttdef"><b>Definition</b> Diagnostics.cuh:57</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1CaseLimits_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseLimits.html">emberfield::problem::CaseLimits</a></div><div class="ttdoc">配置读取与语义校验使用的输入预算。</div><div class="ttdef"><b>Definition</b> Diagnostics.cuh:57</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1CaseLimits_html_a0a177af647d5b7ad312b94ca0a1150e1"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseLimits.html#a0a177af647d5b7ad312b94ca0a1150e1">emberfield::problem::CaseLimits::maxValues_</a></div><div class="ttdeci">std::size_t maxValues_</div><div class="ttdoc">最大JSON值或程序化定义记录数。</div><div class="ttdef"><b>Definition</b> Diagnostics.cuh:59</div></div>
 <div class="ttc" id="astructemberfield_1_1problem_1_1RegionResult_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1RegionResult.html">emberfield::problem::RegionResult</a></div><div class="ttdoc">保存按网格块和块内行排序的成员以及解析诊断。</div><div class="ttdef"><b>Definition</b> Region.cuh:24</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1RegionSelector_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1RegionSelector.html">emberfield::problem::RegionSelector</a></div><div class="ttdoc">以物理组为叶节点的区域选择树。</div><div class="ttdef"><b>Definition</b> Definition.cuh:50</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1RegionSelector_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1RegionSelector.html">emberfield::problem::RegionSelector</a></div><div class="ttdoc">以物理组为叶节点的区域选择树。</div><div class="ttdef"><b>Definition</b> Definition.cuh:52</div></div>
 </div><!-- fragment --><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">selector</td><td>待求值的选择树。 </td></tr>
@@ -2852,10 +2916,10 @@ Functions</h2></td></tr>
 <div class="line">                    <a class="code hl_class" href="classemberfield_1_1problem_1_1RunControl.html">emberfield::problem::RunControl</a>&amp; control) {</div>
 <div class="line">    <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1problem.html#a349725de5d741c086cd1d53ca598c56f">emberfield::problem::runCase</a>(input, output, <span class="keyword">nullptr</span>, limits, &amp;observer, &amp;control);</div>
 <div class="line">}</div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1RunControl_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1RunControl.html">emberfield::problem::RunControl</a></div><div class="ttdoc">在运行线程与控制端之间传递单向取消请求。</div><div class="ttdef"><b>Definition</b> RunObserver.cuh:28</div></div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1RunObserver_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1RunObserver.html">emberfield::problem::RunObserver</a></div><div class="ttdoc">统一接收运行事件、批次进度和线性求解迭代信息。</div><div class="ttdef"><b>Definition</b> RunObserver.cuh:150</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1RunControl_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1RunControl.html">emberfield::problem::RunControl</a></div><div class="ttdoc">在运行线程与控制端之间传递单向取消请求。</div><div class="ttdef"><b>Definition</b> RunObserver.cuh:29</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1RunObserver_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1RunObserver.html">emberfield::problem::RunObserver</a></div><div class="ttdoc">统一接收运行事件、批次进度和线性求解迭代信息。</div><div class="ttdef"><b>Definition</b> RunObserver.cuh:155</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html_a349725de5d741c086cd1d53ca598c56f"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a349725de5d741c086cd1d53ca598c56f">emberfield::problem::runCase</a></div><div class="ttdeci">int runCase(const std::filesystem::path &amp;input, const std::filesystem::path &amp;output, const volatile std::sig_atomic_t *interrupted=nullptr, const ResourceLimits &amp;limits={})</div><div class="ttdoc">运行热算例并将进度和诊断交给默认终端呈现器。</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1ResourceLimits_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ResourceLimits.html">emberfield::problem::ResourceLimits</a></div><div class="ttdoc">汇总从读入算例到发布结果所需的各阶段限额。</div><div class="ttdef"><b>Definition</b> ResourceLimits.cuh:76</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1ResourceLimits_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ResourceLimits.html">emberfield::problem::ResourceLimits</a></div><div class="ttdoc">汇总从读入算例到发布结果所需的各阶段限额。</div><div class="ttdef"><b>Definition</b> ResourceLimits.cuh:78</div></div>
 </div><!-- fragment --> 
 </div>
 </div>
@@ -2921,6 +2985,64 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="ab5a2e73dd7355cee5e7c557e554ef6d2" name="ab5a2e73dd7355cee5e7c557e554ef6d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5a2e73dd7355cee5e7c557e554ef6d2">&#9670;&#160;</a></span>usesTemperatureDependentMaterial()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool emberfield::problem::usesTemperatureDependentMaterial </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1problem_1_1Material.html">Material</a> &amp;&#160;</td>
+          <td class="paramname"><em>material</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespaceemberfield_1_1problem.html#a5a0594b6d7eb60dfe95beb83accddd28">AnalysisType</a>&#160;</td>
+          <td class="paramname"><em>analysis</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>判断一种材料在指定分析中是否需要走变物性路径。 </p>
+<p>先查询导热系数是否存在全域常量。直接设置的常量以及无分段且已折叠的默认公式 均可用于常物性求解。存在显式分段或默认公式仍需解释执行时，该材料需要变物性路径。</p>
+<p>若导热系数为常量，稳态的判定即结束。瞬态继续检查体积热容；采用密度与比热形式时检查 比热，密度已由定义校验保证为常量。本函数只读取参数表示，不求值或验证物理范围。 调用方应根据网格绑定结果选出实际参与分析的材料，再汇总各材料的判定。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">material</td><td>已通过定义校验的材料。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">analysis</td><td>稳态或瞬态分析类型。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>材料已经通过与本次分析类型对应的定义校验。 </dd></dl>
+<dl class="retval"><dt>Return values</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">true</td><td>分析使用的材料参数包含分段或仍需解释执行的公式。 </td></tr>
+    <tr><td class="paramname">false</td><td>该分析只使用常物性。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespaceemberfield_1_1problem.html#a6dfc2536cf6481810a20c2483fed178e" title="提取热材料的全域常量。">emberfield::problem::materialConstant</a> </dd>
+<dd>
+<a class="el" href="namespaceemberfield_1_1problem.html#a7515933aecedd35354013711b17645f6" title="联合准备同一温度空间上的仿射几何和热物理条件。">emberfield::problem::prepareThermalCase</a> </dd></dl>
+
+</div>
+</div>
 <a id="a23bb3e0df957ec290c4078966766a572" name="a23bb3e0df957ec290c4078966766a572"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a23bb3e0df957ec290c4078966766a572">&#9670;&#160;</a></span>validateCase()</h2>
 
@@ -2952,8 +3074,9 @@ Functions</h2></td></tr>
 <dl class="section user"><dt>材料、条件与选择范围</dt><dd>检查材料标识符和引用、正导热系数以及热容量的两种互斥表示。瞬态须提供体热容，或同时提供密度与比热。体域选择器须与分析同维，边界低一维。标量场按用途检查取值范围，允许时变的场还检查时间表节点和区间覆盖。实际物理组、材料覆盖和外侧身份由 bindCase 核对。</dd></dl>
 <dl class="section user"><dt>分析时间与输出</dt><dd>瞬态要求初态和时间区间，检查起止、步长、上限及浮点时间是否可推进。求解配置检查容差、迭代上限、初猜和方法与预条件子的组合。输出部分核对必需温度场、重复项、热平衡容差以及监测与预算。</dd></dl>
 <dl class="section user"><dt>标量场和诊断定位</dt><dd></dd></dl>
-<p>导热系数、密度、比热和体热容是严格正的常量。初温是非负的常量。体源和外向热流允许带符号的有限值，规定温度、传热系数和环境温度要求非负。仅瞬态的源项与边界参数允许时间表。时间表采用 Error 策略时须覆盖起点到终点的闭区间，采用 Hold 时可沿用最近端点的值。时间表每个节点的值都有独立的诊断路径。</p>
-<p>maxStringBytes_ 按字符串的字节数计量。maxSelectorDepth_ 从每棵树的根节点计为 1。时间表节点和选择器节点与预检的顶层记录共用 maxValues_。字段校验可以累计多条错误，超长分支会提前停止遍历。调用方以 hasErrors() 判断能否继续，entries() 提供可保存的具体路径和原因。</p>
+<p>密度使用有限且严格为正的常量。导热系数、比热和体积热容可提供已准备的温度函数。 检查每个已经折叠为常量的显式分段。只有显式区间无法覆盖全域时，才对已折叠的 默认公式执行正值检查。密度和比热都能取到全域常量时，另外检查乘积是否有限且为正。 依赖实际取样的数值约束属于求解路径。静态校验成功后，算例仍可能在热准备阶段因 活动材料需要变物性求解而退出。</p>
+<p>初温是有限非负常量。体源和外向热流允许带符号的有限值，规定温度、传热系数和环境温度 要求非负。瞬态的源项与边界参数可使用时间表。Error 策略须覆盖起点到终点的闭区间， Hold 策略可沿用最近端点值。各时间表节点与各材料分段公式均有可定位的字段路径。</p>
+<p>maxStringBytes_ 按字符串的字节数计量。maxSelectorDepth_ 从每棵树的根节点计为 1。时间表节点、材料函数分段和选择器节点与预检的顶层记录共用 maxValues_。字段校验可以累计多条错误，超长分支会提前停止遍历。调用方以 hasErrors() 判断能否继续，entries() 提供可保存的具体路径和原因。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">definition</td><td>待核对的内存定义。 </td></tr>

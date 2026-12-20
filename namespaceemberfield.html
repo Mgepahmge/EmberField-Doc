@@ -928,7 +928,7 @@ template&lt;BufferElement T, CsrIndex I&gt; </div>
 </dl>
 <div class="fragment"><div class="line"><span class="keyword">auto</span> matrix = <a class="code hl_function" href="namespaceemberfield.html#a1b3c59db6d30a9988e6f62addb9ec5fd">makeDeviceCsr</a>(rows, columns, std::move(offsets), std::move(indices), std::move(values));</div>
 <div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> stored = matrix.nonZeroCount();</div>
-<div class="ttc" id="anamespaceemberfield_html_a1b3c59db6d30a9988e6f62addb9ec5fd"><div class="ttname"><a href="namespaceemberfield.html#a1b3c59db6d30a9988e6f62addb9ec5fd">emberfield::makeDeviceCsr</a></div><div class="ttdeci">CsrMatrix&lt; T, I &gt; makeDeviceCsr(std::size_t rows, std::size_t columns, CudaBuffer&lt; I &gt; &amp;&amp;offsets, CudaBuffer&lt; I &gt; &amp;&amp;indices, CudaBuffer&lt; T &gt; &amp;&amp;values)</div><div class="ttdoc">校验并接管设备生成的 CSR 缓冲区。</div><div class="ttdef"><b>Definition</b> CsrFactory.cuh:74</div></div>
+<div class="ttc" id="anamespaceemberfield_html_a1b3c59db6d30a9988e6f62addb9ec5fd"><div class="ttname"><a href="namespaceemberfield.html#a1b3c59db6d30a9988e6f62addb9ec5fd">emberfield::makeDeviceCsr</a></div><div class="ttdeci">CsrMatrix&lt; T, I &gt; makeDeviceCsr(std::size_t rows, std::size_t columns, CudaBuffer&lt; I &gt; &amp;&amp;offsets, CudaBuffer&lt; I &gt; &amp;&amp;indices, CudaBuffer&lt; T &gt; &amp;&amp;values)</div><div class="ttdoc">校验并接管设备生成的 CSR 缓冲区。</div><div class="ttdef"><b>Definition</b> CsrFactory.cuh:76</div></div>
 </div><!-- fragment --> 
 </div>
 </div>

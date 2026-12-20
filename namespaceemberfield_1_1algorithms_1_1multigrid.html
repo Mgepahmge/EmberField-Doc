@@ -615,7 +615,7 @@ template&lt;CycleOperations O&gt; </div>
 <dl class="section note"><dt>Note</dt><dd>层操作的异常直接传播，已访问的层可能留下部分更新。</dd></dl>
 <div class="fragment"><div class="line"><span class="comment">// operations 已准备首层右端。W 的第二次粗层访问沿用已有粗解。</span></div>
 <div class="line"><a class="code hl_function" href="namespaceemberfield_1_1algorithms_1_1multigrid.html#a3747e6e84ba973492c40f6ba704fd3b7">executeCycle</a>(<a class="code hl_enumvalue" href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca61e9c06ea9a85a5088a499df6458d276">AmgCycle::W</a>, 0, operations, <span class="keyword">true</span>);</div>
-<div class="ttc" id="anamespaceemberfield_1_1algorithms_1_1multigrid_html_a3747e6e84ba973492c40f6ba704fd3b7"><div class="ttname"><a href="namespaceemberfield_1_1algorithms_1_1multigrid.html#a3747e6e84ba973492c40f6ba704fd3b7">emberfield::algorithms::multigrid::executeCycle</a></div><div class="ttdeci">void executeCycle(AmgCycle kind, std::size_t level, O &amp;operations, bool zeroInitial=true)</div><div class="ttdoc">在调用方已准备的层资源上执行一次 V、W 或 F 循环。</div><div class="ttdef"><b>Definition</b> MultigridCycle.cuh:77</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1algorithms_1_1multigrid_html_a3747e6e84ba973492c40f6ba704fd3b7"><div class="ttname"><a href="namespaceemberfield_1_1algorithms_1_1multigrid.html#a3747e6e84ba973492c40f6ba704fd3b7">emberfield::algorithms::multigrid::executeCycle</a></div><div class="ttdeci">void executeCycle(AmgCycle kind, std::size_t level, O &amp;operations, bool zeroInitial=true)</div><div class="ttdoc">在调用方已准备的层资源上执行一次 V、W 或 F 循环。</div><div class="ttdef"><b>Definition</b> MultigridCycle.cuh:79</div></div>
 <div class="ttc" id="anamespaceemberfield_html_ac7bd480fd7b9c2c03e05dc144fc8059ca61e9c06ea9a85a5088a499df6458d276"><div class="ttname"><a href="namespaceemberfield.html#ac7bd480fd7b9c2c03e05dc144fc8059ca61e9c06ea9a85a5088a499df6458d276">emberfield::AmgCycle::W</a></div><div class="ttdeci">@ W</div><div class="ttdoc">每个非最粗层对下一粗层执行两次 W 循环，第二次沿用粗层解。</div></div>
 </div><!-- fragment --> 
 </div>
@@ -811,7 +811,7 @@ template&lt;linalg::Scalar T&gt; </div>
 </dl>
 <dl class="section note"><dt>Note</dt><dd>函数等待设备操作完成后返回，并恢复调用前的当前设备。</dd></dl>
 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1algorithms_1_1multigrid.html#a415f6fc11b4e0b3e5876f37bde32a9a0">prolongAggregates</a>(transfer, coarseCorrection, fineSolution);</div>
-<div class="ttc" id="anamespaceemberfield_1_1algorithms_1_1multigrid_html_a415f6fc11b4e0b3e5876f37bde32a9a0"><div class="ttname"><a href="namespaceemberfield_1_1algorithms_1_1multigrid.html#a415f6fc11b4e0b3e5876f37bde32a9a0">emberfield::algorithms::multigrid::prolongAggregates</a></div><div class="ttdeci">void prolongAggregates(const AggregateTransfer &amp;t, const Vector&lt; T &gt; &amp;coarse, Vector&lt; T &gt; &amp;fine)</div><div class="ttdoc">将粗层校正延拓并累加到现有细层近似解。</div><div class="ttdef"><b>Definition</b> AmgHierarchy.cuh:531</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1algorithms_1_1multigrid_html_a415f6fc11b4e0b3e5876f37bde32a9a0"><div class="ttname"><a href="namespaceemberfield_1_1algorithms_1_1multigrid.html#a415f6fc11b4e0b3e5876f37bde32a9a0">emberfield::algorithms::multigrid::prolongAggregates</a></div><div class="ttdeci">void prolongAggregates(const AggregateTransfer &amp;t, const Vector&lt; T &gt; &amp;coarse, Vector&lt; T &gt; &amp;fine)</div><div class="ttdoc">将粗层校正延拓并累加到现有细层近似解。</div><div class="ttdef"><b>Definition</b> AmgHierarchy.cuh:534</div></div>
 </div><!-- fragment --> 
 </div>
 </div>
@@ -875,7 +875,7 @@ template&lt;linalg::Scalar T&gt; </div>
 </dl>
 <dl class="section note"><dt>Note</dt><dd>函数等待设备操作完成后返回，并恢复调用前的当前设备。</dd></dl>
 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1algorithms_1_1multigrid.html#aa93249f546877d599663f394bb040f35">restrictAggregates</a>(transfer, residual, coarseRhs);</div>
-<div class="ttc" id="anamespaceemberfield_1_1algorithms_1_1multigrid_html_aa93249f546877d599663f394bb040f35"><div class="ttname"><a href="namespaceemberfield_1_1algorithms_1_1multigrid.html#aa93249f546877d599663f394bb040f35">emberfield::algorithms::multigrid::restrictAggregates</a></div><div class="ttdeci">void restrictAggregates(const AggregateTransfer &amp;t, const Vector&lt; T &gt; &amp;fine, Vector&lt; T &gt; &amp;coarse)</div><div class="ttdoc">按聚合对细层向量求和，覆盖粗层向量。</div><div class="ttdef"><b>Definition</b> AmgHierarchy.cuh:501</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1algorithms_1_1multigrid_html_aa93249f546877d599663f394bb040f35"><div class="ttname"><a href="namespaceemberfield_1_1algorithms_1_1multigrid.html#aa93249f546877d599663f394bb040f35">emberfield::algorithms::multigrid::restrictAggregates</a></div><div class="ttdeci">void restrictAggregates(const AggregateTransfer &amp;t, const Vector&lt; T &gt; &amp;fine, Vector&lt; T &gt; &amp;coarse)</div><div class="ttdoc">按聚合对细层向量求和，覆盖粗层向量。</div><div class="ttdef"><b>Definition</b> AmgHierarchy.cuh:503</div></div>
 </div><!-- fragment --> 
 </div>
 </div>

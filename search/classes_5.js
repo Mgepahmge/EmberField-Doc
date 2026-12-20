@@ -13,5 +13,6 @@ var searchData=
   ['fluxboundary_10',['FluxBoundary',['../structemberfield_1_1problem_1_1FluxBoundary.html',1,'emberfield::problem']]],
   ['fsai_11',['Fsai',['../classemberfield_1_1Fsai.html',1,'emberfield']]],
   ['fsaipreoptions_12',['FsaiPreOptions',['../structemberfield_1_1FsaiPreOptions.html',1,'emberfield']]],
-  ['function_13',['Function',['../structemberfield_1_1expression_1_1detail_1_1Function.html',1,'emberfield::expression::detail']]]
+  ['function_13',['Function',['../structemberfield_1_1expression_1_1detail_1_1Function.html',1,'emberfield::expression::detail']]],
+  ['functiondefinition_14',['FunctionDefinition',['../structemberfield_1_1expression_1_1FunctionDefinition.html',1,'emberfield::expression']]]
 ];
