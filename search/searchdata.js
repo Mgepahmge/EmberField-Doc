@@ -1,7 +1,7 @@
 var indexSectionsWithContent =
 {
   0: ":abcdefghijklmnopqrstuvwxyz~与分初区在字安完文材构标根求环用监示算结网表许读贡资输运项",
-  1: "abcdefghijklmnopqrstvw",
+  1: "abcdefghijklmnopqrstuvw",
   2: "e",
   3: "abcdefgijklmnopqrstuvw",
   4: "abcdefghijklmnopqrstuvwxz~",
@@ -9,7 +9,7 @@ var indexSectionsWithContent =
   6: "bcdfghiklmpstv",
   7: "abcdegilmnoprstuv",
   8: "abcdefghilmnopqrstuvwyz",
-  9: ":bcdefgmopqrtv",
+  9: ":bcdefgmopqrstv",
   10: "e",
   11: "e用算结资",
   12: "e"

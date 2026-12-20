@@ -4,5 +4,7 @@ var searchData=
   ['levellimit_1',['LevelLimit',['../namespaceemberfield_1_1algorithms_1_1multigrid.html#a7f2643c38d2dd77dbcb5a0d8cd5d97aaae365e47cc1cff260cc17b47754967fdc',1,'emberfield::algorithms::multigrid']]],
   ['limegreen_2',['LimeGreen',['../namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bea188400fdd90b5a730ff7cd842ade6873',1,'emberfield']]],
   ['linear_3',['Linear',['../namespaceemberfield_1_1problem.html#aa1bfbb1c2e1ac68331b6aeb5f01162dea32a843da6ea40ab3b17a3421ccdf671b',1,'emberfield::problem']]],
-  ['loading_4',['Loading',['../namespaceemberfield_1_1problem.html#a8c8f3a0c1af47c38e95c3b585f23a569a16bfbf9c462762cf1cba4134ec53c504',1,'emberfield::problem']]]
+  ['literal_4',['literal',['../namespaceemberfield_1_1expression.html#a2bd18e60bb1045ab3555f5d28dc71f99af0d674f1e0ed4292267f149c5983db02',1,'emberfield::expression']]],
+  ['loading_5',['Loading',['../namespaceemberfield_1_1problem.html#a8c8f3a0c1af47c38e95c3b585f23a569a16bfbf9c462762cf1cba4134ec53c504',1,'emberfield::problem']]],
+  ['logarithm_6',['logarithm',['../namespaceemberfield_1_1expression.html#a2bd18e60bb1045ab3555f5d28dc71f99a9063386bea0a14846e7ec4528c3b0a99',1,'emberfield::expression']]]
 ];

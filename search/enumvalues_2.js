@@ -14,6 +14,7 @@ var searchData=
   ['convection_11',['Convection',['../namespaceemberfield_1_1problem.html#afbdbd8f03497357d92218d84018739e7a43b54c92cda63b9144efcd6e005dedd4',1,'emberfield::problem']]],
   ['converged_12',['Converged',['../namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec',1,'emberfield']]],
   ['coordinaterange_13',['CoordinateRange',['../namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959a6bcff5f9b6824142446951f4bc7cfae7',1,'emberfield::fem']]],
-  ['custom_14',['Custom',['../namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a90589c47f06eb971d548591f23c285af',1,'emberfield::mesh']]],
-  ['cyan_15',['Cyan',['../namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bea023c239d2f2538f140a20e72c7b73f20',1,'emberfield']]]
+  ['cosine_14',['cosine',['../namespaceemberfield_1_1expression.html#a2bd18e60bb1045ab3555f5d28dc71f99aa31d2f0d9cd723824073d28d35e038da',1,'emberfield::expression']]],
+  ['custom_15',['Custom',['../namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a90589c47f06eb971d548591f23c285af',1,'emberfield::mesh']]],
+  ['cyan_16',['Cyan',['../namespaceemberfield.html#a555a7833a7dcaa8e8fff97cb7777e0bea023c239d2f2538f140a20e72c7b73f20',1,'emberfield']]]
 ];

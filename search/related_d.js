@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['validatelevel_0',['validateLevel',['../classemberfield_1_1algorithms_1_1multigrid_1_1AggregationWorkspace.html#a7b9cd4ad05341bdbb39f7051e0d0a39d',1,'emberfield::algorithms::multigrid::AggregationWorkspace']]]
+  ['thermalevolutioncontext_0',['thermalevolutioncontext',['../classemberfield_1_1problem_1_1AssembledThermalModel.html#a43c73fb3c13d514499d86e01d742756a',1,'emberfield::problem::AssembledThermalModel::ThermalEvolutionContext'],['../classemberfield_1_1problem_1_1ThermalNumericState.html#a43c73fb3c13d514499d86e01d742756a',1,'emberfield::problem::ThermalNumericState::ThermalEvolutionContext']]]
 ];

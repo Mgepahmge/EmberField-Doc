@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['thermalevolutioncontext_0',['thermalevolutioncontext',['../classemberfield_1_1problem_1_1AssembledThermalModel.html#a43c73fb3c13d514499d86e01d742756a',1,'emberfield::problem::AssembledThermalModel::ThermalEvolutionContext'],['../classemberfield_1_1problem_1_1ThermalNumericState.html#a43c73fb3c13d514499d86e01d742756a',1,'emberfield::problem::ThermalNumericState::ThermalEvolutionContext']]]
+  ['scalarfunction_0',['ScalarFunction',['../classemberfield_1_1DeviceScalarFunction.html#a312aa715ad4dc0a23a5b29d952fb395a',1,'emberfield::DeviceScalarFunction']]]
 ];
