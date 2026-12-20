@@ -167,6 +167,12 @@ requires std::invocable&lt;CellRow&amp;, std::size_t&gt; &amp;&amp; std::invocab
 <tr class="memitem:a4f6ca2cec066eb697312492dd31c8ecd"><td class="memTemplItemLeft" align="right" valign="top">auto&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a4f6ca2cec066eb697312492dd31c8ecd">integrateVolumeLoads</a> (std::size_t count, std::size_t points, std::span&lt; const std::size_t &gt; offsets, std::span&lt; const std::size_t &gt; indices, CellRow rowAt, SourceValue sourceValue, Integrate integrate, Add add)</td></tr>
 <tr class="memdesc:a4f6ca2cec066eb697312492dd31c8ecd"><td class="mdescLeft">&#160;</td><td class="mdescRight">按源定义关联的顺序生成并累加体载荷批次。  <br /></td></tr>
 <tr class="separator:a4f6ca2cec066eb697312492dd31c8ecd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9b7f926c5c920d3b0fcd7bbb4b384021" id="r_a9b7f926c5c920d3b0fcd7bbb4b384021"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a9b7f926c5c920d3b0fcd7bbb4b384021">combineCandidateSpatial</a> (const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; double, std::int64_t &gt; &amp;conductivity, const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; double, std::int64_t &gt; &amp;convection, <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; double, std::int64_t &gt; &amp;spatial)</td></tr>
+<tr class="memdesc:a9b7f926c5c920d3b0fcd7bbb4b384021"><td class="mdescLeft">&#160;</td><td class="mdescRight">在固定稀疏模式中写入导热与对流矩阵之和。  <br /></td></tr>
+<tr class="separator:a9b7f926c5c920d3b0fcd7bbb4b384021"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af04519522d7e535f91fb188e9e552b99" id="r_af04519522d7e535f91fb188e9e552b99"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1thermal_1_1CandidateResidual.html">emberfield::thermal::CandidateResidual</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#af04519522d7e535f91fb188e9e552b99">evaluateCandidateResidual</a> (<a class="el" href="classemberfield_1_1operators_1_1IterationOperations.html">operators::IterationOperations</a>&lt; double, std::int64_t &gt; &amp;operations, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;temperature, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;load, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; *storage, double timeStep, double enthalpyError, const unsigned char *mask, const double *prescribed, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;full, <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;free)</td></tr>
+<tr class="memdesc:af04519522d7e535f91fb188e9e552b99"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算当前候选的真实残差和两个功率判定量。  <br /></td></tr>
+<tr class="separator:af04519522d7e535f91fb188e9e552b99"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1fa8078c29b60292978999e3051faded" id="r_a1fa8078c29b60292978999e3051faded"><td class="memTemplParams" colspan="2">template&lt;class Conflict &gt; <br />
 requires std::invocable&lt;Conflict&amp;, const <a class="el" href="structemberfield_1_1algorithms_1_1thermal_1_1PrescribedTemperature.html">PrescribedTemperature</a>&amp;, const <a class="el" href="structemberfield_1_1algorithms_1_1thermal_1_1PrescribedTemperature.html">PrescribedTemperature</a>&amp;&gt;</td></tr>
 <tr class="memitem:a1fa8078c29b60292978999e3051faded"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a1fa8078c29b60292978999e3051faded">mergePrescribedTemperatures</a> (std::span&lt; <a class="el" href="structemberfield_1_1algorithms_1_1thermal_1_1PrescribedTemperature.html">PrescribedTemperature</a> &gt; proposals, std::vector&lt; std::uint64_t &gt; &amp;dofs, std::vector&lt; double &gt; &amp;temperatures, std::vector&lt; std::size_t &gt; &amp;sourceOffsets, std::vector&lt; std::size_t &gt; &amp;sourceIndices, Conflict conflict)</td></tr>
@@ -1101,6 +1107,59 @@ E)，输出可与名义网格重叠，由候选时间步统一处理。</p>
 </div><!-- fragment --> 
 </div>
 </div>
+<a id="a9b7f926c5c920d3b0fcd7bbb4b384021" name="a9b7f926c5c920d3b0fcd7bbb4b384021"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b7f926c5c920d3b0fcd7bbb4b384021">&#9670;&#160;</a></span>combineCandidateSpatial()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void emberfield::algorithms::thermal::combineCandidateSpatial </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; double, std::int64_t &gt; &amp;&#160;</td>
+          <td class="paramname"><em>conductivity</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; double, std::int64_t &gt; &amp;&#160;</td>
+          <td class="paramname"><em>convection</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1CsrMatrix.html">CsrMatrix</a>&lt; double, std::int64_t &gt; &amp;&#160;</td>
+          <td class="paramname"><em>spatial</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>在固定稀疏模式中写入导热与对流矩阵之和。 </p>
+<p>对同一 CSR 槽逐项求和，保留空间矩阵的索引数组及数值地址， 以便继续使用已经绑定该矩阵的 SpMV 资源。同步检查设备数值标志后返回。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">conductivity</td><td>本轮装配得到的导热矩阵，单位 W/K。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">convection</td><td>本物理步固定的对流矩阵，单位 W/K。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">spatial</td><td>接收两矩阵之和，数值失败时内容可能已被覆盖。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>三矩阵模式逐项一致，数值数组彼此独立且位于当前设备。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::overflow_error</td><td>合并结果非有限。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备启动或状态回读失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="ad68010c2f8594952847aa84b0f114130" name="ad68010c2f8594952847aa84b0f114130"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad68010c2f8594952847aa84b0f114130">&#9670;&#160;</a></span>completeHeatBalance()</h2>
 
@@ -1300,6 +1359,117 @@ E)，输出可与名义网格重叠，由候选时间步统一处理。</p>
 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1algorithms_1_1thermal.html#afcc3a31fc4a05c49f3bab5c65ac59c22">eliminateDirichlet</a>(original, rhs, mask, prescribed, matrix, output);</div>
 <div class="ttc" id="anamespaceemberfield_1_1algorithms_1_1thermal_html_afcc3a31fc4a05c49f3bab5c65ac59c22"><div class="ttname"><a href="namespaceemberfield_1_1algorithms_1_1thermal.html#afcc3a31fc4a05c49f3bab5c65ac59c22">emberfield::algorithms::thermal::eliminateDirichlet</a></div><div class="ttdeci">void eliminateDirichlet(const SystemMatrix &amp;original, const Vector&lt; double &gt; &amp;rhs, const unsigned char *mask, const double *prescribed, SystemMatrix &amp;matrix, Vector&lt; double &gt; &amp;output)</div><div class="ttdoc">在既有 CSR 模式中执行对称规定温度消元。</div></div>
 </div><!-- fragment --> 
+</div>
+</div>
+<a id="af04519522d7e535f91fb188e9e552b99" name="af04519522d7e535f91fb188e9e552b99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af04519522d7e535f91fb188e9e552b99">&#9670;&#160;</a></span>evaluateCandidateResidual()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structemberfield_1_1thermal_1_1CandidateResidual.html">emberfield::thermal::CandidateResidual</a> emberfield::algorithms::thermal::evaluateCandidateResidual </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1operators_1_1IterationOperations.html">operators::IterationOperations</a>&lt; double, std::int64_t &gt; &amp;&#160;</td>
+          <td class="paramname"><em>operations</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;&#160;</td>
+          <td class="paramname"><em>temperature</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;&#160;</td>
+          <td class="paramname"><em>load</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; *&#160;</td>
+          <td class="paramname"><em>storage</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>timeStep</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>enthalpyError</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const unsigned char *&#160;</td>
+          <td class="paramname"><em>mask</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>prescribed</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;&#160;</td>
+          <td class="paramname"><em>full</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;&#160;</td>
+          <td class="paramname"><em>free</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>计算当前候选的真实残差和两个功率判定量。 </p>
+<p>计算 <code>R = (K + D) * T - f</code>，瞬态再加入 <code>S / dt</code>。 T 和 K 对应同一候选，D 和 f 是本物理步固定数据，S 是按实际焓差装配的节点向量。</p>
+<dl class="section user"><dt>设备执行与自由行投影</dt><dd><ol type="1">
+<li>通过借入的 SpMV 将空间矩阵乘积写入 full。</li>
+<li>校验温度有限且非负，约束位置的温度须精确等于规定值。逐节点更新 full， 同时向 free 写入自由行残差和约束行的零值。</li>
+<li>检查设备状态，求 free 的二范数。全约束时其范数为零，full 仍保留全部反力。</li>
+</ol>
+</dd></dl>
+<dl class="section user"><dt>焓差误差与失败边界</dt><dd>瞬态将本轮加权绝对误差估计除以实际步长，得到同为 W 的另一判定量。 该估计与残差范数按值分别返回，接受阈值由上层管理。稳态的误差量为零。 发生失败时 full 和 free 可能已经写入，调用方应丢弃此次工作区内容。</dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">operations</td><td>借用当前空间矩阵的乘法与向量原语。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">temperature</td><td>当前候选温度。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">load</td><td>本步固定热载荷。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">storage</td><td>全局有向焓差，稳态为空。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">timeStep</td><td>瞬态实际时间步长，单位 s，稳态忽略。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">enthalpyError</td><td>全局加权焓差绝对误差估计，单位 J，稳态忽略。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">mask</td><td>当前设备上的全长约束掩码。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">prescribed</td><td>当前设备上的全长规定温度表。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">full</td><td>保留含约束反力的全长未消元残差。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">free</td><td>自由行工作区，约束位置置零。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>自由节点残差范数及焓差功率误差估计。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>所有数据匹配同一设备和全局编号，输出独立。瞬态步长正有限。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::overflow_error</td><td>温度非有限、为负、不满足规定值，或残差及误差估计非有限。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>借用的 SpMV 或范数操作发现存储、尺寸、设备或别名不匹配。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>CUDA 执行或状态回读失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
 </div>
 </div>
 <a id="a300ea91485d02cc735791a8381b7f83a" name="a300ea91485d02cc735791a8381b7f83a"></a>

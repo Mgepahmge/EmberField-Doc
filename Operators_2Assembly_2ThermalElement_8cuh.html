@@ -121,6 +121,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a4769df4b178600a0ff5456cf2f5cf554" id="r_a4769df4b178600a0ff5456cf2f5cf554"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1element.html#a4769df4b178600a0ff5456cf2f5cf554">emberfield::operators::element::integrateMaterialElementsBatch</a> (const MaterialElementBatchView &amp;batch, const MaterialElementBatchOutput &amp;out)</td></tr>
 <tr class="memdesc:a4769df4b178600a0ff5456cf2f5cf554"><td class="mdescLeft">&#160;</td><td class="mdescRight">从设备物性样本同步生成一批单元贡献。  <br /></td></tr>
 <tr class="separator:a4769df4b178600a0ff5456cf2f5cf554"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a97f8c6f10debfa6432bbe389ef2b41d1" id="r_a97f8c6f10debfa6432bbe389ef2b41d1"><td class="memItemLeft" align="right" valign="top">MaterialElementSummary&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1element.html#a97f8c6f10debfa6432bbe389ef2b41d1">emberfield::operators::element::summarizeMaterialElements</a> (const <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; MaterialElementStatus &gt; &amp;statuses, <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; std::byte &gt; &amp;scratch, <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; MaterialElementSummary &gt; &amp;summary)</td></tr>
+<tr class="memdesc:a97f8c6f10debfa6432bbe389ef2b41d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">归约单元状态，回读首个失败位置和总焓差误差估计。  <br /></td></tr>
+<tr class="separator:a97f8c6f10debfa6432bbe389ef2b41d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>启动热有限元积分及局部载荷加法 kernel。 </p>

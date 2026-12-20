@@ -82,8 +82,10 @@ $(function() {
 </div><!-- top -->
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#namespaces">Namespaces</a> &#124;
-<a href="#func-members">Functions</a>  </div>
+<a href="#func-members">Functions</a> &#124;
+<a href="#var-members">Variables</a>  </div>
   <div class="headertitle"><div class="title">ThermalElement.cuh File Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -97,7 +99,17 @@ $(function() {
 <code>#include &lt;cfloat&gt;</code><br />
 <code>#include &lt;cmath&gt;</code><br />
 <code>#include &lt;cstdint&gt;</code><br />
+<code>#include &lt;limits&gt;</code><br />
 </div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1kernels_1_1element_1_1MaterialStatusAt.html">emberfield::kernels::element::MaterialStatusAt</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">将一个单元状态映射为可由 CUB 归约的记录。  <a href="structemberfield_1_1kernels_1_1element_1_1MaterialStatusAt.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1kernels_1_1element_1_1MergeMaterialStatus.html">emberfield::kernels::element::MergeMaterialStatus</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保留最早失败位置，同时累计独立单元的误差估计。  <a href="structemberfield_1_1kernels_1_1element_1_1MergeMaterialStatus.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:namespaceemberfield_1_1kernels_1_1element" id="r_namespaceemberfield_1_1kernels_1_1element"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1element.html">emberfield::kernels::element</a></td></tr>
@@ -133,6 +145,11 @@ Functions</h2></td></tr>
 <tr class="memitem:a0f8a65d262ccbe55f5ff6230d7cd08a4" id="r_a0f8a65d262ccbe55f5ff6230d7cd08a4"><td class="memItemLeft" align="right" valign="top">__global__ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1element.html#a0f8a65d262ccbe55f5ff6230d7cd08a4">emberfield::kernels::element::addKernel</a> (std::size_t count, unsigned n, const double *a, const double *b, double *out, int *errors)</td></tr>
 <tr class="memdesc:a0f8a65d262ccbe55f5ff6230d7cd08a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">对同一实体批中的两组载荷逐局部自由度相加。  <br /></td></tr>
 <tr class="separator:a0f8a65d262ccbe55f5ff6230d7cd08a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:a84f776ab7af83f56d022164d16b4fe9a" id="r_a84f776ab7af83f56d022164d16b4fe9a"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1element.html#a84f776ab7af83f56d022164d16b4fe9a">emberfield::kernels::element::noFailedCell</a> = std::numeric_limits&lt;std::size_t&gt;::max()</td></tr>
+<tr class="separator:a84f776ab7af83f56d022164d16b4fe9a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>实现设备批量热积分和局部载荷相加 kernel。 </p>

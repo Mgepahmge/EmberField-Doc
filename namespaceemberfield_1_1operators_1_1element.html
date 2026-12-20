@@ -101,6 +101,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a4769df4b178600a0ff5456cf2f5cf554" id="r_a4769df4b178600a0ff5456cf2f5cf554"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1element.html#a4769df4b178600a0ff5456cf2f5cf554">integrateMaterialElementsBatch</a> (const MaterialElementBatchView &amp;batch, const MaterialElementBatchOutput &amp;out)</td></tr>
 <tr class="memdesc:a4769df4b178600a0ff5456cf2f5cf554"><td class="mdescLeft">&#160;</td><td class="mdescRight">从设备物性样本同步生成一批单元贡献。  <br /></td></tr>
 <tr class="separator:a4769df4b178600a0ff5456cf2f5cf554"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a97f8c6f10debfa6432bbe389ef2b41d1" id="r_a97f8c6f10debfa6432bbe389ef2b41d1"><td class="memItemLeft" align="right" valign="top">MaterialElementSummary&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1element.html#a97f8c6f10debfa6432bbe389ef2b41d1">summarizeMaterialElements</a> (const <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; MaterialElementStatus &gt; &amp;statuses, <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; std::byte &gt; &amp;scratch, <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; MaterialElementSummary &gt; &amp;summary)</td></tr>
+<tr class="memdesc:a97f8c6f10debfa6432bbe389ef2b41d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">归约单元状态，回读首个失败位置和总焓差误差估计。  <br /></td></tr>
+<tr class="separator:a97f8c6f10debfa6432bbe389ef2b41d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="a2a4325243ccaa4d8f07ebb5e7fcc781d" name="a2a4325243ccaa4d8f07ebb5e7fcc781d"></a>
@@ -393,8 +396,62 @@ Functions</h2></td></tr>
 <div class="line">}</div>
 <div class="ttc" id="anamespaceemberfield_1_1operators_1_1element_html_a4769df4b178600a0ff5456cf2f5cf554"><div class="ttname"><a href="namespaceemberfield_1_1operators_1_1element.html#a4769df4b178600a0ff5456cf2f5cf554">emberfield::operators::element::integrateMaterialElementsBatch</a></div><div class="ttdeci">void integrateMaterialElementsBatch(const MaterialElementBatchView &amp;batch, const MaterialElementBatchOutput &amp;out)</div><div class="ttdoc">从设备物性样本同步生成一批单元贡献。</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1thermal_html_a5ee3e1a5db6d2025b818686264c111bea444bcb3a3fcf8389296c49467f27e1d6"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#a5ee3e1a5db6d2025b818686264c111bea444bcb3a3fcf8389296c49467f27e1d6">emberfield::thermal::MaterialElementCode::ok</a></div><div class="ttdeci">@ ok</div><div class="ttdoc">所请求的全部局部贡献可使用。</div></div>
-<div class="ttc" id="astructemberfield_1_1thermal_1_1MaterialElementBatchOutput_html"><div class="ttname"><a href="structemberfield_1_1thermal_1_1MaterialElementBatchOutput.html">emberfield::thermal::MaterialElementBatchOutput</a></div><div class="ttdoc">借用连续布局的设备输出数组。</div><div class="ttdef"><b>Definition</b> MaterialElement.cuh:94</div></div>
+<div class="ttc" id="astructemberfield_1_1thermal_1_1MaterialElementBatchOutput_html"><div class="ttname"><a href="structemberfield_1_1thermal_1_1MaterialElementBatchOutput.html">emberfield::thermal::MaterialElementBatchOutput</a></div><div class="ttdoc">借用连续布局的设备输出数组。</div><div class="ttdef"><b>Definition</b> MaterialElement.cuh:111</div></div>
 </div><!-- fragment --> deviceStatus 是由调用方持有的设备状态缓冲，reportElementFailure 由调用方实现。 检查通过后，三个数值输出可以继续在设备上消费。稳态调用将容量和蓄热输出同时设为空指针。 </dd></dl>
+
+</div>
+</div>
+<a id="a97f8c6f10debfa6432bbe389ef2b41d1" name="a97f8c6f10debfa6432bbe389ef2b41d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a97f8c6f10debfa6432bbe389ef2b41d1">&#9670;&#160;</a></span>summarizeMaterialElements()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MaterialElementSummary emberfield::operators::element::summarizeMaterialElements </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; MaterialElementStatus &gt; &amp;&#160;</td>
+          <td class="paramname"><em>statuses</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; std::byte &gt; &amp;&#160;</td>
+          <td class="paramname"><em>scratch</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; MaterialElementSummary &gt; &amp;&#160;</td>
+          <td class="paramname"><em>summary</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>归约单元状态，回读首个失败位置和总焓差误差估计。 </p>
+<p>CUB 在默认流上从逐单元状态计算最小失败下标，并对成功单元的能量误差求和。 调用方可复用归约结果缓冲及工作区。仅回读一个汇总记录，返回前数据传输已完成。 调用方先判断失败位置，再判断整批误差是否可用于后续计算。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">statuses</td><td>输入批次的设备状态数组。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">scratch</td><td>可复用设备暂存，容量不足时扩充。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">summary</td><td>一个元素的设备归约结果缓冲。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>主机批次汇总。空输入直接返回成功与零误差。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>非空批的三个设备缓冲均采用当前设备的 Global 存储且彼此独立。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>设备不匹配、批次超过 int 上限或结果缓冲长度不为 1。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>工作区准备、归约或回读失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

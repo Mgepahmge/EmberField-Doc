@@ -82,7 +82,9 @@ $(function() {
 </div><!-- top -->
 <div class="header">
   <div class="summary">
-<a href="#func-members">Functions</a>  </div>
+<a href="#nested-classes">Classes</a> &#124;
+<a href="#func-members">Functions</a> &#124;
+<a href="#var-members">Variables</a>  </div>
   <div class="headertitle"><div class="title">emberfield::kernels::element Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -90,6 +92,15 @@ $(function() {
 <p>计算热单元矩阵和载荷所需的批量积分。  
 <a href="namespaceemberfield_1_1kernels_1_1element.html#details">More...</a></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1kernels_1_1element_1_1MaterialStatusAt.html">MaterialStatusAt</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">将一个单元状态映射为可由 CUB 归约的记录。  <a href="structemberfield_1_1kernels_1_1element_1_1MaterialStatusAt.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1kernels_1_1element_1_1MergeMaterialStatus.html">MergeMaterialStatus</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保留最早失败位置，同时累计独立单元的误差估计。  <a href="structemberfield_1_1kernels_1_1element_1_1MergeMaterialStatus.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a504796262565d1c8aadaeeb7e33ed56f" id="r_a504796262565d1c8aadaeeb7e33ed56f"><td class="memItemLeft" align="right" valign="top">__device__ double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1element.html#a504796262565d1c8aadaeeb7e33ed56f">scaledProduct</a> (double a, double b, double c, double d=1, double e=1)</td></tr>
@@ -113,6 +124,11 @@ Functions</h2></td></tr>
 <tr class="memitem:a0f8a65d262ccbe55f5ff6230d7cd08a4" id="r_a0f8a65d262ccbe55f5ff6230d7cd08a4"><td class="memItemLeft" align="right" valign="top">__global__ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1element.html#a0f8a65d262ccbe55f5ff6230d7cd08a4">addKernel</a> (std::size_t count, unsigned n, const double *a, const double *b, double *out, int *errors)</td></tr>
 <tr class="memdesc:a0f8a65d262ccbe55f5ff6230d7cd08a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">对同一实体批中的两组载荷逐局部自由度相加。  <br /></td></tr>
 <tr class="separator:a0f8a65d262ccbe55f5ff6230d7cd08a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:a84f776ab7af83f56d022164d16b4fe9a" id="r_a84f776ab7af83f56d022164d16b4fe9a"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1element.html#a84f776ab7af83f56d022164d16b4fe9a">noFailedCell</a> = std::numeric_limits&lt;std::size_t&gt;::max()</td></tr>
+<tr class="separator:a84f776ab7af83f56d022164d16b4fe9a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>计算热单元矩阵和载荷所需的批量积分。 </p>
@@ -639,9 +655,32 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>恢复尺度后的 double 乘积。</dd></dl>
 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keywordtype">double</span> contribution = <a class="code hl_function" href="namespaceemberfield_1_1kernels_1_1element.html#a504796262565d1c8aadaeeb7e33ed56f">scaledProduct</a>(sectionScale, weight, <a class="code hl_enumvalue" href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6fa10002e09208240742432da5c80258d5a">conductivity</a>, gradientA, gradientB);</div>
-<div class="ttc" id="anamespaceemberfield_1_1kernels_1_1element_html_a504796262565d1c8aadaeeb7e33ed56f"><div class="ttname"><a href="namespaceemberfield_1_1kernels_1_1element.html#a504796262565d1c8aadaeeb7e33ed56f">emberfield::kernels::element::scaledProduct</a></div><div class="ttdeci">__device__ double scaledProduct(double a, double b, double c, double d=1, double e=1)</div><div class="ttdoc">通过尾数与指数分离计算最多五个因子的乘积。</div><div class="ttdef"><b>Definition</b> ThermalElement.cuh:47</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1kernels_1_1element_html_a504796262565d1c8aadaeeb7e33ed56f"><div class="ttname"><a href="namespaceemberfield_1_1kernels_1_1element.html#a504796262565d1c8aadaeeb7e33ed56f">emberfield::kernels::element::scaledProduct</a></div><div class="ttdeci">__device__ double scaledProduct(double a, double b, double c, double d=1, double e=1)</div><div class="ttdoc">通过尾数与指数分离计算最多五个因子的乘积。</div><div class="ttdef"><b>Definition</b> ThermalElement.cuh:80</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1thermal_html_aade4bc7946bf58a68bcc9733a849db6fa10002e09208240742432da5c80258d5a"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#aade4bc7946bf58a68bcc9733a849db6fa10002e09208240742432da5c80258d5a">emberfield::thermal::MaterialSampleField::conductivity</a></div><div class="ttdeci">@ conductivity</div><div class="ttdoc">导热率温区、表达式或正值检查失败。</div></div>
 </div><!-- fragment --> 
+</div>
+</div>
+<h2 class="groupheader">Variable Documentation</h2>
+<a id="a84f776ab7af83f56d022164d16b4fe9a" name="a84f776ab7af83f56d022164d16b4fe9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a84f776ab7af83f56d022164d16b4fe9a">&#9670;&#160;</a></span>noFailedCell</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr auto emberfield::kernels::element::noFailedCell = std::numeric_limits&lt;std::size_t&gt;::max()</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
 </div>
 </div>
 </div><!-- contents -->

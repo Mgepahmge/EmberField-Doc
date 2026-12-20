@@ -105,6 +105,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a437d1809501132af6528d428cbb339ec" id="r_a437d1809501132af6528d428cbb339ec"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1assembly_1_1AssemblyAccumulator.html#a437d1809501132af6528d428cbb339ec">addVector</a> (std::size_t firstStencil, std::size_t count, const <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; double &gt; &amp;entries)</td></tr>
 <tr class="memdesc:a437d1809501132af6528d428cbb339ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">同步累加连续模板切片对应的局部载荷。  <br /></td></tr>
 <tr class="separator:a437d1809501132af6528d428cbb339ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a656d258085fbfe3fc87e56508da9205b" id="r_a656d258085fbfe3fc87e56508da9205b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1assembly_1_1AssemblyAccumulator.html#a656d258085fbfe3fc87e56508da9205b">reset</a> ()</td></tr>
+<tr class="memdesc:a656d258085fbfe3fc87e56508da9205b"><td class="mdescLeft">&#160;</td><td class="mdescRight">清零本次数值矩阵和载荷，保留 CSR 与散布资源。  <br /></td></tr>
+<tr class="separator:a656d258085fbfe3fc87e56508da9205b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af34d9a85196edc2a13bb1ae07a89447e" id="r_af34d9a85196edc2a13bb1ae07a89447e"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="namespaceemberfield_1_1assembly.html#afbd1421642514e9d3bd2cbb1826f024f">Matrix</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1assembly_1_1AssemblyAccumulator.html#af34d9a85196edc2a13bb1ae07a89447e">matrix</a> () const noexcept</td></tr>
 <tr class="memdesc:af34d9a85196edc2a13bb1ae07a89447e"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询当前累加的全局矩阵。  <br /></td></tr>
 <tr class="separator:af34d9a85196edc2a13bb1ae07a89447e"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -138,8 +141,8 @@ Public Member Functions</h2></td></tr>
 <div class="line">}</div>
 <div class="ttc" id="aclassemberfield_1_1CudaBuffer_html"><div class="ttname"><a href="classemberfield_1_1CudaBuffer.html">emberfield::CudaBuffer</a></div><div class="ttdoc">在一个 CUDA 设备上下文中管理连续平凡元素的独占存储。</div><div class="ttdef"><b>Definition</b> CudaBuffer.cuh:63</div></div>
 <div class="ttc" id="aclassemberfield_1_1assembly_1_1AssemblyAccumulator_html"><div class="ttname"><a href="classemberfield_1_1assembly_1_1AssemblyAccumulator.html">emberfield::assembly::AssemblyAccumulator</a></div><div class="ttdoc">持有一次有限元数值组装的设备 CSR、载荷及散入执行资源。</div><div class="ttdef"><b>Definition</b> Operations.cuh:161</div></div>
-<div class="ttc" id="aclassemberfield_1_1assembly_1_1AssemblyAccumulator_html_ada3d1504952065719012289f5ea1cd35"><div class="ttname"><a href="classemberfield_1_1assembly_1_1AssemblyAccumulator.html#ada3d1504952065719012289f5ea1cd35">emberfield::assembly::AssemblyAccumulator::load</a></div><div class="ttdeci">const Vector&lt; double &gt; &amp; load() const noexcept</div><div class="ttdoc">查询当前累加的全局载荷。</div><div class="ttdef"><b>Definition</b> Operations.cuh:238</div></div>
-<div class="ttc" id="aclassemberfield_1_1assembly_1_1AssemblyAccumulator_html_af34d9a85196edc2a13bb1ae07a89447e"><div class="ttname"><a href="classemberfield_1_1assembly_1_1AssemblyAccumulator.html#af34d9a85196edc2a13bb1ae07a89447e">emberfield::assembly::AssemblyAccumulator::matrix</a></div><div class="ttdeci">const Matrix &amp; matrix() const noexcept</div><div class="ttdoc">查询当前累加的全局矩阵。</div><div class="ttdef"><b>Definition</b> Operations.cuh:232</div></div>
+<div class="ttc" id="aclassemberfield_1_1assembly_1_1AssemblyAccumulator_html_ada3d1504952065719012289f5ea1cd35"><div class="ttname"><a href="classemberfield_1_1assembly_1_1AssemblyAccumulator.html#ada3d1504952065719012289f5ea1cd35">emberfield::assembly::AssemblyAccumulator::load</a></div><div class="ttdeci">const Vector&lt; double &gt; &amp; load() const noexcept</div><div class="ttdoc">查询当前累加的全局载荷。</div><div class="ttdef"><b>Definition</b> Operations.cuh:252</div></div>
+<div class="ttc" id="aclassemberfield_1_1assembly_1_1AssemblyAccumulator_html_af34d9a85196edc2a13bb1ae07a89447e"><div class="ttname"><a href="classemberfield_1_1assembly_1_1AssemblyAccumulator.html#af34d9a85196edc2a13bb1ae07a89447e">emberfield::assembly::AssemblyAccumulator::matrix</a></div><div class="ttdeci">const Matrix &amp; matrix() const noexcept</div><div class="ttdoc">查询当前累加的全局矩阵。</div><div class="ttdef"><b>Definition</b> Operations.cuh:246</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1assembly_html"><div class="ttname"><a href="namespaceemberfield_1_1assembly.html">emberfield::assembly</a></div><div class="ttdoc">提供局部贡献到全局规范稀疏结构的独立组装。</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1assembly_html_a35ce203408d9eb222274fa0419769339"><div class="ttname"><a href="namespaceemberfield_1_1assembly.html#a35ce203408d9eb222274fa0419769339">emberfield::assembly::buildAssemblyPlan</a></div><div class="ttdeci">std::shared_ptr&lt; const AssemblyPlan &gt; buildAssemblyPlan(std::size_t dofCount, std::span&lt; const DofList &gt; stencils, AssemblyLimits limits={})</div><div class="ttdoc">从有序自由度模板构建全局 CSR 图和数值散入索引。</div></div>
 <div class="ttc" id="astructemberfield_1_1assembly_1_1AssemblyValues_html"><div class="ttname"><a href="structemberfield_1_1assembly_1_1AssemblyValues.html">emberfield::assembly::AssemblyValues</a></div><div class="ttdoc">拥有从累加器移出的设备矩阵与载荷。</div><div class="ttdef"><b>Definition</b> Operations.cuh:31</div></div>
@@ -427,6 +430,35 @@ Public Member Functions</h2></td></tr>
 <p>通过右值调用转移结果所有权，设备数据随矩阵和向量移交下游。共享执行计划仍可用于新累加器。</p>
 <dl class="section pre"><dt>Precondition</dt><dd>所有借用设备结果的操作已经完成。 </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>持有当前矩阵与载荷的结果。 </dd></dl>
+
+</div>
+</div>
+<a id="a656d258085fbfe3fc87e56508da9205b" name="a656d258085fbfe3fc87e56508da9205b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a656d258085fbfe3fc87e56508da9205b">&#9670;&#160;</a></span>reset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void emberfield::assembly::AssemblyAccumulator::reset </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>清零本次数值矩阵和载荷，保留 CSR 与散布资源。 </p>
+<p>在同一符号计划下开始新的数值装配。矩阵数值和全局载荷依次在设备上清零， 行偏移、列索引、数值分配和共享执行计划可继续复用。返回时两次清零均已完成。 清零过程中发生设备错误时，矩阵或载荷可能已经被改写。</p>
+<dl class="section pre"><dt>Precondition</dt><dd>在累加器所属设备上调用，且与同一累加器及共享执行计划的读写串行。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>结果已移出。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>当前设备与矩阵存储不匹配。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>清零失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

@@ -18,7 +18,7 @@ var searchData=
   ['planartolerance_5f_15',['planarTolerance_',['../structemberfield_1_1fem_1_1GeometryOptions.html#ab412016d0e1747e18f95cf786082c55d',1,'emberfield::fem::GeometryOptions']]],
   ['point_5f_16',['point_',['../structemberfield_1_1thermal_1_1MaterialElementStatus.html#a48b86d9a151b2c7db908fa916403dfdb',1,'emberfield::thermal::MaterialElementStatus']]],
   ['pointcount_5f_17',['pointCount_',['../structemberfield_1_1fem_1_1BasisTable.html#aff887caea59bc0c7e0d64abf5d5eb9e0',1,'emberfield::fem::BasisTable']]],
-  ['points_5f_18',['points_',['../structemberfield_1_1thermal_1_1MaterialElementBatchView.html#a53365aea87f973168dfbae657b1a77ad',1,'emberfield::thermal::MaterialElementBatchView::points_'],['../structemberfield_1_1thermal_1_1IntegrationView.html#ab0d032b6eb3ae3805f78ced90239fa55',1,'emberfield::thermal::IntegrationView::points_'],['../structemberfield_1_1algorithms_1_1fem_1_1PhysicalIntegrationOutput.html#a15bf64a46986c61909c57d0c58de2bc7',1,'emberfield::algorithms::fem::PhysicalIntegrationOutput::points_']]],
+  ['points_5f_18',['points_',['../structemberfield_1_1thermal_1_1MaterialElementBatchView.html#a53365aea87f973168dfbae657b1a77ad',1,'emberfield::thermal::MaterialElementBatchView::points_'],['../structemberfield_1_1algorithms_1_1fem_1_1PhysicalIntegrationOutput.html#a15bf64a46986c61909c57d0c58de2bc7',1,'emberfield::algorithms::fem::PhysicalIntegrationOutput::points_'],['../structemberfield_1_1thermal_1_1IntegrationView.html#ab0d032b6eb3ae3805f78ced90239fa55',1,'emberfield::thermal::IntegrationView::points_']]],
   ['position_5f_19',['position_',['../structemberfield_1_1mesh_1_1Node.html#a0f15adc2ba9c6d8fdaaa12eec814c0c5',1,'emberfield::mesh::Node']]],
   ['positionm_5f_20',['positionM_',['../structemberfield_1_1problem_1_1PointMonitor.html#aef88f2bb3d355031d7c9edd4a2ea5079',1,'emberfield::problem::PointMonitor']]],
   ['post_5f_21',['post_',['../structemberfield_1_1Amg_1_1SmootherFactories.html#a1d616260903acb02e5fce1bf8de247c4',1,'emberfield::Amg::SmootherFactories::post_'],['../structemberfield_1_1PreconditionerSmootherFactories.html#a8a7febbe845f99d0c17746f24f687c69',1,'emberfield::PreconditionerSmootherFactories::post_']]],
@@ -35,9 +35,10 @@ var searchData=
   ['prepared_5f_32',['prepared_',['../structemberfield_1_1problem_1_1CasePreparation.html#a561f400d3489dee7f9874ef6331339d5',1,'emberfield::problem::CasePreparation']]],
   ['prescribedfluxoutw_5f_33',['prescribedFluxOutW_',['../structemberfield_1_1problem_1_1HeatBalanceReport.html#a726a0f4b41a1c708fe25cbbbb0ad8f8f',1,'emberfield::problem::HeatBalanceReport']]],
   ['presmooth_5f_34',['preSmooth_',['../structemberfield_1_1AmgPreOptions.html#af82c4e292d829500bcf1f5bc93e4bfbf',1,'emberfield::AmgPreOptions']]],
-  ['previoustemperature_35',['previousTemperature',['../structemberfield_1_1thermal_1_1EnthalpyInput.html#a1ff7abbdd4e0496a94b42e2ad4b83e25',1,'emberfield::thermal::EnthalpyInput']]],
-  ['product_5f_36',['product_',['../structemberfield_1_1iteration_1_1CgResources.html#ae050c65df065e8971c422ecd68bf7845',1,'emberfield::iteration::CgResources::product_'],['../structemberfield_1_1algorithms_1_1CgWorkspace.html#a8033e690306ec4c7841dee6ea56c3f7d',1,'emberfield::algorithms::CgWorkspace::product_']]],
-  ['program_37',['program',['../structemberfield_1_1thermal_1_1HeatCapacityLaw.html#acfc634ed427092aa50649aa5083ac33f',1,'emberfield::thermal::HeatCapacityLaw']]],
-  ['program_5f_38',['program_',['../structemberfield_1_1thermal_1_1ConductivityLaw.html#a1f2700f3d1cd3f37d7183151b2361e75',1,'emberfield::thermal::ConductivityLaw']]],
-  ['publication_5f_39',['publication_',['../structemberfield_1_1io_1_1CaseDocument.html#a05ccaf236b7d799679d8e69d7d4c8346',1,'emberfield::io::CaseDocument']]]
+  ['previous_5f_35',['previous_',['../structemberfield_1_1systems_1_1CandidateHistory.html#a6ad62735802034fbef11727e91d1afc7',1,'emberfield::systems::CandidateHistory']]],
+  ['previoustemperature_36',['previousTemperature',['../structemberfield_1_1thermal_1_1EnthalpyInput.html#a1ff7abbdd4e0496a94b42e2ad4b83e25',1,'emberfield::thermal::EnthalpyInput']]],
+  ['product_5f_37',['product_',['../structemberfield_1_1iteration_1_1CgResources.html#ae050c65df065e8971c422ecd68bf7845',1,'emberfield::iteration::CgResources::product_'],['../structemberfield_1_1algorithms_1_1CgWorkspace.html#a8033e690306ec4c7841dee6ea56c3f7d',1,'emberfield::algorithms::CgWorkspace::product_']]],
+  ['program_38',['program',['../structemberfield_1_1thermal_1_1HeatCapacityLaw.html#acfc634ed427092aa50649aa5083ac33f',1,'emberfield::thermal::HeatCapacityLaw']]],
+  ['program_5f_39',['program_',['../structemberfield_1_1thermal_1_1ConductivityLaw.html#a1f2700f3d1cd3f37d7183151b2361e75',1,'emberfield::thermal::ConductivityLaw']]],
+  ['publication_5f_40',['publication_',['../structemberfield_1_1io_1_1CaseDocument.html#a05ccaf236b7d799679d8e69d7d4c8346',1,'emberfield::io::CaseDocument']]]
 ];

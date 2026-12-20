@@ -113,6 +113,12 @@ Functions</h2></td></tr>
 <tr class="memitem:af6eb096716036beb2388e00130a60e4e" id="r_af6eb096716036beb2388e00130a60e4e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1system.html#af6eb096716036beb2388e00130a60e4e">eliminate</a> (std::size_t n, const std::int64_t *rp, const std::int64_t *ci, const double *old, const double *oldRhs, const unsigned char *mask, const double *g, double *out, double *rhs, int *flag)</td></tr>
 <tr class="memdesc:af6eb096716036beb2388e00130a60e4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">按原 CSR 槽逐行执行规定温度消元，并写出右端。  <br /></td></tr>
 <tr class="separator:af6eb096716036beb2388e00130a60e4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7aaad1647e49398d6fa119a8109296a1" id="r_a7aaad1647e49398d6fa119a8109296a1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1system.html#a7aaad1647e49398d6fa119a8109296a1">combineSpatial</a> (std::size_t n, const double *conductivity, const double *convection, double *spatial, int *flag)</td></tr>
+<tr class="memdesc:a7aaad1647e49398d6fa119a8109296a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">组合已按同一 CSR 模式对齐的导热与对流数值。  <br /></td></tr>
+<tr class="separator:a7aaad1647e49398d6fa119a8109296a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a09aa70da0b603ffc38077b18dd7baf7f" id="r_a09aa70da0b603ffc38077b18dd7baf7f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1system.html#a09aa70da0b603ffc38077b18dd7baf7f">candidateResidual</a> (std::size_t n, const double *<a class="el" href="namespaceemberfield_1_1operators_1_1system.html#a354666c2ae4b128e39b261fadba56852">temperature</a>, const double *load, const double *storage, double timeStep, const unsigned char *constrained, const double *prescribed, double *full, double *free, int *flag)</td></tr>
+<tr class="memdesc:a09aa70da0b603ffc38077b18dd7baf7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">原地形成真实残差，并将自由行复制到独立工作向量。  <br /></td></tr>
+<tr class="separator:a09aa70da0b603ffc38077b18dd7baf7f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="ae17652849cfa3cd503032ec49a0dd572" name="ae17652849cfa3cd503032ec49a0dd572"></a>
@@ -164,6 +170,101 @@ Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a09aa70da0b603ffc38077b18dd7baf7f" name="a09aa70da0b603ffc38077b18dd7baf7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09aa70da0b603ffc38077b18dd7baf7f">&#9670;&#160;</a></span>candidateResidual()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void emberfield::operators::system::candidateResidual </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>n</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>temperature</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>load</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>storage</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>timeStep</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const unsigned char *&#160;</td>
+          <td class="paramname"><em>constrained</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>prescribed</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *&#160;</td>
+          <td class="paramname"><em>full</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *&#160;</td>
+          <td class="paramname"><em>free</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *&#160;</td>
+          <td class="paramname"><em>flag</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>原地形成真实残差，并将自由行复制到独立工作向量。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>全局自由度数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">temperature</td><td>已投影规定温度的候选值。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">load</td><td>本步固定外载，单位 W。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">storage</td><td>节点焓差向量，单位 J，稳态为空。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">timeStep</td><td>瞬态的实际正有限步长，单位 s，稳态忽略。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">constrained</td><td>非零项标记规定温度行。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">prescribed</td><td>以全局自由度为索引的规定温度表，只读取受约束项。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">full</td><td>初值为当前空间矩阵乘积，完成后保存全部节点的未消元残差。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">free</td><td>自由行残差，受约束项置零。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">flag</td><td>已清零的设备状态字，温度或残差检查失败时置为非零。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>各非空数据数组在当前设备覆盖 n 项，输出互不重叠且与其他输入独立。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>默认流异步提交，n 为零时直接返回。数值异常也可能写入输出。 </dd></dl>
 
 </div>
 </div>
@@ -293,6 +394,66 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>dt 有限且为正，三个数值数组分别对应同一 CSR 模式的同一槽位。 </dd></dl>
+
+</div>
+</div>
+<a id="a7aaad1647e49398d6fa119a8109296a1" name="a7aaad1647e49398d6fa119a8109296a1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7aaad1647e49398d6fa119a8109296a1">&#9670;&#160;</a></span>combineSpatial()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void emberfield::operators::system::combineSpatial </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>n</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>conductivity</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>convection</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *&#160;</td>
+          <td class="paramname"><em>spatial</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *&#160;</td>
+          <td class="paramname"><em>flag</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>组合已按同一 CSR 模式对齐的导热与对流数值。 </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>两个矩阵共有的 CSR 数值槽数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">conductivity</td><td>本轮导热数值。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">convection</td><td>本步对流数值。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">spatial</td><td>接收逐槽之和。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">flag</td><td>已清零的设备状态字，任一和非有限时置为非零。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>CSR 结构逐项相同。数值数组位于当前设备且覆盖 n 项，输出与输入独立。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>默认流异步提交，n 为零时直接返回。调用方检查执行及状态后使用输出。 </dd></dl>
 
 </div>
 </div>
