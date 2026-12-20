@@ -89,7 +89,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>持有瞬态组装模型、确切参数快照和矩阵修订。  
+<p>持有工况组装模型、确切参数快照和矩阵修订。  
  <a href="classemberfield_1_1problem_1_1ThermalNumericState.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -110,8 +110,8 @@ Friends</h2></td></tr>
 <tr class="separator:a43c73fb3c13d514499d86e01d742756a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>持有瞬态组装模型、确切参数快照和矩阵修订。 </p>
-<p>模型和快照共享只读所有权，旧结果可与后续组装并存。矩阵修订在同一上下文内解释，载荷或规定温度改变时可以保持原修订。系统资源复用还需核对实际步长及来源。 </p>
+<div class="textblock"><p>持有工况组装模型、确切参数快照和矩阵修订。 </p>
+<p>模型和快照共享只读所有权，旧结果可与后续组装并存。变物性稳态的零时刻快照可从数值状态读取，其模型仍按稳态规则保存。矩阵修订在同一上下文内解释，载荷或规定温度改变时可以保持原修订。系统资源复用还需核对实际步长及来源。 </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a6ac51aea359daf9897bbcf33499e1352" name="a6ac51aea359daf9897bbcf33499e1352"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6ac51aea359daf9897bbcf33499e1352">&#9670;&#160;</a></span>matrixRevision()</h2>

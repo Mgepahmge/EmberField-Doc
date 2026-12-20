@@ -144,6 +144,9 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a70ff4a19f757383751f5d1245b656ef8" id="r_a70ff4a19f757383751f5d1245b656ef8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1LinearOptions.html">LinearOptions</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1CaseDefinition.html#a70ff4a19f757383751f5d1245b656ef8">linearSolver_</a></td></tr>
 <tr class="memdesc:a70ff4a19f757383751f5d1245b656ef8"><td class="mdescLeft">&#160;</td><td class="mdescRight">线性求解器与预条件配置，默认 BiCGStab 和恒等预条件。  <br /></td></tr>
 <tr class="separator:a70ff4a19f757383751f5d1245b656ef8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abbd1b9bc52b7ce6b3b94b3b01690bd37" id="r_abbd1b9bc52b7ce6b3b94b3b01690bd37"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1NonlinearOptions.html">NonlinearOptions</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1CaseDefinition.html#abbd1b9bc52b7ce6b3b94b3b01690bd37">nonlinearSolver_</a></td></tr>
+<tr class="memdesc:abbd1b9bc52b7ce6b3b94b3b01690bd37"><td class="mdescLeft">&#160;</td><td class="mdescRight">变物性步内求解设置。  <br /></td></tr>
+<tr class="separator:abbd1b9bc52b7ce6b3b94b3b01690bd37"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a518bc0bc797e830e6bdd546b5c316eac" id="r_a518bc0bc797e830e6bdd546b5c316eac"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1OutputOptions.html">OutputOptions</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1CaseDefinition.html#a518bc0bc797e830e6bdd546b5c316eac">output_</a></td></tr>
 <tr class="memdesc:a518bc0bc797e830e6bdd546b5c316eac"><td class="mdescLeft">&#160;</td><td class="mdescRight">物理场、监测、热平衡及输出预算。  <br /></td></tr>
 <tr class="separator:a518bc0bc797e830e6bdd546b5c316eac"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -170,13 +173,13 @@ Public Attributes</h2></td></tr>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html_a23bb3e0df957ec290c4078966766a572"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a23bb3e0df957ec290c4078966766a572">emberfield::problem::validateCase</a></div><div class="ttdeci">Diagnostics validateCase(const CaseDefinition &amp;definition, CaseLimits limits={})</div><div class="ttdoc">汇总绑定前能够确定的算例定义错误。</div></div>
 <div class="ttc" id="astructemberfield_1_1problem_1_1Analysis_html_a719ff4a7f78d13dc0d7fa3bd51f1507a"><div class="ttname"><a href="structemberfield_1_1problem_1_1Analysis.html#a719ff4a7f78d13dc0d7fa3bd51f1507a">emberfield::problem::Analysis::domain_</a></div><div class="ttdeci">RegionSelector domain_</div><div class="ttdoc">非空活动域。</div><div class="ttdef"><b>Definition</b> Definition.cuh:86</div></div>
 <div class="ttc" id="astructemberfield_1_1problem_1_1Analysis_html_a83a248629e949b9c5da4f8923afdabfc"><div class="ttname"><a href="structemberfield_1_1problem_1_1Analysis.html#a83a248629e949b9c5da4f8923afdabfc">emberfield::problem::Analysis::thickness_</a></div><div class="ttdeci">std::optional&lt; double &gt; thickness_</div><div class="ttdoc">二维厚度，单位 m，必须为正。三维留空。</div><div class="ttdef"><b>Definition</b> Definition.cuh:87</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html">emberfield::problem::CaseDefinition</a></div><div class="ttdoc">持有热传导算例的完整内存定义。</div><div class="ttdef"><b>Definition</b> Definition.cuh:504</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html_a13f2eb20eef193c0634078ccac558a73"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html#a13f2eb20eef193c0634078ccac558a73">emberfield::problem::CaseDefinition::materials_</a></div><div class="ttdeci">std::vector&lt; Material &gt; materials_</div><div class="ttdoc">材料库。</div><div class="ttdef"><b>Definition</b> Definition.cuh:510</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html_a1cbd9439ca8382d50f049a19d688f579"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html#a1cbd9439ca8382d50f049a19d688f579">emberfield::problem::CaseDefinition::materialAssignments_</a></div><div class="ttdeci">std::vector&lt; MaterialAssignment &gt; materialAssignments_</div><div class="ttdoc">区域分配。</div><div class="ttdef"><b>Definition</b> Definition.cuh:511</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html_a32742b90d59f41827e32462743831426"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html#a32742b90d59f41827e32462743831426">emberfield::problem::CaseDefinition::analysis_</a></div><div class="ttdeci">Analysis analysis_</div><div class="ttdoc">分析模型。</div><div class="ttdef"><b>Definition</b> Definition.cuh:509</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html_a642ff08b6bdd4c3d74cbe2a4ddcbed12"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html#a642ff08b6bdd4c3d74cbe2a4ddcbed12">emberfield::problem::CaseDefinition::name_</a></div><div class="ttdeci">std::string name_</div><div class="ttdoc">显示名称。</div><div class="ttdef"><b>Definition</b> Definition.cuh:506</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html">emberfield::problem::CaseDefinition</a></div><div class="ttdoc">持有热传导算例的完整内存定义。</div><div class="ttdef"><b>Definition</b> Definition.cuh:538</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html_a13f2eb20eef193c0634078ccac558a73"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html#a13f2eb20eef193c0634078ccac558a73">emberfield::problem::CaseDefinition::materials_</a></div><div class="ttdeci">std::vector&lt; Material &gt; materials_</div><div class="ttdoc">材料库。</div><div class="ttdef"><b>Definition</b> Definition.cuh:544</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html_a1cbd9439ca8382d50f049a19d688f579"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html#a1cbd9439ca8382d50f049a19d688f579">emberfield::problem::CaseDefinition::materialAssignments_</a></div><div class="ttdeci">std::vector&lt; MaterialAssignment &gt; materialAssignments_</div><div class="ttdoc">区域分配。</div><div class="ttdef"><b>Definition</b> Definition.cuh:545</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html_a32742b90d59f41827e32462743831426"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html#a32742b90d59f41827e32462743831426">emberfield::problem::CaseDefinition::analysis_</a></div><div class="ttdeci">Analysis analysis_</div><div class="ttdoc">分析模型。</div><div class="ttdef"><b>Definition</b> Definition.cuh:543</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html_a642ff08b6bdd4c3d74cbe2a4ddcbed12"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html#a642ff08b6bdd4c3d74cbe2a4ddcbed12">emberfield::problem::CaseDefinition::name_</a></div><div class="ttdeci">std::string name_</div><div class="ttdoc">显示名称。</div><div class="ttdef"><b>Definition</b> Definition.cuh:540</div></div>
 <div class="ttc" id="astructemberfield_1_1problem_1_1ConstantScalar_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ConstantScalar.html">emberfield::problem::ConstantScalar</a></div><div class="ttdoc">保存一个与时间无关的物理值，默认值为零，单位由使用字段决定。</div><div class="ttdef"><b>Definition</b> ScalarField.cuh:21</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1Material_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1Material.html">emberfield::problem::Material</a></div><div class="ttdoc">保存可被多个活动区域引用的热材料及其绝对温度关系。</div><div class="ttdef"><b>Definition</b> Definition.cuh:140</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1Material_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1Material.html">emberfield::problem::Material</a></div><div class="ttdoc">保存可被多个活动区域引用的热材料及其绝对温度关系。</div><div class="ttdef"><b>Definition</b> Definition.cuh:146</div></div>
 <div class="ttc" id="astructemberfield_1_1problem_1_1RegionSelector_html_ab3ef77337721fda6463bf129cd5986f6"><div class="ttname"><a href="structemberfield_1_1problem_1_1RegionSelector.html#ab3ef77337721fda6463bf129cd5986f6">emberfield::problem::RegionSelector::tag_</a></div><div class="ttdeci">std::optional&lt; std::int64_t &gt; tag_</div><div class="ttdoc">按标签选择时填写，与 name_ 互斥。</div><div class="ttdef"><b>Definition</b> Definition.cuh:55</div></div>
 <div class="ttc" id="astructemberfield_1_1problem_1_1RegionSelector_html_adb9ac6e4bcecaaf6dd1179833bd9996b"><div class="ttname"><a href="structemberfield_1_1problem_1_1RegionSelector.html#adb9ac6e4bcecaaf6dd1179833bd9996b">emberfield::problem::RegionSelector::dimension_</a></div><div class="ttdeci">int dimension_</div><div class="ttdoc">物理组维数；集合节点使用-1，由子树确定。</div><div class="ttdef"><b>Definition</b> Definition.cuh:54</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Data Documentation</h2>
@@ -353,6 +356,22 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>同侧自然条件叠加策略。 </p>
+
+</div>
+</div>
+<a id="abbd1b9bc52b7ce6b3b94b3b01690bd37" name="abbd1b9bc52b7ce6b3b94b3b01690bd37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abbd1b9bc52b7ce6b3b94b3b01690bd37">&#9670;&#160;</a></span>nonlinearSolver_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structemberfield_1_1problem_1_1NonlinearOptions.html">NonlinearOptions</a> emberfield::problem::CaseDefinition::nonlinearSolver_</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>变物性步内求解设置。 </p>
 
 </div>
 </div>

@@ -71,7 +71,7 @@ var searchData=
   ['trihedron_68',['Trihedron',['../namespaceemberfield_1_1mesh.html#a991e9d640ee67963598a921162985ce5a475c47388d69fd224889373a9c83a42a',1,'emberfield::mesh']]],
   ['true_69',['True',['../namespaceemberfield.html#a935915ac9b5025524803d01003f9050caf827cf462f62848df37c5e1e94a4da74',1,'emberfield']]],
   ['truncated_5f_70',['truncated_',['../structemberfield_1_1fem_1_1SpaceBuildResult.html#a643ed71ee9504687978dd50985282253',1,'emberfield::fem::SpaceBuildResult']]],
-  ['tui_71',['tui',['../namespaceemberfield_1_1cli.html#aa525ac3c4a1667e5804a62e087cf6b25a9e85181ac3f10499ff3a66980f48c7cb',1,'emberfield::cli::Tui'],['../md_docs_2user__guide.html#autotoc_md52',1,'TUI']]],
+  ['tui_71',['tui',['../namespaceemberfield_1_1cli.html#aa525ac3c4a1667e5804a62e087cf6b25a9e85181ac3f10499ff3a66980f48c7cb',1,'emberfield::cli::Tui'],['../md_docs_2user__guide.html#autotoc_md56',1,'TUI']]],
   ['tui_2ecuh_72',['Tui.cuh',['../Tui_8cuh.html',1,'']]],
   ['tuples_5f_73',['tuples_',['../structemberfield_1_1field_1_1NumericArray.html#a8594a783754022aa6c628f14312608c7',1,'emberfield::field::NumericArray']]],
   ['type_5f_74',['type_',['../structemberfield_1_1problem_1_1Analysis.html#ae20057598e7acb112e931d01727d0306',1,'emberfield::problem::Analysis::type_'],['../structemberfield_1_1mesh_1_1ElementBlock.html#a9b827a03b35b8d967ae145cf240ddbe4',1,'emberfield::mesh::ElementBlock::type_']]]

@@ -106,6 +106,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ad43c5d43279cbe8189046e99a0ce3e1a" id="r_ad43c5d43279cbe8189046e99a0ce3e1a"><td class="memItemLeft" align="right" valign="top">const std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1BoundCase.html">BoundCase</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html#ad43c5d43279cbe8189046e99a0ce3e1a">bound</a> () const noexcept</td></tr>
 <tr class="memdesc:ad43c5d43279cbe8189046e99a0ce3e1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询条件对象所持有的原绑定。  <br /></td></tr>
 <tr class="separator:ad43c5d43279cbe8189046e99a0ce3e1a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae06728068cf103ff98e6015b80953128" id="r_ae06728068cf103ff98e6015b80953128"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html#ae06728068cf103ff98e6015b80953128">needsPicard</a> () const noexcept</td></tr>
+<tr class="memdesc:ae06728068cf103ff98e6015b80953128"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询本次分析是否要求对活动材料执行候选物性取样。  <br /></td></tr>
+<tr class="separator:ae06728068cf103ff98e6015b80953128"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
@@ -148,7 +151,7 @@ Friends</h2></td></tr>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html_a58f7268ec53ed602f9c9aa6db21f396b"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a58f7268ec53ed602f9c9aa6db21f396b">emberfield::problem::bindCase</a></div><div class="ttdeci">BindResult bindCase(const CaseDefinition &amp;definition, std::shared_ptr&lt; const mesh::Mesh &gt; mesh, CaseLimits limits={})</div><div class="ttdoc">将内存算例的活动域、材料和热条件解析到共享网格。</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html_aab6c8632cc8eed9cc52d40ba87794962"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#aab6c8632cc8eed9cc52d40ba87794962">emberfield::problem::buildTemperatureSpace</a></div><div class="ttdeci">TemperatureSpaceResult buildTemperatureSpace(const BoundCase &amp;bound, fem::SpaceLimits limits={})</div><div class="ttdoc">按绑定活动行生成连续 Lagrange 元型并构建温度自由度编号。</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html_aceccb7b2282b404938747bf1af8e540d"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#aceccb7b2282b404938747bf1af8e540d">emberfield::problem::evaluateCellTerms</a></div><div class="ttdeci">ThermalCellTerms evaluateCellTerms(const PreparedThermalCase &amp;prepared, std::size_t cellRow, const EvaluatedThermalState *state=nullptr)</div><div class="ttdoc">对指定活动行积分导热刚度、瞬态容量与体源载荷。</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html">emberfield::problem::CaseDefinition</a></div><div class="ttdoc">持有热传导算例的完整内存定义。</div><div class="ttdef"><b>Definition</b> Definition.cuh:504</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html">emberfield::problem::CaseDefinition</a></div><div class="ttdoc">持有热传导算例的完整内存定义。</div><div class="ttdef"><b>Definition</b> Definition.cuh:538</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="ad43c5d43279cbe8189046e99a0ce3e1a" name="ad43c5d43279cbe8189046e99a0ce3e1a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad43c5d43279cbe8189046e99a0ce3e1a">&#9670;&#160;</a></span>bound()</h2>
@@ -234,6 +237,34 @@ Friends</h2></td></tr>
 
 </div>
 </div>
+<a id="ae06728068cf103ff98e6015b80953128" name="ae06728068cf103ff98e6015b80953128"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae06728068cf103ff98e6015b80953128">&#9670;&#160;</a></span>needsPicard()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool emberfield::problem::PreparedThermalCase::needsPicard </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>查询本次分析是否要求对活动材料执行候选物性取样。 </p>
+<dl class="section return"><dt>Returns</dt><dd>参与分析的导热率或实际采用的热容触发 Picard 时为 true。该值由准备工厂确定。 </dd></dl>
+
+</div>
+</div>
 <a id="aa7a8dae3360340388c7ce0eddf2966d7" name="aa7a8dae3360340388c7ce0eddf2966d7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa7a8dae3360340388c7ce0eddf2966d7">&#9670;&#160;</a></span>space()</h2>
 
@@ -305,7 +336,7 @@ Friends</h2></td></tr>
 
 <p>联合准备同一温度空间上的仿射几何和热物理条件。 </p>
 <p>验证选项后检查输入指针、网格对象身份、活动行顺序、分析维数和连续 P1 元型。超出单元或全局自由度预算时提前返回。</p>
-<dl class="section user"><dt>材料路径分派</dt><dd>预检通过后，沿活动行对应的材料索引检查导热系数。瞬态还检查实际采用的热容表示， 因此稳态中未使用的变物性热容不会阻止准备。常物性继续进入几何、积分规则及条件准备。 当前变物性路径在第一处需要变物性的活动材料上返回 TEMPERATURE_DEPENDENT_MATERIAL_UNSUPPORTED，诊断携带材料路径和标识。 此时三个阶段均为 NotRun，结果不包含 PreparedThermalCase。</dd></dl>
+<dl class="section user"><dt>材料路径分派</dt><dd>预检通过后，沿活动行对应的材料索引检查导热系数。瞬态还检查实际采用的热容表示， 稳态仅使用导热率，两种分析均继续准备几何、积分规则和条件。 显式分段、仍需执行的材料公式和显式有效温区会启用 Picard。成功结果保存分派，供 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html" title="管理一次热算例运行的设备资源、候选与已接受历史。">CaseSession</a> 选择入口。变物性算例请求 heatFlux 或 storedEnergy 时，预检报告 VARIABLE_MATERIAL_OUTPUT_UNAVAILABLE，调用方可以调整输出配置后重新准备。</dd></dl>
 <dl class="section user"><dt>几何与条件准备</dt><dd>几何阶段共享原空间及绑定的活动侧拓扑，按定义缩放为米制坐标，并检查仿射映射的数值质量。 几何求值失败转换为诊断，能定位时附原网格单元标签。</dd></dl>
 <p>即使几何求值失败，仍核对固定二次体、侧积分规则目录并尝试准备条件。积分兼容阶段只核对规则精度，具体单元与侧的积分在局部积分或组装时进行。条件阶段检查材料、源、自然侧、规定温度及适用的瞬态初值。</p>
 <p>成功对象持有几何及条件，两者使用同一空间。只在几何和条件均成功且聚合诊断无错误时发布。调用方可查询三个阶段状态，区分提前退出与进入阶段后的失败。</p>

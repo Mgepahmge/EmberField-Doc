@@ -80,8 +80,8 @@ $(function() {
   <div class="headertitle"><div class="title">EmberField 用户手册</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="autotoc_md47"></a> </p>
-<h1><a class="anchor" id="autotoc_md48"></a>
+<div class="textblock"><p><a class="anchor" id="autotoc_md51"></a> </p>
+<h1><a class="anchor" id="autotoc_md52"></a>
 Backend API</h1>
 <p>在 CUDA/C++20 项目中使用已安装的 EmberField。将安装前缀加入 <code>CMAKE_PREFIX_PATH</code>，并为消费程序设置与设备匹配的 <code>CMAKE_CUDA_ARCHITECTURES</code>。</p>
 <div class="fragment"><div class="line">cmake_minimum_required(VERSION 3.24)</div>
@@ -102,7 +102,7 @@ Backend API</h1>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">在内存中运行热算例   </td><td class="markdownTableBodyNone"><code>problem::CaseSession</code> 按步求解并返回温度场、监测值和热量诊断。稳态处理一个候选，瞬态逐步提交。   </td><td class="markdownTableBodyNone"><code><a class="el" href="Session_8cuh.html" title="提供内存热算例的准备入口与执行会话。">Backend/Case/Session.cuh</a></code>    </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">单独取得热模型或线性系统   </td><td class="markdownTableBodyNone"><code>problem::buildThermalAssemblyPlan</code>、<code>problem::assembleThermalModel</code>。稳态使用 <code>problem::buildThermalSteadySystem</code>。瞬态使用 <code>problem::ThermalTimeCursor</code> 取得候选步，通过 <code>problem::ThermalEvolutionContext::assemble</code> 组装末态，再将末态、前一步温度和快照传给 <code>problem::buildThermalStepSystem</code>。   </td><td class="markdownTableBodyNone"><code><a class="el" href="Backend_2Case_2Assembly_8cuh.html" title="组织热算例的符号组装和常量参数模型的设备数值组装。">Backend/Case/Assembly.cuh</a></code>、<code>System.cuh</code>、<code><a class="el" href="Temporal_8cuh.html" title="管理瞬态热算例的事件、参数快照和设备组装复用。">Temporal.cuh</a></code>    </td></tr>
+<td class="markdownTableBodyNone">单独取得常物性热模型或线性系统   </td><td class="markdownTableBodyNone"><code>problem::buildThermalAssemblyPlan</code>、<code>problem::assembleThermalModel</code>。稳态使用 <code>problem::buildThermalSteadySystem</code>。瞬态使用 <code>problem::ThermalTimeCursor</code> 取得候选步，通过 <code>problem::ThermalEvolutionContext::assemble</code> 组装末态，再将末态、前一步温度和快照传给 <code>problem::buildThermalStepSystem</code>。   </td><td class="markdownTableBodyNone"><code><a class="el" href="Backend_2Case_2Assembly_8cuh.html" title="组织热算例的符号组装和常量参数模型的设备数值组装。">Backend/Case/Assembly.cuh</a></code>、<code>System.cuh</code>、<code><a class="el" href="Temporal_8cuh.html" title="管理瞬态热算例的事件、参数快照和设备组装复用。">Temporal.cuh</a></code>    </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">检查网格外侧   </td><td class="markdownTableBodyNone"><code>mesh::buildFacetTopology</code> 提供单元侧与相邻单元的关系。   </td><td class="markdownTableBodyNone"><code><a class="el" href="Backend_2Mesh_2FacetTopology_8cuh.html" title="从活动网格单元构建侧身份和母单元邻接关系。">Backend/Mesh/FacetTopology.cuh</a></code>    </td></tr>
 <tr class="markdownTableRowEven">
@@ -111,9 +111,9 @@ Backend API</h1>
 <td class="markdownTableBodyNone">查询版本   </td><td class="markdownTableBodyNone"><code>version()</code> 返回库版本。   </td><td class="markdownTableBodyNone"><code><a class="el" href="version_8cuh.html" title="声明 EmberField 的版本查询。">Backend/version.cuh</a></code>   </td></tr>
 </table>
 <p>表中名称位于 <code>emberfield</code> 命名空间内。算例准备成功时 <code>prepared_</code> 非空。预期输入问题可从 <code>diagnostics_</code> 定位，各条诊断提供代码、字段路径与消息。资源或运行异常由调用方捕获。使用设备接口前应选择有效 CUDA 设备，同一会话的方法按顺序串行调用。</p>
-<h2><a class="anchor" id="autotoc_md49"></a>
+<h2><a class="anchor" id="autotoc_md53"></a>
 在内存中求解并取得结果</h2>
-<p>下面的函数可放入消费程序。调用方提供算例定义和与其匹配的共享只读网格，回调接收当前步号及结果。稳态步号为 0。回调结束后才提交候选，回调异常会传给调用方，当前候选仍待提交。</p>
+<p>下面的函数可放入消费程序。查询 <code>session.needsPicard()</code> 后选择 <code>solveNonlinear()</code> 或 <code>solve()</code>，其余会话调用顺序相同。调用方提供算例定义和与其匹配的共享只读网格，回调接收当前步号及结果。稳态步号为 0。回调结束后才提交候选，回调异常会传给调用方，当前候选仍待提交。</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Session_8cuh.html">Backend/Case/Session.cuh</a>&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;cmath&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;cstddef&gt;</span></div>
@@ -141,9 +141,16 @@ Backend API</h1>
 <div class="line">    <span class="keywordflow">while</span> (session.beginStep()) {</div>
 <div class="line">        session.buildSystem();</div>
 <div class="line">        session.setupSolve();</div>
-<div class="line">        <span class="keyword">const</span> <span class="keyword">auto</span> report = session.solve();</div>
-<div class="line">        <span class="keywordflow">if</span> (report.status_ != <a class="code hl_enumvalue" href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec">emberfield::SolveStatus::Converged</a>) {</div>
-<div class="line">            <span class="keywordflow">return</span> 3;</div>
+<div class="line">        <span class="keywordflow">if</span> (session.needsPicard()) {</div>
+<div class="line">            <span class="keyword">const</span> <span class="keyword">auto</span> report = session.solveNonlinear();</div>
+<div class="line">            <span class="keywordflow">if</span> (report.status_ != <a class="code hl_enumvalue" href="namespaceemberfield_1_1thermal.html#aa9048b0d5f05ecc7591d0ea37daa8f63a7de33615d7fbc1cb7bc608d12f1993d2">emberfield::thermal::PicardStatus::converged</a>) {</div>
+<div class="line">                <span class="keywordflow">return</span> 3;</div>
+<div class="line">            }</div>
+<div class="line">        } <span class="keywordflow">else</span> {</div>
+<div class="line">            <span class="keyword">const</span> <span class="keyword">auto</span> report = session.solve();</div>
+<div class="line">            <span class="keywordflow">if</span> (report.status_ != <a class="code hl_enumvalue" href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec">emberfield::SolveStatus::Converged</a>) {</div>
+<div class="line">                <span class="keywordflow">return</span> 3;</div>
+<div class="line">            }</div>
 <div class="line">        }</div>
 <div class="line"> </div>
 <div class="line">        <span class="keyword">const</span> <span class="keyword">auto</span> [residual, tolerance] = session.check();</div>
@@ -161,11 +168,12 @@ Backend API</h1>
 <div class="ttc" id="aSession_8cuh_html"><div class="ttname"><a href="Session_8cuh.html">Session.cuh</a></div><div class="ttdoc">提供内存热算例的准备入口与执行会话。</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1problem_1_1detail_html_a360f60b4f1fa33b927912d3776cbf4ee"><div class="ttname"><a href="namespaceemberfield_1_1problem_1_1detail.html#a360f60b4f1fa33b927912d3776cbf4ee">emberfield::problem::detail::consume</a></div><div class="ttdeci">bool consume(std::size_t &amp;used, std::size_t count, std::size_t limit, Diagnostics &amp;d)</div><div class="ttdoc">消费受限计数。</div><div class="ttdef"><b>Definition</b> ConditionSupport.cuh:94</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html"><div class="ttname"><a href="namespaceemberfield_1_1problem.html">emberfield::problem</a></div><div class="ttdoc">物理算例的组装适配，不承担通用稀疏运算。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_aa9048b0d5f05ecc7591d0ea37daa8f63a7de33615d7fbc1cb7bc608d12f1993d2"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#aa9048b0d5f05ecc7591d0ea37daa8f63a7de33615d7fbc1cb7bc608d12f1993d2">emberfield::thermal::PicardStatus::converged</a></div><div class="ttdeci">@ converged</div><div class="ttdoc">真实残差加焓差误差估计满足阈值。</div></div>
 <div class="ttc" id="anamespaceemberfield_html_ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec"><div class="ttname"><a href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec">emberfield::SolveStatus::Converged</a></div><div class="ttdeci">@ Converged</div><div class="ttdoc">真实残差在停止阈值内。</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html">emberfield::problem::CaseDefinition</a></div><div class="ttdoc">持有热传导算例的完整内存定义。</div><div class="ttdef"><b>Definition</b> Definition.cuh:504</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html">emberfield::problem::CaseDefinition</a></div><div class="ttdoc">持有热传导算例的完整内存定义。</div><div class="ttdef"><b>Definition</b> Definition.cuh:538</div></div>
 <div class="ttc" id="astructemberfield_1_1problem_1_1ThermalFields_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ThermalFields.html">emberfield::problem::ThermalFields</a></div><div class="ttdoc">汇总一次温度场后处理调用的结果。</div><div class="ttdef"><b>Definition</b> Results.cuh:72</div></div>
-</div><!-- fragment --><p><code>fields(true)</code> 包含场快照 <code>snapshot_</code>。通过 <code>monitors_</code> 读取监测值，通过 <code>energy_</code> 读取热量诊断。只需监测或热量诊断时传入 <code>false</code>。若要取得瞬态初态，在 <code>assemble()</code> 成功后、首次 <code>beginStep()</code> 前调用 <code>fields(true, true)</code>。消费者可在回调内保存所需数据，再进入下一步。</p>
-<h2><a class="anchor" id="autotoc_md50"></a>
+</div><!-- fragment --><p><code>fields(true)</code> 包含场快照 <code>snapshot_</code>。通过 <code>monitors_</code> 读取监测值，通过 <code>energy_</code> 读取热量诊断。只需监测或热量诊断时传入 <code>false</code>。若要取得瞬态初态，在 <code>assemble()</code> 成功后、首次 <code>beginStep()</code> 前调用 <code>fields(true, true)</code>。消费者可在回调内保存所需数据，再进入下一步。变物性配置及可用输出字段见 <a class="el" href="md_docs_2case.html">算例说明</a>。</p>
+<h2><a class="anchor" id="autotoc_md54"></a>
 分别配置求解器、预条件子和平滑器</h2>
 <p>先构造各角色的配置，再将组件交给上一层。最后调用求解器的 <code>setup(matrix)</code>，该调用会准备预条件子及其平滑器。AMG 可分别接收前平滑、后平滑和粗层回退工厂。工厂每次返回一个新实例，前后平滑可使用不同的类型和设置。</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="code" href="Backend_2Solver_2Iterative_2BiCgStab_8cuh.html">Backend/Solver/Iterative/BiCgStab.cuh</a>&gt;</span></div>
@@ -270,7 +278,7 @@ Backend API</h1>
 <div class="ttc" id="astructemberfield_1_1GmresSolverOptions_html"><div class="ttname"><a href="structemberfield_1_1GmresSolverOptions.html">emberfield::GmresSolverOptions</a></div><div class="ttdoc">配置重启 GMRES 的迭代预算、基维数和停止阈值。</div><div class="ttdef"><b>Definition</b> Options.cuh:68</div></div>
 <div class="ttc" id="astructemberfield_1_1GmresSolverOptions_html_a457bbb14cd09ab10666852acd84446fc"><div class="ttname"><a href="structemberfield_1_1GmresSolverOptions.html#a457bbb14cd09ab10666852acd84446fc">emberfield::GmresSolverOptions::restart_</a></div><div class="ttdeci">int restart_</div><div class="ttdoc">每周期的 Arnoldi 步数上限，须为正，默认 30。</div><div class="ttdef"><b>Definition</b> Options.cuh:73</div></div>
 <div class="ttc" id="astructemberfield_1_1GmresSolverOptions_html_a650fe10c294ada5d476fffe79baa8cd2"><div class="ttname"><a href="structemberfield_1_1GmresSolverOptions.html#a650fe10c294ada5d476fffe79baa8cd2">emberfield::GmresSolverOptions::relativeTolerance_</a></div><div class="ttdeci">T relativeTolerance_</div><div class="ttdoc">取 [0, 1)，默认 float 为 1e-5，double 为 1e-8。</div><div class="ttdef"><b>Definition</b> Options.cuh:70</div></div>
-</div><!-- fragment --><h1><a class="anchor" id="autotoc_md51"></a>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md55"></a>
 CLI</h1>
 <div class="fragment"><div class="line">emberfield &lt;case.json&gt; [--output-root PATH] [--output NAME] [--resource-limits PATH] [--ui auto|tui|plain] [--no-wait]</div>
 <div class="line">emberfield --help</div>
@@ -312,7 +320,7 @@ CLI</h1>
 <td class="markdownTableBodyNone">130   </td><td class="markdownTableBodyNone">在安全边界响应中断。   </td></tr>
 </table>
 <p>命令行参数语法错误使用 CLI 参数解析器的退出码。批处理可使用 <code>--ui plain</code>，并从结果文件读取结构化状态。</p>
-<h1><a class="anchor" id="autotoc_md52"></a>
+<h1><a class="anchor" id="autotoc_md56"></a>
 TUI</h1>
 <p>TUI 在启用了 <code>EMBERFIELD_BUILD_TUI</code> 的 Linux 构建中可用。自动模式要求输入输出均为交互终端、<code>TERM</code> 有效且非 <code>dumb</code>，窗口至少 40 列、18 行。Windows 原生构建使用普通 CLI。显式请求 <code>--ui tui</code> 时，如果终端或构建不支持，程序会在计算前报错。</p>
 <div class="fragment"><div class="line">emberfield example/cases/transient.json --ui tui --output-root ./results --output plate-tui</div>
@@ -331,7 +339,7 @@ TUI</h1>
 <td class="markdownTableBodyNone">详细信息   </td><td class="markdownTableBodyNone">从 32 行起显示更多进度，从 36 行起显示最近消息。显存读数反映设备整体使用情况。   </td></tr>
 </table>
 <p>运行中使用 <code>Q</code>、<code>Esc</code> 或 <code>Ctrl+C</code> 请求取消。界面会在安全边界结束计算并返回退出码 130。结束后可用 <code>Enter</code>、<code>Q</code> 或 <code>Esc</code> 离开。窗口缩至最低尺寸以下时，运行转为普通终端输出并继续。</p>
-<h1><a class="anchor" id="autotoc_md53"></a>
+<h1><a class="anchor" id="autotoc_md57"></a>
 文件说明</h1>
 <ul>
 <li>算例结构、物理字段和完整示例见 <a class="el" href="md_docs_2case.html">算例配置</a>。</li>

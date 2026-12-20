@@ -101,7 +101,7 @@ $(function() {
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><code>initialState</code>、<code>time</code>   </td><td class="markdownTableBodyNone">瞬态必填，稳态禁止   </td><td class="markdownTableBodyNone">初始温度及物理时间区间。    </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><code>discretization</code>、<code>linearSolver</code>、<code>output</code>   </td><td class="markdownTableBodyNone">可选对象   </td><td class="markdownTableBodyNone">离散、求解及输出选项。   </td></tr>
+<td class="markdownTableBodyNone"><code>discretization</code>、<code>linearSolver</code>、<code>nonlinearSolver</code>、<code>output</code>   </td><td class="markdownTableBodyNone">可选对象   </td><td class="markdownTableBodyNone">离散、求解及输出选项。   </td></tr>
 </table>
 <h1><a class="anchor" id="autotoc_md22"></a>
 网格与分析</h1>
@@ -191,7 +191,9 @@ $(function() {
 <div class="line">  &quot;expressions&quot;: [&quot;15 + 0.02 * (T - 300)&quot;],</div>
 <div class="line">  &quot;default&quot;: &quot;15&quot;</div>
 <div class="line">}</div>
-</div><!-- fragment --><p>示例在 400 K 取 17，在右端点 500 K 使用默认公式取 15。加载时会解析并校验全部材料公式。无分段且默认公式可折叠为常量时，求解直接使用该数值。若活动材料在本次分析用到的参数包含分段或引用温度，算例仍可加载和写回，准备求解时会报告 <code>TEMPERATURE_DEPENDENT_MATERIAL_UNSUPPORTED</code>。稳态只按导热率分派，瞬态还检查实际使用的热容量。</p>
+</div><!-- fragment --><p>示例在 400 K 取 17，在右端点 500 K 使用默认公式取 15。加载时会解析并校验全部材料公式。无分段、无显式有效温区且默认公式可折叠为常量时，求解直接使用该数值。活动材料中本次分析所用的字段只要存在显式分段、引用温度或声明有效温区，算例会话就使用变物性求解。稳态只检查导热率，瞬态另检查实际选用的热容量。</p>
+<p><code>conductivity</code>、<code>volumetricHeatCapacity</code> 与 <code>specificHeat</code> 可以在各自的表达式对象中添加 <code>"validTemperatureRange": [250, 900]</code>。两个端点是有限的 K 值，满足下界非负且小于上界，温区含两端。此温区限制实际取样温度，<code>intervals</code> 仍按左闭右开选择公式。省略有效温区时允许全部有限非负温度。瞬态只使用体积热容，或质量比热与常量密度的组合。</p>
+<p>变物性路径的场输出请设置为 <code>["temperature"]</code>，可同时配置温度监测。当前 <code>temperatureGradient</code> 仍经过依赖导热率的场后处理，变物性算例请求该字段会在写帧时失败。请求热流字段或区域储能监测会在准备时报告 <code>VARIABLE_MATERIAL_OUTPUT_UNAVAILABLE</code>。启用能量诊断时，变物性结果中的热平衡报告为 <code>unavailable</code>。</p>
 <h2><a class="anchor" id="autotoc_md27"></a>
 瞬态工况取样</h2>
 <p>稳态工况使用无分段的可折叠常量。瞬态在起点取初值，此后在每个候选步的末时刻取样。 落在运行区间内的有限分段端点参与时间步切分。相邻区间的公共端点采用后一段公式。 区间空隙和区间外使用 <code>default</code>。连续公式可直接写在 <code>default</code> 中，此时不会额外插入事件。</p>
@@ -236,6 +238,26 @@ $(function() {
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><code>linearSolver.preconditioner</code>   </td><td class="markdownTableBodyNone">对象，提供 <code>kind</code> 及该类型允许的可选字段。默认 <code>{"kind": "identity"}</code>。   </td></tr>
 </table>
+<h2><a class="anchor" id="autotoc_md30"></a>
+变物性求解选项</h2>
+<p><code>nonlinearSolver</code> 是可选对象。各字段独立使用默认值，只有活动材料需要变物性求解时才参与计算。<code>linearSolver</code> 仍用于步内求解所需的线性系统。瞬态的 Picard 初猜来自上一步已接受温度，首步使用 <code>initialState</code>。</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">字段   </th><th class="markdownTableHeadNone">要求与含义    </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>nonlinearSolver.relativeTolerance</code>   </td><td class="markdownTableBodyNone">默认 <code>1e-6</code>，有限且在 <code>[0, 1)</code> 内，相对于该步初始自由行残差。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>nonlinearSolver.absoluteTolerance</code>   </td><td class="markdownTableBodyNone">默认 <code>1e-8</code> W，正且有限。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>nonlinearSolver.maxIterations</code>   </td><td class="markdownTableBodyNone">默认 <code>50</code>，正整数，限制每步尝试的冻结线性子问题数。    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>nonlinearSolver.relaxation</code>   </td><td class="markdownTableBodyNone">默认 <code>1</code>，有限且在 <code>(0, 1]</code> 内。    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>nonlinearSolver.initialTemperature</code>   </td><td class="markdownTableBodyNone">可选，仅限稳态，非负有限 K 值。省略时使用规定温度范围的中点。只有正对流锚定时使用参与锚定的环境温度范围中点。   </td></tr>
+</table>
+<p>变物性稳态的每个连通分量须有规定温度或正对流锚定。若积分点温度超过有效温区、物性计算失败，或该步求解未达到验收条件，运行失败并保留此前已接受的结果。</p>
+<h2><a class="anchor" id="autotoc_md31"></a>
+预条件子选项</h2>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">预条件子 <code>kind</code>   </th><th class="markdownTableHeadNone">可选字段及默认值   </th><th class="markdownTableHeadNone">使用条件    </th></tr>
@@ -251,7 +273,7 @@ $(function() {
 <td class="markdownTableBodyNone"><code>blockCholesky</code>   </td><td class="markdownTableBodyNone"><code>blockSize=32</code>、<code>maxDeviceBytes=536870912</code>   </td><td class="markdownTableBodyNone">要求矩阵数值对称且局部主子块正定。   </td></tr>
 </table>
 <p><code>blockSize</code> 为 1 至 128，<code>omega</code> 在开区间 (0, 2) 内，<code>localSweeps</code> 为正整数且不超过 <code>INT_MAX</code>。<code>maxDeviceBytes</code> 是局部预条件子自身的设备预算，单位字节。</p>
-<h1><a class="anchor" id="autotoc_md30"></a>
+<h1><a class="anchor" id="autotoc_md32"></a>
 输出设置</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -284,7 +306,7 @@ $(function() {
 <td class="markdownTableBodyNone"><code>output.limits</code>   </td><td class="markdownTableBodyNone">默认资源预算   </td><td class="markdownTableBodyNone">所有字段为正整数。包含 <code>maxPoints</code>、<code>maxCells</code>、<code>maxHostBytes</code>、<code>maxDeviceBytes</code>、<code>maxFrames</code>、<code>maxMonitors</code>、<code>maxOutputBytes</code> 及 <code>batchCells</code>。其中 <code>batchCells</code> 默认 <code>4096</code>，表示设备后处理批大小。   </td></tr>
 </table>
 <p>输出资源预算的默认值及覆盖规则见 <a class="el" href="md_docs_2limits.html">资源限制配置</a>。生成文件及字段见 <a class="el" href="md_docs_2result.html">结果文件</a>。</p>
-<h2><a class="anchor" id="autotoc_md31"></a>
+<h2><a class="anchor" id="autotoc_md33"></a>
 监测项</h2>
 <p>各项均填唯一 <code>id</code> 和 <code>kind</code>。</p>
 <table class="markdownTable">
@@ -297,8 +319,10 @@ $(function() {
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><code>region</code>   </td><td class="markdownTableBodyNone"><code>region</code>、<code>statistics</code>   </td><td class="markdownTableBodyNone">两者必填。统计量数组非空且不重复，支持 <code>temperatureMin</code>、<code>temperatureMax</code>、<code>temperatureMean</code> 及仅瞬态可用的 <code>storedEnergy</code>。平均温度按体积加权。   </td></tr>
 </table>
-<h1><a class="anchor" id="autotoc_md32"></a>
+<h1><a class="anchor" id="autotoc_md34"></a>
 完整算例</h1>
+<h2><a class="anchor" id="autotoc_md35"></a>
+常物性瞬态算例</h2>
 <p>以下瞬态配置可与仓库的 <code>example/cases/plate.msh</code> 放在同一目录。网格中的二维组 11 是板体，线组 24 是左侧。示例将左侧温度从 300 K 提升到 304 K，并记录板体平均温度和储热量。</p>
 <div class="fragment"><div class="line">{</div>
 <div class="line">  &quot;schemaVersion&quot;: 1,</div>
@@ -341,6 +365,61 @@ $(function() {
 <div class="line">        &quot;kind&quot;: &quot;region&quot;,</div>
 <div class="line">        &quot;region&quot;: {&quot;kind&quot;: &quot;physicalGroup&quot;, &quot;dimension&quot;: 2, &quot;tag&quot;: 11},</div>
 <div class="line">        &quot;statistics&quot;: [&quot;temperatureMean&quot;, &quot;storedEnergy&quot;]</div>
+<div class="line">      }</div>
+<div class="line">    ]</div>
+<div class="line">  }</div>
+<div class="line">}</div>
+</div><!-- fragment --><h2><a class="anchor" id="autotoc_md36"></a>
+变物性瞬态算例</h2>
+<p>将以下配置保存到 <code>plate.msh</code> 所在目录。板体从均匀的 300 K 起步，默认边界按绝热处理。导热率和体热容随积分点温度变化，均匀体热源在每个候选步的末时刻取值。结果保存节点温度和板体平均温度。该配置也可将体热容字段替换为正的常量 <code>density</code> 和 <code>specificHeat</code> 表达式，例如 <code>"density": {"kind": "constant", "value": 2}</code> 与 <code>"specificHeat": {"argument": "T", "default": "T", "validTemperatureRange": [250, 500]}</code>，得到相同的体热容。</p>
+<div class="fragment"><div class="line">{</div>
+<div class="line">  &quot;schemaVersion&quot;: 1,</div>
+<div class="line">  &quot;name&quot;: &quot;plate-variable-heating&quot;,</div>
+<div class="line">  &quot;mesh&quot;: {&quot;path&quot;: &quot;plate.msh&quot;, &quot;coordinateScale&quot;: 0.001},</div>
+<div class="line">  &quot;analysis&quot;: {</div>
+<div class="line">    &quot;type&quot;: &quot;transient&quot;,</div>
+<div class="line">    &quot;space&quot;: &quot;planar2d&quot;,</div>
+<div class="line">    &quot;thickness&quot;: 0.01,</div>
+<div class="line">    &quot;domain&quot;: {&quot;kind&quot;: &quot;physicalGroup&quot;, &quot;dimension&quot;: 2, &quot;tag&quot;: 11}</div>
+<div class="line">  },</div>
+<div class="line">  &quot;materials&quot;: [</div>
+<div class="line">    {</div>
+<div class="line">      &quot;id&quot;: &quot;solid&quot;,</div>
+<div class="line">      &quot;conductivity&quot;: {&quot;argument&quot;: &quot;T&quot;, &quot;default&quot;: &quot;T/100&quot;, &quot;validTemperatureRange&quot;: [250, 500]},</div>
+<div class="line">      &quot;volumetricHeatCapacity&quot;: {&quot;argument&quot;: &quot;T&quot;, &quot;default&quot;: &quot;2*T&quot;, &quot;validTemperatureRange&quot;: [250, 500]}</div>
+<div class="line">    }</div>
+<div class="line">  ],</div>
+<div class="line">  &quot;materialAssignments&quot;: [</div>
+<div class="line">    {&quot;id&quot;: &quot;body&quot;, &quot;region&quot;: {&quot;kind&quot;: &quot;physicalGroup&quot;, &quot;dimension&quot;: 2, &quot;tag&quot;: 11}, &quot;material&quot;: &quot;solid&quot;}</div>
+<div class="line">  ],</div>
+<div class="line">  &quot;sources&quot;: [</div>
+<div class="line">    {</div>
+<div class="line">      &quot;id&quot;: &quot;heater&quot;,</div>
+<div class="line">      &quot;kind&quot;: &quot;volumetric&quot;,</div>
+<div class="line">      &quot;region&quot;: {&quot;kind&quot;: &quot;physicalGroup&quot;, &quot;dimension&quot;: 2, &quot;tag&quot;: 11},</div>
+<div class="line">      &quot;value&quot;: {&quot;argument&quot;: &quot;t&quot;, &quot;default&quot;: &quot;10000 + 1000*t&quot;}</div>
+<div class="line">    }</div>
+<div class="line">  ],</div>
+<div class="line">  &quot;initialState&quot;: {&quot;defaultTemperature&quot;: {&quot;kind&quot;: &quot;constant&quot;, &quot;value&quot;: 300}},</div>
+<div class="line">  &quot;time&quot;: {&quot;start&quot;: 0, &quot;end&quot;: 1, &quot;step&quot;: 0.25, &quot;maxSteps&quot;: 4},</div>
+<div class="line">  &quot;linearSolver&quot;: {&quot;method&quot;: &quot;cg&quot;, &quot;relativeTolerance&quot;: 1e-12, &quot;absoluteTolerance&quot;: 1e-12},</div>
+<div class="line">  &quot;nonlinearSolver&quot;: {</div>
+<div class="line">    &quot;relativeTolerance&quot;: 1e-6,</div>
+<div class="line">    &quot;absoluteTolerance&quot;: 1e-8,</div>
+<div class="line">    &quot;maxIterations&quot;: 50,</div>
+<div class="line">    &quot;relaxation&quot;: 1</div>
+<div class="line">  },</div>
+<div class="line">  &quot;output&quot;: {</div>
+<div class="line">    &quot;directory&quot;: &quot;results-variable-heating&quot;,</div>
+<div class="line">    &quot;encoding&quot;: &quot;ascii&quot;,</div>
+<div class="line">    &quot;fields&quot;: [&quot;temperature&quot;],</div>
+<div class="line">    &quot;energy&quot;: {&quot;enabled&quot;: false},</div>
+<div class="line">    &quot;monitors&quot;: [</div>
+<div class="line">      {</div>
+<div class="line">        &quot;id&quot;: &quot;body&quot;,</div>
+<div class="line">        &quot;kind&quot;: &quot;region&quot;,</div>
+<div class="line">        &quot;region&quot;: {&quot;kind&quot;: &quot;physicalGroup&quot;, &quot;dimension&quot;: 2, &quot;tag&quot;: 11},</div>
+<div class="line">        &quot;statistics&quot;: [&quot;temperatureMean&quot;]</div>
 <div class="line">      }</div>
 <div class="line">    ]</div>
 <div class="line">  }</div>

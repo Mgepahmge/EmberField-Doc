@@ -1,7 +1,5 @@
 var searchData=
 [
-  ['文件清单_0',['文件清单',['../md_docs_2result.html#autotoc_md39',1,'']]],
-  ['文件结构与覆盖顺序_1',['文件结构与覆盖顺序',['../md_docs_2limits.html#autotoc_md34',1,'']]],
-  ['文件说明_2',['文件说明',['../md_docs_2user__guide.html#autotoc_md53',1,'']]],
-  ['文档_3',['文档',['../index.html#autotoc_md7',1,'']]]
+  ['完整算例_0',['完整算例',['../md_docs_2case.html#autotoc_md34',1,'']]],
+  ['完整默认值_1',['完整默认值',['../md_docs_2limits.html#autotoc_md41',1,'']]]
 ];

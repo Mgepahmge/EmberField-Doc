@@ -88,13 +88,13 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p>独占瞬态组装缓存并发布可独立保留的设备模型。  
+<p>独占固定体项及工况组装缓存，发布可独立保留的设备模型。  
  <a href="classemberfield_1_1problem_1_1ThermalEvolutionContext.html#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a50d0afd129948e4348725b406567f619" id="r_a50d0afd129948e4348725b406567f619"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalEvolutionContext.html#a50d0afd129948e4348725b406567f619">ThermalEvolutionContext</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1ThermalEvolutionPlan.html">ThermalEvolutionPlan</a> &gt; plan)</td></tr>
-<tr class="memdesc:a50d0afd129948e4348725b406567f619"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建无观察者的瞬态组装上下文。  <br /></td></tr>
+<tr class="memdesc:a50d0afd129948e4348725b406567f619"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建无观察者的组装上下文。  <br /></td></tr>
 <tr class="separator:a50d0afd129948e4348725b406567f619"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afb3320482624c8b0072cd51b04a954d7" id="r_afb3320482624c8b0072cd51b04a954d7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalEvolutionContext.html#afb3320482624c8b0072cd51b04a954d7">ThermalEvolutionContext</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1ThermalEvolutionPlan.html">ThermalEvolutionPlan</a> &gt; plan, <a class="el" href="classemberfield_1_1problem_1_1ProgressObserver.html">ProgressObserver</a> *observer)</td></tr>
 <tr class="memdesc:afb3320482624c8b0072cd51b04a954d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">在当前设备上建立固定体项及可复用的散入资源。  <br /></td></tr>
@@ -119,8 +119,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a8b363d911314370ebc0fd344f72bc73e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>独占瞬态组装缓存并发布可独立保留的设备模型。 </p>
-<p>在创建时所在的 CUDA 设备准备公共散入映射、固定导热矩阵和容量矩阵。后续按参数变化分类更新体源、热流、对流载荷和空间矩阵。已发布模型保留旧资源，便于调用方同时引用前后时刻结果。</p>
+<div class="textblock"><p>独占固定体项及工况组装缓存，发布可独立保留的设备模型。 </p>
+<p>在创建时所在的 CUDA 设备准备公共散入映射。常物性瞬态缓存固定导热矩阵和容量矩阵，变物性路径仅发布固定对流贡献与载荷，材料项由候选评估器装配。后续按参数变化分类更新体源、热流、对流载荷和空间矩阵。已发布模型保留旧资源，便于调用方同时引用前后时刻结果。</p>
 <p>可移动的上下文随所有权转移固定设备及缓存。应在该设备上串行调用，观察者由调用方持有。组装快照可独立于时间游标，游标或会话负责推进已接受位置。</p>
 <dl class="section user"><dt>缓存的组成</dt><dd></dd></dl>
 <p>固定体项和散入映射可跨全部步复用。动态缓存保存分开的体源、热流及对流环境温度载荷和上一次快照。即使只有约束值变化，返回结果仍绑定新快照，空间矩阵及总载荷可继续共享。</p>
@@ -133,7 +133,7 @@ Public Member Functions</h2></td></tr>
 <div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> second = context.assemble(<a class="code hl_function" href="namespaceemberfield_1_1problem.html#a6f92079dff89ca48580dbc6170966cfa">evaluateThermalState</a>(plan, secondTime));</div>
 <div class="line">    <span class="keywordflow">return</span> second.matrixRevision() != first.matrixRevision();</div>
 <div class="line">}</div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1ThermalEvolutionContext_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1ThermalEvolutionContext.html">emberfield::problem::ThermalEvolutionContext</a></div><div class="ttdoc">独占瞬态组装缓存并发布可独立保留的设备模型。</div><div class="ttdef"><b>Definition</b> Temporal.cuh:229</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1ThermalEvolutionContext_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1ThermalEvolutionContext.html">emberfield::problem::ThermalEvolutionContext</a></div><div class="ttdoc">独占固定体项及工况组装缓存，发布可独立保留的设备模型。</div><div class="ttdef"><b>Definition</b> Temporal.cuh:229</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html"><div class="ttname"><a href="namespaceemberfield_1_1problem.html">emberfield::problem</a></div><div class="ttdoc">物理算例的组装适配，不承担通用稀疏运算。</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html_a6f92079dff89ca48580dbc6170966cfa"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a6f92079dff89ca48580dbc6170966cfa">emberfield::problem::evaluateThermalState</a></div><div class="ttdeci">EvaluatedThermalState evaluateThermalState(std::shared_ptr&lt; const ThermalEvolutionPlan &gt; plan, double time)</div><div class="ttdoc">求值指定时刻的热源和边界，并归并约束。</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
@@ -161,7 +161,7 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>创建无观察者的瞬态组装上下文。 </p>
+<p>创建无观察者的组装上下文。 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">plan</td><td>非空演化计划。 </td></tr>
@@ -206,7 +206,7 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>在当前设备上建立固定体项及可复用的散入资源。 </p>
-<p>求值起始快照，分批生成导热和容量矩阵并散入，两者共用设备符号映射。观察者接收初始体组装和后续刷新涉及的批进度。</p>
+<p>常物性瞬态从起始快照分批生成固定导热和容量矩阵，两者共用设备符号映射。变物性路径准备同一符号映射，随后按快照组装外载和对流项。观察者接收初始体组装和后续刷新涉及的批进度。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">plan</td><td>非空演化计划。 </td></tr>
@@ -319,7 +319,7 @@ Public Member Functions</h2></td></tr>
 
 <p>使用同源快照更新受影响的组装分量。 </p>
 <p>首次构建全部动态分量，随后精确比较体源、热流、对流系数和环境温度。体源或热流变化时分别更新各自载荷。对流系数变化时同时更新对流矩阵及载荷并递增空间矩阵修订。仅环境温度变化时更新对流载荷。约束值由新快照携带并在系统工厂应用。</p>
-<p>若载荷有更新，汇合各分量并校验系统数值。成功后发布模型和参数快照，再更新缓存引用。已发布的模型继续保有原来的只读资源。</p>
+<p>若载荷有更新，汇合各分量并校验系统数值。成功后发布模型和参数快照，再更新缓存引用。已发布的模型继续保有原来的只读资源。变物性模型的空间矩阵只有快照对应的对流贡献，容量为空。变物性稳态的零时刻快照由数值状态持有，稳态模型本身的时间槽为空。</p>
 <dl class="section user"><dt>修订号与发布时间</dt><dd></dd></dl>
 <p>第一次组装提交初始空间矩阵修订。新参数若只改变源、通量、环境温度或规定温度，可沿用当前修订。修订随新空间矩阵发布才更新。比较依据是本上下文最后一次成功组装的快照，可组装任意合法时刻，时间先后由上层游标单独约束。</p>
 <dl class="params"><dt>Parameters</dt><dd>

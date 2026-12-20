@@ -225,6 +225,9 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1NodeMonitor.html">NodeMonitor</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">通过原网格的正节点标签定位温度采样点。  <a href="structemberfield_1_1problem_1_1NodeMonitor.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1NonlinearOptions.html">NonlinearOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存稳态候选或单个瞬态步的 Picard 求解控制。  <a href="structemberfield_1_1problem_1_1NonlinearOptions.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1OutputLimitOverrides.html">OutputLimitOverrides</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存逐字段替换算例输出预算的可选值。  <a href="structemberfield_1_1problem_1_1OutputLimitOverrides.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -325,7 +328,7 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有同一活动单元上沿母元局部顺序排列的体积分结果。  <a href="classemberfield_1_1problem_1_1ThermalCellTerms.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalEvolutionContext.html">ThermalEvolutionContext</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">独占瞬态组装缓存并发布可独立保留的设备模型。  <a href="classemberfield_1_1problem_1_1ThermalEvolutionContext.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">独占固定体项及工况组装缓存，发布可独立保留的设备模型。  <a href="classemberfield_1_1problem_1_1ThermalEvolutionContext.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalEvolutionPlan.html">ThermalEvolutionPlan</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">共享热符号计划及有序、去重的时间事件。  <a href="classemberfield_1_1problem_1_1ThermalEvolutionPlan.html#details">More...</a><br /></td></tr>
@@ -334,7 +337,7 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">汇总一次温度场后处理调用的结果。  <a href="structemberfield_1_1problem_1_1ThermalFields.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalNumericState.html">ThermalNumericState</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有瞬态组装模型、确切参数快照和矩阵修订。  <a href="classemberfield_1_1problem_1_1ThermalNumericState.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有工况组装模型、确切参数快照和矩阵修订。  <a href="classemberfield_1_1problem_1_1ThermalNumericState.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html">ThermalPostprocessPlan</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有可重复使用的热结果几何、监测映射和设备工作区。  <a href="classemberfield_1_1problem_1_1ThermalPostprocessPlan.html#details">More...</a><br /></td></tr>
@@ -566,7 +569,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:aab6c8632cc8eed9cc52d40ba87794962"><td class="mdescLeft">&#160;</td><td class="mdescRight">按绑定活动行生成连续 Lagrange 元型并构建温度自由度编号。  <br /></td></tr>
 <tr class="separator:aab6c8632cc8eed9cc52d40ba87794962"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa805622e10e5a2b4c8292a0e06e1c8ac" id="r_aa805622e10e5a2b4c8292a0e06e1c8ac"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1ThermalEvolutionPlan.html">ThermalEvolutionPlan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#aa805622e10e5a2b4c8292a0e06e1c8ac">buildThermalEvolutionPlan</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &gt; prepared, <a class="el" href="structemberfield_1_1problem_1_1ThermalAssemblyOptions.html">ThermalAssemblyOptions</a> options={})</td></tr>
-<tr class="memdesc:aa805622e10e5a2b4c8292a0e06e1c8ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">为瞬态算例建立符号映射和时间步切分事件。  <br /></td></tr>
+<tr class="memdesc:aa805622e10e5a2b4c8292a0e06e1c8ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">建立热组装符号映射，并为瞬态算例登记时间步切分事件。  <br /></td></tr>
 <tr class="separator:aa805622e10e5a2b4c8292a0e06e1c8ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6f92079dff89ca48580dbc6170966cfa" id="r_a6f92079dff89ca48580dbc6170966cfa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a6f92079dff89ca48580dbc6170966cfa">evaluateThermalState</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1ThermalEvolutionPlan.html">ThermalEvolutionPlan</a> &gt; plan, double time)</td></tr>
 <tr class="memdesc:a6f92079dff89ca48580dbc6170966cfa"><td class="mdescLeft">&#160;</td><td class="mdescRight">求值指定时刻的热源和边界，并归并约束。  <br /></td></tr>
@@ -1258,7 +1261,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>组装常量参数模型，使用空进度观察者。 </p>
-<p>通过带观察者的重载执行相同的批积分和设备散入。时变算例使用 <a class="el" href="classemberfield_1_1problem_1_1ThermalEvolutionContext.html" title="独占瞬态组装缓存并发布可独立保留的设备模型。">ThermalEvolutionContext</a> 组装指定时刻。</p>
+<p>通过带观察者的重载执行相同的批积分和设备散入。时变算例使用 <a class="el" href="classemberfield_1_1problem_1_1ThermalEvolutionContext.html" title="独占固定体项及工况组装缓存，发布可独立保留的设备模型。">ThermalEvolutionContext</a> 组装指定时刻。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">plan</td><td>非空的热组装计划。 </td></tr>
@@ -1268,7 +1271,7 @@ Functions</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>持有设备空间算子、载荷和可选容量的模型。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>计划为空或定义含时变参数。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>计划为空，或定义含时变工况或需要候选取样的材料。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -1317,7 +1320,7 @@ Functions</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>同源空间算子、载荷和瞬态容量模型。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>计划为空或算例含时变参数。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>计划为空，或算例含时变工况或需要候选取样的材料。 </td></tr>
     <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>局部积分失败。 </td></tr>
     <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备资源或数值组装失败。 </td></tr>
   </table>
@@ -1693,11 +1696,11 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>为瞬态算例建立符号映射和时间步切分事件。 </p>
-<p>先生成体和侧的组装计划，再从时变源及边界表收集分析区间内的节点，排序去重。游标将这些事件与名义步长网格及终点共同用于调度。</p>
+<p>建立热组装符号映射，并为瞬态算例登记时间步切分事件。 </p>
+<p>先生成体和侧的组装计划。对于瞬态，从时变源及边界表达式收集分析区间内的分段端点，排序去重。游标将这些事件与名义步长网格及终点共同用于调度。变物性稳态借用同一计划管理固定工况，事件序列为空。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">prepared</td><td>非空瞬态准备对象。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">prepared</td><td>非空的瞬态或变物性稳态准备对象。 </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">options</td><td>符号规模及设备积分预算。 </td></tr>
   </table>
   </dd>
@@ -1705,7 +1708,7 @@ Functions</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>可共享的只读演化计划。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>输入为空、缺少时间设置或组装选项非法。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>输入为空、输入为常物性稳态算例或组装选项非法。 </td></tr>
     <tr><td class="paramname">std::length_error</td><td>符号规模或最小积分批超过预算。 </td></tr>
   </table>
   </dd>
@@ -1730,13 +1733,13 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>构造已施加规定温度的稳态系统。 </p>
-<p>先要求无容量的稳态模型，再检查各连通分量是否锚定。以导热和对流的空间算子及原始载荷建立候选系统，按约束编号消元并校正右端。原始模型可继续用于热平衡检查。</p>
+<p>先要求常物性、无容量的稳态模型，再检查各连通分量是否锚定。变物性稳态须由 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html" title="管理一次热算例运行的设备资源、候选与已接受历史。">CaseSession</a> 构建候选评估器和冻结系统。以导热和对流的空间算子及原始载荷建立候选系统，按约束编号消元并校正右端。原始模型可继续用于热平衡检查。</p>
 <dl class="section user"><dt>消元后的系统</dt><dd></dd></dl>
 <p>规定温度的已知列贡献从自由方程右端扣除。约束行把已知温度写入同一全局编号的解槽。系统保留完整温度向量的编号，界面可直接按原空间读取求解结果。</p>
 <dl class="section user"><dt>使用示例</dt><dd></dd></dl>
 <div class="fragment"><div class="line">std::optional&lt;emberfield::systems::LinearSystem&gt; buildAnchoredSteadySystem(</div>
 <div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1problem_1_1AssembledThermalModel.html">emberfield::problem::AssembledThermalModel</a>&amp; model) {</div>
-<div class="line">    <span class="keywordflow">if</span> (model.<a class="code hl_function" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#aafa243b7f71689fe726016673770d9dd">capacity</a>()) {</div>
+<div class="line">    <span class="keywordflow">if</span> (model.<a class="code hl_function" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#aafa243b7f71689fe726016673770d9dd">capacity</a>() || model.<a class="code hl_function" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a40ada931c0e06da6d9251860b3b12b9d">plan</a>()-&gt;prepared()-&gt;needsPicard()) {</div>
 <div class="line">        <span class="keywordflow">return</span> std::nullopt;</div>
 <div class="line">    }</div>
 <div class="line"> </div>
@@ -1747,8 +1750,9 @@ Functions</h2></td></tr>
 <div class="line"> </div>
 <div class="line">    <span class="keywordflow">return</span> <a class="code hl_function" href="namespaceemberfield_1_1problem.html#a585653b167df9a8962decbfca41b90eb">emberfield::problem::buildThermalSteadySystem</a>(model);</div>
 <div class="line">}</div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html">emberfield::problem::AssembledThermalModel</a></div><div class="ttdoc">持有施加规定温度前的设备矩阵和全局热载荷。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:121</div></div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html_aafa243b7f71689fe726016673770d9dd"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html#aafa243b7f71689fe726016673770d9dd">emberfield::problem::AssembledThermalModel::capacity</a></div><div class="ttdeci">const std::optional&lt; assembly::Matrix &gt; &amp; capacity() const</div><div class="ttdoc">查询模型的容量项。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:152</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html">emberfield::problem::AssembledThermalModel</a></div><div class="ttdoc">持有施加规定温度前的设备矩阵和全局热载荷。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:122</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html_a40ada931c0e06da6d9251860b3b12b9d"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a40ada931c0e06da6d9251860b3b12b9d">emberfield::problem::AssembledThermalModel::plan</a></div><div class="ttdeci">const std::shared_ptr&lt; const ThermalAssemblyPlan &gt; &amp; plan() const noexcept</div><div class="ttdoc">查询模型的符号来源。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:128</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html_aafa243b7f71689fe726016673770d9dd"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html#aafa243b7f71689fe726016673770d9dd">emberfield::problem::AssembledThermalModel::capacity</a></div><div class="ttdeci">const std::optional&lt; assembly::Matrix &gt; &amp; capacity() const</div><div class="ttdoc">查询模型的容量项。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:153</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html_a585653b167df9a8962decbfca41b90eb"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a585653b167df9a8962decbfca41b90eb">emberfield::problem::buildThermalSteadySystem</a></div><div class="ttdeci">systems::LinearSystem buildThermalSteadySystem(const AssembledThermalModel &amp;model)</div><div class="ttdoc">构造已施加规定温度的稳态系统。</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html_a6bfc93ed85cd4eb1eec7365b015568de"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a6bfc93ed85cd4eb1eec7365b015568de">emberfield::problem::checkThermalSolvability</a></div><div class="ttdeci">SolvabilityReport checkThermalSolvability(const AssembledThermalModel &amp;model, double relativeTolerance=128 *std::numeric_limits&lt; double &gt;::epsilon(), double absoluteTolerance=0)</div><div class="ttdoc">检查常量热模型每个连通分量的锚定与载荷相容性。</div></div>
 </div><!-- fragment --><dl class="params"><dt>Parameters</dt><dd>
@@ -1760,7 +1764,7 @@ Functions</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>可交给求解器的设备线性系统。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>输入携带瞬态容量或系统数据不合法。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>输入含瞬态容量、需要变物性候选评估或系统数据不合法。 </td></tr>
     <tr><td class="paramname">std::domain_error</td><td>至少一个分量未锚定。异常消息区分平衡纯 Neumann 与载荷不相容。 </td></tr>
     <tr><td class="paramname">std::overflow_error</td><td>消元或右端校正产生不可表示数值。 </td></tr>
     <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备操作失败。 </td></tr>
@@ -2267,13 +2271,13 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>求值指定时刻的热源和边界，并归并约束。 </p>
-<p>检查时刻处于分析闭区间，按原定义索引求值体源、热流、对流和规定温度。随后沿约束来源段检查多个边界是否对同一自由度给出一致的温度，再写入约束数组。积分可按定义下标查取值，系统工厂按约束序使用温度。</p>
+<p>检查瞬态时刻处于分析闭区间，或稳态时刻等于零。按原定义索引求值体源、热流、对流和规定温度。随后沿约束来源段检查多个边界是否对同一自由度给出一致的温度，再写入约束数组。积分可按定义下标查取值，系统工厂按约束序使用温度。</p>
 <dl class="section user"><dt>数组含义</dt><dd></dd></dl>
 <p>每种自然边界只读取适用的数组槽。热流使用 primary()，对流同时使用 primary() 和 ambient()，规定温度经过约束来源检查后从 constraints() 读取。后续快照保留同一索引布局，设备上下文据此比较变化。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">plan</td><td>非空的演化计划。 </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">time</td><td>求值时刻，单位 s。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">time</td><td>求值时刻，单位 s。瞬态须位于分析闭区间，变物性稳态传零。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -2461,7 +2465,7 @@ Functions</h2></td></tr>
 <p>从内存定义和网格准备后续计算共用的热上下文。 </p>
 <p>按绑定、空间编号和联合准备的顺序执行，每个阶段使用自身预算并留下独立诊断。上游阶段未发布对象时，立即返回已有报告。联合准备成功时发布共享对象，供会话形成符号计划和数值模型。</p>
 <dl class="section user"><dt>诊断消费</dt><dd></dd></dl>
-<p>依次保存 binding、space 和 preparation 下的报告。若出现数据错误，最后一项通常是阻止进入下一阶段的报告。调用方可将每条诊断连同阶段交给日志、界面或其他内存消费者。prepared_ 为非空时可把结果交给 CaseSession、符号计划或独立取样入口。 材料表达式可通过绑定检查。若活动材料在本次分析中需要变物性求解，preparation 报告 TEMPERATURE_DEPENDENT_MATERIAL_UNSUPPORTED，prepared_ 为空。</p>
+<p>依次保存 binding、space 和 preparation 下的报告。若出现数据错误，最后一项通常是阻止进入下一阶段的报告。调用方可将每条诊断连同阶段交给日志、界面或其他内存消费者。prepared_ 为非空时可把结果交给 CaseSession、符号计划或独立取样入口。 成功准备时根据活动材料记录所需的求解路径。稳态依据导热率，瞬态另检查所选热容。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">definition</td><td>内存定义，成功绑定会保存快照。 </td></tr>
@@ -2576,7 +2580,7 @@ Functions</h2></td></tr>
 
 <p>联合准备同一温度空间上的仿射几何和热物理条件。 </p>
 <p>验证选项后检查输入指针、网格对象身份、活动行顺序、分析维数和连续 P1 元型。超出单元或全局自由度预算时提前返回。</p>
-<dl class="section user"><dt>材料路径分派</dt><dd>预检通过后，沿活动行对应的材料索引检查导热系数。瞬态还检查实际采用的热容表示， 因此稳态中未使用的变物性热容不会阻止准备。常物性继续进入几何、积分规则及条件准备。 当前变物性路径在第一处需要变物性的活动材料上返回 TEMPERATURE_DEPENDENT_MATERIAL_UNSUPPORTED，诊断携带材料路径和标识。 此时三个阶段均为 NotRun，结果不包含 PreparedThermalCase。</dd></dl>
+<dl class="section user"><dt>材料路径分派</dt><dd>预检通过后，沿活动行对应的材料索引检查导热系数。瞬态还检查实际采用的热容表示， 稳态仅使用导热率，两种分析均继续准备几何、积分规则和条件。 显式分段、仍需执行的材料公式和显式有效温区会启用 Picard。成功结果保存分派，供 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html" title="管理一次热算例运行的设备资源、候选与已接受历史。">CaseSession</a> 选择入口。变物性算例请求 heatFlux 或 storedEnergy 时，预检报告 VARIABLE_MATERIAL_OUTPUT_UNAVAILABLE，调用方可以调整输出配置后重新准备。</dd></dl>
 <dl class="section user"><dt>几何与条件准备</dt><dd>几何阶段共享原空间及绑定的活动侧拓扑，按定义缩放为米制坐标，并检查仿射映射的数值质量。 几何求值失败转换为诊断，能定位时附原网格单元标签。</dd></dl>
 <p>即使几何求值失败，仍核对固定二次体、侧积分规则目录并尝试准备条件。积分兼容阶段只核对规则精度，具体单元与侧的积分在局部积分或组装时进行。条件阶段检查材料、源、自然侧、规定温度及适用的瞬态初值。</p>
 <p>成功对象持有几何及条件，两者使用同一空间。只在几何和条件均成功且聚合诊断无错误时发布。调用方可查询三个阶段状态，区分提前退出与进入阶段后的失败。</p>
@@ -3122,8 +3126,8 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>判断一种材料在指定分析中是否需要走变物性路径。 </p>
-<p>先查询导热系数是否存在全域常量。直接设置的常量以及无分段且已折叠的默认公式 均可用于常物性求解。存在显式分段或默认公式仍需解释执行时，该材料需要变物性路径。</p>
-<p>若导热系数为常量，稳态的判定即结束。瞬态继续检查体积热容；采用密度与比热形式时检查 比热，密度已由定义校验保证为常量。本函数只读取参数表示，不求值或验证物理范围。 调用方应根据网格绑定结果选出实际参与分析的材料，再汇总各材料的判定。</p>
+<p>先查询导热系数是否存在全域常量。直接设置的常量以及无分段且已折叠的默认公式 均可用于常物性求解。存在显式分段、默认公式仍需解释执行或设置了有效温度区间时，该材料需要变物性路径。</p>
+<p>若导热系数具有无显式温区的全域常量，稳态可直接选择常物性路径。瞬态继续检查体积热容，采用密度与比热形式时检查 比热，密度已由定义校验保证为常量。本函数只读取参数表示，不求值或验证物理范围。 调用方应根据网格绑定结果选出实际参与分析的材料，再汇总各材料的判定。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">material</td><td>已通过定义校验的材料。 </td></tr>
@@ -3134,7 +3138,7 @@ Functions</h2></td></tr>
 <dl class="section pre"><dt>Precondition</dt><dd>材料已经通过与本次分析类型对应的定义校验。 </dd></dl>
 <dl class="retval"><dt>Return values</dt><dd>
   <table class="retval">
-    <tr><td class="paramname">true</td><td>分析使用的材料参数包含分段或仍需解释执行的公式。 </td></tr>
+    <tr><td class="paramname">true</td><td>分析使用的材料参数包含分段、仍需解释执行的公式或显式温度区间。 </td></tr>
     <tr><td class="paramname">false</td><td>该分析只使用常物性。</td></tr>
   </table>
   </dd>
@@ -3176,7 +3180,7 @@ Functions</h2></td></tr>
 <dl class="section user"><dt>材料、条件与选择范围</dt><dd>检查材料标识符和引用、正导热系数以及热容量的两种互斥表示。瞬态须提供体热容，或同时提供密度与比热。体域选择器须与分析同维，边界低一维。标量场按用途检查取值范围，允许时变的场还检查分段预算及已折叠数值。实际物理组、材料覆盖和外侧身份由 bindCase 核对。</dd></dl>
 <dl class="section user"><dt>分析时间与输出</dt><dd>瞬态要求初态和时间区间，检查起止、步长、上限及浮点时间是否可推进。求解配置检查容差、迭代上限、初猜和方法与预条件子的组合。输出部分核对必需温度场、重复项、热平衡容差以及监测与预算。</dd></dl>
 <dl class="section user"><dt>标量场和诊断定位</dt><dd></dd></dl>
-<p>密度使用有限且严格为正的常量。导热系数、比热和体积热容可提供已准备的温度函数。 检查每个已经折叠为常量的显式分段。只有显式区间无法覆盖全域时，才对已折叠的 默认公式执行正值检查。密度和比热都能取到全域常量时，另外检查乘积是否有限且为正。 依赖实际取样的数值约束属于求解路径。静态校验成功后，算例仍可能在热准备阶段因 活动材料需要变物性求解而退出。</p>
+<p>密度使用有限且严格为正的常量。导热系数、比热和体积热容可提供已准备的温度函数。 检查每个已经折叠为常量的显式分段。只有显式区间无法覆盖全域时，才对已折叠的 默认公式执行正值检查。密度和比热都能取到全域常量时，另外检查乘积是否有限且为正。 定义校验同时检查材料温度区间的端点和非线性求解配置。候选积分点的温度范围及物性正值由变物性求解路径检查。</p>
 <p>初温是有限非负常量。体源和外向热流允许带符号的有限值，规定温度、传热系数和环境温度 要求非负。源项与边界参数使用时间表达式，稳态要求全域常量。已折叠数值按字段检查； 依赖时刻的结果在实际取样时检查。各分段公式均有可定位的字段路径。</p>
 <p>maxStringBytes_ 按字符串的字节数计量。maxSelectorDepth_ 从每棵树的根节点计为 1。工况函数分段、材料函数分段和选择器节点与预检的顶层记录共用 maxValues_。字段校验可以累计多条错误，超长分支会提前停止遍历。调用方以 hasErrors() 判断能否继续，entries() 提供可保存的具体路径和原因。</p>
 <dl class="params"><dt>Parameters</dt><dd>

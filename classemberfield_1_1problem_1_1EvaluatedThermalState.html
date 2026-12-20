@@ -327,13 +327,13 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 
 <p>求值指定时刻的热源和边界，并归并约束。 </p>
-<p>检查时刻处于分析闭区间，按原定义索引求值体源、热流、对流和规定温度。随后沿约束来源段检查多个边界是否对同一自由度给出一致的温度，再写入约束数组。积分可按定义下标查取值，系统工厂按约束序使用温度。</p>
+<p>检查瞬态时刻处于分析闭区间，或稳态时刻等于零。按原定义索引求值体源、热流、对流和规定温度。随后沿约束来源段检查多个边界是否对同一自由度给出一致的温度，再写入约束数组。积分可按定义下标查取值，系统工厂按约束序使用温度。</p>
 <dl class="section user"><dt>数组含义</dt><dd></dd></dl>
 <p>每种自然边界只读取适用的数组槽。热流使用 <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html#a73f7692fcfda8338b149b2d041cbd671" title="查询自然边界的主参数样本。">primary()</a>，对流同时使用 <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html#a73f7692fcfda8338b149b2d041cbd671" title="查询自然边界的主参数样本。">primary()</a> 和 <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html#a2af8527f98fb54cfc43d4be5a9e8e0c2" title="查询对流环境温度样本。">ambient()</a>，规定温度经过约束来源检查后从 <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html#af23ea4ad6768dedd5889537428061dac" title="查询约束在快照时刻的规定值。">constraints()</a> 读取。后续快照保留同一索引布局，设备上下文据此比较变化。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">plan</td><td>非空的演化计划。 </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">time</td><td>求值时刻，单位 s。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">time</td><td>求值时刻，单位 s。瞬态须位于分析闭区间，变物性稳态传零。 </td></tr>
   </table>
   </dd>
 </dl>

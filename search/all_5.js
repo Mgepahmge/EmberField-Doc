@@ -174,7 +174,7 @@ var searchData=
   ['evaluatethermalstate_171',['evaluatethermalstate',['../namespaceemberfield_1_1problem.html#a6f92079dff89ca48580dbc6170966cfa',1,'emberfield::problem::evaluateThermalState()'],['../classemberfield_1_1problem_1_1EvaluatedThermalState.html#ae8e0ced73f38ddf45cbcecdbe5de731b',1,'emberfield::problem::EvaluatedThermalState::evaluateThermalState']]],
   ['evaluationcode_172',['EvaluationCode',['../namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959',1,'emberfield::fem']]],
   ['evaluationcodename_173',['evaluationCodeName',['../namespaceemberfield_1_1fem.html#a3399263c8f238a97003b804df69655a3',1,'emberfield::fem']]],
-  ['evaluationerror_174',['evaluationerror',['../classemberfield_1_1fem_1_1EvaluationError.html',1,'emberfield::fem::EvaluationError'],['../classemberfield_1_1fem_1_1EvaluationError.html#a46852a72ee9fb06377deb22fa80aa56b',1,'emberfield::fem::EvaluationError::EvaluationError()']]],
+  ['evaluationerror_174',['evaluationerror',['../classemberfield_1_1fem_1_1EvaluationError.html#a46852a72ee9fb06377deb22fa80aa56b',1,'emberfield::fem::EvaluationError::EvaluationError()'],['../classemberfield_1_1fem_1_1EvaluationError.html',1,'emberfield::fem::EvaluationError']]],
   ['evaluationerror_2ecuh_175',['EvaluationError.cuh',['../EvaluationError_8cuh.html',1,'']]],
   ['evaluationstage_176',['EvaluationStage',['../namespaceemberfield_1_1fem.html#a19975863e12d33d0460926a1c5ccfc1d',1,'emberfield::fem']]],
   ['event_5f_177',['event_',['../structemberfield_1_1problem_1_1ThermalScheduleState.html#a421d14fa6327306a677e116ded9c9259',1,'emberfield::problem::ThermalScheduleState']]],

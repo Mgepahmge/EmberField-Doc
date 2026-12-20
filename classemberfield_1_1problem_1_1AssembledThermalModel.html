@@ -119,7 +119,7 @@ Friends</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>持有施加规定温度前的设备矩阵和全局热载荷。 </p>
-<p><a class="el" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a228984a6c34e8ddb046a63e40ef0a10e" title="查询未消元的空间算子。">spatial()</a> 是导热与对流矩阵之和。load() 包含体源、外向热流和对流环境温度项。瞬态还携带与空间算子使用同一符号图的容量矩阵。系统构建器使用这些原始项形成稳态或时间离散系统，并另行施加约束。</p>
+<p>常物性模型的 <a class="el" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a228984a6c34e8ddb046a63e40ef0a10e" title="查询未消元的空间算子。">spatial()</a> 是导热与对流矩阵之和。变物性演化上下文发布的 <a class="el" href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a228984a6c34e8ddb046a63e40ef0a10e" title="查询未消元的空间算子。">spatial()</a> 只有随当前工况确定的对流贡献，导热及热容由候选评估器建立。load() 包含体源、外向热流和对流环境温度项。瞬态还携带与空间算子使用同一符号图的容量矩阵。系统构建器使用这些原始项形成稳态或时间离散系统，并另行施加约束。</p>
 <p>复制模型共享只读矩阵、向量和来源。时变组装发布带参数快照的模型，后处理使用同一快照解释载荷。旧模型仍持有其组装时的矩阵和载荷，即便演化上下文后来更新了缓存。</p>
 <dl class="section user"><dt>从组装到系统</dt><dd></dd></dl>
 <p>稳态工厂以空间项和载荷生成系统，瞬态工厂另外使用容量、实际步长及前一步温度。消元作用于派生系统，热平衡使用模型的原始矩阵与载荷计算规定温度反力。已有模型副本可通过各自的共享所有权跨组装保留。</p>
@@ -132,9 +132,9 @@ Friends</h2></td></tr>
 <div class="line">    }</div>
 <div class="line">    <span class="keywordflow">return</span> stiffness.rowCount();</div>
 <div class="line">}</div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html">emberfield::problem::AssembledThermalModel</a></div><div class="ttdoc">持有施加规定温度前的设备矩阵和全局热载荷。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:121</div></div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html_a228984a6c34e8ddb046a63e40ef0a10e"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a228984a6c34e8ddb046a63e40ef0a10e">emberfield::problem::AssembledThermalModel::spatial</a></div><div class="ttdeci">const assembly::Matrix &amp; spatial() const</div><div class="ttdoc">查询未消元的空间算子。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:140</div></div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html_aafa243b7f71689fe726016673770d9dd"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html#aafa243b7f71689fe726016673770d9dd">emberfield::problem::AssembledThermalModel::capacity</a></div><div class="ttdeci">const std::optional&lt; assembly::Matrix &gt; &amp; capacity() const</div><div class="ttdoc">查询模型的容量项。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:152</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html">emberfield::problem::AssembledThermalModel</a></div><div class="ttdoc">持有施加规定温度前的设备矩阵和全局热载荷。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:122</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html_a228984a6c34e8ddb046a63e40ef0a10e"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html#a228984a6c34e8ddb046a63e40ef0a10e">emberfield::problem::AssembledThermalModel::spatial</a></div><div class="ttdeci">const assembly::Matrix &amp; spatial() const</div><div class="ttdoc">查询未消元的空间算子。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:141</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1AssembledThermalModel_html_aafa243b7f71689fe726016673770d9dd"><div class="ttname"><a href="classemberfield_1_1problem_1_1AssembledThermalModel.html#aafa243b7f71689fe726016673770d9dd">emberfield::problem::AssembledThermalModel::capacity</a></div><div class="ttdeci">const std::optional&lt; assembly::Matrix &gt; &amp; capacity() const</div><div class="ttdoc">查询模型的容量项。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:153</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="aafa243b7f71689fe726016673770d9dd" name="aafa243b7f71689fe726016673770d9dd"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aafa243b7f71689fe726016673770d9dd">&#9670;&#160;</a></span>capacity()</h2>

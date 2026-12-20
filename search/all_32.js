@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['表格_0',['CSV 表格',['../md_docs_2result.html#autotoc_md41',1,'']]]
+  ['结果文件_0',['结果文件',['../md_docs_2result.html',1,'']]]
 ];

@@ -108,10 +108,10 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">拥有时刻参数和计划来源。  <a href="classemberfield_1_1problem_1_1EvaluatedThermalState.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalNumericState.html">emberfield::problem::ThermalNumericState</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有瞬态组装模型、确切参数快照和矩阵修订。  <a href="classemberfield_1_1problem_1_1ThermalNumericState.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有工况组装模型、确切参数快照和矩阵修订。  <a href="classemberfield_1_1problem_1_1ThermalNumericState.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalEvolutionContext.html">emberfield::problem::ThermalEvolutionContext</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">独占瞬态组装缓存并发布可独立保留的设备模型。  <a href="classemberfield_1_1problem_1_1ThermalEvolutionContext.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">独占固定体项及工况组装缓存，发布可独立保留的设备模型。  <a href="classemberfield_1_1problem_1_1ThermalEvolutionContext.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1ThermalTimeCursor.html">emberfield::problem::ThermalTimeCursor</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">沿名义网格和时变事件提出瞬态候选区间。  <a href="classemberfield_1_1problem_1_1ThermalTimeCursor.html#details">More...</a><br /></td></tr>
@@ -129,7 +129,7 @@ Namespaces</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:aa805622e10e5a2b4c8292a0e06e1c8ac" id="r_aa805622e10e5a2b4c8292a0e06e1c8ac"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1ThermalEvolutionPlan.html">ThermalEvolutionPlan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#aa805622e10e5a2b4c8292a0e06e1c8ac">emberfield::problem::buildThermalEvolutionPlan</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &gt; prepared, <a class="el" href="structemberfield_1_1problem_1_1ThermalAssemblyOptions.html">ThermalAssemblyOptions</a> options={})</td></tr>
-<tr class="memdesc:aa805622e10e5a2b4c8292a0e06e1c8ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">为瞬态算例建立符号映射和时间步切分事件。  <br /></td></tr>
+<tr class="memdesc:aa805622e10e5a2b4c8292a0e06e1c8ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">建立热组装符号映射，并为瞬态算例登记时间步切分事件。  <br /></td></tr>
 <tr class="separator:aa805622e10e5a2b4c8292a0e06e1c8ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6f92079dff89ca48580dbc6170966cfa" id="r_a6f92079dff89ca48580dbc6170966cfa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a6f92079dff89ca48580dbc6170966cfa">emberfield::problem::evaluateThermalState</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1ThermalEvolutionPlan.html">ThermalEvolutionPlan</a> &gt; plan, double time)</td></tr>
 <tr class="memdesc:a6f92079dff89ca48580dbc6170966cfa"><td class="mdescLeft">&#160;</td><td class="mdescRight">求值指定时刻的热源和边界，并归并约束。  <br /></td></tr>

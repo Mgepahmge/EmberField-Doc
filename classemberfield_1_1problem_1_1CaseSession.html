@@ -115,7 +115,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a39bfabb8275d150028315efaed72b1e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">为已构建的候选系统准备求解器和初猜。  <br /></td></tr>
 <tr class="separator:a39bfabb8275d150028315efaed72b1e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a766385e69d4856cd0d050ccac5f7f4d5" id="r_a766385e69d4856cd0d050ccac5f7f4d5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a766385e69d4856cd0d050ccac5f7f4d5">buildSystem</a> ()</td></tr>
-<tr class="memdesc:a766385e69d4856cd0d050ccac5f7f4d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">按当前候选构造已施加温度约束的线性系统。  <br /></td></tr>
+<tr class="memdesc:a766385e69d4856cd0d050ccac5f7f4d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">为当前候选构造线性系统或准备变物性评估器。  <br /></td></tr>
 <tr class="separator:a766385e69d4856cd0d050ccac5f7f4d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab8399bfd74304246df4a4e125fc1ac21" id="r_ab8399bfd74304246df4a4e125fc1ac21"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structemberfield_1_1problem_1_1TimeStep.html">TimeStep</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#ab8399bfd74304246df4a4e125fc1ac21">nextStep</a> () const</td></tr>
 <tr class="memdesc:ab8399bfd74304246df4a4e125fc1ac21"><td class="mdescLeft">&#160;</td><td class="mdescRight">预览瞬态游标当前可提出的区间。  <br /></td></tr>
@@ -123,8 +123,14 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a5133bb92092e2dc5b1228c7a7ac40534" id="r_a5133bb92092e2dc5b1228c7a7ac40534"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1SolveResult.html">SolveResult</a>&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a5133bb92092e2dc5b1228c7a7ac40534">solve</a> ()</td></tr>
 <tr class="memdesc:a5133bb92092e2dc5b1228c7a7ac40534"><td class="mdescLeft">&#160;</td><td class="mdescRight">求解当前候选并记录迭代收敛状态。  <br /></td></tr>
 <tr class="separator:a5133bb92092e2dc5b1228c7a7ac40534"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5619709a00c0efc5180a9d2ef3028cfd" id="r_a5619709a00c0efc5180a9d2ef3028cfd"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a5619709a00c0efc5180a9d2ef3028cfd">needsPicard</a> () const noexcept</td></tr>
+<tr class="memdesc:a5619709a00c0efc5180a9d2ef3028cfd"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询是否应使用变物性步内求解入口。  <br /></td></tr>
+<tr class="separator:a5619709a00c0efc5180a9d2ef3028cfd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4cdc214236d3294f0de9c71945f2a07d" id="r_a4cdc214236d3294f0de9c71945f2a07d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1thermal_1_1PicardReport.html">thermal::PicardReport</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a4cdc214236d3294f0de9c71945f2a07d">solveNonlinear</a> (const std::function&lt; bool()&gt; &amp;cancelled={})</td></tr>
+<tr class="memdesc:a4cdc214236d3294f0de9c71945f2a07d"><td class="mdescLeft">&#160;</td><td class="mdescRight">运行当前物理步的 Picard 迭代并保留收敛候选。  <br /></td></tr>
+<tr class="separator:a4cdc214236d3294f0de9c71945f2a07d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4b362c7a9e26a284365fa7a434798a37" id="r_a4b362c7a9e26a284365fa7a434798a37"><td class="memItemLeft" align="right" valign="top">std::pair&lt; double, double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a4b362c7a9e26a284365fa7a434798a37">check</a> ()</td></tr>
-<tr class="memdesc:a4b362c7a9e26a284365fa7a434798a37"><td class="mdescLeft">&#160;</td><td class="mdescRight">投影规定温度并复核当前候选的真实残差。  <br /></td></tr>
+<tr class="memdesc:a4b362c7a9e26a284365fa7a434798a37"><td class="mdescLeft">&#160;</td><td class="mdescRight">确认当前候选满足其求解路径的残差验收条件。  <br /></td></tr>
 <tr class="separator:a4b362c7a9e26a284365fa7a434798a37"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5d63a66ee1f0b8eb66470fbf62d05c80" id="r_a5d63a66ee1f0b8eb66470fbf62d05c80"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1ThermalFields.html">ThermalFields</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a5d63a66ee1f0b8eb66470fbf62d05c80">fields</a> (bool includeFrame, bool initial=false)</td></tr>
 <tr class="memdesc:a5d63a66ee1f0b8eb66470fbf62d05c80"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算瞬态初始结果或已通过残差复核的候选结果。  <br /></td></tr>
@@ -150,9 +156,9 @@ Public Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>管理一次热算例运行的设备资源、候选与已接受历史。 </p>
-<p>构造时共享准备对象并建立后处理和求解会话。assemble() 为稳态组装一次常量模型，为瞬态建立事件游标、固定体项、起点参数和初温。已组装的瞬态会话可在首个候选前单独读取初始结果。</p>
-<dl class="section user"><dt>候选与接受</dt><dd>每步按 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a92acc854e38ca4338394de1d4572ac9c" title="开始一个尚未接受的稳态候选或瞬态时间步。">beginStep()</a>、buildSystem()、setupSolve()、solve()、check()、fields()、commitStep() 执行。投影后的真实残差有限且不超过阈值才允许读取候选结果。fields() 计算所请求结果，commitStep() 才推进时间并携带候选温度作为历史前态。稳态采用同样的接受流程，提交后没有下一候选。</dd></dl>
-<dl class="section user"><dt>资源复用和生命周期</dt><dd>瞬态按参数变化复用已有组装数据，后向 Euler 系统计划检查空间矩阵、容量和实际跨度。求解器按矩阵修订和跨度决定是否重新 setup。会话独占可写状态并串行使用。两个观察者均由调用方持有，须覆盖会话回调。返回的模型和步引用反映会话当前状态，跨步保留数据时应取得自己的值或共享所有权。</dd></dl>
+<p>构造时共享准备对象并建立后处理和求解会话。assemble() 为常物性稳态组装完整模型，为变物性稳态在零时刻组装外载与对流贡献。瞬态建立事件游标、起点工况和初温。已组装的瞬态会话可在首个候选前单独读取初始结果。</p>
+<dl class="section user"><dt>候选与接受</dt><dd>每步依次调用 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a92acc854e38ca4338394de1d4572ac9c" title="开始一个尚未接受的稳态候选或瞬态时间步。">beginStep()</a>、buildSystem()、setupSolve()，再按 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a5619709a00c0efc5180a9d2ef3028cfd" title="查询是否应使用变物性步内求解入口。">needsPicard()</a> 选择 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a4cdc214236d3294f0de9c71945f2a07d" title="运行当前物理步的 Picard 迭代并保留收敛候选。">solveNonlinear()</a> 或 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a5133bb92092e2dc5b1228c7a7ac40534" title="求解当前候选并记录迭代收敛状态。">solve()</a>。收敛后依次调用 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a4b362c7a9e26a284365fa7a434798a37" title="确认当前候选满足其求解路径的残差验收条件。">check()</a>、fields()、commitStep()。投影后的真实残差有限且不超过阈值才允许读取候选结果。fields() 计算所请求结果，commitStep() 才推进时间并携带候选温度作为历史前态。稳态采用同样的接受流程，提交后没有下一候选。</dd></dl>
+<dl class="section user"><dt>资源复用和生命周期</dt><dd>瞬态按参数变化复用已有组装数据，后向 Euler 系统计划检查空间矩阵、容量和实际跨度。求解器按矩阵修订和跨度决定是否重新 setup。变物性候选在一个物理步内复用设备积分几何、材料程序和固定工况。每个冻结子问题按该轮矩阵准备线性求解。会话独占可写状态并串行使用。两个观察者均由调用方持有，须覆盖会话回调。返回的模型和步引用反映会话当前状态，跨步保留数据时应取得自己的值或共享所有权。</dd></dl>
 <dl class="section user"><dt>稳态、瞬态及观测</dt><dd></dd></dl>
 <p>稳态的一次候选使用空时间槽。瞬态 start_ 对应的初始状态来自已验证初温，可用 fields(includeFrame, true) 在开始第一步前取得。每个瞬态候选在步末冻结物理参数。下一时间候选可以用 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#ab8399bfd74304246df4a4e125fc1ac21" title="预览瞬态游标当前可提出的区间。">nextStep()</a> 预览，表达式分段事件由游标管理。事件可能缩短实际跨度，组装与求解应使用同一个 TimeStep。</p>
 <p>停止迭代时，调用方可以结束当前会话。迭代失败、残差复核失败或后处理抛出异常的候选都无法通过完整提交前置条件。组装模型和候选系统属于运行资源，fields() 返回的场、监测及热平衡供上层保存或发布。热平衡的 warning 状态由调用方处理，提交契约检查的是残差和后处理是否完成。</p>
@@ -169,9 +175,16 @@ Public Member Functions</h2></td></tr>
 <div class="line">    <span class="keywordflow">while</span> (session.beginStep()) {</div>
 <div class="line">        session.buildSystem();</div>
 <div class="line">        session.setupSolve();</div>
-<div class="line">        <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_function" href="classemberfield_1_1problem_1_1CaseSession.html#a5133bb92092e2dc5b1228c7a7ac40534">solve</a> = session.solve();</div>
-<div class="line">        <span class="keywordflow">if</span> (<a class="code hl_function" href="classemberfield_1_1problem_1_1CaseSession.html#a5133bb92092e2dc5b1228c7a7ac40534">solve</a>.status_ != <a class="code hl_enumvalue" href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec">emberfield::SolveStatus::Converged</a>) {</div>
-<div class="line">            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line">        <span class="keywordflow">if</span> (session.needsPicard()) {</div>
+<div class="line">            <span class="keyword">const</span> <span class="keyword">auto</span> report = session.solveNonlinear();</div>
+<div class="line">            <span class="keywordflow">if</span> (report.status_ != <a class="code hl_enumvalue" href="namespaceemberfield_1_1thermal.html#aa9048b0d5f05ecc7591d0ea37daa8f63a7de33615d7fbc1cb7bc608d12f1993d2">emberfield::thermal::PicardStatus::converged</a>) {</div>
+<div class="line">                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line">            }</div>
+<div class="line">        } <span class="keywordflow">else</span> {</div>
+<div class="line">            <span class="keyword">const</span> <span class="keyword">auto</span> report = session.solve();</div>
+<div class="line">            <span class="keywordflow">if</span> (report.status_ != <a class="code hl_enumvalue" href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec">emberfield::SolveStatus::Converged</a>) {</div>
+<div class="line">                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line">            }</div>
 <div class="line">        }</div>
 <div class="line"> </div>
 <div class="line">        <span class="keyword">const</span> <span class="keyword">auto</span> [residual, tolerance] = session.check();</div>
@@ -185,8 +198,8 @@ Public Member Functions</h2></td></tr>
 <div class="line">    }</div>
 <div class="line">    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1CaseSession_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1CaseSession.html">emberfield::problem::CaseSession</a></div><div class="ttdoc">管理一次热算例运行的设备资源、候选与已接受历史。</div><div class="ttdef"><b>Definition</b> Session.cuh:138</div></div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1CaseSession_html_a5133bb92092e2dc5b1228c7a7ac40534"><div class="ttname"><a href="classemberfield_1_1problem_1_1CaseSession.html#a5133bb92092e2dc5b1228c7a7ac40534">emberfield::problem::CaseSession::solve</a></div><div class="ttdeci">SolveResult&lt; double &gt; solve()</div><div class="ttdoc">求解当前候选并记录迭代收敛状态。</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1CaseSession_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1CaseSession.html">emberfield::problem::CaseSession</a></div><div class="ttdoc">管理一次热算例运行的设备资源、候选与已接受历史。</div><div class="ttdef"><b>Definition</b> Session.cuh:146</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_aa9048b0d5f05ecc7591d0ea37daa8f63a7de33615d7fbc1cb7bc608d12f1993d2"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#aa9048b0d5f05ecc7591d0ea37daa8f63a7de33615d7fbc1cb7bc608d12f1993d2">emberfield::thermal::PicardStatus::converged</a></div><div class="ttdeci">@ converged</div><div class="ttdoc">真实残差加焓差误差估计满足阈值。</div></div>
 <div class="ttc" id="anamespaceemberfield_html_ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec"><div class="ttname"><a href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec">emberfield::SolveStatus::Converged</a></div><div class="ttdeci">@ Converged</div><div class="ttdoc">真实残差在停止阈值内。</div></div>
 <div class="ttc" id="astructemberfield_1_1problem_1_1ThermalAssemblyOptions_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ThermalAssemblyOptions.html">emberfield::problem::ThermalAssemblyOptions</a></div><div class="ttdoc">配置符号组装规模和设备积分批规模。</div><div class="ttdef"><b>Definition</b> Assembly.cuh:31</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
@@ -331,7 +344,7 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>组装稳态模型或建立瞬态起始模型。 </p>
-<p>稳态执行符号及数值组装。瞬态建立事件计划与时间游标，组装起点参数对应的模型，并将规定的初温上传为历史向量。成功后可生成候选。组装异常可能留下部分运行资源，调用方可销毁会话并用原准备对象创建新会话。</p>
+<p>常物性稳态执行完整组装。变物性稳态在零时刻建立外载与对流贡献。瞬态建立事件计划与时间游标，组装起点参数对应的模型，并将规定的初温上传为历史向量。成功后可生成候选。组装异常可能留下部分运行资源，调用方可销毁会话并用原准备对象创建新会话。</p>
 <dl class="section user"><dt>启动后的状态</dt><dd></dd></dl>
 <p>稳态模型可立即进入唯一候选。瞬态初始化还会把起始模型和参数保存在会话中，上传全温度空间初值后才形成可用于首步的历史。完成后 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#aea478435e01e1d8f9e5b9438fb2eb927" title="查询时间游标计数的计划步数。">plannedSteps()</a> 返回事件切分后的步数，eventCount() 返回区间内部事件数量。</p>
 <dl class="exception"><dt>Exceptions</dt><dd>
@@ -401,9 +414,10 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>按当前候选构造已施加温度约束的线性系统。 </p>
+<p>为当前候选构造线性系统或准备变物性评估器。 </p>
 <p>稳态检查分量锚定并施加规定温度。瞬态借用已接受温度和起点快照，以末态模型及实际跨度形成后向 Euler 系统。空间矩阵、容量及确切跨度匹配时复用系统计划，再生成当前右端。</p>
-<p>系统矩阵计划的复用要同时匹配计划身份、空间矩阵地址、容量矩阵地址和精确实际跨度。即使命中，仍会从最新载荷、前态及末态规定温度重新形成右端。</p>
+<p>变物性分支先核对稳态各分量是否锚定，再准备活动材料的设备程序、积分几何、工况与约束映射。瞬态评估器同时取得已接受温度和实际跨度，供每轮计算焓差。</p>
+<p>常物性系统矩阵计划的复用要同时匹配计划身份、空间矩阵地址、容量矩阵地址和精确实际跨度。即使命中，仍会从最新载荷、前态及末态规定温度重新形成右端。</p>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">std::logic_error</td><td>无候选或系统已建立。 </td></tr>
@@ -432,10 +446,10 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>投影规定温度并复核当前候选的真实残差。 </p>
-<p>按当前步终点的约束值或稳态规定值投影温度。用实际系统重算残差范数，并与绝对容差和相对容差乘右端范数中的较大值比较。有限残差不超过阈值时才标记为通过。</p>
-<p>复核是在当前候选被精确写回规定温度之后进行。返回的数值应由调用方读取以决定是否继续。失败候选在 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a5d63a66ee1f0b8eb66470fbf62d05c80" title="计算瞬态初始结果或已通过残差复核的候选结果。">fields()</a> 和 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a5ea938c0473799b525c46eefe890a9dd" title="提交已经复核且完成后处理的候选步。">commitStep()</a> 的前置状态检查中被拒绝。</p>
-<dl class="section return"><dt>Returns</dt><dd>依次为真实残差二范数和接受阈值。 </dd></dl>
+<p>确认当前候选满足其求解路径的残差验收条件。 </p>
+<p>常物性路径按当前步终点的约束值或稳态规定值投影温度。用实际系统重算残差范数，并与绝对容差和相对容差乘右端范数中的较大值比较。有限残差不超过阈值时才标记为通过。</p>
+<p>变物性路径读取 Picard 在投影后候选上得到的验收结果，返回自由行残差与焓差误差功率估计之和及外层阈值。返回的数值应由调用方读取以决定是否继续。失败候选在 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a5d63a66ee1f0b8eb66470fbf62d05c80" title="计算瞬态初始结果或已通过残差复核的候选结果。">fields()</a> 和 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a5ea938c0473799b525c46eefe890a9dd" title="提交已经复核且完成后处理的候选步。">commitStep()</a> 的前置状态检查中被拒绝。</p>
+<dl class="section return"><dt>Returns</dt><dd>依次为当前路径的验收量和与其对应的阈值。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">std::logic_error</td><td>候选尚未收敛。 </td></tr>
@@ -463,7 +477,7 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>提交已经复核且完成后处理的候选步。 </p>
-<p>瞬态先复制候选温度，接受时间区间后移入历史并更新前态快照。稳态将唯一候选标记为已提交。随后退出待提交状态，可再次查询是否还有后继候选。</p>
+<p>常物性瞬态先复制候选温度，再接受时间区间并更新历史。变物性瞬态在游标接受后将已持有的收敛温度移入历史。两条路径均将本步工况更新为历史快照。稳态将唯一候选标记为已提交。随后退出待提交状态，可再次查询是否还有后继候选。</p>
 <p>游标接受成功后，下一步使用本次候选温度及其参数作为历史。会话保留最近读取的步信息，已接受与待提交状态由后续 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a92acc854e38ca4338394de1d4572ac9c" title="开始一个尚未接受的稳态候选或瞬态时间步。">beginStep()</a> 和提交顺序管理。</p>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
@@ -499,7 +513,7 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>查询分析区间内部的事件数。 </p>
-<dl class="section return"><dt>Returns</dt><dd>严格位于起止时刻之间的事件数量，演化计划未建立时为零。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>严格位于起止时刻之间的事件数量。稳态或演化计划未建立时为零。 </dd></dl>
 
 </div>
 </div>
@@ -530,7 +544,7 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>计算瞬态初始结果或已通过残差复核的候选结果。 </p>
-<p>初始路径仅在瞬态组装后、开启候选前且尚未提交时使用。候选路径要求 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a4b362c7a9e26a284365fa7a434798a37" title="投影规定温度并复核当前候选的真实残差。">check()</a> 通过，瞬态会借用已接受前态及实际步长计算热平衡。关闭场快照时仍求监测、极值和热平衡。候选后处理成功后允许提交。</p>
+<p>初始路径仅在瞬态组装后、开启候选前且尚未提交时使用。候选路径要求 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a4b362c7a9e26a284365fa7a434798a37" title="确认当前候选满足其求解路径的残差验收条件。">check()</a> 通过。常物性瞬态借用已接受前态及实际跨度计算热平衡。变物性候选支持节点温度和温度监测，已启用的热平衡记录为 unavailable。关闭场快照时仍返回极值、监测和热平衡记录。候选后处理成功后允许提交。</p>
 <dl class="section user"><dt>结果读取与提交</dt><dd></dd></dl>
 <p>初始结果用步号 0，读取后仍可开始第一步。候选后处理成功记录完成标志，得到的结果在 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a5ea938c0473799b525c46eefe890a9dd" title="提交已经复核且完成后处理的候选步。">commitStep()</a> 后仍可由调用方保留。热平衡和监测可以在没有场快照时正常生成。</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -578,7 +592,35 @@ Public Member Functions</h2></td></tr>
 
 <p>借用会话当前的已组装模型。 </p>
 <dl class="section pre"><dt>Precondition</dt><dd>已成功调用 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#af71bf8c49b1f1333c5661dcff47ab5f5" title="组装稳态模型或建立瞬态起始模型。">assemble()</a>。 </dd></dl>
-<dl class="section return"><dt>Returns</dt><dd>当前模型的引用。瞬态开始新候选时会更新模型。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>当前模型的引用。变物性路径中的模型只含固定对流和外载， 温度相关贡献由候选评估器持有。瞬态开始新候选时会更新模型。 </dd></dl>
+
+</div>
+</div>
+<a id="a5619709a00c0efc5180a9d2ef3028cfd" name="a5619709a00c0efc5180a9d2ef3028cfd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5619709a00c0efc5180a9d2ef3028cfd">&#9670;&#160;</a></span>needsPicard()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool emberfield::problem::CaseSession::needsPicard </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>查询是否应使用变物性步内求解入口。 </p>
+<dl class="section return"><dt>Returns</dt><dd>活动物性要求逐候选取样时为 true。构造后即可查询，整个会话期间保持一致。 </dd></dl>
 
 </div>
 </div>
@@ -710,7 +752,7 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>为已构建的候选系统准备求解器和初猜。 </p>
-<p>向求解会话传递矩阵修订和可选实际步长。瞬态可按配置使用上一个已接受温度，稳态使用零初猜。成功后可以调用 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a5133bb92092e2dc5b1228c7a7ac40534" title="求解当前候选并记录迭代收敛状态。">solve()</a>。</p>
+<p>向求解会话传递矩阵修订和可选实际步长。常物性瞬态可按配置使用上一个已接受温度，稳态使用零初猜。常物性分支随后调用 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a5133bb92092e2dc5b1228c7a7ac40534" title="求解当前候选并记录迭代收敛状态。">solve()</a>。变物性分支在此登记候选已就绪，由 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a4cdc214236d3294f0de9c71945f2a07d" title="运行当前物理步的 Picard 迭代并保留收敛候选。">solveNonlinear()</a> 建立初猜并在迭代中准备各个冻结线性系统。</p>
 <p>求解会话在修订号及实际跨度均未变化时复用已有矩阵资源。候选初猜每次初始化，因此右端变化也能搭配原矩阵资源重新求解。</p>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
@@ -740,15 +782,55 @@ Public Member Functions</h2></td></tr>
 
 <p>求解当前候选并记录迭代收敛状态。 </p>
 <p>使用本候选的系统右端，近似温度由内部求解会话持有。只有迭代收敛后才可投影并复核。未收敛时已接受历史仍停在原位置。</p>
-<p>未收敛结果保留候选内部近似解，候选仍处于待解决状态。再次调用时以当前近似解为起点。只有 <a class="el" href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec" title="真实残差在停止阈值内。">SolveStatus::Converged</a> 使 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a4b362c7a9e26a284365fa7a434798a37" title="投影规定温度并复核当前候选的真实残差。">check()</a> 可以继续执行。</p>
+<p>未收敛结果保留候选内部近似解，候选仍处于待解决状态。再次调用时以当前近似解为起点。只有 <a class="el" href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec" title="真实残差在停止阈值内。">SolveStatus::Converged</a> 使 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a4b362c7a9e26a284365fa7a434798a37" title="确认当前候选满足其求解路径的残差验收条件。">check()</a> 可以继续执行。</p>
 <dl class="section return"><dt>Returns</dt><dd>求解结果，包括迭代状态、次数和残差信息。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::logic_error</td><td>未准备当前求解或候选已经收敛。 </td></tr>
+    <tr><td class="paramname">std::logic_error</td><td>未准备当前求解、候选已经收敛或当前材料路径要求调用 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a4cdc214236d3294f0de9c71945f2a07d" title="运行当前物理步的 Picard 迭代并保留收敛候选。">solveNonlinear()</a>。 </td></tr>
     <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备求解失败。 </td></tr>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a4cdc214236d3294f0de9c71945f2a07d" name="a4cdc214236d3294f0de9c71945f2a07d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4cdc214236d3294f0de9c71945f2a07d">&#9670;&#160;</a></span>solveNonlinear()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structemberfield_1_1thermal_1_1PicardReport.html">thermal::PicardReport</a> emberfield::problem::CaseSession::solveNonlinear </td>
+          <td>(</td>
+          <td class="paramtype">const std::function&lt; bool()&gt; &amp;&#160;</td>
+          <td class="paramname"><em>cancelled</em> = <code>{}</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>运行当前物理步的 Picard 迭代并保留收敛候选。 </p>
+<p>瞬态从上一已接受温度开始，使用候选步末工况与实际跨度。稳态使用配置指定的统一初猜，省略时取规定温度极值的中点，或取正对流环境温度极值的中点。步内求解先投影规定温度，每轮从积分点物性构造冻结系统，并在新候选上复核真实残差。</p>
+<p>收敛时会话持有候选温度，供 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a4b362c7a9e26a284365fa7a434798a37" title="确认当前候选满足其求解路径的残差验收条件。">check()</a> 和 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a5d63a66ee1f0b8eb66470fbf62d05c80" title="计算瞬态初始结果或已通过残差复核的候选结果。">fields()</a> 消费。取消、停滞、迭代用尽或冻结线性求解失败时，报告给出停止状态，已接受温度和时间保持在原位置。对同一个未收敛候选再次调用时，从该步的原始初猜重新开始。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">cancelled</td><td>可空的取消谓词。返回 true 时请求在步内检查点停止，回调在本次调用期间借用。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>当前候选需要变物性求解，且已成功调用 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a39bfabb8275d150028315efaed72b1e8" title="为已构建的候选系统准备求解器和初猜。">setupSolve()</a>。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>Picard 停止状态、外层接受阈值及已有的候选残差和线性诊断。收敛结果须经过 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a4b362c7a9e26a284365fa7a434798a37" title="确认当前候选满足其求解路径的残差验收条件。">check()</a> 和 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a5d63a66ee1f0b8eb66470fbf62d05c80" title="计算瞬态初始结果或已通过残差复核的候选结果。">fields()</a> 才能提交。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::logic_error</td><td>材料路径不符、候选未准备或已经收敛。 </td></tr>
+    <tr><td class="paramname">std::domain_error</td><td>无法确定稳态初猜。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1systems_1_1CandidateAssemblyError.html" title="报告首个不可用于全局装配的体单元。">systems::CandidateAssemblyError</a></td><td>积分点取样或变物性单元积分失败，异常保留活动单元下标和计算状态。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>变物性求解的设备操作失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespaceemberfield_1_1problem.html#ad024211bcbd3f246c751cce91d9fe904" title="复用候选评估及现有线性求解器，完成一整个 Picard 步。">solvePicardStep</a> </dd></dl>
 
 </div>
 </div>

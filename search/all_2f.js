@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['算例配置_0',['算例配置',['../md_docs_2case.html',1,'']]]
+  ['瞬态工况取样_0',['瞬态工况取样',['../md_docs_2case.html#autotoc_md27',1,'']]]
 ];

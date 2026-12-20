@@ -111,6 +111,15 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:adee0ad898c858c37eaccbb97cf16c8e9" id="r_adee0ad898c858c37eaccbb97cf16c8e9"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="namespaceemberfield_1_1problem.html#ac7c5fcbfafdedb6c821fe30e0f151ff2">MaterialField</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1Material.html#adee0ad898c858c37eaccbb97cf16c8e9">volumetricHeatCapacity_</a></td></tr>
 <tr class="memdesc:adee0ad898c858c37eaccbb97cf16c8e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">可选体热容，单位 J/(m³·K)，与密度和比热表示互斥。  <br /></td></tr>
 <tr class="separator:adee0ad898c858c37eaccbb97cf16c8e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a78d50b6e3df7147b0e217edec1c2011c" id="r_a78d50b6e3df7147b0e217edec1c2011c"><td class="memItemLeft" align="right" valign="top">std::optional&lt; std::array&lt; double, 2 &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1Material.html#a78d50b6e3df7147b0e217edec1c2011c">conductivityRange_</a></td></tr>
+<tr class="memdesc:a78d50b6e3df7147b0e217edec1c2011c"><td class="mdescLeft">&#160;</td><td class="mdescRight">导热率的闭合有效温区，单位 K。  <br /></td></tr>
+<tr class="separator:a78d50b6e3df7147b0e217edec1c2011c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4119da91159a6ca7793dcfa8247347e6" id="r_a4119da91159a6ca7793dcfa8247347e6"><td class="memItemLeft" align="right" valign="top">std::optional&lt; std::array&lt; double, 2 &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1Material.html#a4119da91159a6ca7793dcfa8247347e6">specificHeatRange_</a></td></tr>
+<tr class="memdesc:a4119da91159a6ca7793dcfa8247347e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">质量比热的闭合有效温区，单位 K。  <br /></td></tr>
+<tr class="separator:a4119da91159a6ca7793dcfa8247347e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a88b6fe31f5d193364a1874e50564b16c" id="r_a88b6fe31f5d193364a1874e50564b16c"><td class="memItemLeft" align="right" valign="top">std::optional&lt; std::array&lt; double, 2 &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1Material.html#a88b6fe31f5d193364a1874e50564b16c">volumetricHeatCapacityRange_</a></td></tr>
+<tr class="memdesc:a88b6fe31f5d193364a1874e50564b16c"><td class="mdescLeft">&#160;</td><td class="mdescRight">体积热容的闭合有效温区，单位 K。  <br /></td></tr>
+<tr class="separator:a88b6fe31f5d193364a1874e50564b16c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>保存可被多个活动区域引用的热材料及其绝对温度关系。 </p>
@@ -123,8 +132,10 @@ Public Attributes</h2></td></tr>
 <div class="line">material.volumetricHeatCapacity_ = <a class="code hl_struct" href="structemberfield_1_1problem_1_1ConstantScalar.html">emberfield::problem::ConstantScalar</a>{3.9e6};</div>
 <div class="line"><span class="comment">// 将 material 加入算例的材料库，并在材料分配中引用 solid。</span></div>
 <div class="ttc" id="astructemberfield_1_1problem_1_1ConstantScalar_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1ConstantScalar.html">emberfield::problem::ConstantScalar</a></div><div class="ttdoc">保存一个与时间无关的物理值，默认值为零，单位由使用字段决定。</div><div class="ttdef"><b>Definition</b> ScalarField.cuh:21</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1Material_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1Material.html">emberfield::problem::Material</a></div><div class="ttdoc">保存可被多个活动区域引用的热材料及其绝对温度关系。</div><div class="ttdef"><b>Definition</b> Definition.cuh:140</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1Material_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1Material.html">emberfield::problem::Material</a></div><div class="ttdoc">保存可被多个活动区域引用的热材料及其绝对温度关系。</div><div class="ttdef"><b>Definition</b> Definition.cuh:146</div></div>
 </div><!-- fragment --></dd></dl>
+<dl class="section user"><dt>有效温区</dt><dd>三个可选温区分别约束对应材料函数的输入。按 [下界, 上界] 顺序保存有限绝对温度，单位 K，下界非负且严格小于上界。两端均可取。温区用于积分点的物理有效性检查，表达式内部仍以左闭右开的分段选择公式。温区缺省时，材料求值接受全部有限非负温度。</dd></dl>
+<p>有效温区属于具体物性。活动单元使用的物性一旦声明温区，即使公式已折叠成常量也走候选取样路径。稳态只使用导热率及其温区。瞬态再使用体热容，或以常量密度和比热计算蓄热。</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="namespaceemberfield_1_1problem.html#ac7c5fcbfafdedb6c821fe30e0f151ff2" title="以绝对温度为形参的材料标量场。">emberfield::problem::MaterialField</a> </dd>
 <dd>
 <a class="el" href="structemberfield_1_1problem_1_1MaterialAssignment.html" title="将活动域内的一个同维区域关联到既有材料标识。">emberfield::problem::MaterialAssignment</a> </dd></dl>
@@ -142,6 +153,22 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>导热率，单位 W/(m·K)，有效取值须严格为正。 </p>
+
+</div>
+</div>
+<a id="a78d50b6e3df7147b0e217edec1c2011c" name="a78d50b6e3df7147b0e217edec1c2011c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a78d50b6e3df7147b0e217edec1c2011c">&#9670;&#160;</a></span>conductivityRange_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt;std::array&lt;double, 2&gt; &gt; emberfield::problem::Material::conductivityRange_</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>导热率的闭合有效温区，单位 K。 </p>
 
 </div>
 </div>
@@ -209,6 +236,22 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a4119da91159a6ca7793dcfa8247347e6" name="a4119da91159a6ca7793dcfa8247347e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4119da91159a6ca7793dcfa8247347e6">&#9670;&#160;</a></span>specificHeatRange_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt;std::array&lt;double, 2&gt; &gt; emberfield::problem::Material::specificHeatRange_</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>质量比热的闭合有效温区，单位 K。 </p>
+
+</div>
+</div>
 <a id="adee0ad898c858c37eaccbb97cf16c8e9" name="adee0ad898c858c37eaccbb97cf16c8e9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adee0ad898c858c37eaccbb97cf16c8e9">&#9670;&#160;</a></span>volumetricHeatCapacity_</h2>
 
@@ -222,6 +265,22 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>可选体热容，单位 J/(m³·K)，与密度和比热表示互斥。 </p>
+
+</div>
+</div>
+<a id="a88b6fe31f5d193364a1874e50564b16c" name="a88b6fe31f5d193364a1874e50564b16c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88b6fe31f5d193364a1874e50564b16c">&#9670;&#160;</a></span>volumetricHeatCapacityRange_</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt;std::array&lt;double, 2&gt; &gt; emberfield::problem::Material::volumetricHeatCapacityRange_</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>体积热容的闭合有效温区，单位 K。 </p>
 
 </div>
 </div>

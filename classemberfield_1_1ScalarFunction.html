@@ -96,6 +96,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a215ab2b0429dde693f17f2dbcca27380" id="r_a215ab2b0429dde693f17f2dbcca27380"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1ScalarFunction.html#a215ab2b0429dde693f17f2dbcca27380">ScalarFunction</a> (std::string_view argument, std::string_view fallback, std::span&lt; const <a class="el" href="structemberfield_1_1expression_1_1SegmentDefinition.html">expression::SegmentDefinition</a> &gt; segments={})</td></tr>
 <tr class="memdesc:a215ab2b0429dde693f17f2dbcca27380"><td class="mdescLeft">&#160;</td><td class="mdescRight">准备形参、默认式和可选的分段公式。  <br /></td></tr>
 <tr class="separator:a215ab2b0429dde693f17f2dbcca27380"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad581e52318fb70934e9b3c6b1970dcb2" id="r_ad581e52318fb70934e9b3c6b1970dcb2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1ScalarFunction.html#ad581e52318fb70934e9b3c6b1970dcb2">ScalarFunction</a> (const <a class="el" href="classemberfield_1_1expression_1_1PreparedFunction.html">expression::PreparedFunction</a> &amp;prepared)</td></tr>
+<tr class="memdesc:ad581e52318fb70934e9b3c6b1970dcb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">从已准备的表达式复制主机执行程序。  <br /></td></tr>
+<tr class="separator:ad581e52318fb70934e9b3c6b1970dcb2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5b010a59d9474f50da7dce09d032458f" id="r_a5b010a59d9474f50da7dce09d032458f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1expression_1_1Result.html">expression::Result</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1ScalarFunction.html#a5b010a59d9474f50da7dce09d032458f">evaluate</a> (double input) const noexcept</td></tr>
 <tr class="memdesc:a5b010a59d9474f50da7dce09d032458f"><td class="mdescLeft">&#160;</td><td class="mdescRight">在主机执行一次标量求值。  <br /></td></tr>
 <tr class="separator:a5b010a59d9474f50da7dce09d032458f"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -139,7 +142,7 @@ Public Member Functions</h2></td></tr>
 <a class="el" href="namespaceemberfield_1_1expression.html#a2439c6dbd2d715e4e5a2b4c06f1019f0" title="表示一次求值的数值状态。">emberfield::expression::Status</a> </dd></dl>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a215ab2b0429dde693f17f2dbcca27380" name="a215ab2b0429dde693f17f2dbcca27380"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a215ab2b0429dde693f17f2dbcca27380">&#9670;&#160;</a></span>ScalarFunction()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a215ab2b0429dde693f17f2dbcca27380">&#9670;&#160;</a></span>ScalarFunction() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -188,6 +191,47 @@ Public Member Functions</h2></td></tr>
   </dd>
 </dl>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="namespaceemberfield_1_1expression.html#a10868034ed0121b498cef6844d678f14" title="验证分段定义并将全部公式转换成可执行程序。">emberfield::expression::compile</a> </dd></dl>
+
+</div>
+</div>
+<a id="ad581e52318fb70934e9b3c6b1970dcb2" name="ad581e52318fb70934e9b3c6b1970dcb2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad581e52318fb70934e9b3c6b1970dcb2">&#9670;&#160;</a></span>ScalarFunction() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">emberfield::ScalarFunction::ScalarFunction </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1expression_1_1PreparedFunction.html">expression::PreparedFunction</a> &amp;&#160;</td>
+          <td class="paramname"><em>prepared</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>从已准备的表达式复制主机执行程序。 </p>
+<p>复用准备阶段生成的指令、分段索引和常量折叠结果。构造完成后函数拥有独立的主机程序，可直接求值，也可交给设备计划上传。输入对象只在构造期间借用。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">prepared</td><td>已校验并完成常量折叠的表达式。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::bad_alloc</td><td>复制程序所需的主机内存分配失败。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

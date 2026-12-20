@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['边界条件_0',['边界条件',['../md_docs_2case.html#autotoc_md28',1,'']]]
+  ['资源限制配置_0',['资源限制配置',['../md_docs_2limits.html',1,'']]]
 ];

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['输出设置_0',['输出设置',['../md_docs_2case.html#autotoc_md30',1,'']]]
+  ['贡献_0',['贡献',['../index.html#autotoc_md8',1,'']]]
 ];
