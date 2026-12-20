@@ -2,9 +2,9 @@ var searchData=
 [
   ['samples_2ecuh_0',['Samples.cuh',['../Samples_8cuh.html',1,'']]],
   ['scalar_2ecuh_1',['Scalar.cuh',['../Scalar_8cuh.html',1,'']]],
-  ['scalarfield_2ecuh_2',['ScalarField.cuh',['../ScalarField_8cuh.html',1,'']]],
+  ['scalarfield_2ecuh_2',['scalarfield.cuh',['../DataStructure_2Case_2ScalarField_8cuh.html',1,'(Global Namespace)'],['../Algorithms_2Thermal_2ScalarField_8cuh.html',1,'(Global Namespace)']]],
   ['scalarfunction_2ecuh_3',['ScalarFunction.cuh',['../ScalarFunction_8cuh.html',1,'']]],
-  ['scatter_2ecuh_4',['scatter.cuh',['../Algorithms_2FEM_2Scatter_8cuh.html',1,'(Global Namespace)'],['../Operators_2Assembly_2Scatter_8cuh.html',1,'(Global Namespace)'],['../Kernel_2Assembly_2Scatter_8cuh.html',1,'(Global Namespace)']]],
+  ['scatter_2ecuh_4',['scatter.cuh',['../Algorithms_2FEM_2Scatter_8cuh.html',1,'(Global Namespace)'],['../Kernel_2Assembly_2Scatter_8cuh.html',1,'(Global Namespace)'],['../Operators_2Assembly_2Scatter_8cuh.html',1,'(Global Namespace)']]],
   ['session_2ecuh_5',['Session.cuh',['../Session_8cuh.html',1,'']]],
   ['simplexlocation_2ecuh_6',['SimplexLocation.cuh',['../SimplexLocation_8cuh.html',1,'']]],
   ['smoothedcorrection_2ecuh_7',['SmoothedCorrection.cuh',['../SmoothedCorrection_8cuh.html',1,'']]],

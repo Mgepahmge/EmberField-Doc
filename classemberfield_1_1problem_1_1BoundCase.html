@@ -131,7 +131,7 @@ Friends</h2></td></tr>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html_a58f7268ec53ed602f9c9aa6db21f396b"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a58f7268ec53ed602f9c9aa6db21f396b">emberfield::problem::bindCase</a></div><div class="ttdeci">BindResult bindCase(const CaseDefinition &amp;definition, std::shared_ptr&lt; const mesh::Mesh &gt; mesh, CaseLimits limits={})</div><div class="ttdoc">将内存算例的活动域、材料和热条件解析到共享网格。</div></div>
 <div class="ttc" id="astructemberfield_1_1problem_1_1BindingData_html_a1ef89e473975f095fb42e97126d5b172"><div class="ttname"><a href="structemberfield_1_1problem_1_1BindingData.html#a1ef89e473975f095fb42e97126d5b172">emberfield::problem::BindingData::mesh_</a></div><div class="ttdeci">std::shared_ptr&lt; const mesh::Mesh &gt; mesh_</div><div class="ttdoc">不可变网格所有权。</div><div class="ttdef"><b>Definition</b> Binding.cuh:82</div></div>
 <div class="ttc" id="astructemberfield_1_1problem_1_1BindingData_html_aebe380590e4237fa957bc424b73ea3bf"><div class="ttname"><a href="structemberfield_1_1problem_1_1BindingData.html#aebe380590e4237fa957bc424b73ea3bf">emberfield::problem::BindingData::active_</a></div><div class="ttdeci">std::vector&lt; mesh::CellRef &gt; active_</div><div class="ttdoc">活动单元稳定顺序。</div><div class="ttdef"><b>Definition</b> Binding.cuh:84</div></div>
-<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html">emberfield::problem::CaseDefinition</a></div><div class="ttdoc">持有热传导算例的完整内存定义。</div><div class="ttdef"><b>Definition</b> Definition.cuh:506</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1CaseDefinition_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1CaseDefinition.html">emberfield::problem::CaseDefinition</a></div><div class="ttdoc">持有热传导算例的完整内存定义。</div><div class="ttdef"><b>Definition</b> Definition.cuh:504</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="aaa50607e6f0c565593940ab3fcee5146" name="aaa50607e6f0c565593940ab3fcee5146"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aaa50607e6f0c565593940ab3fcee5146">&#9670;&#160;</a></span>data()</h2>
@@ -241,7 +241,7 @@ Friends</h2></td></tr>
 <dl class="section user"><dt>活动外侧</dt><dd>边界元素按规范节点键匹配活动域唯一外侧。检查非流形拓扑、规定温度与自然项覆盖，以及自然项叠加策略。侧拓扑和关联完整时收集未覆盖外侧并发出缺省绝热警告。</dd></dl>
 <dl class="section user"><dt>预算与诊断顺序</dt><dd></dd></dl>
 <p>物理组索引、各次选择器解析、所有选区返回成员的累计数以及活动拓扑构建，均各自使用 maxValues_。同一条物理组选择重复用于不同定义时，每次返回的成员都计入累计。索引或拓扑超限转换为 /mesh 下的 RESOURCE_LIMIT。</p>
-<p>低维单元按排序后的节点索引匹配母侧，输入低维单元的节点排列可以不同。同侧多个规定温度需在整个分析区间等价，活动域不同侧共享自由度时的约束一致性随后在温度空间上核对。无法匹配的外侧属于绑定错误，不受支持的元型和边界布局另有能力诊断。</p>
+<p>低维单元按排序后的节点索引匹配母侧，输入低维单元的节点排列可以不同。同侧多个常量规定温度在绑定时比较。含时间表达式的约束在温度空间准备及瞬态取样时核对实际值。无法匹配的外侧属于绑定错误，不受支持的元型和边界布局另有能力诊断。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">definition</td><td>算例定义，绑定候选保存其副本。 </td></tr>

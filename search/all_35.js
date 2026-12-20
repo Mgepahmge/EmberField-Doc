@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['资源限制配置_0',['资源限制配置',['../md_docs_2limits.html',1,'']]]
+  ['贡献_0',['贡献',['../index.html#autotoc_md8',1,'']]]
 ];

@@ -154,7 +154,7 @@ Public Member Functions</h2></td></tr>
 <dl class="section user"><dt>候选与接受</dt><dd>每步按 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#a92acc854e38ca4338394de1d4572ac9c" title="开始一个尚未接受的稳态候选或瞬态时间步。">beginStep()</a>、buildSystem()、setupSolve()、solve()、check()、fields()、commitStep() 执行。投影后的真实残差有限且不超过阈值才允许读取候选结果。fields() 计算所请求结果，commitStep() 才推进时间并携带候选温度作为历史前态。稳态采用同样的接受流程，提交后没有下一候选。</dd></dl>
 <dl class="section user"><dt>资源复用和生命周期</dt><dd>瞬态按参数变化复用已有组装数据，后向 Euler 系统计划检查空间矩阵、容量和实际跨度。求解器按矩阵修订和跨度决定是否重新 setup。会话独占可写状态并串行使用。两个观察者均由调用方持有，须覆盖会话回调。返回的模型和步引用反映会话当前状态，跨步保留数据时应取得自己的值或共享所有权。</dd></dl>
 <dl class="section user"><dt>稳态、瞬态及观测</dt><dd></dd></dl>
-<p>稳态的一次候选使用空时间槽。瞬态 start_ 对应的初始状态来自已验证初温，可用 fields(includeFrame, true) 在开始第一步前取得。每个瞬态候选在步末冻结物理参数。下一时间候选可以用 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#ab8399bfd74304246df4a4e125fc1ac21" title="预览瞬态游标当前可提出的区间。">nextStep()</a> 预览，时间表由游标管理。事件可能缩短实际跨度，组装与求解应使用同一个 TimeStep。</p>
+<p>稳态的一次候选使用空时间槽。瞬态 start_ 对应的初始状态来自已验证初温，可用 fields(includeFrame, true) 在开始第一步前取得。每个瞬态候选在步末冻结物理参数。下一时间候选可以用 <a class="el" href="classemberfield_1_1problem_1_1CaseSession.html#ab8399bfd74304246df4a4e125fc1ac21" title="预览瞬态游标当前可提出的区间。">nextStep()</a> 预览，表达式分段事件由游标管理。事件可能缩短实际跨度，组装与求解应使用同一个 TimeStep。</p>
 <p>停止迭代时，调用方可以结束当前会话。迭代失败、残差复核失败或后处理抛出异常的候选都无法通过完整提交前置条件。组装模型和候选系统属于运行资源，fields() 返回的场、监测及热平衡供上层保存或发布。热平衡的 warning 状态由调用方处理，提交契约检查的是残差和后处理是否完成。</p>
 <dl class="section user"><dt>使用示例</dt><dd></dd></dl>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;cmath&gt;</span></div>
@@ -339,6 +339,7 @@ Public Member Functions</h2></td></tr>
     <tr><td class="paramname">std::logic_error</td><td>已存在组装模型。 </td></tr>
     <tr><td class="paramname"><a class="el" href="classemberfield_1_1problem_1_1CaseScheduleError.html" title="报告会话构造瞬态时间游标时的调度失败。">CaseScheduleError</a></td><td>初始化瞬态时间游标失败。 </td></tr>
     <tr><td class="paramname">std::invalid_argument</td><td>组装选项或参数快照无效。 </td></tr>
+    <tr><td class="paramname">std::domain_error</td><td>瞬态起点的公式求值失败、工况值违反物理约束或规定温度冲突。 </td></tr>
     <tr><td class="paramname">std::length_error</td><td>组装预算不足。 </td></tr>
     <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>局部积分失败。 </td></tr>
     <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备操作失败。 </td></tr>
@@ -376,6 +377,7 @@ Public Member Functions</h2></td></tr>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">std::logic_error</td><td>尚未组装或已有待提交候选。 </td></tr>
+    <tr><td class="paramname">std::domain_error</td><td>候选步末的公式求值失败、工况值违反物理约束或规定温度冲突。 </td></tr>
     <tr><td class="paramname">std::overflow_error</td><td>时间跨度或组装值不可表示。 </td></tr>
     <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>候选组装设备操作失败。 </td></tr>
   </table>

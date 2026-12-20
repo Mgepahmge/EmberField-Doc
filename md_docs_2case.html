@@ -148,31 +148,8 @@ $(function() {
 <div class="line">}</div>
 </div><!-- fragment --><h1><a class="anchor" id="autotoc_md24"></a>
 标量值</h1>
-<p>密度、体热源、边界参数和初始温度的常量写作 <code>{"kind": "constant", "value": 300}</code>，两个字段均必填。温度使用绝对温度 K，数值非负。体源和外向通量允许负值。</p>
-<p>瞬态体源、规定温度、外向通量、换热系数和环境温度也接受时间表。密度和初始温度只接受常量。</p>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">时间表字段   </th><th class="markdownTableHeadNone">要求与含义    </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><code>kind</code>   </td><td class="markdownTableBodyNone">必填 <code>timeTable</code>。    </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><code>interpolation</code>   </td><td class="markdownTableBodyNone">必填。<code>linear</code> 在相邻点之间线性取值，至少两点。<code>previous</code> 保持上一节点的值，到达新节点时立即使用新值，至少一点。    </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><code>outside</code>   </td><td class="markdownTableBodyNone">默认 <code>error</code>，表须覆盖整个计算区间。<code>hold</code> 在表两侧延续首末值。    </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><code>points</code>   </td><td class="markdownTableBodyNone">必填数组，每项含数值 <code>time</code> 和 <code>value</code>。时间以绝对秒数表示，按严格递增顺序填写，值沿用父字段单位和范围。   </td></tr>
-</table>
-<p>区间内的表节点成为时间步端点，重合时刻只计一次。各步按步末时刻取得源和边界值。输出步号及 <code>time.maxSteps</code> 以实际执行的步数为准。</p>
-<div class="fragment"><div class="line">{</div>
-<div class="line">  &quot;kind&quot;: &quot;timeTable&quot;,</div>
-<div class="line">  &quot;interpolation&quot;: &quot;linear&quot;,</div>
-<div class="line">  &quot;outside&quot;: &quot;error&quot;,</div>
-<div class="line">  &quot;points&quot;: [</div>
-<div class="line">    {&quot;time&quot;: 0, &quot;value&quot;: 300},</div>
-<div class="line">    {&quot;time&quot;: 2, &quot;value&quot;: 304}</div>
-<div class="line">  ]</div>
-<div class="line">}</div>
-</div><!-- fragment --><h1><a class="anchor" id="autotoc_md25"></a>
+<p>密度和初始温度的常量写作 <code>{"kind": "constant", "value": 300}</code>，两个字段均必填。 导热系数、质量比热、体积热容、体热源和边界参数使用下述表达式对象。</p>
+<h1><a class="anchor" id="autotoc_md25"></a>
 材料、体源与边界</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -193,8 +170,8 @@ $(function() {
 <td class="markdownTableBodyNone"><code>boundaries[]</code>   </td><td class="markdownTableBodyNone"><code>id</code>、<code>region</code>、<code>kind</code>   </td><td class="markdownTableBodyNone">均必填。同一列表内 ID 唯一，专有字段按类型填写。   </td></tr>
 </table>
 <h2><a class="anchor" id="autotoc_md26"></a>
-材料函数</h2>
-<p><code>conductivity</code>、<code>specificHeat</code> 和 <code>volumetricHeatCapacity</code> 使用表达式对象。形参代表局部绝对温度，单位 K，返回数值采用该材料字段的单位。常物性也使用这一格式，例如 <code>{"argument": "T", "default": "12 + 2 * 3"}</code> 表示常量 18。</p>
+材料及工况表达式</h2>
+<p><code>conductivity</code>、<code>specificHeat</code> 和 <code>volumetricHeatCapacity</code> 使用表达式对象，形参表示局部绝对温度，单位 K。体热源 <code>value</code>、规定温度 <code>temperature</code>、外向热流 <code>flux</code>、换热系数 <code>coefficient</code> 和环境温度 <code>ambientTemperature</code> 使用同一结构，形参表示绝对物理时间，单位 s。返回数值采用对应字段的单位。常物性也使用这一格式，例如 <code>{"argument": "T", "default": "12 + 2 * 3"}</code> 表示常量 18。</p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">字段   </th><th class="markdownTableHeadNone">类型   </th><th class="markdownTableHeadNone">要求    </th></tr>
@@ -216,6 +193,11 @@ $(function() {
 <div class="line">}</div>
 </div><!-- fragment --><p>示例在 400 K 取 17，在右端点 500 K 使用默认公式取 15。加载时会解析并校验全部材料公式。无分段且默认公式可折叠为常量时，求解直接使用该数值。若活动材料在本次分析用到的参数包含分段或引用温度，算例仍可加载和写回，准备求解时会报告 <code>TEMPERATURE_DEPENDENT_MATERIAL_UNSUPPORTED</code>。稳态只按导热率分派，瞬态还检查实际使用的热容量。</p>
 <h2><a class="anchor" id="autotoc_md27"></a>
+瞬态工况取样</h2>
+<p>稳态工况使用无分段的可折叠常量。瞬态在起点取初值，此后在每个候选步的末时刻取样。 落在运行区间内的有限分段端点参与时间步切分。相邻区间的公共端点采用后一段公式。 区间空隙和区间外使用 <code>default</code>。连续公式可直接写在 <code>default</code> 中，此时不会额外插入事件。</p>
+<div class="fragment"><div class="line">{&quot;argument&quot;: &quot;t&quot;, &quot;default&quot;: &quot;3900000 * (2 + sin(pi*t))&quot;}</div>
+</div><!-- fragment --><p>上例可作为体热源的 <code>value</code>。完整连续工况见 <code>example/cases/continuous-heating.json</code>。 从旧时间表迁移时，可用分段的常数公式表达保持前值，用分段的一次式表达线性插值。 需要在末节点切换到不同数值时，应通过相邻区间或 <code>default</code> 显式给出该值。</p>
+<h2><a class="anchor" id="autotoc_md28"></a>
 边界条件</h2>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -227,8 +209,8 @@ $(function() {
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><code>convection</code>   </td><td class="markdownTableBodyNone"><code>coefficient</code>、<code>ambientTemperature</code>   </td><td class="markdownTableBodyNone">换热系数为非负 W/(m² K)，环境温度为非负 K。   </td></tr>
 </table>
-<p><code>boundaryPolicy.defaultBoundary</code> 仅接受 <code>adiabatic</code>，未指定的外侧默认绝热。<code>boundaryPolicy.naturalOverlap</code> 默认为 <code>error</code>，也可选 <code>add</code>，使同侧的通量和对流贡献可以叠加。同侧的规定温度与自然边界互斥。共享温度自由度上的规定温度必须在整个运行区间相容。</p>
-<h1><a class="anchor" id="autotoc_md28"></a>
+<p><code>boundaryPolicy.defaultBoundary</code> 仅接受 <code>adiabatic</code>，未指定的外侧默认绝热。<code>boundaryPolicy.naturalOverlap</code> 默认为 <code>error</code>，也可选 <code>add</code>，使同侧的通量和对流贡献可以叠加。同侧的规定温度与自然边界互斥。共享温度自由度上的规定温度在同一次取样中必须一致。准备阶段校验起始值，瞬态在每个候选步末再次检查。</p>
+<h1><a class="anchor" id="autotoc_md29"></a>
 初态、时间与求解选项</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -269,7 +251,7 @@ $(function() {
 <td class="markdownTableBodyNone"><code>blockCholesky</code>   </td><td class="markdownTableBodyNone"><code>blockSize=32</code>、<code>maxDeviceBytes=536870912</code>   </td><td class="markdownTableBodyNone">要求矩阵数值对称且局部主子块正定。   </td></tr>
 </table>
 <p><code>blockSize</code> 为 1 至 128，<code>omega</code> 在开区间 (0, 2) 内，<code>localSweeps</code> 为正整数且不超过 <code>INT_MAX</code>。<code>maxDeviceBytes</code> 是局部预条件子自身的设备预算，单位字节。</p>
-<h1><a class="anchor" id="autotoc_md29"></a>
+<h1><a class="anchor" id="autotoc_md30"></a>
 输出设置</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -302,7 +284,7 @@ $(function() {
 <td class="markdownTableBodyNone"><code>output.limits</code>   </td><td class="markdownTableBodyNone">默认资源预算   </td><td class="markdownTableBodyNone">所有字段为正整数。包含 <code>maxPoints</code>、<code>maxCells</code>、<code>maxHostBytes</code>、<code>maxDeviceBytes</code>、<code>maxFrames</code>、<code>maxMonitors</code>、<code>maxOutputBytes</code> 及 <code>batchCells</code>。其中 <code>batchCells</code> 默认 <code>4096</code>，表示设备后处理批大小。   </td></tr>
 </table>
 <p>输出资源预算的默认值及覆盖规则见 <a class="el" href="md_docs_2limits.html">资源限制配置</a>。生成文件及字段见 <a class="el" href="md_docs_2result.html">结果文件</a>。</p>
-<h2><a class="anchor" id="autotoc_md30"></a>
+<h2><a class="anchor" id="autotoc_md31"></a>
 监测项</h2>
 <p>各项均填唯一 <code>id</code> 和 <code>kind</code>。</p>
 <table class="markdownTable">
@@ -315,7 +297,7 @@ $(function() {
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><code>region</code>   </td><td class="markdownTableBodyNone"><code>region</code>、<code>statistics</code>   </td><td class="markdownTableBodyNone">两者必填。统计量数组非空且不重复，支持 <code>temperatureMin</code>、<code>temperatureMax</code>、<code>temperatureMean</code> 及仅瞬态可用的 <code>storedEnergy</code>。平均温度按体积加权。   </td></tr>
 </table>
-<h1><a class="anchor" id="autotoc_md31"></a>
+<h1><a class="anchor" id="autotoc_md32"></a>
 完整算例</h1>
 <p>以下瞬态配置可与仓库的 <code>example/cases/plate.msh</code> 放在同一目录。网格中的二维组 11 是板体，线组 24 是左侧。示例将左侧温度从 300 K 提升到 304 K，并记录板体平均温度和储热量。</p>
 <div class="fragment"><div class="line">{</div>
@@ -343,11 +325,7 @@ $(function() {
 <div class="line">      &quot;id&quot;: &quot;left&quot;,</div>
 <div class="line">      &quot;kind&quot;: &quot;temperature&quot;,</div>
 <div class="line">      &quot;region&quot;: {&quot;kind&quot;: &quot;physicalGroup&quot;, &quot;dimension&quot;: 1, &quot;tag&quot;: 24},</div>
-<div class="line">      &quot;temperature&quot;: {</div>
-<div class="line">        &quot;kind&quot;: &quot;timeTable&quot;,</div>
-<div class="line">        &quot;interpolation&quot;: &quot;linear&quot;,</div>
-<div class="line">        &quot;points&quot;: [{&quot;time&quot;: 0, &quot;value&quot;: 300}, {&quot;time&quot;: 2, &quot;value&quot;: 304}]</div>
-<div class="line">      }</div>
+<div class="line">      &quot;temperature&quot;: {&quot;argument&quot;: &quot;t&quot;, &quot;default&quot;: &quot;300 + 2*t&quot;}</div>
 <div class="line">    }</div>
 <div class="line">  ],</div>
 <div class="line">  &quot;initialState&quot;: {&quot;defaultTemperature&quot;: {&quot;kind&quot;: &quot;constant&quot;, &quot;value&quot;: 300}},</div>
@@ -367,7 +345,7 @@ $(function() {
 <div class="line">    ]</div>
 <div class="line">  }</div>
 <div class="line">}</div>
-</div><!-- fragment --><p>仓库还提供可直接读取的 <code>example/cases/steady.json</code>、<code>example/cases/transient.json</code> 和 <code>example/cases/time-varying.json</code>。运行方式见 <a class="el" href="md_docs_2user__guide.html">用户手册</a>。 </p>
+</div><!-- fragment --><p>仓库还提供可直接读取的 <code>example/cases/steady.json</code>、<code>example/cases/transient.json</code> 、<code>example/cases/time-varying.json</code> 和 <code>example/cases/continuous-heating.json</code>。运行方式见 <a class="el" href="md_docs_2user__guide.html">用户手册</a>。 </p>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
 <!-- start footer part -->

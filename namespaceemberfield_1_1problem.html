@@ -345,24 +345,21 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1TimeStep.html">TimeStep</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">表示从最近接受时刻出发的一次实际推进区间。  <a href="structemberfield_1_1problem_1_1TimeStep.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1TimeTableScalar.html">TimeTableScalar</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有按绝对物理时间排列的分段标量场。  <a href="structemberfield_1_1problem_1_1TimeTableScalar.html#details">More...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1VolumeSource.html">VolumeSource</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">将有符号体功率密度施加到同维活动区域。  <a href="structemberfield_1_1problem_1_1VolumeSource.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
-<tr class="memitem:af84446a21c252b250abe6aaa64256685" id="r_af84446a21c252b250abe6aaa64256685"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#af84446a21c252b250abe6aaa64256685">MaterialField</a> = std::variant&lt; <a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>, <a class="el" href="classemberfield_1_1expression_1_1PreparedFunction.html">expression::PreparedFunction</a> &gt;</td></tr>
-<tr class="memdesc:af84446a21c252b250abe6aaa64256685"><td class="mdescLeft">&#160;</td><td class="mdescRight">表示直接给定的常量或已准备的材料温度函数。  <br /></td></tr>
-<tr class="separator:af84446a21c252b250abe6aaa64256685"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac7c5fcbfafdedb6c821fe30e0f151ff2" id="r_ac7c5fcbfafdedb6c821fe30e0f151ff2"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#ac7c5fcbfafdedb6c821fe30e0f151ff2">MaterialField</a> = <a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a></td></tr>
+<tr class="memdesc:ac7c5fcbfafdedb6c821fe30e0f151ff2"><td class="mdescLeft">&#160;</td><td class="mdescRight">以绝对温度为形参的材料标量场。  <br /></td></tr>
+<tr class="separator:ac7c5fcbfafdedb6c821fe30e0f151ff2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9d2189128e431baeda4befe3e685a098" id="r_a9d2189128e431baeda4befe3e685a098"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a9d2189128e431baeda4befe3e685a098">BoundaryValue</a> = std::variant&lt; <a class="el" href="structemberfield_1_1problem_1_1TemperatureBoundary.html">TemperatureBoundary</a>, <a class="el" href="structemberfield_1_1problem_1_1FluxBoundary.html">FluxBoundary</a>, <a class="el" href="structemberfield_1_1problem_1_1ConvectionBoundary.html">ConvectionBoundary</a> &gt;</td></tr>
 <tr class="memdesc:a9d2189128e431baeda4befe3e685a098"><td class="mdescLeft">&#160;</td><td class="mdescRight">条件参数联合。  <br /></td></tr>
 <tr class="separator:a9d2189128e431baeda4befe3e685a098"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0dadb14096f232d489a89a41fc7e7e2d" id="r_a0dadb14096f232d489a89a41fc7e7e2d"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> = std::variant&lt; <a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>, <a class="el" href="structemberfield_1_1problem_1_1TimeTableScalar.html">TimeTableScalar</a> &gt;</td></tr>
-<tr class="memdesc:a0dadb14096f232d489a89a41fc7e7e2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">封闭场变体。  <br /></td></tr>
-<tr class="separator:a0dadb14096f232d489a89a41fc7e7e2d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adfb5cc49e0d6f1066d39d8ce8ae443a4" id="r_adfb5cc49e0d6f1066d39d8ce8ae443a4"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a> = std::variant&lt; <a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>, <a class="el" href="classemberfield_1_1expression_1_1PreparedFunction.html">expression::PreparedFunction</a> &gt;</td></tr>
+<tr class="memdesc:adfb5cc49e0d6f1066d39d8ce8ae443a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">表示直接给定的常量或带源定义的已编译表达式。  <br /></td></tr>
+<tr class="separator:adfb5cc49e0d6f1066d39d8ce8ae443a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a784397f383618a9f5eb63a318b931d34" id="r_a784397f383618a9f5eb63a318b931d34"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a784397f383618a9f5eb63a318b931d34">GroupKey</a> = std::pair&lt; int, std::int64_t &gt;</td></tr>
 <tr class="memdesc:a784397f383618a9f5eb63a318b931d34"><td class="mdescLeft">&#160;</td><td class="mdescRight">物理组维度与标签。  <br /></td></tr>
 <tr class="separator:a784397f383618a9f5eb63a318b931d34"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -499,16 +496,6 @@ Enumerations</h2></td></tr>
  }</td></tr>
 <tr class="memdesc:abcfac3f3e7a59f382370b9edfbf8ac2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">事件的逻辑类型，包括阶段更新、求解复核及结果发布。  <a href="namespaceemberfield_1_1problem.html#abcfac3f3e7a59f382370b9edfbf8ac2a">More...</a><br /></td></tr>
 <tr class="separator:abcfac3f3e7a59f382370b9edfbf8ac2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa1bfbb1c2e1ac68331b6aeb5f01162de" id="r_aa1bfbb1c2e1ac68331b6aeb5f01162de"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#aa1bfbb1c2e1ac68331b6aeb5f01162de">TimeInterpolation</a> { <a class="el" href="namespaceemberfield_1_1problem.html#aa1bfbb1c2e1ac68331b6aeb5f01162dea32a843da6ea40ab3b17a3421ccdf671b">Linear</a>
-, <a class="el" href="namespaceemberfield_1_1problem.html#aa1bfbb1c2e1ac68331b6aeb5f01162deadd1f775e443ff3b9a89270713580a51b">Previous</a>
- }</td></tr>
-<tr class="memdesc:aa1bfbb1c2e1ac68331b6aeb5f01162de"><td class="mdescLeft">&#160;</td><td class="mdescRight">时间区间内的插值方式。  <a href="namespaceemberfield_1_1problem.html#aa1bfbb1c2e1ac68331b6aeb5f01162de">More...</a><br /></td></tr>
-<tr class="separator:aa1bfbb1c2e1ac68331b6aeb5f01162de"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a98cd876ad41e01dd868fc4b184201e8c" id="r_a98cd876ad41e01dd868fc4b184201e8c"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a98cd876ad41e01dd868fc4b184201e8c">TimeOutside</a> { <a class="el" href="namespaceemberfield_1_1problem.html#a98cd876ad41e01dd868fc4b184201e8ca902b0d55fddef6f8d651fe1035b7d4bd">Error</a>
-, <a class="el" href="namespaceemberfield_1_1problem.html#a98cd876ad41e01dd868fc4b184201e8cabcd8db575b47c838e5d551e3973db4ac">Hold</a>
- }</td></tr>
-<tr class="memdesc:a98cd876ad41e01dd868fc4b184201e8c"><td class="mdescLeft">&#160;</td><td class="mdescRight">时间表区间外策略。  <a href="namespaceemberfield_1_1problem.html#a98cd876ad41e01dd868fc4b184201e8c">More...</a><br /></td></tr>
-<tr class="separator:a98cd876ad41e01dd868fc4b184201e8c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -587,7 +574,13 @@ Functions</h2></td></tr>
 <tr class="memitem:afeafd66937f78d4422abc01046c6855b" id="r_afeafd66937f78d4422abc01046c6855b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#afeafd66937f78d4422abc01046c6855b">validateLimits</a> (const <a class="el" href="structemberfield_1_1problem_1_1CaseLimits.html">CaseLimits</a> &amp;limits)</td></tr>
 <tr class="memdesc:afeafd66937f78d4422abc01046c6855b"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查字节、值记录、字符串字节、嵌套深度、选择树深度和诊断数六项限额。  <br /></td></tr>
 <tr class="separator:afeafd66937f78d4422abc01046c6855b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6dfc2536cf6481810a20c2483fed178e" id="r_a6dfc2536cf6481810a20c2483fed178e"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a6dfc2536cf6481810a20c2483fed178e">materialConstant</a> (const <a class="el" href="namespaceemberfield_1_1problem.html#af84446a21c252b250abe6aaa64256685">MaterialField</a> &amp;field) noexcept</td></tr>
+<tr class="memitem:a2c8e971564f04509dff3ac03ec10377a" id="r_a2c8e971564f04509dff3ac03ec10377a"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a2c8e971564f04509dff3ac03ec10377a">evaluate</a> (const <a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a> &amp;field, double time)</td></tr>
+<tr class="memdesc:a2c8e971564f04509dff3ac03ec10377a"><td class="mdescLeft">&#160;</td><td class="mdescRight">在指定绝对物理时刻计算标量场。  <br /></td></tr>
+<tr class="separator:a2c8e971564f04509dff3ac03ec10377a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7cf620e2e90abc3d48c7c5cbc5627f26" id="r_a7cf620e2e90abc3d48c7c5cbc5627f26"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a7cf620e2e90abc3d48c7c5cbc5627f26">sampleTimeField</a> (const <a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a> &amp;field, double time, std::string_view id, std::string_view parameter, bool nonnegative=false)</td></tr>
+<tr class="memdesc:a7cf620e2e90abc3d48c7c5cbc5627f26"><td class="mdescLeft">&#160;</td><td class="mdescRight">取样并附加工况身份和时间，供故障定位。  <br /></td></tr>
+<tr class="separator:a7cf620e2e90abc3d48c7c5cbc5627f26"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6dfc2536cf6481810a20c2483fed178e" id="r_a6dfc2536cf6481810a20c2483fed178e"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a6dfc2536cf6481810a20c2483fed178e">materialConstant</a> (const <a class="el" href="namespaceemberfield_1_1problem.html#ac7c5fcbfafdedb6c821fe30e0f151ff2">MaterialField</a> &amp;field) noexcept</td></tr>
 <tr class="memdesc:a6dfc2536cf6481810a20c2483fed178e"><td class="mdescLeft">&#160;</td><td class="mdescRight">提取热材料的全域常量。  <br /></td></tr>
 <tr class="separator:a6dfc2536cf6481810a20c2483fed178e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aef0226a3fa61cc3da6f5e236ca37fcc9" id="r_aef0226a3fa61cc3da6f5e236ca37fcc9"><td class="memItemLeft" align="right" valign="top">std::string_view&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#aef0226a3fa61cc3da6f5e236ca37fcc9">preconditionerName</a> (<a class="el" href="namespaceemberfield_1_1problem.html#a99b5872b3435e7b99642530850d7b6e9">PreconditionerKind</a> kind)</td></tr>
@@ -600,20 +593,14 @@ Functions</h2></td></tr>
 <tr class="memdesc:abe77382022b058cc64c7dbb5ad96e925"><td class="mdescLeft">&#160;</td><td class="mdescRight">返回区域统计量的协议标识。  <br /></td></tr>
 <tr class="separator:abe77382022b058cc64c7dbb5ad96e925"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acd623ca26948399b1024eb01bb2c4ed9" id="r_acd623ca26948399b1024eb01bb2c4ed9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#acd623ca26948399b1024eb01bb2c4ed9">hasTimeDependentFields</a> (const <a class="el" href="structemberfield_1_1problem_1_1CaseDefinition.html">CaseDefinition</a> &amp;definition) noexcept</td></tr>
-<tr class="memdesc:acd623ca26948399b1024eb01bb2c4ed9"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断体源或边界中是否使用时间表。  <br /></td></tr>
+<tr class="memdesc:acd623ca26948399b1024eb01bb2c4ed9"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断体源或边界中是否存在需要按时刻求值的表达式。  <br /></td></tr>
 <tr class="separator:acd623ca26948399b1024eb01bb2c4ed9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3b608b11b5ade3a29441eddb0b81385e" id="r_a3b608b11b5ade3a29441eddb0b81385e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a3b608b11b5ade3a29441eddb0b81385e">validateScalarField</a> (const <a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> &amp;field)</td></tr>
-<tr class="memdesc:a3b608b11b5ade3a29441eddb0b81385e"><td class="mdescLeft">&#160;</td><td class="mdescRight">校验常量值或时间表的结构及有限性。  <br /></td></tr>
-<tr class="separator:a3b608b11b5ade3a29441eddb0b81385e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac43da449087971209cb95a7e09a04cf3" id="r_ac43da449087971209cb95a7e09a04cf3"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#ac43da449087971209cb95a7e09a04cf3">evaluate</a> (const <a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> &amp;field)</td></tr>
-<tr class="memdesc:ac43da449087971209cb95a7e09a04cf3"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取有限常量场的物理值。  <br /></td></tr>
+<tr class="memitem:addea899e52c47ac375bb1df6608f831a" id="r_addea899e52c47ac375bb1df6608f831a"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#addea899e52c47ac375bb1df6608f831a">scalarConstant</a> (const <a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a> &amp;field) noexcept</td></tr>
+<tr class="memdesc:addea899e52c47ac375bb1df6608f831a"><td class="mdescLeft">&#160;</td><td class="mdescRight">提取直接给定或折叠得到的全域常量。  <br /></td></tr>
+<tr class="separator:addea899e52c47ac375bb1df6608f831a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac43da449087971209cb95a7e09a04cf3" id="r_ac43da449087971209cb95a7e09a04cf3"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#ac43da449087971209cb95a7e09a04cf3">evaluate</a> (const <a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a> &amp;field)</td></tr>
+<tr class="memdesc:ac43da449087971209cb95a7e09a04cf3"><td class="mdescLeft">&#160;</td><td class="mdescRight">在无需形参的计算路径中读取有限常量。  <br /></td></tr>
 <tr class="separator:ac43da449087971209cb95a7e09a04cf3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2c8e971564f04509dff3ac03ec10377a" id="r_a2c8e971564f04509dff3ac03ec10377a"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a2c8e971564f04509dff3ac03ec10377a">evaluate</a> (const <a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> &amp;field, double time)</td></tr>
-<tr class="memdesc:a2c8e971564f04509dff3ac03ec10377a"><td class="mdescLeft">&#160;</td><td class="mdescRight">在指定绝对物理时间求值。  <br /></td></tr>
-<tr class="separator:a2c8e971564f04509dff3ac03ec10377a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac598c45c2252ece2a183a5b65f6bbc09" id="r_ac598c45c2252ece2a183a5b65f6bbc09"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#ac598c45c2252ece2a183a5b65f6bbc09">equivalentFields</a> (const <a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> &amp;left, const <a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> &amp;right, double start, double end)</td></tr>
-<tr class="memdesc:ac598c45c2252ece2a183a5b65f6bbc09"><td class="mdescLeft">&#160;</td><td class="mdescRight">按联合分段检查两个标量场在指定时间窗内的一致性。  <br /></td></tr>
-<tr class="separator:ac598c45c2252ece2a183a5b65f6bbc09"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a349725de5d741c086cd1d53ca598c56f" id="r_a349725de5d741c086cd1d53ca598c56f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a349725de5d741c086cd1d53ca598c56f">runCase</a> (const std::filesystem::path &amp;input, const std::filesystem::path &amp;output, const volatile std::sig_atomic_t *interrupted=nullptr, const <a class="el" href="structemberfield_1_1problem_1_1ResourceLimits.html">ResourceLimits</a> &amp;limits={})</td></tr>
 <tr class="memdesc:a349725de5d741c086cd1d53ca598c56f"><td class="mdescLeft">&#160;</td><td class="mdescRight">运行热算例并将进度和诊断交给默认终端呈现器。  <br /></td></tr>
 <tr class="separator:a349725de5d741c086cd1d53ca598c56f"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -664,36 +651,36 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="af84446a21c252b250abe6aaa64256685" name="af84446a21c252b250abe6aaa64256685"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af84446a21c252b250abe6aaa64256685">&#9670;&#160;</a></span>MaterialField</h2>
+<a id="ac7c5fcbfafdedb6c821fe30e0f151ff2" name="ac7c5fcbfafdedb6c821fe30e0f151ff2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7c5fcbfafdedb6c821fe30e0f151ff2">&#9670;&#160;</a></span>MaterialField</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">using <a class="el" href="namespaceemberfield_1_1problem.html#af84446a21c252b250abe6aaa64256685">emberfield::problem::MaterialField</a> = typedef std::variant&lt;<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>, <a class="el" href="classemberfield_1_1expression_1_1PreparedFunction.html">expression::PreparedFunction</a>&gt;</td>
+          <td class="memname">using <a class="el" href="namespaceemberfield_1_1problem.html#ac7c5fcbfafdedb6c821fe30e0f151ff2">emberfield::problem::MaterialField</a> = typedef <a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>表示直接给定的常量或已准备的材料温度函数。 </p>
-<p><a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html" title="保存一个与时间无关的物理值，默认值为零，单位由使用字段决定。">ConstantScalar</a> 用于直接构造内存算例，PreparedFunction 同时保存公式和程序。 函数形参表示局部绝对温度，单位 K。返回值采用所在材料字段的单位。 两种形式都可通过 materialConstant 查询全域常量。 </p>
+<p>以绝对温度为形参的材料标量场。 </p>
 
 </div>
 </div>
-<a id="a0dadb14096f232d489a89a41fc7e7e2d" name="a0dadb14096f232d489a89a41fc7e7e2d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0dadb14096f232d489a89a41fc7e7e2d">&#9670;&#160;</a></span>ScalarField</h2>
+<a id="adfb5cc49e0d6f1066d39d8ce8ae443a4" name="adfb5cc49e0d6f1066d39d8ce8ae443a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adfb5cc49e0d6f1066d39d8ce8ae443a4">&#9670;&#160;</a></span>ScalarField</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">using <a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">emberfield::problem::ScalarField</a> = typedef std::variant&lt;<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>, <a class="el" href="structemberfield_1_1problem_1_1TimeTableScalar.html">TimeTableScalar</a>&gt;</td>
+          <td class="memname">using <a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">emberfield::problem::ScalarField</a> = typedef std::variant&lt;<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>, <a class="el" href="classemberfield_1_1expression_1_1PreparedFunction.html">expression::PreparedFunction</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>封闭场变体。 </p>
+<p>表示直接给定的常量或带源定义的已编译表达式。 </p>
+<p>形参及返回值的单位由使用位置决定。体热源和边界参数的形参是绝对物理时间， 材料物性的形参是绝对温度。表达式与常量均按值持有。 PreparedFunction 同时保存源定义和程序，复制标量场时两者一并复制。 标量场可在读取配置后独立保存，调用方通过对应物理定义检查单位和取值范围。 </p>
 
 </div>
 </div>
@@ -1244,66 +1231,6 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="aa1bfbb1c2e1ac68331b6aeb5f01162de" name="aa1bfbb1c2e1ac68331b6aeb5f01162de"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa1bfbb1c2e1ac68331b6aeb5f01162de">&#9670;&#160;</a></span>TimeInterpolation</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">enum class <a class="el" href="namespaceemberfield_1_1problem.html#aa1bfbb1c2e1ac68331b6aeb5f01162de">emberfield::problem::TimeInterpolation</a></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>时间区间内的插值方式。 </p>
-<table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aa1bfbb1c2e1ac68331b6aeb5f01162dea32a843da6ea40ab3b17a3421ccdf671b" name="aa1bfbb1c2e1ac68331b6aeb5f01162dea32a843da6ea40ab3b17a3421ccdf671b"></a>Linear&#160;</td><td class="fielddoc"><p>相邻节点间线性插值。 </p>
-</td></tr>
-<tr><td class="fieldname"><a id="aa1bfbb1c2e1ac68331b6aeb5f01162deadd1f775e443ff3b9a89270713580a51b" name="aa1bfbb1c2e1ac68331b6aeb5f01162deadd1f775e443ff3b9a89270713580a51b"></a>Previous&#160;</td><td class="fielddoc"><p>使用前一时间节点的值。 </p>
-</td></tr>
-</table>
-
-</div>
-</div>
-<a id="a98cd876ad41e01dd868fc4b184201e8c" name="a98cd876ad41e01dd868fc4b184201e8c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a98cd876ad41e01dd868fc4b184201e8c">&#9670;&#160;</a></span>TimeOutside</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">enum class <a class="el" href="namespaceemberfield_1_1problem.html#a98cd876ad41e01dd868fc4b184201e8c">emberfield::problem::TimeOutside</a></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>时间表区间外策略。 </p>
-<table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a98cd876ad41e01dd868fc4b184201e8ca902b0d55fddef6f8d651fe1035b7d4bd" name="a98cd876ad41e01dd868fc4b184201e8ca902b0d55fddef6f8d651fe1035b7d4bd"></a>Error&#160;</td><td class="fielddoc"><p>时间表范围外报错。 </p>
-</td></tr>
-<tr><td class="fieldname"><a id="a98cd876ad41e01dd868fc4b184201e8cabcd8db575b47c838e5d551e3973db4ac" name="a98cd876ad41e01dd868fc4b184201e8cabcd8db575b47c838e5d551e3973db4ac"></a>Hold&#160;</td><td class="fielddoc"><p>沿用最近端点的值。 </p>
-</td></tr>
-</table>
-
-</div>
-</div>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="aef64d607b021ab3642449bceb3e1d244" name="aef64d607b021ab3642449bceb3e1d244"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aef64d607b021ab3642449bceb3e1d244">&#9670;&#160;</a></span>assembleThermalModel() <span class="overload">[1/2]</span></h2>
@@ -1429,7 +1356,7 @@ Functions</h2></td></tr>
 <dl class="section user"><dt>活动外侧</dt><dd>边界元素按规范节点键匹配活动域唯一外侧。检查非流形拓扑、规定温度与自然项覆盖，以及自然项叠加策略。侧拓扑和关联完整时收集未覆盖外侧并发出缺省绝热警告。</dd></dl>
 <dl class="section user"><dt>预算与诊断顺序</dt><dd></dd></dl>
 <p>物理组索引、各次选择器解析、所有选区返回成员的累计数以及活动拓扑构建，均各自使用 maxValues_。同一条物理组选择重复用于不同定义时，每次返回的成员都计入累计。索引或拓扑超限转换为 /mesh 下的 RESOURCE_LIMIT。</p>
-<p>低维单元按排序后的节点索引匹配母侧，输入低维单元的节点排列可以不同。同侧多个规定温度需在整个分析区间等价，活动域不同侧共享自由度时的约束一致性随后在温度空间上核对。无法匹配的外侧属于绑定错误，不受支持的元型和边界布局另有能力诊断。</p>
+<p>低维单元按排序后的节点索引匹配母侧，输入低维单元的节点排列可以不同。同侧多个常量规定温度在绑定时比较。含时间表达式的约束在温度空间准备及瞬态取样时核对实际值。无法匹配的外侧属于绑定错误，不受支持的元型和边界布局另有能力诊断。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">definition</td><td>算例定义，绑定候选保存其副本。 </td></tr>
@@ -1490,7 +1417,7 @@ Functions</h2></td></tr>
 
 <p>从规定温度边界提取并归并全局约束。 </p>
 <p>核对原网格、活动行和支持的温度元型。先验证每条规定温度选中的侧有唯一活动母单元，并累计迹自由度访问数。预算检查完成后，每个不同的边界定义与侧组合产生一组提案，温度取瞬态起点或稳态时刻零。</p>
-<p>提案按全局自由度、定义下标、母单元和局部侧排序。共享自由度上的场在整个分析区间比较，检查区间端点及曲线节点，对阶跃同时检查左极限。不同来源只有在场值一致时才可共用一个约束。结果保存升序自由度、起始值和去重的定义索引，以便后续重新采样。冲突诊断包含边界来源和可用的持久节点标签。</p>
+<p>提案按全局自由度、定义下标、母单元和局部侧排序。共享自由度上的场在初始时刻取样并比较。后续快照使用保留的定义索引，在每个候选步末核对各来源的实际取值。结果保存升序自由度、起始值和去重的定义索引，以便后续重新采样。冲突诊断包含边界来源和可用的持久节点标签。</p>
 <dl class="section user"><dt>来源归并与空约束</dt><dd></dd></dl>
 <p>同一条边界经多个侧覆盖同一自由度时，只保留一个定义来源。不同定义的比较使用分析区间内的时间节点及分段左极限，因此起点相同、后续发生跳变的条件仍可能冲突。成功时来源段可用于逐步重新取样。无规定温度时偏移数组仍含首项零，便于与非空情况采用相同的分段读法。</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -1953,67 +1880,6 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ac598c45c2252ece2a183a5b65f6bbc09" name="ac598c45c2252ece2a183a5b65f6bbc09"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac598c45c2252ece2a183a5b65f6bbc09">&#9670;&#160;</a></span>equivalentFields()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool emberfield::problem::equivalentFields </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> &amp;&#160;</td>
-          <td class="paramname"><em>left</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> &amp;&#160;</td>
-          <td class="paramname"><em>right</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">double&#160;</td>
-          <td class="paramname"><em>start</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">double&#160;</td>
-          <td class="paramname"><em>end</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>按联合分段检查两个标量场在指定时间窗内的一致性。 </p>
-<p>先验证两个场，再收集闭区间端点和两份时间表中严格位于区间内的节点。 临时节点排序并去重。逐点比较两个场的实际值，再在严格晚于起点的检查点比较左极限。 对 Previous 的内部节点，左极限取上一节点值。其他情况使用该点的求值结果。 这样既检查线性分段端点，也覆盖保持前值产生的跃迁。相等采用 double 精确比较， 遇到首个差异即返回 false。零宽窗口只比较该时刻取值。</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">left</td><td>左侧标量场。 </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">right</td><td>右侧标量场。 </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">start</td><td>比较起点，单位 s。 </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">end</td><td>比较终点，单位 s，须不早于 start。 </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>所有被检查的值和左极限均相等时为 true。 </dd></dl>
-<dl class="exception"><dt>Exceptions</dt><dd>
-  <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>标量场结构非法，或区间端点非有限或逆序。 </td></tr>
-    <tr><td class="paramname">std::out_of_range</td><td>按 Error 策略求值时，检查点落在相应的时间表定义域外。 </td></tr>
-    <tr><td class="paramname">std::overflow_error</td><td>求值时得到非有限插值结果。 </td></tr>
-  </table>
-  </dd>
-</dl>
-
-</div>
-</div>
 <a id="ac43da449087971209cb95a7e09a04cf3" name="ac43da449087971209cb95a7e09a04cf3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac43da449087971209cb95a7e09a04cf3">&#9670;&#160;</a></span>evaluate() <span class="overload">[1/2]</span></h2>
 
@@ -2023,24 +1889,24 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname">double emberfield::problem::evaluate </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a> &amp;&#160;</td>
           <td class="paramname"><em>field</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>读取有限常量场的物理值。 </p>
-<dl class="params"><dt>Parameters</dt><dd>
+<p>在无需形参的计算路径中读取有限常量。 </p>
+<p>通过 scalarConstant 取得参数并检查有限性。适用于已通过定义校验的稳态工况和 其他常量入口。具体字段的符号或单位约束由定义层处理。 </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">field</td><td>待求值的常量场。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">field</td><td>已提供全域常量的标量场。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>常量数值，单位由使用字段决定。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>常量数值，单位由字段决定。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>输入为时间表或常量非有限。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>字段没有全域常量或数值非有限。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -2056,7 +1922,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname">double emberfield::problem::evaluate </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a> &amp;&#160;</td>
           <td class="paramname"><em>field</em>, </td>
         </tr>
         <tr>
@@ -2073,25 +1939,25 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>在指定绝对物理时间求值。 </p>
-<p>先检查时间有限。常量返回其固定值。时间表在闭区间外 根据策略抛出异常或保持最近端点。区间内通过二分查找定位第一个严格晚于求值时间的节点。 正好命中节点时返回该点的值，Previous 在节点之间使用左端点值。</p>
-<dl class="section user"><dt>线性路径</dt><dd>以相邻两节点时间计算插值比例。时间差溢出时先将三个时间除以二再作差。 将比例裁到 [0,1] 后使用 std::lerp 插值，检查结果有限。 已验证的表可反复求值，单次定位成本为 O(log N)。</dd></dl>
+<p>在指定绝对物理时刻计算标量场。 </p>
+<p>先检查时刻是否有限，再查询全域常量。直接给定或已经折叠的常量经过有限性 检查后返回。需要执行公式时，借用已准备程序的指令和分段数组建立主机视图。 求值器按左闭右开区间选择公式，区间间隙和区间之外使用默认式。恰逢相邻区间的 公共端点时采用后一段。</p>
+<dl class="section user"><dt>执行与失败</dt><dd>主机解释器只执行命中的公式，使用调用内的操作数栈。常量查询为常数开销， 分段查找开销随区间数对数增长，解释开销随实际执行的指令数线性增长。 表达式求值的错误状态转换为异常，输入场保持只读。物理范围检查可由 sampleTimeField 完成。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">field</td><td>已通过结构校验的标量场。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">field</td><td>已通过定义校验的标量场。 </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">time</td><td>有限的绝对物理时刻，单位 s。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>本时刻的物理值，单位由使用字段确定。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>本时刻的有限数值，单位由使用字段决定。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>时间或常量非有限，或时间表为空。 </td></tr>
-    <tr><td class="paramname">std::out_of_range</td><td>域外求值且策略为 Error。 </td></tr>
-    <tr><td class="paramname">std::overflow_error</td><td>插值结果非有限。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>时间或直接给定的常量非有限。 </td></tr>
+    <tr><td class="paramname">std::domain_error</td><td>当前公式求值失败或产生非有限结果。</td></tr>
   </table>
   </dd>
 </dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="namespaceemberfield_1_1expression.html#abae9d491b3a20f3bfa8763e99e7adee2" title="按分段规则选取公式并求出标量值。">emberfield::expression::evaluate</a> </dd></dl>
 
 </div>
 </div>
@@ -2406,9 +2272,8 @@ Functions</h2></td></tr>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">std::invalid_argument</td><td>计划为空、时刻非法或标量定义无效。 </td></tr>
-    <tr><td class="paramname">std::out_of_range</td><td>时间表拒绝所需时刻。 </td></tr>
-    <tr><td class="paramname">std::domain_error</td><td>同一受约束自由度的温度值冲突。 </td></tr>
-    <tr><td class="paramname">std::overflow_error</td><td>插值或相关参数乘积不可表示。 </td></tr>
+    <tr><td class="paramname">std::domain_error</td><td>表达式求值失败、工况违反非负约束，或同一受约束自由度的温度值冲突。 </td></tr>
+    <tr><td class="paramname">std::overflow_error</td><td>换热系数与环境温度的乘积非有限。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -2439,15 +2304,15 @@ Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>判断体源或边界中是否使用时间表。 </p>
-<p>按定义顺序检查体源、规定温度、外向通量，以及对流的换热系数和环境温度。 遇到任一 <a class="el" href="structemberfield_1_1problem_1_1TimeTableScalar.html" title="持有按绝对物理时间排列的分段标量场。">TimeTableScalar</a> 就返回 true，即使各节点取值相同。规模随源及边界数线性增长。</p>
+<p>判断体源或边界中是否存在需要按时刻求值的表达式。 </p>
+<p>按定义顺序检查体源、规定温度、外向通量，以及对流的换热系数和环境温度。 遇到任一无法提取全域常量的字段就返回 true。规模随源及边界数线性增长。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">definition</td><td>待检查的内存算例。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>任一受检查字段采用时间表时为 true。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>任一受检查字段需要按时刻求值时为 true。 </dd></dl>
 
 </div>
 </div>
@@ -2463,7 +2328,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname">std::optional&lt; double &gt; emberfield::problem::materialConstant </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="namespaceemberfield_1_1problem.html#af84446a21c252b250abe6aaa64256685">MaterialField</a> &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="namespaceemberfield_1_1problem.html#ac7c5fcbfafdedb6c821fe30e0f151ff2">MaterialField</a> &amp;&#160;</td>
           <td class="paramname"><em>field</em></td><td>)</td>
           <td></td>
         </tr>
@@ -2476,14 +2341,13 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>提取热材料的全域常量。 </p>
-<p>直接读取 <a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html" title="保存一个与时间无关的物理值，默认值为零，单位由使用字段决定。">ConstantScalar</a> 的值，或查询已编译程序中零指令的默认公式。 查询不执行公式和区间查找。材料数值的有限性与正值范围由定义校验保证。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">field</td><td>内存常量或已编译的温度函数。 </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>按值返回给定常量或无分段的折叠常量。存在分段、默认式仍需执行， 或变体当前没有有效成员时返回空。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>按值返回给定常量或无分段的折叠常量，其余情况返回空。 </dd></dl>
 
 </div>
 </div>
@@ -2985,6 +2849,118 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a7cf620e2e90abc3d48c7c5cbc5627f26" name="a7cf620e2e90abc3d48c7c5cbc5627f26"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7cf620e2e90abc3d48c7c5cbc5627f26">&#9670;&#160;</a></span>sampleTimeField()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double emberfield::problem::sampleTimeField </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a> &amp;&#160;</td>
+          <td class="paramname"><em>field</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>time</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string_view&#160;</td>
+          <td class="paramname"><em>id</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string_view&#160;</td>
+          <td class="paramname"><em>parameter</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>nonnegative</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>取样并附加工况身份和时间，供故障定位。 </p>
+<p>先通过 evaluate 计算当前时刻的值，再按 nonnegative 检查符号。 规定温度、环境温度和换热系数允许零并要求非负。体热源和外向热流允许带符号值， 使用默认的符号策略。温度采用绝对温标。字段名和工况标识仅在报告定义域错误时使用， 两个字符串视图由调用方持有，借用截至本次调用返回。</p>
+<dl class="section user"><dt>使用示例</dt><dd><div class="fragment"><div class="line"><span class="keyword">const</span> <a class="code hl_typedef" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">emberfield::problem::ScalarField</a> ambient =</div>
+<div class="line">    <a class="code hl_function" href="namespaceemberfield_1_1expression.html#aec233e5ca80f7c38102332358f3bf755">emberfield::expression::compileFunction</a>({<span class="stringliteral">&quot;t&quot;</span>, <span class="stringliteral">&quot;300 - 2*t&quot;</span>, {}});</div>
+<div class="line"><span class="keyword">const</span> <span class="keywordtype">double</span> temperature =</div>
+<div class="line">    <a class="code hl_function" href="namespaceemberfield_1_1problem.html#a7cf620e2e90abc3d48c7c5cbc5627f26">emberfield::problem::sampleTimeField</a>(ambient, 1.5, <span class="stringliteral">&quot;cooling&quot;</span>, <span class="stringliteral">&quot;ambientTemperature&quot;</span>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="comment">// temperature 为 297 K。</span></div>
+<div class="ttc" id="anamespaceemberfield_1_1expression_html_aec233e5ca80f7c38102332358f3bf755"><div class="ttname"><a href="namespaceemberfield_1_1expression.html#aec233e5ca80f7c38102332358f3bf755">emberfield::expression::compileFunction</a></div><div class="ttdeci">PreparedFunction compileFunction(FunctionDefinition definition)</div><div class="ttdoc">编译分段函数并保留用于回写的源定义。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_a7cf620e2e90abc3d48c7c5cbc5627f26"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#a7cf620e2e90abc3d48c7c5cbc5627f26">emberfield::problem::sampleTimeField</a></div><div class="ttdeci">double sampleTimeField(const ScalarField &amp;field, double time, std::string_view id, std::string_view parameter, bool nonnegative=false)</div><div class="ttdoc">取样并附加工况身份和时间，供故障定位。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_adfb5cc49e0d6f1066d39d8ce8ae443a4"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">emberfield::problem::ScalarField</a></div><div class="ttdeci">std::variant&lt; ConstantScalar, expression::PreparedFunction &gt; ScalarField</div><div class="ttdoc">表示直接给定的常量或带源定义的已编译表达式。</div><div class="ttdef"><b>Definition</b> ScalarField.cuh:33</div></div>
+</div><!-- fragment --></dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">field</td><td>已准备的标量场。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">time</td><td>绝对物理时刻，单位 s。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">id</td><td>工况标识。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">parameter</td><td>参数字段名。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">nonnegative</td><td>是否要求结果非负。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>通过检查的数值。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::domain_error</td><td>公式求值失败、结果非有限或违反非负约束，消息包含工况、字段及时刻。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>时间或直接给定的常量非有限。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="addea899e52c47ac375bb1df6608f831a" name="addea899e52c47ac375bb1df6608f831a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#addea899e52c47ac375bb1df6608f831a">&#9670;&#160;</a></span>scalarConstant()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; double &gt; emberfield::problem::scalarConstant </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a> &amp;&#160;</td>
+          <td class="paramname"><em>field</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>提取直接给定或折叠得到的全域常量。 </p>
+<p>直接读取 <a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html" title="保存一个与时间无关的物理值，默认值为零，单位由使用字段决定。">ConstantScalar</a> 或查询 PreparedFunction 的折叠结果。 查询不执行指令。具有显式分段的表达式一律保留其分段语义，即使各段数值相同。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">field</td><td>标量场。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>按值返回直接给定的常量或无分段的折叠常量。仍需执行公式或变体无值时返回空。 直接给定常量的有限性和物理范围由调用方检查。 </dd></dl>
+
+</div>
+</div>
 <a id="ab5a2e73dd7355cee5e7c557e554ef6d2" name="ab5a2e73dd7355cee5e7c557e554ef6d2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab5a2e73dd7355cee5e7c557e554ef6d2">&#9670;&#160;</a></span>usesTemperatureDependentMaterial()</h2>
 
@@ -3071,12 +3047,12 @@ Functions</h2></td></tr>
 
 <p>汇总绑定前能够确定的算例定义错误。 </p>
 <p>先验证资源限额，再累计材料、分配、源、边界、初温覆盖、监测与输出场记录。顶层记录预算耗尽时提前返回。随后按字段检查协议版本、正坐标比例、二维正厚度及三维厚度缺省要求。</p>
-<dl class="section user"><dt>材料、条件与选择范围</dt><dd>检查材料标识符和引用、正导热系数以及热容量的两种互斥表示。瞬态须提供体热容，或同时提供密度与比热。体域选择器须与分析同维，边界低一维。标量场按用途检查取值范围，允许时变的场还检查时间表节点和区间覆盖。实际物理组、材料覆盖和外侧身份由 bindCase 核对。</dd></dl>
+<dl class="section user"><dt>材料、条件与选择范围</dt><dd>检查材料标识符和引用、正导热系数以及热容量的两种互斥表示。瞬态须提供体热容，或同时提供密度与比热。体域选择器须与分析同维，边界低一维。标量场按用途检查取值范围，允许时变的场还检查分段预算及已折叠数值。实际物理组、材料覆盖和外侧身份由 bindCase 核对。</dd></dl>
 <dl class="section user"><dt>分析时间与输出</dt><dd>瞬态要求初态和时间区间，检查起止、步长、上限及浮点时间是否可推进。求解配置检查容差、迭代上限、初猜和方法与预条件子的组合。输出部分核对必需温度场、重复项、热平衡容差以及监测与预算。</dd></dl>
 <dl class="section user"><dt>标量场和诊断定位</dt><dd></dd></dl>
 <p>密度使用有限且严格为正的常量。导热系数、比热和体积热容可提供已准备的温度函数。 检查每个已经折叠为常量的显式分段。只有显式区间无法覆盖全域时，才对已折叠的 默认公式执行正值检查。密度和比热都能取到全域常量时，另外检查乘积是否有限且为正。 依赖实际取样的数值约束属于求解路径。静态校验成功后，算例仍可能在热准备阶段因 活动材料需要变物性求解而退出。</p>
-<p>初温是有限非负常量。体源和外向热流允许带符号的有限值，规定温度、传热系数和环境温度 要求非负。瞬态的源项与边界参数可使用时间表。Error 策略须覆盖起点到终点的闭区间， Hold 策略可沿用最近端点值。各时间表节点与各材料分段公式均有可定位的字段路径。</p>
-<p>maxStringBytes_ 按字符串的字节数计量。maxSelectorDepth_ 从每棵树的根节点计为 1。时间表节点、材料函数分段和选择器节点与预检的顶层记录共用 maxValues_。字段校验可以累计多条错误，超长分支会提前停止遍历。调用方以 hasErrors() 判断能否继续，entries() 提供可保存的具体路径和原因。</p>
+<p>初温是有限非负常量。体源和外向热流允许带符号的有限值，规定温度、传热系数和环境温度 要求非负。源项与边界参数使用时间表达式，稳态要求全域常量。已折叠数值按字段检查； 依赖时刻的结果在实际取样时检查。各分段公式均有可定位的字段路径。</p>
+<p>maxStringBytes_ 按字符串的字节数计量。maxSelectorDepth_ 从每棵树的根节点计为 1。工况函数分段、材料函数分段和选择器节点与预检的顶层记录共用 maxValues_。字段校验可以累计多条错误，超长分支会提前停止遍历。调用方以 hasErrors() 判断能否继续，entries() 提供可保存的具体路径和原因。</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">definition</td><td>待核对的内存定义。 </td></tr>
@@ -3167,39 +3143,6 @@ Functions</h2></td></tr>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">std::invalid_argument</td><td>维数、几何阈值或计数非法。 </td></tr>
-  </table>
-  </dd>
-</dl>
-
-</div>
-</div>
-<a id="a3b608b11b5ade3a29441eddb0b81385e" name="a3b608b11b5ade3a29441eddb0b81385e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3b608b11b5ade3a29441eddb0b81385e">&#9670;&#160;</a></span>validateScalarField()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void emberfield::problem::validateScalarField </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> &amp;&#160;</td>
-          <td class="paramname"><em>field</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>校验常量值或时间表的结构及有限性。 </p>
-<p>常量只检查数值有限。时间表先检查插值和域外策略是否合法， 以及节点数是否满足插值方式要求，再顺序检查节点时间和数值有限， 最后确认时间严格递增。时间表检查为 O(N)。物理量范围和实际求值区间由使用方另行验证。</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">field</td><td>待验证的标量场。 </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="exception"><dt>Exceptions</dt><dd>
-  <table class="exception">
-    <tr><td class="paramname">std::invalid_argument</td><td>常量非有限、时间表策略或节点数非法、节点非有限或时间未严格递增。 </td></tr>
   </table>
   </dd>
 </dl>

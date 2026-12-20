@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['算例配置_0',['算例配置',['../md_docs_2case.html',1,'']]]
+  ['示例_0',['示例',['../md_docs_2limits.html#autotoc_md36',1,'']]]
 ];

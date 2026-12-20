@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['边界条件_0',['边界条件',['../md_docs_2case.html#autotoc_md27',1,'']]]
+  ['输出设置_0',['输出设置',['../md_docs_2case.html#autotoc_md30',1,'']]]
 ];

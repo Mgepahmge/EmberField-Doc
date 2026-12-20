@@ -94,7 +94,7 @@ $(function() {
 <p>定义内存热传导算例与物理输入值。  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;<a class="el" href="Diagnostics_8cuh_source.html">Core/DataStructure/Case/Diagnostics.cuh</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="ScalarField_8cuh_source.html">Core/DataStructure/Case/ScalarField.cuh</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="DataStructure_2Case_2ScalarField_8cuh_source.html">Core/DataStructure/Case/ScalarField.cuh</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="Program_8cuh_source.html">Core/DataStructure/Expression/Program.cuh</a>&gt;</code><br />
 <code>#include &lt;array&gt;</code><br />
 <code>#include &lt;cstdint&gt;</code><br />
@@ -189,9 +189,9 @@ Namespaces</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
-<tr class="memitem:af84446a21c252b250abe6aaa64256685" id="r_af84446a21c252b250abe6aaa64256685"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#af84446a21c252b250abe6aaa64256685">emberfield::problem::MaterialField</a> = std::variant&lt; <a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>, <a class="el" href="classemberfield_1_1expression_1_1PreparedFunction.html">expression::PreparedFunction</a> &gt;</td></tr>
-<tr class="memdesc:af84446a21c252b250abe6aaa64256685"><td class="mdescLeft">&#160;</td><td class="mdescRight">表示直接给定的常量或已准备的材料温度函数。  <br /></td></tr>
-<tr class="separator:af84446a21c252b250abe6aaa64256685"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac7c5fcbfafdedb6c821fe30e0f151ff2" id="r_ac7c5fcbfafdedb6c821fe30e0f151ff2"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#ac7c5fcbfafdedb6c821fe30e0f151ff2">emberfield::problem::MaterialField</a> = <a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a></td></tr>
+<tr class="memdesc:ac7c5fcbfafdedb6c821fe30e0f151ff2"><td class="mdescLeft">&#160;</td><td class="mdescRight">以绝对温度为形参的材料标量场。  <br /></td></tr>
+<tr class="separator:ac7c5fcbfafdedb6c821fe30e0f151ff2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9d2189128e431baeda4befe3e685a098" id="r_a9d2189128e431baeda4befe3e685a098"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a9d2189128e431baeda4befe3e685a098">emberfield::problem::BoundaryValue</a> = std::variant&lt; <a class="el" href="structemberfield_1_1problem_1_1TemperatureBoundary.html">TemperatureBoundary</a>, <a class="el" href="structemberfield_1_1problem_1_1FluxBoundary.html">FluxBoundary</a>, <a class="el" href="structemberfield_1_1problem_1_1ConvectionBoundary.html">ConvectionBoundary</a> &gt;</td></tr>
 <tr class="memdesc:a9d2189128e431baeda4befe3e685a098"><td class="mdescLeft">&#160;</td><td class="mdescRight">条件参数联合。  <br /></td></tr>
 <tr class="separator:a9d2189128e431baeda4befe3e685a098"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -257,7 +257,7 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a6dfc2536cf6481810a20c2483fed178e" id="r_a6dfc2536cf6481810a20c2483fed178e"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a6dfc2536cf6481810a20c2483fed178e">emberfield::problem::materialConstant</a> (const <a class="el" href="namespaceemberfield_1_1problem.html#af84446a21c252b250abe6aaa64256685">MaterialField</a> &amp;field) noexcept</td></tr>
+<tr class="memitem:a6dfc2536cf6481810a20c2483fed178e" id="r_a6dfc2536cf6481810a20c2483fed178e"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a6dfc2536cf6481810a20c2483fed178e">emberfield::problem::materialConstant</a> (const <a class="el" href="namespaceemberfield_1_1problem.html#ac7c5fcbfafdedb6c821fe30e0f151ff2">MaterialField</a> &amp;field) noexcept</td></tr>
 <tr class="memdesc:a6dfc2536cf6481810a20c2483fed178e"><td class="mdescLeft">&#160;</td><td class="mdescRight">提取热材料的全域常量。  <br /></td></tr>
 <tr class="separator:a6dfc2536cf6481810a20c2483fed178e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aef0226a3fa61cc3da6f5e236ca37fcc9" id="r_aef0226a3fa61cc3da6f5e236ca37fcc9"><td class="memItemLeft" align="right" valign="top">std::string_view&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#aef0226a3fa61cc3da6f5e236ca37fcc9">emberfield::problem::preconditionerName</a> (<a class="el" href="namespaceemberfield_1_1problem.html#a99b5872b3435e7b99642530850d7b6e9">PreconditionerKind</a> kind)</td></tr>
@@ -270,7 +270,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:abe77382022b058cc64c7dbb5ad96e925"><td class="mdescLeft">&#160;</td><td class="mdescRight">返回区域统计量的协议标识。  <br /></td></tr>
 <tr class="separator:abe77382022b058cc64c7dbb5ad96e925"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acd623ca26948399b1024eb01bb2c4ed9" id="r_acd623ca26948399b1024eb01bb2c4ed9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#acd623ca26948399b1024eb01bb2c4ed9">emberfield::problem::hasTimeDependentFields</a> (const <a class="el" href="structemberfield_1_1problem_1_1CaseDefinition.html">CaseDefinition</a> &amp;definition) noexcept</td></tr>
-<tr class="memdesc:acd623ca26948399b1024eb01bb2c4ed9"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断体源或边界中是否使用时间表。  <br /></td></tr>
+<tr class="memdesc:acd623ca26948399b1024eb01bb2c4ed9"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断体源或边界中是否存在需要按时刻求值的表达式。  <br /></td></tr>
 <tr class="separator:acd623ca26948399b1024eb01bb2c4ed9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>

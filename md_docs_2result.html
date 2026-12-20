@@ -80,8 +80,8 @@ $(function() {
   <div class="headertitle"><div class="title">结果文件</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="autotoc_md37"></a> </p>
-<h1><a class="anchor" id="autotoc_md38"></a>
+<div class="textblock"><p><a class="anchor" id="autotoc_md38"></a> </p>
+<h1><a class="anchor" id="autotoc_md39"></a>
 文件清单</h1>
 <p>一次 CLI 运行在一个结果目录中发布以下文件。摘要中的文件路径相对于该结果目录。</p>
 <table class="markdownTable">
@@ -103,7 +103,7 @@ $(function() {
 <td class="markdownTableBodyNone"><code>temperature.pvd</code>   </td><td class="markdownTableBodyNone">瞬态至少保存一帧时生成，列出所保存的 VTU 及各帧的物理时间。   </td></tr>
 </table>
 <p>瞬态初态步号为 0，推进步从 1 开始。CSV 的记录频率独立于场保存间隔。稳态的物理时间和步长为空，也没有 PVD 索引。</p>
-<h1><a class="anchor" id="autotoc_md39"></a>
+<h1><a class="anchor" id="autotoc_md40"></a>
 运行摘要 JSON</h1>
 <p><code>schemaVersion</code> 是 JSON 整数 <code>1</code>。计数、标签、字节数和步号字段通常使用十进制字符串，避免大整数精度损失。维数和场分量数使用 JSON 整数，物理量与计时为 JSON 数字。缺失值用 <code>null</code>。嵌入的 <code>input.effectiveCase</code> 遵循算例配置的字段类型。</p>
 <table class="markdownTable">
@@ -146,10 +146,10 @@ $(function() {
 </table>
 <p>瞬态的 <code>input.timeEvaluation</code> 包含 <code>sampling: "backwardEulerRightEndpoint"</code>、<code>eventAlignment: "tableKnots"</code>、<code>nominalStepS</code>、<code>eventCount</code> 和 <code>plannedStepCount</code>。<code>eventCount</code> 统计去重后的内部事件，<code>plannedStepCount</code> 为预检步数。两者均为十进制字符串，尚无计数时为 <code>null</code>。稳态的 <code>timeEvaluation</code> 为 <code>null</code>。</p>
 <p>监测定位中，节点给出 <code>nodeTag</code>、<code>dofIndex</code>，空间点给出 <code>cellRow</code>、<code>barycentric</code>、<code>samplePositionM</code>、<code>effectiveToleranceM</code>，区域给出 <code>cellCount</code>、<code>volumeM3</code>。</p>
-<h1><a class="anchor" id="autotoc_md40"></a>
+<h1><a class="anchor" id="autotoc_md41"></a>
 CSV 表格</h1>
 <p>使用 UTF-8、逗号分隔和 CRLF 行结束符。含逗号、双引号或换行的字段可由双引号包围，字段内的双引号以两个双引号表示。使用 CSV 解析器读取。各表 <code>record</code> 从 1 起独立计数，<code>step</code> 为算例步号，<code>time_s</code> 为物理时间。不可用的数值单元格留空。</p>
-<h2><a class="anchor" id="autotoc_md41"></a>
+<h2><a class="anchor" id="autotoc_md42"></a>
 steps.csv</h2>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -178,7 +178,7 @@ steps.csv</h2>
 <td class="markdownTableBodyNone"><code>frame_path</code>、<code>error_code</code>   </td><td class="markdownTableBodyNone">可选 VTU 相对路径与失败错误代码。   </td></tr>
 </table>
 <p>初态可有储热量，动态平衡数值为空。关闭热量诊断时，热量数值列为空。</p>
-<h2><a class="anchor" id="autotoc_md42"></a>
+<h2><a class="anchor" id="autotoc_md43"></a>
 monitors.csv</h2>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -196,7 +196,7 @@ monitors.csv</h2>
 <div class="fragment"><div class="line">record,step,time_s,monitor_id,monitor_kind,quantity,value,unit,status,error_code</div>
 <div class="line">1,0,0,body,region,temperatureMean,300,K,valid,</div>
 <div class="line">2,0,0,body,region,storedEnergy,11700000,J,valid,</div>
-</div><!-- fragment --><h2><a class="anchor" id="autotoc_md43"></a>
+</div><!-- fragment --><h2><a class="anchor" id="autotoc_md44"></a>
 boundary.csv</h2>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -210,7 +210,7 @@ boundary.csv</h2>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><code>power_out_w</code>、<code>status</code>   </td><td class="markdownTableBodyNone">外向功率 W，正值表示外流。已发布的功率条目状态为 <code>valid</code>。   </td></tr>
 </table>
-<h1><a class="anchor" id="autotoc_md44"></a>
+<h1><a class="anchor" id="autotoc_md45"></a>
 VTU 与 PVD</h1>
 <p>VTU 是 VTK XML <code>UnstructuredGrid</code>。ASCII 将数值直接放在 XML 中。默认 <code>appendedRaw</code> 使用小端序追加二进制数据，每块以 <code>UInt64</code> 字节长度开头。读取默认格式时使用支持 VTK 原始追加块的工具，例如 ParaView。</p>
 <table class="markdownTable">
@@ -236,7 +236,7 @@ VTU 与 PVD</h1>
 <div class="line">  &lt;<span class="keywordtype">DataSet</span> <span class="keyword">timestep</span>=<span class="stringliteral">&quot;2&quot;</span> <span class="keyword">group</span>=<span class="stringliteral">&quot;&quot;</span> <span class="keyword">part</span>=<span class="stringliteral">&quot;0&quot;</span> <span class="keyword">file</span>=<span class="stringliteral">&quot;fields/state_0000000004.vtu&quot;</span>/&gt;</div>
 <div class="line">&lt;/<span class="keywordtype">Collection</span>&gt;</div>
 </div><!-- fragment --><p>在 ParaView 中打开 PVD 可浏览已保存的瞬态帧，打开单个 VTU 可查看对应状态。</p>
-<h1><a class="anchor" id="autotoc_md45"></a>
+<h1><a class="anchor" id="autotoc_md46"></a>
 读取已发布的数据</h1>
 <ol type="1">
 <li>先读取 <code>run-summary.json</code>，检查 <code>status</code>、<code>solveStatus</code>、<code>outputStatus</code>。运行中断或输出失败时仍可能有可读结果。</li>

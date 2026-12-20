@@ -93,16 +93,16 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a648ec8cf2442cc7a36fcaa7c43f1a761" id="r_a648ec8cf2442cc7a36fcaa7c43f1a761"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ConvectionBoundary.html#a648ec8cf2442cc7a36fcaa7c43f1a761">coefficient_</a> {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td></tr>
+<tr class="memitem:a648ec8cf2442cc7a36fcaa7c43f1a761" id="r_a648ec8cf2442cc7a36fcaa7c43f1a761"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ConvectionBoundary.html#a648ec8cf2442cc7a36fcaa7c43f1a761">coefficient_</a> {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td></tr>
 <tr class="memdesc:a648ec8cf2442cc7a36fcaa7c43f1a761"><td class="mdescLeft">&#160;</td><td class="mdescRight">换热系数W/(m² K)，非负。  <br /></td></tr>
 <tr class="separator:a648ec8cf2442cc7a36fcaa7c43f1a761"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a86e0058c3d917cfc46e22a6d97bb5f42" id="r_a86e0058c3d917cfc46e22a6d97bb5f42"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ConvectionBoundary.html#a86e0058c3d917cfc46e22a6d97bb5f42">ambientTemperature_</a> {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td></tr>
+<tr class="memitem:a86e0058c3d917cfc46e22a6d97bb5f42" id="r_a86e0058c3d917cfc46e22a6d97bb5f42"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1ConvectionBoundary.html#a86e0058c3d917cfc46e22a6d97bb5f42">ambientTemperature_</a> {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td></tr>
 <tr class="memdesc:a86e0058c3d917cfc46e22a6d97bb5f42"><td class="mdescLeft">&#160;</td><td class="mdescRight">环境温度K，非负。  <br /></td></tr>
 <tr class="separator:a86e0058c3d917cfc46e22a6d97bb5f42"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>保存对流换热系数与环境温度。 </p>
-<p>外向功率密度为 h(T−T∞)。瞬态的两个字段各自可以是时间表， 在同一个物理时刻采样。零换热系数允许产生零贡献。 </p>
+<p>外向功率密度为 h(T−T∞)。瞬态的两个字段各自可以是时间表达式， 在同一个物理时刻采样。换热系数和环境绝对温度均须有限且非负， 两者乘积须可表示。零换热系数允许产生零贡献。稳态要求两个字段均具有全域常量。 </p>
 </div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a86e0058c3d917cfc46e22a6d97bb5f42" name="a86e0058c3d917cfc46e22a6d97bb5f42"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a86e0058c3d917cfc46e22a6d97bb5f42">&#9670;&#160;</a></span>ambientTemperature_</h2>
@@ -111,7 +111,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> emberfield::problem::ConvectionBoundary::ambientTemperature_ {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td>
+          <td class="memname"><a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a> emberfield::problem::ConvectionBoundary::ambientTemperature_ {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -127,7 +127,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> emberfield::problem::ConvectionBoundary::coefficient_ {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td>
+          <td class="memname"><a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a> emberfield::problem::ConvectionBoundary::coefficient_ {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td>
         </tr>
       </table>
 </div><div class="memdoc">

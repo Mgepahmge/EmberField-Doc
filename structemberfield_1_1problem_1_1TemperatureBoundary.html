@@ -93,12 +93,13 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a19cc00810d1d367ef5690e4286b8b7a6" id="r_a19cc00810d1d367ef5690e4286b8b7a6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1TemperatureBoundary.html#a19cc00810d1d367ef5690e4286b8b7a6">temperature_</a> {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td></tr>
+<tr class="memitem:a19cc00810d1d367ef5690e4286b8b7a6" id="r_a19cc00810d1d367ef5690e4286b8b7a6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1TemperatureBoundary.html#a19cc00810d1d367ef5690e4286b8b7a6">temperature_</a> {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td></tr>
 <tr class="memdesc:a19cc00810d1d367ef5690e4286b8b7a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">绝对温度K，不小于0。  <br /></td></tr>
 <tr class="separator:a19cc00810d1d367ef5690e4286b8b7a6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>保存以 K 为单位的规定绝对温度，瞬态允许时变。 </p>
+<p>稳态使用全域常量。瞬态在起点和各候选步末读取公式。 同一自由度来自多个边界时，各来源在本次取样的值须一致。每次取样须有限且非负。 </p>
 </div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a19cc00810d1d367ef5690e4286b8b7a6" name="a19cc00810d1d367ef5690e4286b8b7a6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a19cc00810d1d367ef5690e4286b8b7a6">&#9670;&#160;</a></span>temperature_</h2>
@@ -107,7 +108,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> emberfield::problem::TemperatureBoundary::temperature_ {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td>
+          <td class="memname"><a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a> emberfield::problem::TemperatureBoundary::temperature_ {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td>
         </tr>
       </table>
 </div><div class="memdoc">

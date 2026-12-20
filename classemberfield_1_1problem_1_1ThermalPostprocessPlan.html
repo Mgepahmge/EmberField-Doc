@@ -181,7 +181,7 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>根据算例输出请求构建监测和场计算的长期资源。 </p>
-<p>核对活动点数、单元数、几何、边界缓存和批工作区预算。建立米制可视化网格，准备活动单元及外侧数据。节点监测验证标签属于活动域，坐标监测定位到活动闭包，区域监测解析选择器并取活动域交集。定位成功后可针对同一算例复用这些映射。 沿活动行的材料映射读取常量导热系数，供后续计算热流密度。瞬态还按与组装相同的规则 取得体积热容，供储热项计算。构造阶段将这些数值存入单元样本，后续计算复用该样本。</p>
+<p>核对活动点数、单元数、几何、边界缓存和批工作区预算。建立米制可视化网格，准备活动单元及外侧数据。节点监测验证标签属于活动域，坐标监测定位到活动闭包，区域监测解析选择器并取活动域交集。定位成功后可针对同一算例复用这些映射。 沿活动行的材料映射读取常量导热系数，供后续计算热流密度。瞬态还按与组装相同的规则 取得体积热容，供储热项计算。构造阶段将这些数值存入单元样本，后续计算复用该样本。 体热源和自然边界的初始样本使用瞬态起点或稳态零时刻的公式值。时变后处理 通过与数值模型同源的参数快照取得当前工况。</p>
 <dl class="section user"><dt>建立位置与工作区</dt><dd></dd></dl>
 <p>点和节点监测在构造时确定关联和权重，区域监测预先保存活动行。预算检查覆盖主机数据、自然边界缓存和批工作区，避免在每帧重新查找网格成员。构造失败时通过异常报告预算、几何或监测位置问题。</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -193,6 +193,7 @@ Public Member Functions</h2></td></tr>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">std::invalid_argument</td><td>对象为空、监测无法定位或区域选择失败。 </td></tr>
+    <tr><td class="paramname">std::domain_error</td><td>初始化样本的时间表达式求值失败。 </td></tr>
     <tr><td class="paramname">std::length_error</td><td>输出预算不足或计数溢出。 </td></tr>
     <tr><td class="paramname"><a class="el" href="classemberfield_1_1fem_1_1EvaluationError.html" title="保存有限元计算失败的类别、阶段和可选定位信息。">fem::EvaluationError</a></td><td>几何或积分准备失败。 </td></tr>
     <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>无法准备设备工作区。 </td></tr>

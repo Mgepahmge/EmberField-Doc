@@ -109,15 +109,15 @@ Friends</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>共享热符号计划及有序、去重的时间事件。 </p>
-<p>由瞬态准备对象构造，保留活动行和边界关联对应的组装映射。事件来自分析区间内的源及边界时间表节点。各快照、游标和数值上下文共享计划身份，各自拥有取样结果、调度位置或缓存。改变原算例时应构建新计划。</p>
-<p>事件来源含规定温度、热流、传热系数、环境温度及体源的时间表节点。包含端点的去重序列可供查询，游标从严格晚于起点的首个事件开始使用。</p>
+<p>由瞬态准备对象构造，保留活动行和边界关联对应的组装映射。事件来自分析区间内的源及边界表达式的有限分段端点。各快照、游标和数值上下文共享计划身份，各自拥有取样结果、调度位置或缓存。改变原算例时应构建新计划。</p>
+<p>事件来源含规定温度、热流、传热系数、环境温度及体源的表达式分段端点。包含端点的去重序列可供查询，游标从严格晚于起点的首个事件开始使用。</p>
 <dl class="section user"><dt>使用示例</dt><dd></dd></dl>
 <div class="fragment"><div class="line">std::size_t countScheduledSteps(std::shared_ptr&lt;const emberfield::problem::PreparedThermalCase&gt; prepared) {</div>
 <div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> plan = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#aa805622e10e5a2b4c8292a0e06e1c8ac">emberfield::problem::buildThermalEvolutionPlan</a>(prepared);</div>
 <div class="line">    <span class="keyword">const</span> <a class="code hl_class" href="classemberfield_1_1problem_1_1ThermalTimeCursor.html">emberfield::problem::ThermalTimeCursor</a> cursor(plan);</div>
 <div class="line">    <span class="keywordflow">return</span> cursor.plannedSteps();</div>
 <div class="line">}</div>
-<div class="ttc" id="aclassemberfield_1_1problem_1_1ThermalTimeCursor_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1ThermalTimeCursor.html">emberfield::problem::ThermalTimeCursor</a></div><div class="ttdoc">沿名义网格和时变事件提出瞬态候选区间。</div><div class="ttdef"><b>Definition</b> Temporal.cuh:317</div></div>
+<div class="ttc" id="aclassemberfield_1_1problem_1_1ThermalTimeCursor_html"><div class="ttname"><a href="classemberfield_1_1problem_1_1ThermalTimeCursor.html">emberfield::problem::ThermalTimeCursor</a></div><div class="ttdoc">沿名义网格和时变事件提出瞬态候选区间。</div><div class="ttdef"><b>Definition</b> Temporal.cuh:316</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1problem_html_aa805622e10e5a2b4c8292a0e06e1c8ac"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#aa805622e10e5a2b4c8292a0e06e1c8ac">emberfield::problem::buildThermalEvolutionPlan</a></div><div class="ttdeci">std::shared_ptr&lt; const ThermalEvolutionPlan &gt; buildThermalEvolutionPlan(std::shared_ptr&lt; const PreparedThermalCase &gt; prepared, ThermalAssemblyOptions options={})</div><div class="ttdoc">为瞬态算例建立符号映射和时间步切分事件。</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a8d5aae46eed8ced2ec60dd206de0a61a" name="a8d5aae46eed8ced2ec60dd206de0a61a"></a>

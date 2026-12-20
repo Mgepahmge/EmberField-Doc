@@ -99,13 +99,13 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a5babf39caab7cf47a293bdc8f130a0f2" id="r_a5babf39caab7cf47a293bdc8f130a0f2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1RegionSelector.html">RegionSelector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1VolumeSource.html#a5babf39caab7cf47a293bdc8f130a0f2">region_</a></td></tr>
 <tr class="memdesc:a5babf39caab7cf47a293bdc8f130a0f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">作用域。  <br /></td></tr>
 <tr class="separator:a5babf39caab7cf47a293bdc8f130a0f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa25e43446e5728a70511b00b436bde5d" id="r_aa25e43446e5728a70511b00b436bde5d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1VolumeSource.html#aa25e43446e5728a70511b00b436bde5d">value_</a> {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td></tr>
+<tr class="memitem:aa25e43446e5728a70511b00b436bde5d" id="r_aa25e43446e5728a70511b00b436bde5d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1VolumeSource.html#aa25e43446e5728a70511b00b436bde5d">value_</a> {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td></tr>
 <tr class="memdesc:aa25e43446e5728a70511b00b436bde5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">体功率密度，单位 W/m³，允许正值、零和负值。  <br /></td></tr>
 <tr class="separator:aa25e43446e5728a70511b00b436bde5d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>将有符号体功率密度施加到同维活动区域。 </p>
-<p>正值向模型输入热量。多个源覆盖同一单元时累加，瞬态允许时间表。 </p>
+<p>正值向模型输入热量，负值表示移除热量。多个源覆盖同一单元时累加。 稳态体源须具有全域常量。瞬态体源的表达式形参为绝对物理时间，单位 s， 初始状态取起始时刻的样本，候选步使用步末取样所得的功率密度。 </p>
 </div><h2 class="groupheader">Member Data Documentation</h2>
 <a id="a59d5428712b4ab7b6b7c705782d0815a" name="a59d5428712b4ab7b6b7c705782d0815a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a59d5428712b4ab7b6b7c705782d0815a">&#9670;&#160;</a></span>id_</h2>
@@ -146,7 +146,7 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespaceemberfield_1_1problem.html#a0dadb14096f232d489a89a41fc7e7e2d">ScalarField</a> emberfield::problem::VolumeSource::value_ {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td>
+          <td class="memname"><a class="el" href="namespaceemberfield_1_1problem.html#adfb5cc49e0d6f1066d39d8ce8ae443a4">ScalarField</a> emberfield::problem::VolumeSource::value_ {<a class="el" href="structemberfield_1_1problem_1_1ConstantScalar.html">ConstantScalar</a>{0}}</td>
         </tr>
       </table>
 </div><div class="memdoc">

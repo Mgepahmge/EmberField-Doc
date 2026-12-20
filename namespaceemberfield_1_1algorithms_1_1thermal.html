@@ -167,11 +167,11 @@ requires std::invocable&lt;CellRow&amp;, std::size_t&gt; &amp;&amp; std::invocab
 <tr class="memitem:a4f6ca2cec066eb697312492dd31c8ecd"><td class="memTemplItemLeft" align="right" valign="top">auto&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a4f6ca2cec066eb697312492dd31c8ecd">integrateVolumeLoads</a> (std::size_t count, std::size_t points, std::span&lt; const std::size_t &gt; offsets, std::span&lt; const std::size_t &gt; indices, CellRow rowAt, SourceValue sourceValue, Integrate integrate, Add add)</td></tr>
 <tr class="memdesc:a4f6ca2cec066eb697312492dd31c8ecd"><td class="mdescLeft">&#160;</td><td class="mdescRight">按源定义关联的顺序生成并累加体载荷批次。  <br /></td></tr>
 <tr class="separator:a4f6ca2cec066eb697312492dd31c8ecd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a93d440c0d674a08e88f15085bf218b59" id="r_a93d440c0d674a08e88f15085bf218b59"><td class="memTemplParams" colspan="2">template&lt;class Conflict &gt; <br />
+<tr class="memitem:a1fa8078c29b60292978999e3051faded" id="r_a1fa8078c29b60292978999e3051faded"><td class="memTemplParams" colspan="2">template&lt;class Conflict &gt; <br />
 requires std::invocable&lt;Conflict&amp;, const <a class="el" href="structemberfield_1_1algorithms_1_1thermal_1_1PrescribedTemperature.html">PrescribedTemperature</a>&amp;, const <a class="el" href="structemberfield_1_1algorithms_1_1thermal_1_1PrescribedTemperature.html">PrescribedTemperature</a>&amp;&gt;</td></tr>
-<tr class="memitem:a93d440c0d674a08e88f15085bf218b59"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a93d440c0d674a08e88f15085bf218b59">mergePrescribedTemperatures</a> (std::span&lt; <a class="el" href="structemberfield_1_1algorithms_1_1thermal_1_1PrescribedTemperature.html">PrescribedTemperature</a> &gt; proposals, const <a class="el" href="structemberfield_1_1problem_1_1CaseDefinition.html">problem::CaseDefinition</a> &amp;definition, std::vector&lt; std::uint64_t &gt; &amp;dofs, std::vector&lt; double &gt; &amp;temperatures, std::vector&lt; std::size_t &gt; &amp;sourceOffsets, std::vector&lt; std::size_t &gt; &amp;sourceIndices, Conflict conflict)</td></tr>
-<tr class="memdesc:a93d440c0d674a08e88f15085bf218b59"><td class="mdescLeft">&#160;</td><td class="mdescRight">归并活动空间的规定温度候选并检查来源场等价。  <br /></td></tr>
-<tr class="separator:a93d440c0d674a08e88f15085bf218b59"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1fa8078c29b60292978999e3051faded"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a1fa8078c29b60292978999e3051faded">mergePrescribedTemperatures</a> (std::span&lt; <a class="el" href="structemberfield_1_1algorithms_1_1thermal_1_1PrescribedTemperature.html">PrescribedTemperature</a> &gt; proposals, std::vector&lt; std::uint64_t &gt; &amp;dofs, std::vector&lt; double &gt; &amp;temperatures, std::vector&lt; std::size_t &gt; &amp;sourceOffsets, std::vector&lt; std::size_t &gt; &amp;sourceIndices, Conflict conflict)</td></tr>
+<tr class="memdesc:a1fa8078c29b60292978999e3051faded"><td class="mdescLeft">&#160;</td><td class="mdescRight">归并活动空间的规定温度候选并检查来源场等价。  <br /></td></tr>
+<tr class="separator:a1fa8078c29b60292978999e3051faded"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaa81fbed28e7bc721f870476da83c4e9" id="r_aaa81fbed28e7bc721f870476da83c4e9"><td class="memTemplParams" colspan="2">template&lt;class CellDofs , class CellTemperature , class Conflict , class Uncovered &gt; <br />
 requires std::invocable&lt;CellDofs&amp;, std::size_t&gt; &amp;&amp; std::invocable&lt;CellTemperature&amp;, std::size_t&gt; &amp;&amp; std::invocable&lt;Conflict&amp;, std::uint64_t, std::size_t, std::size_t, double, double&gt; &amp;&amp; std::invocable&lt;Uncovered&amp;, std::size_t&gt;</td></tr>
 <tr class="memitem:aaa81fbed28e7bc721f870476da83c4e9"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#aaa81fbed28e7bc721f870476da83c4e9">mergeInitialTemperatures</a> (std::size_t cellCount, CellDofs cellDofs, CellTemperature cellTemperature, std::span&lt; double &gt; temperature, Conflict conflict, Uncovered uncovered)</td></tr>
@@ -1069,9 +1069,9 @@ requires std::invocable&lt;Verify&amp;&gt; &amp;&amp; requires(Operations&amp; o
 
 <p>从时变源和边界表生成闭区间内的有序事件表。 </p>
 <p>清空调用方的事件数组，依次收集体源、规定温度、外通量以及对流系数和环境温度中的表节点。 只保留起止时刻之间及两端的节点，排序后去除数值完全相等的时刻。同一时刻的多个参数变化 共享一个事件。常量场不产生事件。</p>
-<p>事件取自表节点，涵盖线性插值及保持前值两种时间表。若 E 为落入闭区间的节点数，收集后排序成本为 O(E log
+<p>事件来自工况表达式的有限分段端点。若 E 为落入闭区间的节点数，收集后排序成本为 O(E log
 E)，输出可与名义网格重叠，由候选时间步统一处理。</p>
-<dl class="section user"><dt>收集与去重</dt><dd>逐个读取源定义的 value_。随后按边界变体选择规定温度、外向通量， 或同时读取对流系数和环境温度。对于每个时间表，遍历所有节点并保留 start &lt;= t &lt;= end 的节点时间，包含端点以及插值方式未发生跳变的节点。 常量标量场直接略过。收集期间 events 已清空，旧调度的事件不会混入本次结果。 排序后使用精确数值相等进行去重，浮点表示不同但相距很近的两个时刻仍为两个事件。 后续游标初始化跳过起点事件，候选选择负责合并与名义终点完全重合的事件。</dd></dl>
+<dl class="section user"><dt>收集与去重</dt><dd>逐个读取源定义的 value_。随后按边界变体选择规定温度、外向通量， 或同时读取对流系数和环境温度。对于每个表达式，遍历有限分段端点并保留 start &lt;= t &lt;= end 的端点。相邻公式连续时仍保留公共端点。只用默认公式的连续工况 没有分段事件，表达式内部的转折也不会生成事件。 常量标量场直接略过。收集期间 events 已清空，旧调度的事件不会混入本次结果。 排序后使用精确数值相等进行去重，浮点表示不同但相距很近的两个时刻仍为两个事件。 后续游标初始化跳过起点事件，候选选择负责合并与名义终点完全重合的事件。</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">def</td><td>已校验的算例定义。 </td></tr>
@@ -1080,7 +1080,7 @@ E)，输出可与名义网格重叠，由候选时间步统一处理。</p>
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>时间表节点和区间端点有限，区间与算例一致。</dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>事件和分析起止时刻有限，区间与算例一致。</dd></dl>
 <div class="fragment"><div class="line">std::vector&lt;double&gt; events;</div>
 <div class="line"><a class="code hl_function" href="namespaceemberfield_1_1algorithms_1_1thermal.html#ad87a329804e724c380cc474e76a442fe">collectTimeEvents</a>(definition, timeOptions, events);</div>
 <div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> state = <a class="code hl_function" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a68fb251eedf82c37d630830108cac502">initialScheduleState</a>(timeOptions, events);</div>
@@ -1701,10 +1701,11 @@ E)，输出可与名义网格重叠，由候选时间步统一处理。</p>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>同一侧的固定样本、单位样本和物理测度。 </dd></dl>
-<dl class="section pre"><dt>Precondition</dt><dd>迹自由度数为 2 或 3，迹值数量等于积分点数乘以迹自由度数。权重、迹值和尺度 来自同一侧，尺度为有限正值。边界是通量或对流，时刻在各用到的标量场求值域内。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>迹自由度数为 2 或 3，迹值数量等于积分点数乘以迹自由度数。权重、迹值和尺度 来自同一侧，尺度为有限正值。边界是通量或对流，取样时刻有限。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::out_of_range</td><td>时间表采用 Error 策略且时刻不在定义域内。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>取样时刻或直接给定的常量非有限。 </td></tr>
+    <tr><td class="paramname">std::domain_error</td><td>时间表达式求值失败。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -2437,12 +2438,12 @@ requires std::invocable&lt;CellDofs&amp;, std::size_t&gt; &amp;&amp; std::invoca
 <div class="line"><span class="keywordflow">if</span> (consistent) {</div>
 <div class="line">    <span class="comment">// 核对规定温度后再接受 candidate。</span></div>
 <div class="line">}</div>
-<div class="ttc" id="anamespaceemberfield_1_1algorithms_1_1thermal_html_aaa81fbed28e7bc721f870476da83c4e9"><div class="ttname"><a href="namespaceemberfield_1_1algorithms_1_1thermal.html#aaa81fbed28e7bc721f870476da83c4e9">emberfield::algorithms::thermal::mergeInitialTemperatures</a></div><div class="ttdeci">bool mergeInitialTemperatures(std::size_t cellCount, CellDofs cellDofs, CellTemperature cellTemperature, std::span&lt; double &gt; temperature, Conflict conflict, Uncovered uncovered)</div><div class="ttdoc">将活动单元初温归并至全局节点温度候选。</div><div class="ttdef"><b>Definition</b> Conditions.cuh:187</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1algorithms_1_1thermal_html_aaa81fbed28e7bc721f870476da83c4e9"><div class="ttname"><a href="namespaceemberfield_1_1algorithms_1_1thermal.html#aaa81fbed28e7bc721f870476da83c4e9">emberfield::algorithms::thermal::mergeInitialTemperatures</a></div><div class="ttdeci">bool mergeInitialTemperatures(std::size_t cellCount, CellDofs cellDofs, CellTemperature cellTemperature, std::span&lt; double &gt; temperature, Conflict conflict, Uncovered uncovered)</div><div class="ttdoc">将活动单元初温归并至全局节点温度候选。</div><div class="ttdef"><b>Definition</b> Conditions.cuh:178</div></div>
 </div><!-- fragment --> 
 </div>
 </div>
-<a id="a93d440c0d674a08e88f15085bf218b59" name="a93d440c0d674a08e88f15085bf218b59"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a93d440c0d674a08e88f15085bf218b59">&#9670;&#160;</a></span>mergePrescribedTemperatures()</h2>
+<a id="a1fa8078c29b60292978999e3051faded" name="a1fa8078c29b60292978999e3051faded"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1fa8078c29b60292978999e3051faded">&#9670;&#160;</a></span>mergePrescribedTemperatures()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2455,12 +2456,6 @@ requires std::invocable&lt;Conflict&amp;, const <a class="el" href="structemberf
           <td>(</td>
           <td class="paramtype">std::span&lt; <a class="el" href="structemberfield_1_1algorithms_1_1thermal_1_1PrescribedTemperature.html">PrescribedTemperature</a> &gt;&#160;</td>
           <td class="paramname"><em>proposals</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="structemberfield_1_1problem_1_1CaseDefinition.html">problem::CaseDefinition</a> &amp;&#160;</td>
-          <td class="paramname"><em>definition</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -2501,13 +2496,13 @@ requires std::invocable&lt;Conflict&amp;, const <a class="el" href="structemberf
 </div><div class="memdoc">
 
 <p>归并活动空间的规定温度候选并检查来源场等价。 </p>
-<p>先按全局自由度、边界定义编号、母单元引用及局部侧编号排序。每个连续自由度组以第一项为参考，追加唯一自由度和参考温度。逐项取得规定温度标量场，使用 equivalentFields 在瞬态起止区间或稳态零时刻进行比较，发现冲突时调用 conflict 并继续。</p>
+<p>先按全局自由度、边界定义编号、母单元引用及局部侧编号排序。每个连续自由度组以第一项 为参考，追加唯一自由度和参考温度，再比较同一准备时刻的数值。发现冲突时调用 conflict 并继续。瞬态步末使用保留的来源逐时刻检查。</p>
 <p>来源编号随组内顺序去重后追加至 sourceIndices，每组结束追加当前索引总长度到 sourceOffsets。排序成本 O(P log
-P)，另有各场的比较成本。返回 false 时仍可能形成完整的候选关联，但温度值不能视为一致；调用者负责后续发布判断。</p>
+P)，随后线性扫描提案。返回 false 时仍可能形成完整的候选关联，调用者应依据返回值决定是否发布。</p>
 <dl class="section user"><dt>候选的来源身份</dt><dd>同一活动自由度可能由于共享边、共享面或边界定义重叠而出现多个候选。 每项既保存准备时刻的数值和全局编号，也保存定义下标与提出条件的网格侧。 排序键使用 dof_、definition_、use_.cell_、use_.localSide_， 使同一自由度形成连续组，同一定义的多侧来源也相邻。</dd></dl>
 <dl class="section user"><dt>逐组验证与输出</dt><dd><ol type="1">
 <li>找出当前连续组的结束位置，以排序后首项作为参考并追加 dof_ 和 value_。</li>
-<li>从 definition 中读取参考场及当前候选对应的 TemperatureBoundary 字段。 若定义含 time_，比较整个起止区间。稳态则比较 0 s。 equivalentFields 检查双方定义节点形成的联合分段，并兼顾保持前值曲线的左极限。 因此初始值相同而后续曲线不同的两个来源仍会被报告为冲突。</li>
+<li>直接比较参考提案与当前提案的 value_。初始值一致的多个来源可建立同一约束， 各自的定义索引保留下来，以供后续快照核对步末的实际值。</li>
 <li>每发现一次不等价就将 consistent置为 false 并调用 conflict(first,p)， 后续候选仍继续检查，回调可以利用双方的母元侧身份记录诊断。</li>
 <li>当前组内沿定义编号去重，追加唯一来源至 sourceIndices。 组完成后追加来源数组当前总长度至 sourceOffsets。</li>
 </ol>
@@ -2522,7 +2517,6 @@ P)，另有各场的比较成本。返回 false 时仍可能形成完整的候�
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in,out]</td><td class="paramname">proposals</td><td>将按自由度和边界来源重新排序的候选表。 </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">definition</td><td>保存规定温度场和时间窗口的定义。 </td></tr>
     <tr><td class="paramdir">[in,out]</td><td class="paramname">dofs</td><td>追加的有序唯一自由度。 </td></tr>
     <tr><td class="paramdir">[in,out]</td><td class="paramname">temperatures</td><td>与自由度对齐的 K 值。 </td></tr>
     <tr><td class="paramdir">[in,out]</td><td class="paramname">sourceOffsets</td><td>追加的分段边界，空结果起始处应已有 0。 </td></tr>
@@ -2542,11 +2536,11 @@ P)，另有各场的比较成本。返回 false 时仍可能形成完整的候�
 <div class="line">    <span class="comment">// 利用 first 和 other 的来源身份记录诊断。</span></div>
 <div class="line">};</div>
 <div class="line"><span class="keyword">const</span> <span class="keywordtype">bool</span> valid =</div>
-<div class="line">    <a class="code hl_function" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a93d440c0d674a08e88f15085bf218b59">mergePrescribedTemperatures</a>(proposals, definition, dofs, values, offsets, sources, onConflict);</div>
+<div class="line">    <a class="code hl_function" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a1fa8078c29b60292978999e3051faded">mergePrescribedTemperatures</a>(proposals, dofs, values, offsets, sources, onConflict);</div>
 <div class="line"><span class="keywordflow">if</span> (valid) {</div>
 <div class="line">    <span class="comment">// dofs 和 values 可用于建立本阶段的约束布局，offsets 和 sources 保留运行期关联。</span></div>
 <div class="line">}</div>
-<div class="ttc" id="anamespaceemberfield_1_1algorithms_1_1thermal_html_a93d440c0d674a08e88f15085bf218b59"><div class="ttname"><a href="namespaceemberfield_1_1algorithms_1_1thermal.html#a93d440c0d674a08e88f15085bf218b59">emberfield::algorithms::thermal::mergePrescribedTemperatures</a></div><div class="ttdeci">bool mergePrescribedTemperatures(std::span&lt; PrescribedTemperature &gt; proposals, const problem::CaseDefinition &amp;definition, std::vector&lt; std::uint64_t &gt; &amp;dofs, std::vector&lt; double &gt; &amp;temperatures, std::vector&lt; std::size_t &gt; &amp;sourceOffsets, std::vector&lt; std::size_t &gt; &amp;sourceIndices, Conflict conflict)</div><div class="ttdoc">归并活动空间的规定温度候选并检查来源场等价。</div><div class="ttdef"><b>Definition</b> Conditions.cuh:97</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1algorithms_1_1thermal_html_a1fa8078c29b60292978999e3051faded"><div class="ttname"><a href="namespaceemberfield_1_1algorithms_1_1thermal.html#a1fa8078c29b60292978999e3051faded">emberfield::algorithms::thermal::mergePrescribedTemperatures</a></div><div class="ttdeci">bool mergePrescribedTemperatures(std::span&lt; PrescribedTemperature &gt; proposals, std::vector&lt; std::uint64_t &gt; &amp;dofs, std::vector&lt; double &gt; &amp;temperatures, std::vector&lt; std::size_t &gt; &amp;sourceOffsets, std::vector&lt; std::size_t &gt; &amp;sourceIndices, Conflict conflict)</div><div class="ttdoc">归并活动空间的规定温度候选并检查来源场等价。</div><div class="ttdef"><b>Definition</b> Conditions.cuh:95</div></div>
 </div><!-- fragment --> 
 </div>
 </div>
@@ -3113,11 +3107,11 @@ P)，另有各场的比较成本。返回 false 时仍可能形成完整的候�
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>当前单元的体源密度合计。 </dd></dl>
-<dl class="section pre"><dt>Precondition</dt><dd>关联下标均小于 sources.size()，时刻在各来源的求值域内。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>关联下标均小于 sources.size()，取样时刻有限。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">std::out_of_range</td><td>时间表采用 Error 策略且时刻不在定义域内。 </td></tr>
-    <tr><td class="paramname">std::overflow_error</td><td>标量场插值结果非有限。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>需要求值的时刻或直接给定的常量非有限。 </td></tr>
+    <tr><td class="paramname">std::domain_error</td><td>时间表达式求值失败。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -3181,7 +3175,7 @@ P)，另有各场的比较成本。返回 false 时仍可能形成完整的候�
 <dl class="section user"><dt>按定义采样</dt><dd>先调整 sources 长度，按体源定义顺序调用标量场求值。 将三个边界数组按边界定义数清零并重新初始化，遍历边界变体：<ul>
 <li>规定温度只写 prescribed。</li>
 <li>外向通量只写 primary。</li>
-<li>对流同时写 primary 与 ambient，并检查二者乘积有限。 未被相应边界类型使用的位置保持零。求值使用每个场独立的时间表插值和域外策略。 调用方可把体源及自然边界数组交给积分批次，将 prescribed 交给约束归并。 源与边界定义的顺序在准备至运行期间必须一致，确保压缩来源索引仍有效。</li>
+<li>对流同时写 primary 与 ambient，并检查二者乘积有限。 未被相应边界类型使用的位置保持零。规定温度、环境温度和换热系数须非负。 求值使用每个场的分段公式及默认公式，公式失败时附加工况标识、字段及时刻。 调用异常退出时，输出数组可能已经重设大小或部分写入。 调用方可把体源及自然边界数组交给积分批次，将 prescribed 交给约束归并。 源与边界定义的顺序在准备至运行期间必须一致，确保压缩来源索引仍有效。</li>
 </ul>
 </dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -3195,10 +3189,12 @@ P)，另有各场的比较成本。返回 false 时仍可能形成完整的候�
   </table>
   </dd>
 </dl>
-<dl class="section pre"><dt>Precondition</dt><dd>time 在所有使用的场的有效域内，四个输出相互独立。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>time 有限，四个输出相互独立。 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>本函数无返回值。 </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>取样时刻或直接给定的常量非有限。 </td></tr>
+    <tr><td class="paramname">std::domain_error</td><td>命中的公式求值失败，或温度及换热系数违反非负约束。 </td></tr>
     <tr><td class="paramname">std::overflow_error</td><td>对流系数与环境温度乘积不可表示。</td></tr>
   </table>
   </dd>
