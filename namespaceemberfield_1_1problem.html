@@ -240,6 +240,12 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1PhysicalMembership.html">PhysicalMembership</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存当前网格中的有效物理归属及名称查找表。  <a href="structemberfield_1_1problem_1_1PhysicalMembership.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1PicardOptions.html">PicardOptions</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">配置一个物理步的非线性验收和松弛。  <a href="structemberfield_1_1problem_1_1PicardOptions.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1PicardStepResult.html">PicardStepResult</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存求解报告及通过验收的候选温度。  <a href="structemberfield_1_1problem_1_1PicardStepResult.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1problem_1_1PointMonitor.html">PointMonitor</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">通过缩放后的三分量米制坐标定位温度采样点。  <a href="structemberfield_1_1problem_1_1PointMonitor.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -526,6 +532,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a7dbb5aadaeac63e2c7bde490bc1de859" id="r_a7dbb5aadaeac63e2c7bde490bc1de859"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1GpuThermalBoundaryTerms.html">GpuThermalBoundaryTerms</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a7dbb5aadaeac63e2c7bde490bc1de859">evaluateBoundaryBatch</a> (const <a class="el" href="classemberfield_1_1problem_1_1PreparedThermalCase.html">PreparedThermalCase</a> &amp;prepared, std::span&lt; const std::size_t &gt; naturalTermIndices, <a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">thermal::GpuBatchLimits</a> limits={}, const <a class="el" href="classemberfield_1_1problem_1_1EvaluatedThermalState.html">EvaluatedThermalState</a> *state=nullptr)</td></tr>
 <tr class="memdesc:a7dbb5aadaeac63e2c7bde490bc1de859"><td class="mdescLeft">&#160;</td><td class="mdescRight">批量积分同类自然边界的局部贡献。  <br /></td></tr>
 <tr class="separator:a7dbb5aadaeac63e2c7bde490bc1de859"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad024211bcbd3f246c751cce91d9fe904" id="r_ad024211bcbd3f246c751cce91d9fe904"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1problem_1_1PicardStepResult.html">PicardStepResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#ad024211bcbd3f246c751cce91d9fe904">solvePicardStep</a> (<a class="el" href="classemberfield_1_1systems_1_1CandidateEvaluation.html">systems::CandidateEvaluation</a> &amp;evaluation, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;initial, std::span&lt; const std::uint64_t &gt; dofs, std::span&lt; const double &gt; prescribed, const <a class="el" href="structemberfield_1_1problem_1_1LinearOptions.html">LinearOptions</a> &amp;linear, const <a class="el" href="structemberfield_1_1problem_1_1PicardOptions.html">PicardOptions</a> &amp;options={}, const std::function&lt; bool()&gt; &amp;cancelled={}, <a class="el" href="classemberfield_1_1IterationObserver.html">IterationObserver</a>&lt; double &gt; *observer=nullptr)</td></tr>
+<tr class="memdesc:ad024211bcbd3f246c751cce91d9fe904"><td class="mdescLeft">&#160;</td><td class="mdescRight">复用候选评估及现有线性求解器，完成一整个 Picard 步。  <br /></td></tr>
+<tr class="separator:ad024211bcbd3f246c751cce91d9fe904"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7515933aecedd35354013711b17645f6" id="r_a7515933aecedd35354013711b17645f6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classemberfield_1_1problem_1_1PreparationResult.html">PreparationResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1problem.html#a7515933aecedd35354013711b17645f6">prepareThermalCase</a> (std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1problem_1_1BoundCase.html">BoundCase</a> &gt; bound, std::shared_ptr&lt; const <a class="el" href="classemberfield_1_1fem_1_1FiniteElementSpace.html">fem::FiniteElementSpace</a> &gt; space, const <a class="el" href="structemberfield_1_1problem_1_1PreparationOptions.html">PreparationOptions</a> &amp;options={})</td></tr>
 <tr class="memdesc:a7515933aecedd35354013711b17645f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">联合准备同一温度空间上的仿射几何和热物理条件。  <br /></td></tr>
 <tr class="separator:a7515933aecedd35354013711b17645f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -2958,6 +2967,123 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>按值返回直接给定的常量或无分段的折叠常量。仍需执行公式或变体无值时返回空。 直接给定常量的有限性和物理范围由调用方检查。 </dd></dl>
+
+</div>
+</div>
+<a id="ad024211bcbd3f246c751cce91d9fe904" name="ad024211bcbd3f246c751cce91d9fe904"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad024211bcbd3f246c751cce91d9fe904">&#9670;&#160;</a></span>solvePicardStep()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structemberfield_1_1problem_1_1PicardStepResult.html">PicardStepResult</a> emberfield::problem::solvePicardStep </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1systems_1_1CandidateEvaluation.html">systems::CandidateEvaluation</a> &amp;&#160;</td>
+          <td class="paramname"><em>evaluation</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;&#160;</td>
+          <td class="paramname"><em>initial</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::span&lt; const std::uint64_t &gt;&#160;</td>
+          <td class="paramname"><em>dofs</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::span&lt; const double &gt;&#160;</td>
+          <td class="paramname"><em>prescribed</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1problem_1_1LinearOptions.html">LinearOptions</a> &amp;&#160;</td>
+          <td class="paramname"><em>linear</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1problem_1_1PicardOptions.html">PicardOptions</a> &amp;&#160;</td>
+          <td class="paramname"><em>options</em> = <code>{}</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::function&lt; bool()&gt; &amp;&#160;</td>
+          <td class="paramname"><em>cancelled</em> = <code>{}</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1IterationObserver.html">IterationObserver</a>&lt; double &gt; *&#160;</td>
+          <td class="paramname"><em>observer</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>复用候选评估及现有线性求解器，完成一整个 Picard 步。 </p>
+<p>求解在初猜的私有副本上进行。先精确投影本步规定温度，然后从该温度 插值、取样并装配。第一次评估用于确定非线性阈值及检查零轮收敛。需要继续时， 直接使用这次装配构造第一个冻结线性系统。</p>
+<dl class="section user"><dt>线性子问题与更新</dt><dd>按原线性配置选择算法、预条件器及初猜策略，每轮重新绑定当前冻结矩阵。 线性目标取原配置对本轮右端适用的阈值与外层功率阈值的 10% 中较小者。 线性求解报告收敛后，精确写回规定温度，并用实际冻结矩阵重新验证线性残差。 检查通过才松弛更新自由节点，再按新温度重算真实残差。瞬态同时检查实际焓差求积误差。</dd></dl>
+<dl class="section user"><dt>返回与生命周期</dt><dd>只有通过非线性验收的结果随返回值交出温度所有权。此时 evaluation 保留对应样本和反力， 调用方可在再次评估前读取，并自行提交温度及物理时间。失败状态下仍可读取终止报告。 材料、装配和设备异常向上传播。取消在准备前及线性子问题或候选评估之间读取， 已提交的设备运算会正常结束。</dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">evaluation</td><td>已准备当前物理步的候选评估器。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">initial</td><td>初始全局温度，瞬态通常为已接受旧步温度。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dofs</td><td>与 evaluation 一致的规定温度下标。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">prescribed</td><td>与 evaluation 一致的规定温度。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">linear</td><td>线性求解方法、预条件、初猜及容差。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">options</td><td>非线性求解设置。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">cancelled</td><td>可选的取消检查，在主机同步检查点调用。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">observer</td><td>可空的线性求解观察者。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>终止报告及可选的收敛温度。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>设备温度使用评估器所在设备的 Global 存储。约束数组与评估器准备时使用的数组一致。 观察者及回调借用的数据在整个调用期间存活。同一评估器的操作须串行执行。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1systems_1_1CandidateAssemblyError.html" title="报告首个不可用于全局装配的体单元。">emberfield::systems::CandidateAssemblyError</a></td><td>材料取样或单元积分失败。 </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>配置、初值或约束非法。 </td></tr>
+    <tr><td class="paramname">std::overflow_error</td><td>焓差预算、系统组合或候选数值检查失败。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>CUDA 分配或执行失败。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section user"><dt>使用示例</dt><dd>steady 已用稳态工况准备。这里在评估器仍持有成功候选时读取反力，并接管温度向量。 <div class="fragment"><div class="line"><a class="code hl_struct" href="structemberfield_1_1problem_1_1PicardOptions.html">emberfield::problem::PicardOptions</a> options;</div>
+<div class="line">options.<a class="code hl_variable" href="structemberfield_1_1problem_1_1PicardOptions.html#a5fac11d0ea1e62c0911fbd4d0307a651">relaxation_</a> = 0.8;</div>
+<div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#ad024211bcbd3f246c751cce91d9fe904">emberfield::problem::solvePicardStep</a>(</div>
+<div class="line">    steady, initial, dofs, prescribed, linear, options);</div>
+<div class="line"><span class="keywordflow">if</span> (result.temperature_) {</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; reactions = steady.residual();</div>
+<div class="line">    consumeReactions(reactions, dofs);</div>
+<div class="line">    acceptedTemperature = std::move(*result.temperature_);</div>
+<div class="line">}</div>
+<div class="ttc" id="anamespaceemberfield_1_1problem_html_ad024211bcbd3f246c751cce91d9fe904"><div class="ttname"><a href="namespaceemberfield_1_1problem.html#ad024211bcbd3f246c751cce91d9fe904">emberfield::problem::solvePicardStep</a></div><div class="ttdeci">PicardStepResult solvePicardStep(systems::CandidateEvaluation &amp;evaluation, const Vector&lt; double &gt; &amp;initial, std::span&lt; const std::uint64_t &gt; dofs, std::span&lt; const double &gt; prescribed, const LinearOptions &amp;linear, const PicardOptions &amp;options={}, const std::function&lt; bool()&gt; &amp;cancelled={}, IterationObserver&lt; double &gt; *observer=nullptr)</div><div class="ttdoc">复用候选评估及现有线性求解器，完成一整个 Picard 步。</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1PicardOptions_html"><div class="ttname"><a href="structemberfield_1_1problem_1_1PicardOptions.html">emberfield::problem::PicardOptions</a></div><div class="ttdoc">配置一个物理步的非线性验收和松弛。</div><div class="ttdef"><b>Definition</b> Picard.cuh:27</div></div>
+<div class="ttc" id="astructemberfield_1_1problem_1_1PicardOptions_html_a5fac11d0ea1e62c0911fbd4d0307a651"><div class="ttname"><a href="structemberfield_1_1problem_1_1PicardOptions.html#a5fac11d0ea1e62c0911fbd4d0307a651">emberfield::problem::PicardOptions::relaxation_</a></div><div class="ttdeci">double relaxation_</div><div class="ttdoc">固定松弛系数，范围 (0,1]。</div><div class="ttdef"><b>Definition</b> Picard.cuh:31</div></div>
+</div><!-- fragment --> 瞬态用带实际步长和旧温度的评估器，通常直接以上一接受温度作为初猜。 <div class="fragment"><div class="line"><span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1systems_1_1CandidateHistory.html">emberfield::systems::CandidateHistory</a> history{acceptedTemperature, timeStep};</div>
+<div class="line"><a class="code hl_class" href="classemberfield_1_1systems_1_1CandidateEvaluation.html">emberfield::systems::CandidateEvaluation</a> transient(</div>
+<div class="line">    plan, cells, materials, convection, load, dofs, prescribed, history);</div>
+<div class="line"><span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1problem.html#ad024211bcbd3f246c751cce91d9fe904">emberfield::problem::solvePicardStep</a>(</div>
+<div class="line">    transient, acceptedTemperature, dofs, prescribed, linear, options, cancelled);</div>
+<div class="line"><span class="keywordflow">if</span> (result.temperature_) {</div>
+<div class="line">    acceptedTemperature = std::move(*result.temperature_);</div>
+<div class="line">    acceptedTime += timeStep;</div>
+<div class="line">}</div>
+<div class="ttc" id="aclassemberfield_1_1systems_1_1CandidateEvaluation_html"><div class="ttname"><a href="classemberfield_1_1systems_1_1CandidateEvaluation.html">emberfield::systems::CandidateEvaluation</a></div><div class="ttdoc">从节点温度评估一个完整的变物性候选。</div><div class="ttdef"><b>Definition</b> CandidateEvaluation.cuh:129</div></div>
+<div class="ttc" id="astructemberfield_1_1systems_1_1CandidateHistory_html"><div class="ttname"><a href="structemberfield_1_1systems_1_1CandidateHistory.html">emberfield::systems::CandidateHistory</a></div><div class="ttdoc">描述构造瞬态装配器时使用的历史状态。</div><div class="ttdef"><b>Definition</b> CandidateAssembly.cuh:45</div></div>
+</div><!-- fragment --> 两个示例分别使用已准备的设备数据，consumeReactions 和 cancelled 由调用方定义。 </dd></dl>
 
 </div>
 </div>

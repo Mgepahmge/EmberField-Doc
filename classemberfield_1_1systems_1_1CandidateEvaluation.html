@@ -117,6 +117,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a7e9fdae808ff9faea28fdffa370eca26" id="r_a7e9fdae808ff9faea28fdffa370eca26"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1systems_1_1CandidateEvaluation.html#a7e9fdae808ff9faea28fdffa370eca26">volume</a> () const noexcept</td></tr>
 <tr class="memdesc:a7e9fdae808ff9faea28fdffa370eca26"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取准备时计算的活动体域体积。  <br /></td></tr>
 <tr class="separator:a7e9fdae808ff9faea28fdffa370eca26"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa0b1b67c88a41e8a13340ffd2575ece2" id="r_aa0b1b67c88a41e8a13340ffd2575ece2"><td class="memItemLeft" align="right" valign="top">std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1systems_1_1CandidateEvaluation.html#aa0b1b67c88a41e8a13340ffd2575ece2">timeStep</a> () const noexcept</td></tr>
+<tr class="memdesc:aa0b1b67c88a41e8a13340ffd2575ece2"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询评估器准备时保存的物理步长。  <br /></td></tr>
+<tr class="separator:aa0b1b67c88a41e8a13340ffd2575ece2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abff74bf9e18061089fbc72eaf8042ca7" id="r_abff74bf9e18061089fbc72eaf8042ca7"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1systems_1_1CandidateEvaluation.html#abff74bf9e18061089fbc72eaf8042ca7">batchCount</a> () const noexcept</td></tr>
 <tr class="memdesc:abff74bf9e18061089fbc72eaf8042ca7"><td class="mdescLeft">&#160;</td><td class="mdescRight">查询设备积分批次的固定数量。  <br /></td></tr>
 <tr class="separator:abff74bf9e18061089fbc72eaf8042ca7"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -131,7 +134,7 @@ Public Member Functions</h2></td></tr>
 <dl class="section user"><dt>稳态、瞬态与数值更新</dt><dd>稳态只计算导热。瞬态构造时将已接受旧步温度插值到积分点并保存， 后续候选共用这份缓存。每次评估在已有缓冲上插值新温度、取样及积分， 再由 <a class="el" href="classemberfield_1_1systems_1_1CandidateAssembly.html" title="持有一个物理步内可反复使用的变物性全局装配资源。">CandidateAssembly</a> 清零并重新散布本轮贡献。积分点数组、单元贡献和残差留在设备。 评估返回自由节点残差范数及焓差功率误差估计。需要继续求解时可以直接用本轮装配 结果构造冻结系统。每次构造冻结系统返回独立存储。</dd></dl>
 <dl class="section user"><dt>生命周期</dt><dd>构造借用的主机输入只需在构造期间有效。使用同一实例的操作须在所属设备串行执行。 每次 evaluate 都使上一候选的内部借用失效，包括输入校验失败的调用。 材料取样或单元积分失败时可通过 <a class="el" href="classemberfield_1_1systems_1_1CandidateAssemblyError.html" title="报告首个不可用于全局装配的体单元。">CandidateAssemblyError</a> 定位单元及适用的局部点。 修正输入后可重新评估完整候选。已经按值返回的冻结系统可继续独立使用。</dd></dl>
 <dl class="section user"><dt>使用示例</dt><dd><div class="fragment"><div class="line"><span class="keyword">using namespace </span><a class="code hl_namespace" href="namespaceemberfield_1_1systems.html">emberfield::systems</a>;</div>
-<div class="line"><span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1systems_1_1CandidateHistory.html">CandidateHistory</a> history{acceptedTemperature, timeStep};</div>
+<div class="line"><span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1systems_1_1CandidateHistory.html">CandidateHistory</a> history{acceptedTemperature, <a class="code hl_function" href="classemberfield_1_1systems_1_1CandidateEvaluation.html#aa0b1b67c88a41e8a13340ffd2575ece2">timeStep</a>};</div>
 <div class="line"><a class="code hl_class" href="classemberfield_1_1systems_1_1CandidateEvaluation.html">CandidateEvaluation</a> evaluation(</div>
 <div class="line">    plan, cells, materials, convection, load, dofs, prescribed, history);</div>
 <div class="line"><span class="keywordflow">try</span> {</div>
@@ -151,6 +154,7 @@ Public Member Functions</h2></td></tr>
 <div class="ttc" id="aclassemberfield_1_1systems_1_1CandidateAssemblyError_html_a82107a2323791863622e24c9d91f898e"><div class="ttname"><a href="classemberfield_1_1systems_1_1CandidateAssemblyError.html#a82107a2323791863622e24c9d91f898e">emberfield::systems::CandidateAssemblyError::cell</a></div><div class="ttdeci">std::size_t cell() const noexcept</div><div class="ttdoc">返回符号计划中的零基体单元编号。</div><div class="ttdef"><b>Definition</b> CandidateAssembly.cuh:68</div></div>
 <div class="ttc" id="aclassemberfield_1_1systems_1_1CandidateAssemblyError_html_ac0a0adb026a17780c0a80ecb379dbdde"><div class="ttname"><a href="classemberfield_1_1systems_1_1CandidateAssemblyError.html#ac0a0adb026a17780c0a80ecb379dbdde">emberfield::systems::CandidateAssemblyError::status</a></div><div class="ttdeci">thermal::MaterialElementStatus status() const noexcept</div><div class="ttdoc">返回单元状态及适用时的失败求积点下标。</div><div class="ttdef"><b>Definition</b> CandidateAssembly.cuh:71</div></div>
 <div class="ttc" id="aclassemberfield_1_1systems_1_1CandidateEvaluation_html"><div class="ttname"><a href="classemberfield_1_1systems_1_1CandidateEvaluation.html">emberfield::systems::CandidateEvaluation</a></div><div class="ttdoc">从节点温度评估一个完整的变物性候选。</div><div class="ttdef"><b>Definition</b> CandidateEvaluation.cuh:129</div></div>
+<div class="ttc" id="aclassemberfield_1_1systems_1_1CandidateEvaluation_html_aa0b1b67c88a41e8a13340ffd2575ece2"><div class="ttname"><a href="classemberfield_1_1systems_1_1CandidateEvaluation.html#aa0b1b67c88a41e8a13340ffd2575ece2">emberfield::systems::CandidateEvaluation::timeStep</a></div><div class="ttdeci">std::optional&lt; double &gt; timeStep() const noexcept</div><div class="ttdoc">查询评估器准备时保存的物理步长。</div></div>
 <div class="ttc" id="anamespaceemberfield_1_1systems_html"><div class="ttname"><a href="namespaceemberfield_1_1systems.html">emberfield::systems</a></div><div class="ttdoc">提供热系统构造、温度状态校验和约束消元。</div><div class="ttdef"><b>Definition</b> CandidateAssembly.cuh:16</div></div>
 <div class="ttc" id="astructemberfield_1_1systems_1_1CandidateHistory_html"><div class="ttname"><a href="structemberfield_1_1systems_1_1CandidateHistory.html">emberfield::systems::CandidateHistory</a></div><div class="ttdoc">描述构造瞬态装配器时使用的历史状态。</div><div class="ttdef"><b>Definition</b> CandidateAssembly.cuh:45</div></div>
 </div><!-- fragment --> 输入为已准备的固定工况，candidateTemperature 已投影本步规定温度。 enthalpyTolerance 和 powerTolerance 由调用方确定，分别以 J/m³ 和 W 表示。 三个示例回调由调用方提供，样本访问须在下一次评估前完成。</dd></dl>
@@ -504,6 +508,34 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="aa0b1b67c88a41e8a13340ffd2575ece2" name="aa0b1b67c88a41e8a13340ffd2575ece2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0b1b67c88a41e8a13340ffd2575ece2">&#9670;&#160;</a></span>timeStep()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; double &gt; emberfield::systems::CandidateEvaluation::timeStep </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>查询评估器准备时保存的物理步长。 </p>
+<dl class="section return"><dt>Returns</dt><dd>瞬态返回以 s 表示的正有限实际步长，稳态返回空值。 </dd></dl>
+
+</div>
+</div>
 <a id="a7e9fdae808ff9faea28fdffa370eca26" name="a7e9fdae808ff9faea28fdffa370eca26"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7e9fdae808ff9faea28fdffa370eca26">&#9670;&#160;</a></span>volume()</h2>
 
@@ -533,7 +565,7 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>include/Backend/Thermal/LinearSystem/<a class="el" href="Backend_2Thermal_2LinearSystem_2CandidateEvaluation_8cuh.html">CandidateEvaluation.cuh</a></li>
+<li>include/Backend/Thermal/LinearSystem/<a class="el" href="Backend_2Thermal_2LinearSystem_2CandidateEvaluation_8cuh_source.html">CandidateEvaluation.cuh</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

@@ -141,6 +141,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a09aa70da0b603ffc38077b18dd7baf7f" id="r_a09aa70da0b603ffc38077b18dd7baf7f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1system.html#a09aa70da0b603ffc38077b18dd7baf7f">emberfield::operators::system::candidateResidual</a> (std::size_t n, const double *<a class="el" href="namespaceemberfield_1_1operators_1_1system.html#a354666c2ae4b128e39b261fadba56852">temperature</a>, const double *load, const double *storage, double timeStep, const unsigned char *constrained, const double *prescribed, double *full, double *free, int *flag)</td></tr>
 <tr class="memdesc:a09aa70da0b603ffc38077b18dd7baf7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">原地形成真实残差，并将自由行复制到独立工作向量。  <br /></td></tr>
 <tr class="separator:a09aa70da0b603ffc38077b18dd7baf7f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a58fd8d40a86e00256f2729c5c3113141" id="r_a58fd8d40a86e00256f2729c5c3113141"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1system.html#a58fd8d40a86e00256f2729c5c3113141">emberfield::operators::system::relaxTemperature</a> (std::size_t n, const double *linear, const unsigned char *constrained, double omega, double *current, <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; int &gt; &amp;changed)</td></tr>
+<tr class="memdesc:a58fd8d40a86e00256f2729c5c3113141"><td class="mdescLeft">&#160;</td><td class="mdescRight">更新自由行温度并同步返回是否发生变化。  <br /></td></tr>
+<tr class="separator:a58fd8d40a86e00256f2729c5c3113141"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>启动热系统组合、温度映射和消元原语。 </p>

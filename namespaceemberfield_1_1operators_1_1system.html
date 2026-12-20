@@ -119,6 +119,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a09aa70da0b603ffc38077b18dd7baf7f" id="r_a09aa70da0b603ffc38077b18dd7baf7f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1system.html#a09aa70da0b603ffc38077b18dd7baf7f">candidateResidual</a> (std::size_t n, const double *<a class="el" href="namespaceemberfield_1_1operators_1_1system.html#a354666c2ae4b128e39b261fadba56852">temperature</a>, const double *load, const double *storage, double timeStep, const unsigned char *constrained, const double *prescribed, double *full, double *free, int *flag)</td></tr>
 <tr class="memdesc:a09aa70da0b603ffc38077b18dd7baf7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">原地形成真实残差，并将自由行复制到独立工作向量。  <br /></td></tr>
 <tr class="separator:a09aa70da0b603ffc38077b18dd7baf7f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a58fd8d40a86e00256f2729c5c3113141" id="r_a58fd8d40a86e00256f2729c5c3113141"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1operators_1_1system.html#a58fd8d40a86e00256f2729c5c3113141">relaxTemperature</a> (std::size_t n, const double *linear, const unsigned char *constrained, double omega, double *current, <a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; int &gt; &amp;changed)</td></tr>
+<tr class="memdesc:a58fd8d40a86e00256f2729c5c3113141"><td class="mdescLeft">&#160;</td><td class="mdescRight">更新自由行温度并同步返回是否发生变化。  <br /></td></tr>
+<tr class="separator:a58fd8d40a86e00256f2729c5c3113141"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="ae17652849cfa3cd503032ec49a0dd572" name="ae17652849cfa3cd503032ec49a0dd572"></a>
@@ -703,6 +706,80 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 <dl class="section pre"><dt>Precondition</dt><dd>约束编号互异并落在 x 的有效范围内。 </dd></dl>
+
+</div>
+</div>
+<a id="a58fd8d40a86e00256f2729c5c3113141" name="a58fd8d40a86e00256f2729c5c3113141"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58fd8d40a86e00256f2729c5c3113141">&#9670;&#160;</a></span>relaxTemperature()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool emberfield::operators::system::relaxTemperature </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>n</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *&#160;</td>
+          <td class="paramname"><em>linear</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const unsigned char *&#160;</td>
+          <td class="paramname"><em>constrained</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>omega</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *&#160;</td>
+          <td class="paramname"><em>current</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classemberfield_1_1CudaBuffer.html">CudaBuffer</a>&lt; int &gt; &amp;&#160;</td>
+          <td class="paramname"><em>changed</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>更新自由行温度并同步返回是否发生变化。 </p>
+<p>对自由行计算 current + omega*(linear-current)，omega 为 1 时直接复制 linear。 逐项比较更新后的双精度值与原值，任一变化都会置位标志。规定行保留已投影温度。 默认流完成后回读一个状态字，n 为零时直接返回 false，不访问缓冲。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>全局节点数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">linear</td><td>已验证的线性候选温度。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">constrained</td><td>约束掩码。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">omega</td><td>松弛系数，范围 (0,1]。 </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">current</td><td>已投影的当前候选温度。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">changed</td><td>借用一个设备整数，由入口清零。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>至少一个自由行发生变化时返回 true。 </dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>数组位于当前设备且覆盖 n 项，写入区独立。非空批的 changed 恰有一个元素。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>清零、CUDA 启动或状态回读失败，current 可能已写入。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

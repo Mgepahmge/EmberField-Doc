@@ -141,6 +141,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a3b30632c991009c3c19b0936a2bbf380" id="r_a3b30632c991009c3c19b0936a2bbf380"><td class="memItemLeft" align="right" valign="top">__global__ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1system.html#a3b30632c991009c3c19b0936a2bbf380">emberfield::kernels::system::candidateResidual</a> (std::size_t n, const double *<a class="el" href="namespaceemberfield_1_1kernels_1_1system.html#a8aeeec066e5ab8c2ee2bfb0405ff8b3f">temperature</a>, const double *load, const double *storage, double timeStep, const unsigned char *constrained, const double *prescribed, double *full, double *free, int *flag)</td></tr>
 <tr class="memdesc:a3b30632c991009c3c19b0936a2bbf380"><td class="mdescLeft">&#160;</td><td class="mdescRight">从空间矩阵乘积构造全节点功率残差及其自由节点投影。  <br /></td></tr>
 <tr class="separator:a3b30632c991009c3c19b0936a2bbf380"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a985fcee824f2fe3abcd81624219479eb" id="r_a985fcee824f2fe3abcd81624219479eb"><td class="memItemLeft" align="right" valign="top">__global__ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1kernels_1_1system.html#a985fcee824f2fe3abcd81624219479eb">emberfield::kernels::system::relaxTemperature</a> (std::size_t n, const double *linear, const unsigned char *constrained, double omega, double *current, int *changed)</td></tr>
+<tr class="memdesc:a985fcee824f2fe3abcd81624219479eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">在自由行松弛更新并记录是否存在可表示的变化。  <br /></td></tr>
+<tr class="separator:a985fcee824f2fe3abcd81624219479eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>实现热系统数值检查、组合和 Dirichlet 消元 kernel。 </p>

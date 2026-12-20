@@ -108,6 +108,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:afce2f3d595c855f88a4e9ba4d849d3f2" id="r_afce2f3d595c855f88a4e9ba4d849d3f2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1SolveSession.html#afce2f3d595c855f88a4e9ba4d849d3f2">prepare</a> (const <a class="el" href="classemberfield_1_1systems_1_1LinearSystem.html">systems::LinearSystem</a> &amp;system, std::size_t revision, std::optional&lt; double &gt; dt, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; *previous)</td></tr>
 <tr class="memdesc:afce2f3d595c855f88a4e9ba4d849d3f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">绑定当前矩阵执行资源，并为本次求解设置初猜。  <br /></td></tr>
 <tr class="separator:afce2f3d595c855f88a4e9ba4d849d3f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a78d24325634ae86fc9b2d62409bf2e89" id="r_a78d24325634ae86fc9b2d62409bf2e89"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1SolveSession.html#a78d24325634ae86fc9b2d62409bf2e89">prepareCapped</a> (const <a class="el" href="classemberfield_1_1systems_1_1LinearSystem.html">systems::LinearSystem</a> &amp;system, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;previous, double ceiling)</td></tr>
+<tr class="memdesc:a78d24325634ae86fc9b2d62409bf2e89"><td class="mdescLeft">&#160;</td><td class="mdescRight">为一个独立线性子问题准备求解，限制其绝对残差目标。  <br /></td></tr>
+<tr class="separator:a78d24325634ae86fc9b2d62409bf2e89"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adf931edd1b2d8167e1ad48de57b1f9d6" id="r_adf931edd1b2d8167e1ad48de57b1f9d6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1SolveResult.html">SolveResult</a>&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1problem_1_1SolveSession.html#adf931edd1b2d8167e1ad48de57b1f9d6">solve</a> (const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;rhs)</td></tr>
 <tr class="memdesc:adf931edd1b2d8167e1ad48de57b1f9d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">从当前候选初猜开始求解，并记录是否收敛。  <br /></td></tr>
 <tr class="separator:adf931edd1b2d8167e1ad48de57b1f9d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -378,6 +381,70 @@ Public Member Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a78d24325634ae86fc9b2d62409bf2e89" name="a78d24325634ae86fc9b2d62409bf2e89"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a78d24325634ae86fc9b2d62409bf2e89">&#9670;&#160;</a></span>prepareCapped()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double emberfield::problem::SolveSession::prepareCapped </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1systems_1_1LinearSystem.html">systems::LinearSystem</a> &amp;&#160;</td>
+          <td class="paramname"><em>system</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;&#160;</td>
+          <td class="paramname"><em>previous</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>ceiling</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>为一个独立线性子问题准备求解，限制其绝对残差目标。 </p>
+<p>计算当前右端二范数，取 min(ceiling, max(atol, rtol*||rhs||₂)) 作为实际阈值。本次内部求解器使用等效绝对容差。每次重新绑定矩阵和预条件器， 上次矩阵修订失效。实际阈值不变时可复用求解器对象。后续常规 prepare 恢复原容差设置。</p>
+<p>使用 PreviousStep 策略时复制 previous 至内部候选，否则清零初猜。 成功返回后可执行 solve，再使用 projectAndCheck 重算投影后真实残差。 准备失败后须重新准备，才能再次求解。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">system</td><td>当前已消元冻结系统，矩阵与右端同设备。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">previous</td><td>供 PreviousStep 策略使用的同维、同设备温度。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">ceiling</td><td>正有限的绝对残差上限，热问题中单位 W。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>本次求解和投影复核共同使用的非负阈值。 </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>残差上限或输入设备、形状非法。 </td></tr>
+    <tr><td class="paramname">std::overflow_error</td><td>冻结系统右端范数不可表示。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="classemberfield_1_1CudaError.html" title="保留一次 CUDA 运行时失败的错误码与操作上下文。">CudaError</a></td><td>设备准备、复制或范数计算失败。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section user"><dt>使用示例</dt><dd><div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> target = session.prepareCapped(frozen, current, linearCeiling);</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> report = session.solve(frozen.rhs());</div>
+<div class="line"><span class="keywordflow">if</span> (report.status_ == <a class="code hl_enumvalue" href="namespaceemberfield.html#ac66a9b7dc83932fe4b590a574bc91c52ada5418b1eb4e80d05f2c1c7c4fa1b6ec">emberfield::SolveStatus::Converged</a>) {</div>
+<div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> checked = session.projectAndCheck(frozen.rhs(), dofs, prescribed);</div>
+<div class="line">    <span class="keywordflow">if</span> (std::isfinite(checked) &amp;&amp; checked &lt;= target) {</div>
+<div class="line">        consumeLinearCandidate(session.candidate());</div>
+<div class="line">    }</div>
+<div class="line">}</div>
+</div><!-- fragment --> consumeLinearCandidate 由调用方提供，须在下次修改会话前完成。 </dd></dl>
 
 </div>
 </div>

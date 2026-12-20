@@ -15,5 +15,6 @@ var searchData=
   ['invalidsample_12',['invalidSample',['../namespaceemberfield_1_1thermal.html#a5ee3e1a5db6d2025b818686264c111bea2ad2b920a591e6e892065bee54271c02',1,'emberfield::thermal']]],
   ['invalidscale_13',['invalidScale',['../namespaceemberfield_1_1thermal.html#a5ee3e1a5db6d2025b818686264c111bea3e3fbad0271627c6b2841c1a42b6dd3b',1,'emberfield::thermal']]],
   ['invalidstencil_14',['invalidStencil',['../namespaceemberfield_1_1thermal.html#a985c8c7decd87e7aff18d1ffa9c888d7a954738fc7ba1798d921ea2cbe34de374',1,'emberfield::thermal']]],
-  ['iteration_15',['Iteration',['../namespaceemberfield.html#a0354962952ffa8418a51c38b7fd29488a86c1e32c05338b57578313d8a6fa892d',1,'emberfield']]]
+  ['iteration_15',['Iteration',['../namespaceemberfield.html#a0354962952ffa8418a51c38b7fd29488a86c1e32c05338b57578313d8a6fa892d',1,'emberfield']]],
+  ['iterationlimit_16',['iterationLimit',['../namespaceemberfield_1_1thermal.html#aa9048b0d5f05ecc7591d0ea37daa8f63a993184deede686c25031385ddacde2ed',1,'emberfield::thermal']]]
 ];

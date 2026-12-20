@@ -17,5 +17,5 @@ var searchData=
   ['inversejacobian_5f_14',['inverseJacobian_',['../structemberfield_1_1algorithms_1_1fem_1_1AffineGeometryData.html#a31e038d762fd6691fcb3c674efe7a520',1,'emberfield::algorithms::fem::AffineGeometryData']]],
   ['issues_5f_15',['issues_',['../structemberfield_1_1fem_1_1SpaceBuildResult.html#aa0b6358b50a015460652d7e152ef3cce',1,'emberfield::fem::SpaceBuildResult']]],
   ['iteration_5f_16',['iteration_',['../structemberfield_1_1IterationInfo.html#af288756754ce56342c7458b66f24bbab',1,'emberfield::IterationInfo']]],
-  ['iterations_5f_17',['iterations_',['../structemberfield_1_1SolveResult.html#a807b22139fe7704ae4c19b8e923f60a7',1,'emberfield::SolveResult']]]
+  ['iterations_5f_17',['iterations_',['../structemberfield_1_1SolveResult.html#a807b22139fe7704ae4c19b8e923f60a7',1,'emberfield::SolveResult::iterations_'],['../structemberfield_1_1thermal_1_1PicardReport.html#ad0dfe4e95d347c5a74f94f9d32debd8a',1,'emberfield::thermal::PicardReport::iterations_']]]
 ];
