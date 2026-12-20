@@ -195,6 +195,9 @@ requires std::invocable&lt;CellDofs&amp;, std::size_t&gt; &amp;&amp; std::invoca
 <tr class="memitem:a20a027d9e8d3dd971c3944b4514051d1" id="r_a20a027d9e8d3dd971c3944b4514051d1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#a20a027d9e8d3dd971c3944b4514051d1">accumulateVolumeSource</a> (std::span&lt; const double &gt; term, std::span&lt; double &gt; load, const std::string &amp;source, <a class="el" href="structemberfield_1_1mesh_1_1CellRef.html">emberfield::mesh::CellRef</a> cell)</td></tr>
 <tr class="memdesc:a20a027d9e8d3dd971c3944b4514051d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">将单项体源的局部载荷逐自由度并入合计。  <br /></td></tr>
 <tr class="separator:a20a027d9e8d3dd971c3944b4514051d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abc8bdb59b923568c0fb23608b06f64c6" id="r_abc8bdb59b923568c0fb23608b06f64c6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structemberfield_1_1thermal_1_1EnthalpyResult.html">emberfield::thermal::EnthalpyResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#abc8bdb59b923568c0fb23608b06f64c6">integrateEnthalpy</a> (const <a class="el" href="structemberfield_1_1thermal_1_1HeatCapacityLaw.html">emberfield::thermal::HeatCapacityLaw</a> &amp;law, const <a class="el" href="structemberfield_1_1thermal_1_1EnthalpyInput.html">emberfield::thermal::EnthalpyInput</a> &amp;input)</td></tr>
+<tr class="memdesc:abc8bdb59b923568c0fb23608b06f64c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算一对温度之间的体积焓差和有效平均热容。  <br /></td></tr>
+<tr class="separator:abc8bdb59b923568c0fb23608b06f64c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afc40caeed2283b67b74aae3f4e47e0e7" id="r_afc40caeed2283b67b74aae3f4e47e0e7"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structemberfield_1_1thermal_1_1P1CellValue.html">P1CellValue</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1algorithms_1_1thermal.html#afc40caeed2283b67b74aae3f4e47e0e7">evaluateP1Gradient</a> (std::span&lt; const <a class="el" href="structemberfield_1_1thermal_1_1P1CellSample.html">P1CellSample</a> &gt; cells, const <a class="el" href="classemberfield_1_1Vector.html">Vector</a>&lt; double &gt; &amp;t)</td></tr>
 <tr class="memdesc:afc40caeed2283b67b74aae3f4e47e0e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">由节点温度重建一批线性单纯形单元场。  <br /></td></tr>
 <tr class="separator:afc40caeed2283b67b74aae3f4e47e0e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -2058,6 +2061,75 @@ E)，输出可与名义网格重叠，由候选时间步统一处理。</p>
 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> status = <a class="code hl_function" href="namespaceemberfield_1_1algorithms_1_1thermal.html#aaa547a7a6c598ffc98348e34bd282016">integrateDeviceBatch</a>(count, n, q, dim, 2, w, phi, gradient, source, {}, scales, <span class="keyword">nullptr</span>, f);</div>
 <div class="ttc" id="anamespaceemberfield_1_1algorithms_1_1thermal_html_aaa547a7a6c598ffc98348e34bd282016"><div class="ttname"><a href="namespaceemberfield_1_1algorithms_1_1thermal.html#aaa547a7a6c598ffc98348e34bd282016">emberfield::algorithms::thermal::integrateDeviceBatch</a></div><div class="ttdeci">std::vector&lt; int &gt; integrateDeviceBatch(std::size_t count, unsigned dofs, unsigned points, unsigned dimension, int operation, const double *weights, const double *values, const double *gradients, std::span&lt; const double &gt; coefficients, std::span&lt; const double &gt; ambient, std::span&lt; const double &gt; scales, double *matrices, double *loads)</div><div class="ttdoc">在设备驻留积分表上生成均质批次局部热贡献。</div></div>
 </div><!-- fragment --> 
+</div>
+</div>
+<a id="abc8bdb59b923568c0fb23608b06f64c6" name="abc8bdb59b923568c0fb23608b06f64c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc8bdb59b923568c0fb23608b06f64c6">&#9670;&#160;</a></span>integrateEnthalpy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structemberfield_1_1thermal_1_1EnthalpyResult.html">emberfield::thermal::EnthalpyResult</a> emberfield::algorithms::thermal::integrateEnthalpy </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1HeatCapacityLaw.html">emberfield::thermal::HeatCapacityLaw</a> &amp;&#160;</td>
+          <td class="paramname"><em>law</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1EnthalpyInput.html">emberfield::thermal::EnthalpyInput</a> &amp;&#160;</td>
+          <td class="paramname"><em>input</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>计算一对温度之间的体积焓差和有效平均热容。 </p>
+<p>将热容作为温度的函数，在同一个空间积分点上沿温度区间求积。 温度积分的结果是单位体积的焓变，空间积分权重由后续离散过程施加。</p>
+<dl class="section user"><dt>焓差与等效热容</dt><dd>设 a 为旧温度，b 为候选温度，C(T) 为表达式数值乘以 law.scale 后的体积热容。 当 a 与 b 不同，先在 [min(a,b), max(a,b)] 上计算 C 的区间平均值， 再乘有向温差 b-a。这样升温与降温共享同一求积区间，并避免在温差很小时 通过两个参考焓相减再除以温差来计算平均热容。 当 a 等于 b，按左闭右开规则读取该温度对应的体积热容，焓差和误差估计均取零。</dd></dl>
+<dl class="section user"><dt>分段、误差预算与终止</dt><dd><ol type="1">
+<li>检查输入及材料有效温区，定位首个相交的显式分段。</li>
+<li>依次积分显式分段和由默认公式覆盖的空隙。折叠后的常量直接提供段平均值， 其他段在内部节点采用 10 点 Gauss／21 点 Kronrod 嵌套规则。</li>
+<li>将给定的焓差绝对预算按温宽比例分给各求积面板。超限时二分面板， 每个分段或空隙的最大二分深度为 12，每点最多评估 256 个非常值面板， 包括后来被二分的面板。</li>
+<li>按温宽加权累计平均热容和误差估计，再换算为有向焓差及非负绝对误差估计。 累计误差估计须有限且不超过输入预算。</li>
+</ol>
+</dd></dl>
+<dl class="section user"><dt>校验与诊断</dt><dd>检查所有实际求值的样本以及热容换算结果。误差值是基于有限样本的数值估计。 调用方负责保证整个积分温区内公式可积且物性有效。对过窄的非常值面板， 若无法放置互异内部节点，则返回精度限制状态。失败结果携带相应温度或区间， 可与调用方保存的材料、单元及积分点编号关联。</dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">law</td><td>与积分点所属材料对应的热容表达式视图、换算乘数及有效温区。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">input</td><td>以 K 表示的旧温度和候选温度，以及单位为 J/m³ 的正有限绝对预算。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>程序已准备且分段有序、互不重叠。程序底层存储可由主机读取，并在调用期间保持有效且只读。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>按值返回焓差、平均体积热容、误差估计及状态。仅当状态为 ok 时使用数值结果。 </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>使用调用期间的局部存储。数值失败通过 EnthalpyStatus 返回。</dd></dl>
+<dl class="section user"><dt>使用示例</dt><dd>假设 programView 是由已准备的主机程序建立的视图，公式返回质量比热。 保持该程序有效，用密度将比热换算为体积热容，再计算一个冷却积分点的焓变。 <div class="fragment"><div class="line"><span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1thermal_1_1HeatCapacityLaw.html">emberfield::thermal::HeatCapacityLaw</a> law{</div>
+<div class="line">    programView, 7850.0, 273.15, 1200.0</div>
+<div class="line">};</div>
+<div class="line"><span class="keyword">const</span> <a class="code hl_struct" href="structemberfield_1_1thermal_1_1EnthalpyInput.html">emberfield::thermal::EnthalpyInput</a> input{420.0, 360.0, 1e-6};</div>
+<div class="line"><span class="keyword">const</span> <span class="keyword">auto</span> result = <a class="code hl_function" href="namespaceemberfield_1_1algorithms_1_1thermal.html#abc8bdb59b923568c0fb23608b06f64c6">emberfield::algorithms::thermal::integrateEnthalpy</a>(law, input);</div>
+<div class="line"><span class="keywordflow">if</span> (result.status != <a class="code hl_enumvalue" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6a444bcb3a3fcf8389296c49467f27e1d6">emberfield::thermal::EnthalpyStatus::ok</a>) {</div>
+<div class="line">    reportMaterialFailure(result.status, result.lower, result.upper);</div>
+<div class="line">    <span class="keywordflow">return</span>;</div>
+<div class="line">}</div>
+<div class="line"><span class="keyword">const</span> <span class="keywordtype">double</span> storedHeatRateDensity = result.difference / timeStep;</div>
+<div class="line"><span class="keyword">const</span> <span class="keywordtype">double</span> effectiveCapacity = result.meanCapacity;</div>
+<div class="ttc" id="anamespaceemberfield_1_1algorithms_1_1thermal_html_abc8bdb59b923568c0fb23608b06f64c6"><div class="ttname"><a href="namespaceemberfield_1_1algorithms_1_1thermal.html#abc8bdb59b923568c0fb23608b06f64c6">emberfield::algorithms::thermal::integrateEnthalpy</a></div><div class="ttdeci">emberfield::thermal::EnthalpyResult integrateEnthalpy(const emberfield::thermal::HeatCapacityLaw &amp;law, const emberfield::thermal::EnthalpyInput &amp;input)</div><div class="ttdoc">计算一对温度之间的体积焓差和有效平均热容。</div></div>
+<div class="ttc" id="anamespaceemberfield_1_1thermal_html_adafb9c4d4e5e773b7ab2e09b8de10db6a444bcb3a3fcf8389296c49467f27e1d6"><div class="ttname"><a href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6a444bcb3a3fcf8389296c49467f27e1d6">emberfield::thermal::EnthalpyStatus::ok</a></div><div class="ttdeci">@ ok</div><div class="ttdoc">求积成功。</div></div>
+<div class="ttc" id="astructemberfield_1_1thermal_1_1EnthalpyInput_html"><div class="ttname"><a href="structemberfield_1_1thermal_1_1EnthalpyInput.html">emberfield::thermal::EnthalpyInput</a></div><div class="ttdoc">指定一对求积温度及焓差误差预算。</div><div class="ttdef"><b>Definition</b> Enthalpy.cuh:70</div></div>
+<div class="ttc" id="astructemberfield_1_1thermal_1_1HeatCapacityLaw_html"><div class="ttname"><a href="structemberfield_1_1thermal_1_1HeatCapacityLaw.html">emberfield::thermal::HeatCapacityLaw</a></div><div class="ttdoc">借用一个已准备的热容公式及其有效温区。</div><div class="ttdef"><b>Definition</b> Enthalpy.cuh:52</div></div>
+</div><!-- fragment --> 示例中的 reportMaterialFailure 由调用方实现，timeStep 为正的物理时间步长，单位 s。 storedHeatRateDensity 的单位为 W/m³，冷却时为负。</dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structemberfield_1_1thermal_1_1EnthalpyResult.html" title="保存有效体积热容、焓差以及用于上层诊断的信息。">emberfield::thermal::EnthalpyResult</a> </dd>
+<dd>
+<a class="el" href="namespaceemberfield_1_1operators_1_1thermal.html#aa081f9e6cf2c7f4f235e4318ca41cf05" title="在当前 CUDA 设备同步计算一批积分点的焓差。">emberfield::operators::thermal::integrateEnthalpyBatch</a> </dd></dl>
+
 </div>
 </div>
 <a id="a9fa4edff00b49e1f07d2de7324a710c4" name="a9fa4edff00b49e1f07d2de7324a710c4"></a>

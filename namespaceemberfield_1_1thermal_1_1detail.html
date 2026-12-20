@@ -84,7 +84,8 @@ $(function() {
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#concepts">Concepts</a> &#124;
-<a href="#func-members">Functions</a>  </div>
+<a href="#func-members">Functions</a> &#124;
+<a href="#var-members">Variables</a>  </div>
   <div class="headertitle"><div class="title">emberfield::thermal::detail Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -94,6 +95,9 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1detail_1_1EnthalpyPanel.html">EnthalpyPanel</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存深度优先求积中的一个待处理面板。  <a href="structemberfield_1_1thermal_1_1detail_1_1EnthalpyPanel.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1detail_1_1GpuBatchAccess.html">GpuBatchAccess</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">内部接管与调度器，公共入口不暴露设备几何的可写指针。  <a href="classemberfield_1_1thermal_1_1detail_1_1GpuBatchAccess.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -115,16 +119,84 @@ Concepts</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:ae6a93baf137195fb22999792304c12aa" id="r_ae6a93baf137195fb22999792304c12aa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Kernel_2Thermal_2Enthalpy_8cuh.html#a6b6788a0e1952726c0f4bce28f86cc14">EMBERFIELD_ENTHALPY_HD</a> <a class="el" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6">EnthalpyStatus</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal_1_1detail.html#ae6a93baf137195fb22999792304c12aa">readCapacity</a> (const <a class="el" href="structemberfield_1_1thermal_1_1HeatCapacityLaw.html">HeatCapacityLaw</a> &amp;law, <a class="el" href="structemberfield_1_1expression_1_1CodeRange.html">expression::CodeRange</a> code, double x, double &amp;value)</td></tr>
+<tr class="memdesc:ae6a93baf137195fb22999792304c12aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">从已选中的公式取得一个温度的体积热容。  <br /></td></tr>
+<tr class="separator:ae6a93baf137195fb22999792304c12aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a46c75a6c6ecb27a989f76f62e4bf1a8d" id="r_a46c75a6c6ecb27a989f76f62e4bf1a8d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Kernel_2Thermal_2Enthalpy_8cuh.html#a6b6788a0e1952726c0f4bce28f86cc14">EMBERFIELD_ENTHALPY_HD</a> <a class="el" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6">EnthalpyStatus</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal_1_1detail.html#a46c75a6c6ecb27a989f76f62e4bf1a8d">integratePanel</a> (const <a class="el" href="structemberfield_1_1thermal_1_1HeatCapacityLaw.html">HeatCapacityLaw</a> &amp;law, <a class="el" href="structemberfield_1_1expression_1_1CodeRange.html">expression::CodeRange</a> code, <a class="el" href="structemberfield_1_1thermal_1_1detail_1_1EnthalpyPanel.html">EnthalpyPanel</a> panel, double &amp;mean, double &amp;error)</td></tr>
+<tr class="memdesc:a46c75a6c6ecb27a989f76f62e4bf1a8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">计算单个面板的热容平均值及其绝对误差估计。  <br /></td></tr>
+<tr class="separator:a46c75a6c6ecb27a989f76f62e4bf1a8d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae5278d210980b29fec6bb3698875e7bf" id="r_ae5278d210980b29fec6bb3698875e7bf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Kernel_2Thermal_2Enthalpy_8cuh.html#a6b6788a0e1952726c0f4bce28f86cc14">EMBERFIELD_ENTHALPY_HD</a> <a class="el" href="structemberfield_1_1thermal_1_1EnthalpyResult.html">EnthalpyResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal_1_1detail.html#ae5278d210980b29fec6bb3698875e7bf">computeEnthalpy</a> (const <a class="el" href="structemberfield_1_1thermal_1_1HeatCapacityLaw.html">HeatCapacityLaw</a> &amp;law, <a class="el" href="structemberfield_1_1thermal_1_1EnthalpyInput.html">EnthalpyInput</a> input)</td></tr>
+<tr class="memdesc:ae5278d210980b29fec6bb3698875e7bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">以有序分段和有界深度优先栈计算带符号焓差。  <br /></td></tr>
+<tr class="separator:ae5278d210980b29fec6bb3698875e7bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a71bd79833650b48081f61d7b82eb5b5c" id="r_a71bd79833650b48081f61d7b82eb5b5c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal_1_1detail.html#a71bd79833650b48081f61d7b82eb5b5c">cudaCheck</a> (cudaError_t status, const char *operation)</td></tr>
 <tr class="memdesc:a71bd79833650b48081f61d7b82eb5b5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">检查CUDA操作。  <br /></td></tr>
 <tr class="separator:a71bd79833650b48081f61d7b82eb5b5c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a69336b3e0e00ebe32a88bf3439253ab2" id="r_a69336b3e0e00ebe32a88bf3439253ab2"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal_1_1detail.html#a69336b3e0e00ebe32a88bf3439253ab2">product</a> (std::size_t a, std::size_t b, std::size_t limit)</td></tr>
 <tr class="memdesc:a69336b3e0e00ebe32a88bf3439253ab2"><td class="mdescLeft">&#160;</td><td class="mdescRight">数组大小受检乘法。  <br /></td></tr>
 <tr class="separator:a69336b3e0e00ebe32a88bf3439253ab2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:a50b2978b76fa43804a20ca2696c92f28" id="r_a50b2978b76fa43804a20ca2696c92f28"><td class="memItemLeft" align="right" valign="top">constexpr unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal_1_1detail.html#a50b2978b76fa43804a20ca2696c92f28">maxEnthalpyDepth</a> = 12</td></tr>
+<tr class="memdesc:a50b2978b76fa43804a20ca2696c92f28"><td class="mdescLeft">&#160;</td><td class="mdescRight">单个表达式子区间的最大二分深度。  <br /></td></tr>
+<tr class="separator:a50b2978b76fa43804a20ca2696c92f28"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5e73c1e3dee87d41e994866a6ae8f25a" id="r_a5e73c1e3dee87d41e994866a6ae8f25a"><td class="memItemLeft" align="right" valign="top">constexpr unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal_1_1detail.html#a5e73c1e3dee87d41e994866a6ae8f25a">maxEnthalpyPanels</a> = 256</td></tr>
+<tr class="memdesc:a5e73c1e3dee87d41e994866a6ae8f25a"><td class="mdescLeft">&#160;</td><td class="mdescRight">单次求积允许评估的非常值面板数。  <br /></td></tr>
+<tr class="separator:a5e73c1e3dee87d41e994866a6ae8f25a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>后处理专用的有界设备执行组件，不改变独立主机适配接口。 </p>
 </div><h2 class="groupheader">Function Documentation</h2>
+<a id="ae5278d210980b29fec6bb3698875e7bf" name="ae5278d210980b29fec6bb3698875e7bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5278d210980b29fec6bb3698875e7bf">&#9670;&#160;</a></span>computeEnthalpy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="Kernel_2Thermal_2Enthalpy_8cuh.html#a6b6788a0e1952726c0f4bce28f86cc14">EMBERFIELD_ENTHALPY_HD</a> <a class="el" href="structemberfield_1_1thermal_1_1EnthalpyResult.html">EnthalpyResult</a> emberfield::thermal::detail::computeEnthalpy </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1HeatCapacityLaw.html">HeatCapacityLaw</a> &amp;&#160;</td>
+          <td class="paramname"><em>law</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structemberfield_1_1thermal_1_1EnthalpyInput.html">EnthalpyInput</a>&#160;</td>
+          <td class="paramname"><em>input</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>以有序分段和有界深度优先栈计算带符号焓差。 </p>
+<p>检查标量与有效温区后，按分段右端点二分定位第一个可能相交的区间。 同温路径按单点归属读取热容。不同温度时沿升序遍历显式区间及空隙， 每个区间的一系列面板共享该区间选出的指令范围。</p>
+<dl class="section user"><dt>局部预算与全局累计</dt><dd>将焓差预算除以总温宽，得到用于各面板平均热容误差的统一阈值， 相当于按面板宽度分配焓差误差预算。满足阈值时以面板宽度占比累计均值和误差。 未满足阈值时先压入右半段再压入左半段，使低温半段先执行。 每段重置深度，单点的非常值面板计数贯穿全部分段。最后将均值和误差恢复到 焓差量纲并检查整体结果。</dd></dl>
+<dl class="section user"><dt>失败定位</dt><dd>任一面板失败即返回该面板的温度范围。温区检查和最终累计检查失败时返回 整个请求区间。没有可供上层使用的部分焓差。</dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">law</td><td>地址空间与执行端匹配的只读热容定律。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">input</td><td>两端温度和焓差绝对预算。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Precondition</dt><dd>公式视图指向已准备的程序，分段有序且互不重叠。 </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>焓差、平均热容和误差估计，或首个失败状态。 </dd></dl>
+
+</div>
+</div>
 <a id="a71bd79833650b48081f61d7b82eb5b5c" name="a71bd79833650b48081f61d7b82eb5b5c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a71bd79833650b48081f61d7b82eb5b5c">&#9670;&#160;</a></span>cudaCheck()</h2>
 
@@ -171,6 +243,76 @@ Functions</h2></td></tr>
 <dl class="section note"><dt>Note</dt><dd>无返回值，失败抛CudaError。 <div class="fragment"><div class="line"><a class="code hl_function" href="namespaceemberfield_1_1thermal_1_1detail.html#a71bd79833650b48081f61d7b82eb5b5c">cudaCheck</a>(cudaGetLastError(), <span class="stringliteral">&quot;launch&quot;</span>);</div>
 <div class="ttc" id="anamespaceemberfield_1_1thermal_1_1detail_html_a71bd79833650b48081f61d7b82eb5b5c"><div class="ttname"><a href="namespaceemberfield_1_1thermal_1_1detail.html#a71bd79833650b48081f61d7b82eb5b5c">emberfield::thermal::detail::cudaCheck</a></div><div class="ttdeci">void cudaCheck(cudaError_t status, const char *operation)</div><div class="ttdoc">检查CUDA操作。</div><div class="ttdef"><b>Definition</b> GpuBatchAccess.cuh:36</div></div>
 </div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="a46c75a6c6ecb27a989f76f62e4bf1a8d" name="a46c75a6c6ecb27a989f76f62e4bf1a8d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a46c75a6c6ecb27a989f76f62e4bf1a8d">&#9670;&#160;</a></span>integratePanel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="Kernel_2Thermal_2Enthalpy_8cuh.html#a6b6788a0e1952726c0f4bce28f86cc14">EMBERFIELD_ENTHALPY_HD</a> <a class="el" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6">EnthalpyStatus</a> emberfield::thermal::detail::integratePanel </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1HeatCapacityLaw.html">HeatCapacityLaw</a> &amp;&#160;</td>
+          <td class="paramname"><em>law</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structemberfield_1_1expression_1_1CodeRange.html">expression::CodeRange</a>&#160;</td>
+          <td class="paramname"><em>code</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structemberfield_1_1thermal_1_1detail_1_1EnthalpyPanel.html">EnthalpyPanel</a>&#160;</td>
+          <td class="paramname"><em>panel</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double &amp;&#160;</td>
+          <td class="paramname"><em>mean</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double &amp;&#160;</td>
+          <td class="paramname"><em>error</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>计算单个面板的热容平均值及其绝对误差估计。 </p>
+<p>采用 QUADPACK DQK21 的节点、权重和基于绝对偏差的误差修正。 Kronrod 的 21 个节点包含 Gauss 的全部 10 个节点，因此两条规则共用 21 个热容样本。</p>
+<dl class="section user"><dt>节点映射与归一化</dt><dd>在面板中点两侧映射成对节点，要求各节点严格位于开区间内，且舍入后仍保持 各侧的顺序。所有节点使用同一段公式，跨断点的积分由上层分割处理。 样本以最大热容值归一化后进行加权求和，限制大幅值热容在求和中的中间范围。 规则权重换算至区间平均值，最终用最大热容恢复量纲。</dd></dl>
+<dl class="section user"><dt>误差估计</dt><dd>计算 Gauss 与 Kronrod 平均值的差，并用各节点对 Kronrod 平均值的加权 绝对偏差修正误差。估计取此修正值与舍入误差下限中的较大值。 返回的 error 与 mean 单位相同，由上层乘面板温宽换算为焓差误差。</dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">law</td><td>已验证的热容定律。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">code</td><td>整个面板使用的公式。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">panel</td><td>当前温区。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">mean</td><td>面板平均热容。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">error</td><td>平均热容的绝对误差估计。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>面板求积状态。节点不可区分时返回 precisionLimit，求值失败时立即传递 readCapacity 的状态，恢复量纲后的平均值下溢至零时返回 numericalRange。 </dd></dl>
 
 </div>
 </div>
@@ -227,6 +369,124 @@ Functions</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>乘积，否则length_error。 <div class="fragment"><div class="line"><span class="keyword">auto</span> n = <a class="code hl_function" href="namespaceemberfield_1_1thermal_1_1detail.html#a69336b3e0e00ebe32a88bf3439253ab2">product</a>(e, q, limit);</div>
 <div class="ttc" id="anamespaceemberfield_1_1thermal_1_1detail_html_a69336b3e0e00ebe32a88bf3439253ab2"><div class="ttname"><a href="namespaceemberfield_1_1thermal_1_1detail.html#a69336b3e0e00ebe32a88bf3439253ab2">emberfield::thermal::detail::product</a></div><div class="ttdeci">std::size_t product(std::size_t a, std::size_t b, std::size_t limit)</div><div class="ttdoc">数组大小受检乘法。</div><div class="ttdef"><b>Definition</b> GpuBatchAccess.cuh:53</div></div>
 </div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="ae6a93baf137195fb22999792304c12aa" name="ae6a93baf137195fb22999792304c12aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6a93baf137195fb22999792304c12aa">&#9670;&#160;</a></span>readCapacity()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="Kernel_2Thermal_2Enthalpy_8cuh.html#a6b6788a0e1952726c0f4bce28f86cc14">EMBERFIELD_ENTHALPY_HD</a> <a class="el" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6">EnthalpyStatus</a> emberfield::thermal::detail::readCapacity </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structemberfield_1_1thermal_1_1HeatCapacityLaw.html">HeatCapacityLaw</a> &amp;&#160;</td>
+          <td class="paramname"><em>law</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structemberfield_1_1expression_1_1CodeRange.html">expression::CodeRange</a>&#160;</td>
+          <td class="paramname"><em>code</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double &amp;&#160;</td>
+          <td class="paramname"><em>value</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>从已选中的公式取得一个温度的体积热容。 </p>
+<p>常数公式直接读取折叠结果，带指令的公式交给双端表达式解释器。 调用方在分段阶段确定公式，面板内部取样时沿用该选择。公式结果通过检查后乘以 law.scale，再单独检查双精度换算结果。调用方仅在返回 ok 后使用 value。</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">law</td><td>包含有效程序及已检查的正有限换算乘数。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">code</td><td>已选中的整段指令范围或折叠常量。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>温度样本，单位 K，已由调用方确定有效范围。 </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">value</td><td>体积热容，单位 J/(m³·K)，换算阶段失败时也可能写入。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Return values</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname"><a class="el" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6a444bcb3a3fcf8389296c49467f27e1d6" title="求积成功。">EnthalpyStatus::ok</a></td><td>换算后的体积热容有限且为正。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6af0c7ca2ee5f9e5d7682d3fca1b44c95a" title="选中的公式无法返回有限实数。">EnthalpyStatus::expressionError</a></td><td>解释执行失败或公式数值非有限。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6a4cc0e4241535ebffcbf9761d5ab4370a" title="公式返回的热容有限但小于或等于零。">EnthalpyStatus::nonPositiveCapacity</a></td><td>公式返回的热容小于或等于零。 </td></tr>
+    <tr><td class="paramname"><a class="el" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6a5fc7e27f38814daa26582c06c77e1932" title="换算结果、平均热容或非零焓差超出可用的双精度范围。">EnthalpyStatus::numericalRange</a></td><td>换算后溢出或下溢至零。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">Variable Documentation</h2>
+<a id="a50b2978b76fa43804a20ca2696c92f28" name="a50b2978b76fa43804a20ca2696c92f28"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a50b2978b76fa43804a20ca2696c92f28">&#9670;&#160;</a></span>maxEnthalpyDepth</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr unsigned emberfield::thermal::detail::maxEnthalpyDepth = 12</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>单个表达式子区间的最大二分深度。 </p>
+
+</div>
+</div>
+<a id="a5e73c1e3dee87d41e994866a6ae8f25a" name="a5e73c1e3dee87d41e994866a6ae8f25a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e73c1e3dee87d41e994866a6ae8f25a">&#9670;&#160;</a></span>maxEnthalpyPanels</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr unsigned emberfield::thermal::detail::maxEnthalpyPanels = 256</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>单次求积允许评估的非常值面板数。 </p>
 
 </div>
 </div>

@@ -107,6 +107,12 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1ConvectionContribution.html">ConvectionContribution</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">持有同一次侧积分生成的对流矩阵和环境载荷。  <a href="classemberfield_1_1thermal_1_1ConvectionContribution.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1EnthalpyInput.html">EnthalpyInput</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">指定一对求积温度及焓差误差预算。  <a href="structemberfield_1_1thermal_1_1EnthalpyInput.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1EnthalpyResult.html">EnthalpyResult</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">保存有效体积热容、焓差以及用于上层诊断的信息。  <a href="structemberfield_1_1thermal_1_1EnthalpyResult.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1GpuBatchLimits.html">GpuBatchLimits</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">GPU批处理形状和输入大小预算，调用方控制，不取自JSON。  <a href="structemberfield_1_1thermal_1_1GpuBatchLimits.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -121,6 +127,9 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html">GpuLocalVectorBatch</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">独立持有一批按实体排列的设备局部载荷。  <a href="classemberfield_1_1thermal_1_1GpuLocalVectorBatch.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1HeatCapacityLaw.html">HeatCapacityLaw</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">借用一个已准备的热容公式及其有效温区。  <a href="structemberfield_1_1thermal_1_1HeatCapacityLaw.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structemberfield_1_1thermal_1_1IntegrationView.html">IntegrationView</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">在局部热积分期间借用同一单元或侧的求积表。  <a href="structemberfield_1_1thermal_1_1IntegrationView.html#details">More...</a><br /></td></tr>
@@ -151,6 +160,20 @@ Enumerations</h2></td></tr>
  }</td></tr>
 <tr class="memdesc:a86d45c59c3657c3d2a99466d573634dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">区分体表与迹表，GPU入口严格核对kind。  <a href="namespaceemberfield_1_1thermal.html#a86d45c59c3657c3d2a99466d573634dd">More...</a><br /></td></tr>
 <tr class="separator:a86d45c59c3657c3d2a99466d573634dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adafb9c4d4e5e773b7ab2e09b8de10db6" id="r_adafb9c4d4e5e773b7ab2e09b8de10db6"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6">EnthalpyStatus</a> { <br />
+&#160;&#160;<a class="el" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6a444bcb3a3fcf8389296c49467f27e1d6">ok</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6a48d89a2d88569bb9da537a3d6e2ef12d">invalidInput</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6a6a96d374c6aceddbd9951fdfa303b0da">temperatureOutOfRange</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6af0c7ca2ee5f9e5d7682d3fca1b44c95a">expressionError</a>
+, <br />
+&#160;&#160;<a class="el" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6a4cc0e4241535ebffcbf9761d5ab4370a">nonPositiveCapacity</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6a5fc7e27f38814daa26582c06c77e1932">numericalRange</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6a15dbee3b5f82c1b0f2697282bab63dd5">precisionLimit</a>
+, <a class="el" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6a48ce09c72ef5cb78bd10c46a19286c12">quadratureLimit</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:adafb9c4d4e5e773b7ab2e09b8de10db6"><td class="mdescLeft">&#160;</td><td class="mdescRight">标记焓差求积的完成或失败原因。  <a href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6">More...</a><br /></td></tr>
+<tr class="separator:adafb9c4d4e5e773b7ab2e09b8de10db6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -215,6 +238,49 @@ Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>提供局部热积分、GPU 批计算及热场后处理接口。 </p>
 </div><h2 class="groupheader">Enumeration Type Documentation</h2>
+<a id="adafb9c4d4e5e773b7ab2e09b8de10db6" name="adafb9c4d4e5e773b7ab2e09b8de10db6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adafb9c4d4e5e773b7ab2e09b8de10db6">&#9670;&#160;</a></span>EnthalpyStatus</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6">emberfield::thermal::EnthalpyStatus</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>标记焓差求积的完成或失败原因。 </p>
+<p>状态描述单个积分点的数值处理结果。批量调用时每个点分别返回状态， 无效温度、公式失败和非正物性可结合材料定义检查，精度或预算失败可结合区间及容差诊断。 CUDA 启动及同步错误由批量入口通过异常报告。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="adafb9c4d4e5e773b7ab2e09b8de10db6a444bcb3a3fcf8389296c49467f27e1d6" name="adafb9c4d4e5e773b7ab2e09b8de10db6a444bcb3a3fcf8389296c49467f27e1d6"></a>ok&#160;</td><td class="fielddoc"><p>求积成功。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="adafb9c4d4e5e773b7ab2e09b8de10db6a48d89a2d88569bb9da537a3d6e2ef12d" name="adafb9c4d4e5e773b7ab2e09b8de10db6a48d89a2d88569bb9da537a3d6e2ef12d"></a>invalidInput&#160;</td><td class="fielddoc"><p>温区、温度、乘数或误差预算非法。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="adafb9c4d4e5e773b7ab2e09b8de10db6a6a96d374c6aceddbd9951fdfa303b0da" name="adafb9c4d4e5e773b7ab2e09b8de10db6a6a96d374c6aceddbd9951fdfa303b0da"></a>temperatureOutOfRange&#160;</td><td class="fielddoc"><p>温度落在有效温区之外。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="adafb9c4d4e5e773b7ab2e09b8de10db6af0c7ca2ee5f9e5d7682d3fca1b44c95a" name="adafb9c4d4e5e773b7ab2e09b8de10db6af0c7ca2ee5f9e5d7682d3fca1b44c95a"></a>expressionError&#160;</td><td class="fielddoc"><p>选中的公式无法返回有限实数。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="adafb9c4d4e5e773b7ab2e09b8de10db6a4cc0e4241535ebffcbf9761d5ab4370a" name="adafb9c4d4e5e773b7ab2e09b8de10db6a4cc0e4241535ebffcbf9761d5ab4370a"></a>nonPositiveCapacity&#160;</td><td class="fielddoc"><p>公式返回的热容有限但小于或等于零。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="adafb9c4d4e5e773b7ab2e09b8de10db6a5fc7e27f38814daa26582c06c77e1932" name="adafb9c4d4e5e773b7ab2e09b8de10db6a5fc7e27f38814daa26582c06c77e1932"></a>numericalRange&#160;</td><td class="fielddoc"><p>换算结果、平均热容或非零焓差超出可用的双精度范围。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="adafb9c4d4e5e773b7ab2e09b8de10db6a15dbee3b5f82c1b0f2697282bab63dd5" name="adafb9c4d4e5e773b7ab2e09b8de10db6a15dbee3b5f82c1b0f2697282bab63dd5"></a>precisionLimit&#160;</td><td class="fielddoc"><p>无法在子区间放置不同的内部节点，或二分中点与端点重合。 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="adafb9c4d4e5e773b7ab2e09b8de10db6a48ce09c72ef5cb78bd10c46a19286c12" name="adafb9c4d4e5e773b7ab2e09b8de10db6a48ce09c72ef5cb78bd10c46a19286c12"></a>quadratureLimit&#160;</td><td class="fielddoc"><p>细分深度、面板数或累计误差超出预算。 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
 <a id="a86d45c59c3657c3d2a99466d573634dd" name="a86d45c59c3657c3d2a99466d573634dd"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a86d45c59c3657c3d2a99466d573634dd">&#9670;&#160;</a></span>GpuBatchKind</h2>
 

@@ -7,8 +7,10 @@ var searchData=
   ['nonfiniteintegration_4',['NonfiniteIntegration',['../namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959afe9c4374fc86fdab43fb08a7ebfcb482',1,'emberfield::fem']]],
   ['nonmanifoldtopology_5',['NonmanifoldTopology',['../namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959a3b3c41a40f180991e9dc9019027dc580',1,'emberfield::fem']]],
   ['nonplanarcell_6',['NonplanarCell',['../namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959a93abd926aae65408cf29d2a4374ec29c',1,'emberfield::fem']]],
-  ['notrun_7',['NotRun',['../namespaceemberfield_1_1problem.html#a24364affa4e3736a2ee7d6db60dbd751a74fabe97ee9218565bedba910ea8934b',1,'emberfield::problem']]],
-  ['nullmesh_8',['NullMesh',['../namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347a3b808c893cc781bc49a96af6f3a7c39f',1,'emberfield::fem']]],
-  ['numericaloverflow_9',['NumericalOverflow',['../namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959aebdd0c0d89c149a04656996decb9929b',1,'emberfield::fem']]],
-  ['numericalunderflow_10',['NumericalUnderflow',['../namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959a1d63296a6652a409957bab1064517db6',1,'emberfield::fem']]]
+  ['nonpositivecapacity_7',['nonPositiveCapacity',['../namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6a4cc0e4241535ebffcbf9761d5ab4370a',1,'emberfield::thermal']]],
+  ['notrun_8',['NotRun',['../namespaceemberfield_1_1problem.html#a24364affa4e3736a2ee7d6db60dbd751a74fabe97ee9218565bedba910ea8934b',1,'emberfield::problem']]],
+  ['nullmesh_9',['NullMesh',['../namespaceemberfield_1_1fem.html#a1b8a2d4c3e034abf7344a4f31351b347a3b808c893cc781bc49a96af6f3a7c39f',1,'emberfield::fem']]],
+  ['numericaloverflow_10',['NumericalOverflow',['../namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959aebdd0c0d89c149a04656996decb9929b',1,'emberfield::fem']]],
+  ['numericalrange_11',['numericalRange',['../namespaceemberfield_1_1thermal.html#adafb9c4d4e5e773b7ab2e09b8de10db6a5fc7e27f38814daa26582c06c77e1932',1,'emberfield::thermal']]],
+  ['numericalunderflow_12',['NumericalUnderflow',['../namespaceemberfield_1_1fem.html#a7c291f1fc07c0e6ca63a125da4681959a1d63296a6652a409957bab1064517db6',1,'emberfield::fem']]]
 ];
